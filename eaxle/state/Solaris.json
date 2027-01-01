@@ -1,0 +1,17 @@
+{
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "seen": {
+  "https://www.solarisbus.com/public/assets/content/firma/ESG/2026/SustainabilityAtSolaris2025.pdf": {
+   "title": "READ THE SUMMARY OF 2025",
+   "source": "https://www.solarisbus.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "oversize",
+   "attempt": "2027-01-01"
+  }
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "name": "Freightliner",
+ "group": "海外商用车",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 2,
+ "candidates": 10,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 7
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.freightliner.com/",
+  "https://www.freightliner.com/newsletter/"
+ ],
+ "checked": [
+  "https://www.freightliner.com/",
+  "https://www.freightliner.com/newsletter/"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/",
+   "title": "Blog and Newsletters",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Blog and Newsletters",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "324e3026a1802d9731cad10684ffbdd09a2a0c3d13e9d01c8969c72aa355abdf",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/experience-whats-next-with-freightliner-at-world-of-concrete-2027/",
+   "title": "12.18.26 Experience What's Next with Freightliner at World of Concrete 2027",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Experience What's Next with Freightliner at World of Concrete 2027",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6baab6b97c83a40f15ced6abea209f61a87d3622a9be7538021e8be4a114b274",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/active-brake-assist-6/",
+   "title": "11.30.26 Active Brake Assist 6",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Advanced Safety Designed for the Drive Home: Detroit Assurance® with Active Brake Assist 6",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d8a4cb8bedc6a96a17e8a507f727a6a6c5d80a592dcdd2d2ed8853dde718ef2e",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/new-detroit-engines-bring-next-gen-power/",
+   "title": "11.30.26 New Detroit Engines Bring Next-Gen Power",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/20-years-of-the-freightliner-cascadia/",
+   "title": "10.20.26 20 Years of the Freightliner Cascadia",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/exterior-camera-system-visibility-where-it-matters-most/",
+   "title": "9.3.26 Exterior Camera System: Visibility Where It Matters Most",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/john-penn-named-overdrive-magazine-s-2025-driver-of-the-year/",
+   "title": "9.9.26 John Penn Named Overdrive Magazine’s 2025 Driver of the Year",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/freightliner-cascadia-500k-mile-owner-review/",
+   "title": "7.20.26 500K+ Miles with Celeste: A Pro’s Perspective",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/truck-total-cost-of-ownership-tco-guide-freightliner/",
+   "title": "3.31.26 Total Cost of Ownership",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/the-unsung-heroes-of-motorsports/",
+   "title": "Freightliner Racing",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

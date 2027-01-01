@@ -1,0 +1,592 @@
+{
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "seen": {
+  "https://www.trailerdynamics.de/press-releases/accelera-delivers-first-14xe-electrified-trailer-axle-to-trailer-dynamics": {
+   "title": "Presse April 2, 2024 Accelera liefert erste elektrifizierte 14XeTrailerachse an Trailer Dynamics Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-04-02",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "Trailer Dynamics",
+   "published": null
+  },
+  "https://www.trailerdynamics.de/press-releases/schoni-transport-testet-e-trailer-von-trailer-dynamics": {
+   "title": "May 6, 2026 Schöni Transport testet E-Trailer von Trailer Dynamics Mehr lesen",
+   "source": "https://www.trailerdynamics.de/",
+   "date": "2026-05-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "Trailer Dynamics",
+   "published": null
+  },
+  "https://www.trailerdynamics.de/press-releases/e-trailer-startet-pilotbetrieb-auf-internationaler-route-zwischen-rothrist-und-raum-mailand": {
+   "title": "April 20, 2026 E-Trailer startet Pilotbetrieb auf internationaler Route zwischen Rothrist und Raum Mailand Mehr lesen",
+   "source": "https://www.trailerdynamics.de/",
+   "date": "2026-04-20",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "Trailer Dynamics",
+   "published": null
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-e-trailer-als-schlussel-zur-elektrifizierung-des-schwerlastverkehrs": {
+   "title": "Presse March 23, 2026 Trailer Dynamics: E-Trailer als Schlüssel zur Elektrifizierung des Schwerlastverkehrs Mehr lesen",
+   "source": "https://www.trailerdynamics.de/",
+   "date": "2026-03-23",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/newsletter-2026-01": {
+   "title": "Newsletter March 10, 2026 Newsletter 2026/01 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/",
+   "date": "2026-03-10",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://trailerdynamics.de/wp-content/uploads/2023/09/ETRC_Zusammenschnitt_V5_1.mp4": {
+   "title": "Mission Record Run: Zusammenschnitt Rennstrecke Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://trailerdynamics.de/wp-content/uploads/2023/06/TrailerDynamics_final_1_1.mp4": {
+   "title": "Video Erklärfilm zum eTrailer von Trailer Dynamics Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/traktuell-06-25---roll-out-fur-elektrische-trailer": {
+   "title": "Presse December 16, 2025 Traktuell 06/25 - Roll-out für elektrische Trailer Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2025-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/funding-accelerates-e-trailer-rollout": {
+   "title": "Presse November 19, 2025 Funding accelerates e-trailer rollout Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2025-11-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/eib-fordert-roll-out-elektrischer-trailer-im-europaischen-logistiksektor-mit-25-mio-eu": {
+   "title": "Presse November 18, 2025 EIB fördert Roll-out elektrischer Trailer im europäischen Logistiksektor mit 25 Mio. € Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2025-11-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/traktuell-sonderausgabe-depot-charging": {
+   "title": "Presse November 1, 2025 TRAKTUELL Sonderausgabe Depot Charging - Seite 15 & 18 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2025-11-01",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trans-logistik-2025-09": {
+   "title": "Presse September 30, 2025 TRANS LOGISTIK NEWS 09/2025 - Bisher einzigartiges Lösungskonzept Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2025-09-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/mit-dem-sattelzug-auf-den-nurburgring": {
+   "title": "Presse July 18, 2025 Mit dem Sattelzug auf den Nürburgring Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2025-07-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trans-logistik-082025": {
+   "title": "Presse July 9, 2025 TRANS LOGISTIK NEWS 08/2025 - Startschuss für den Verkauf Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2025-07-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/tr-aktuell---2-2025": {
+   "title": "Presse March 23, 2025 TR Aktuell - 2/2025 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2025-03-23",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/eine-ganzheitliche-losung-fur-den-schwerlastverkehr": {
+   "title": "Presse December 9, 2024 Eine ganzheitliche Lösung für den Schwerlastverkehr Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-12-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/zero-emission-power-boost-to-the-tractor-trailer-combination": {
+   "title": "Presse November 29, 2024 Zero-emission power boost to the tractor-eTrailer combination. Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-11-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/logistra-best-practice-2024": {
+   "title": "Presse November 19, 2024 LOGISTRA best practice 2024 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-11-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/doppelte-reichweite-fur-e-lkw---efahrer": {
+   "title": "Presse November 2, 2024 Doppelte Reichweite für E-Lkw - EFAHRER Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-11-02",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/battery-swapping-in-trucking": {
+   "title": "Presse October 29, 2024 Battery Swapping in Trucking Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-10-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-setzt-neue-akzente---1truck": {
+   "title": "Presse October 16, 2024 Trailer Dynamics setzt neue Akzente - 1Truck Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-10-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-und-thermo-king-bundeln-ihre-krafte-um-die-elektrifizierung-in-der-kommerziellen-transportindustrie-zu-beschleunigen": {
+   "title": "Presse July 13, 2024 Trailer Dynamics und Thermo King bündeln ihre Kräfte, um die Elektrifizierung in der kommerziellen Transportindustrie zu beschleunigen Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-07-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/jost-steigt-beim-start-up-trailer-dynamics-als-strategischer-investor-ein": {
+   "title": "Presse July 13, 2024 JOST steigt beim Start-Up Trailer Dynamics als strategischer Investor ein Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-07-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-ist-innovator-des-jahres": {
+   "title": "Presse July 9, 2024 Trailer Dynamics ist „Innovator des Jahres“ Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-07-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trans-logistik-news-ausgabe-06-2024": {
+   "title": "Presse May 15, 2024 TRANS LOGISTIK NEWS Ausgabe 06/2024 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-05-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/how-technology-is-making-trucks-greener-iru-world-road-transport-organisation": {
+   "title": "Presse May 2, 2024 How technology is making trucks greener | IRU | World Road Transport Organisation Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-05-02",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/bmw-group-logistik-testet-erfolgreich-elektrische-sattelauflieger-in-verschiedenen-szenarien-des-realen-logistikbetriebs": {
+   "title": "Presse October 25, 2023 BMW Group Logistik testet erfolgreich elektrische Sattelauflieger in verschiedenen Szenarien des realen Logistikbetriebs Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2023-10-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/dsv-testet-etrailer-von-trailer-dynamics-elektrischer-sattelauflieger-spart-diesel": {
+   "title": "Presse August 10, 2023 DSV testet eTrailer von Trailer Dynamics: Elektrischer Sattelauflieger spart Diesel Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2023-08-10",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/clean-tech-road-transport-firm-trailer-dynamics-joins-iru": {
+   "title": "Presse April 18, 2023 Clean-tech road transport firm Trailer Dynamics joins IRU Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2023-04-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/etrailer-in-the-test-at-db-schenker-significantly-lower-fuel-consumption": {
+   "title": "Presse April 6, 2023 eTrailer in the test at DB Schenker: Significantly lower fuel consumption Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2023-04-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/etrailer-im-test-signifikant-weniger-spritverbrauch": {
+   "title": "Presse March 15, 2023 eTrailer im Test: Signifikant weniger Spritverbrauch Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2023-03-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-co-founder-michael-nimtsch-on-etrailers-contribution-to-haulage-decarbonisation-read-more-at-https-trans-info-en-325132-325132": {
+   "title": "Presse February 16, 2023 Trailer Dynamics co-founder Michael Nimtsch on eTrailers’ contribution to haulage decarbonisation Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2023-02-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-und-db-schenker-unterzeichnen-kooperationsvereinbarung-fur-etrailer-vorbestellung-von-2-000-etrailern": {
+   "title": "Presse October 25, 2022 Trailer Dynamics und DB Schenker unterzeichnen Kooperationsvereinbarung für eTrailer Vorbestellung von 2.000 eTrailern Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2022-10-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/elektrisch-auf-achse-kfz-anzeiger-10-22": {
+   "title": "Presse October 10, 2022 Elektrisch auf Achse // KFZ-Anzeiger 10|22 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2022-10-10",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/catl-unterzeichnet-eine-reihe-von-oem-vertragen-auf-der-iaa-transportation-und-unterstreicht-sein-engagement-fur-die-elektrifizierung-des-transportwesens": {
+   "title": "Presse October 6, 2022 CATL unterzeichnet eine Reihe von OEM-Verträgen auf der IAA Transportation und unterstreicht sein Engagement für die Elektrifizierung des Transportwesens Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2022-10-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/auflieger-anders-denken-der-etrailer-von-trailer-dynamics": {
+   "title": "Presse August 12, 2022 Auflieger anders denken: Der eTrailer von Trailer Dynamics Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2022-08-12",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/iaa-transportation-2022-weniger-als-null-emissionen": {
+   "title": "Presse August 9, 2022 IAA Transportation 2022: Weniger als null Emissionen Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2022-08-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-bei-krafthand-truck": {
+   "title": "Presse January 19, 2022 Trailer Dynamics bei krafthand TRUCK Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2022-01-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/newsletter-2025-01": {
+   "title": "Newsletter June 20, 2025 Newsletter 2025/01 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2025-06-20",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/newsletter-2024-05": {
+   "title": "Newsletter June 24, 2024 Newsletter 2024/05 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-06-24",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/newsletter-2024-04": {
+   "title": "Newsletter May 13, 2024 Newsletter 2024/04 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-05-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/newsletter-2024-03": {
+   "title": "Newsletter May 7, 2024 Newsletter 2024/03 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-05-07",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/newsletter-2024-02": {
+   "title": "Newsletter May 2, 2024 Newsletter 2024/02 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-05-02",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/newsletter-2024-01": {
+   "title": "Newsletter February 3, 2024 Newsletter 2024/01 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-02-03",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/newsletter-2023-03": {
+   "title": "Newsletter October 3, 2023 Newsletter 2023/03 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2023-10-03",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/newsletter-2023-02": {
+   "title": "Newsletter May 3, 2023 Newsletter 2023/02 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2023-05-03",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/newsletter-2023-01": {
+   "title": "Newsletter February 4, 2023 Newsletter 2023/01 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2023-02-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/etrailer-gewinnt-den-europaischen-transportpreis-fur-nachhaltigkeit-2026": {
+   "title": "Award November 29, 2025 eTrailer gewinnt den Europäischen Transportpreis für Nachhaltigkeit 2026 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2025-11-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/logistra-best-practice-2024-kategorie-anhanger-und-aufbauten": {
+   "title": "Award November 19, 2024 LOGISTRA best practice 2024 - Kategorie „Anhänger und Aufbauten“ Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-11-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/top-100-top-innovator-2024": {
+   "title": "Award April 4, 2024 Top 100 Top-Innovator 2024 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-04-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-gewinnt-den-eco-performance-award-2022": {
+   "title": "Award March 22, 2022 Trailer Dynamics gewinnt den Eco Performance Award 2022 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2022-03-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-gewinnt-innovationspreis": {
+   "title": "Award January 18, 2022 Trailer Dynamics gewinnt ZENIT Innovationspreis Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2022-01-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/gewinner-antriebstechnik-sustainability-award": {
+   "title": "Award May 4, 2021 Trailer Dynamics Gewinner in der Kategorie Antriebstechnik – Roland Berger Sustainability Award Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2021-05-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/gewinner-antriebstechnik-der-award-fur-ganzheitliche-nachhaltigkeit-in-der-automobilindustrie": {
+   "title": "Award May 4, 2021 Gewinner Antriebstechnik – Der Award für ganzheitliche Nachhaltigkeit in der Automobilindustrie. Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2021-05-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/lasst-uns-wieder-machen---trailer-dynamics-in-der-tagesschau": {
+   "title": "Video November 17, 2024 \"Lasst uns wieder machen\" - Trailer Dynamics in der Tagesschau Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-11-17",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/truckathon-2024": {
+   "title": "Video October 18, 2024 Truckathon 2024 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-10-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-auf-der-iaa-transportation-2024": {
+   "title": "Video October 3, 2024 Trailer Dynamics auf der IAA Transportation 2024 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-10-03",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-siegt-beim-innovationswettbewerb-top-100": {
+   "title": "Video June 29, 2024 Trailer Dynamics siegt beim Innovationswettbewerb TOP 100 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-06-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/nils-lagmoller---trailerdynamics-trailer-reinvented-dekarbonisierung-des-guterverkehrs": {
+   "title": "Video April 4, 2024 Nils Lagmöller - Trailerdynamics | Trailer Reinvented | Dekarbonisierung des Güterverkehrs Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2024-04-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-promo-video": {
+   "title": "Video October 28, 2022 Trailer Dynamics Promo Video Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2022-10-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-erklarvideo-2022": {
+   "title": "Video September 6, 2022 Trailer Dynamics Erklärvideo 2022 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2022-09-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trailer-dynamics-promotion-video-2021": {
+   "title": "Video September 25, 2021 Trailer Dynamics Promotion Video 2021 Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": "2021-09-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/trans-info---transport-logistic-2023-munchen": {
+   "title": "Video trans.iNFO – transport logistic 2023 München Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.trailerdynamics.de/press-releases/erklarfilm-zum-etrailer-von-trailer-dynamics": {
+   "title": "Video Erklärfilm zum eTrailer von Trailer Dynamics Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

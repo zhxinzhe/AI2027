@@ -1,0 +1,17 @@
+{
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "seen": {
+  "https://www.higer.com/newscenter.html": {
+   "title": "新闻中心",
+   "source": "https://www.higer.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "oversize",
+   "attempt": "2027-01-01"
+  }
+ }
+}

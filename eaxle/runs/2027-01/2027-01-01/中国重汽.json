@@ -1,0 +1,25 @@
+{
+ "name": "中国重汽",
+ "group": "国内配套",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.cnhtc.com.cn/",
+   "HTTP_418"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.cnhtc.com.cn/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

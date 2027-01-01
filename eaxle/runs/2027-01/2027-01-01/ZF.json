@@ -1,0 +1,55 @@
+{
+ "name": "ZF",
+ "group": "核心车桥",
+ "priority": "core",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 2,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://press.zf.com/press/en/",
+   "HTTP_403"
+  ],
+  [
+   "https://www.zf.com/products/en/cv/",
+   "HTTP_403"
+  ]
+ ],
+ "checks": {
+  "host_deferred": 2
+ },
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://press.zf.com/press/en/",
+  "https://www.zf.com/products/en/cv/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": [
+  {
+   "url": "https://press.zf.com/press/en/releases/release_54912.html",
+   "title": "",
+   "source": "https://press.zf.com/press/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "baseline",
+   "check": "host_deferred",
+   "attempt": "2027-01-01"
+  },
+  {
+   "url": "https://www.zf.com/products/en/cv/products_75782.html",
+   "title": "",
+   "source": "https://press.zf.com/press/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "baseline",
+   "check": "host_deferred",
+   "attempt": "2027-01-01"
+  }
+ ]
+}

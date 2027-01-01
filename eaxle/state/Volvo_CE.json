@@ -1,0 +1,119 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/first-excavator-from-volvo-ces-new-us-assembly-line-goes-to-work/": {
+   "title": "",
+   "source": "https://www.volvoce.com/global/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "First excavator from Volvo CE’s new U.S. assembly line goes to work for North Carolina contractor",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "fc06ea2c626dd1296a4d49e7eca9346045d89b7c50d55f5034d5a2e753ca1877",
+   "last_success": "2027-01-01"
+  },
+  "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/how-volvo-ce-develops-and-tests-construction-machines-for-the-real-world/": {
+   "title": "",
+   "source": "https://www.volvoce.com/global/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "How Volvo CE develops and tests construction machines for the real world",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a5b4c92c871e904f4f23d41b0e464e3f469a5be4f08763f6527324df16477e0b",
+   "last_success": "2027-01-01"
+  },
+  "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/lower-thames-crossing-becomes-worlds-first-project-to-deploy-volvo-a40-electric/": {
+   "title": "",
+   "source": "https://www.volvoce.com/global/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Lower Thames Crossing becomes world’s first project to deploy Volvo A40 Electric",
+   "published": null,
+   "review_tags": [
+    "regen"
+   ],
+   "models": [],
+   "values": [
+    "10%",
+    "90%",
+    "350kW"
+   ],
+   "topic": false,
+   "digest": "bdebb1a4facf46aa09ec70ed8ea885fafc62a9dc66734fae464a9844429b40dd",
+   "last_success": "2027-01-01"
+  },
+  "https://www.volvoce.com/global/en/news-and-events/press-contacts/": {
+   "title": "",
+   "source": "https://www.volvoce.com/global/en/news-and-events/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.volvoce.com/global/en/news-and-events/events-and-trade-shows/online-launch-show-new-generation-wheel-loaders/": {
+   "title": "",
+   "source": "https://www.volvoce.com/global/en/news-and-events/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.volvoce.com/global/en/news-and-events/events-and-trade-shows/volvo-masters/": {
+   "title": "",
+   "source": "https://www.volvoce.com/global/en/news-and-events/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.volvoce.com/global/en/news-and-events/events-and-trade-shows/digital-launch-event-built-for-the-wild/": {
+   "title": "",
+   "source": "https://www.volvoce.com/global/en/news-and-events/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.volvoce.com/-/media/web2/03-global-site/news-and-events/news-and-stories/2026/first-us-assembled-excavator/first-us-assembled-excavator-final.pdf?v=sQeDPw": {
+   "title": "First us assembled excavator (PDF, 546.1KB)",
+   "source": "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/first-excavator-from-volvo-ces-new-us-assembly-line-goes-to-work/",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.volvoce.com/-/media/web2/03-global-site/news-and-events/news-and-stories/2026/volvo-ce-and-lower-thames-crossing/volvo-ce-ltc-final.pdf?v=H4uCPw": {
+   "title": "Volvo CE and Lower Thames Crossing  (PDF, 3.5MB)",
+   "source": "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/lower-thames-crossing-becomes-worlds-first-project-to-deploy-volvo-a40-electric/",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  }
+ }
+}

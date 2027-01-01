@@ -1,0 +1,84 @@
+{
+ "name": "Peterbilt",
+ "group": "海外商用车",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 2,
+ "candidates": 3,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.peterbilt.com/",
+  "https://www.peterbilt.com/news-and-events"
+ ],
+ "checked": [
+  "https://www.peterbilt.com/",
+  "https://www.peterbilt.com/news-and-events"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.peterbilt.com/news-and-events/press-releases/peterbilt-introduces-enhancements-to-red-oval-certified-pre-owned-program",
+   "title": "Peterbilt Introduces Enhancements to Red Oval Certified Pre-Owned Program",
+   "source": "https://www.peterbilt.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Peterbilt Introduces Enhancements to Red Oval Certified Pre-Owned Program",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "42462602dd5fe420c55601f571672c5981b05b477acc49f05f6645dfa39752e0",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.peterbilt.com/news-and-events/press-releases/peterbilt-recognized-as-2026-top-company-for-women-to-work-in-transportation",
+   "title": "Peterbilt Recognized as 2026 Top Company for Women to Work in Transportation",
+   "source": "https://www.peterbilt.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Peterbilt Recognized as 2026 Top Company for Women to Work in Transportation",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "59a79ed5b8a3b377cea166cf15b1091951b9e2b3ea3c890a0f38d21a4d086ede",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.peterbilt.com/news-and-events/press-releases/peterbilt-founder-al-peterman-honored-by-trucking-hall-of-fame",
+   "title": "Peterbilt Founder Al Peterman Honored by Trucking Hall of Fame",
+   "source": "https://www.peterbilt.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Peterbilt Founder Al Peterman Honored by Trucking Hall of Fame",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a20ea2cc2e499f7e5e8d0ce6dbeb136a201790d35593c09a524882f8482929b9",
+   "last_success": "2027-01-01"
+  }
+ ]
+}

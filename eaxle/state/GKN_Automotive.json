@@ -1,0 +1,237 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/": {
+   "title": "Latest news and insights",
+   "source": "https://www.gknautomotive.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Latest news and insights",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "400b1b5d6fbe0368ce74c0fc06545042eaed475e77ba953bf49492e940b155fa",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/2026/american-axle-manufacturing-and-gkn-automotive-issue-2025-sustainability-reports-achieving-key-progress-against-goals/": {
+   "title": "News Thursday, April 9, 2026 American Axle & Manufacturing and GKN Automotive issue 2025 Sustainability Reports, achieving key progress against goals",
+   "source": "https://www.gknautomotive.com/",
+   "date": "2026-04-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "American Axle & Manufacturing and GKN Automotive issue 2025 Sustainability Reports, achieving key progress against goals",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "100%",
+    "81%",
+    "25%",
+    "11%",
+    "53%"
+   ],
+   "topic": false,
+   "digest": "e1ab37e7a0bec51b54fc80fed7a1cffb91431b39fd1ed1bd3acb58683dd0fdbc",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/2026/gkn-automotive-opens-stem-innovation-lab-in-pune-india/": {
+   "title": "News Monday, February 2, 2026 GKN Automotive opens STEM Innovation Lab in Pune, India",
+   "source": "https://www.gknautomotive.com/",
+   "date": "2026-02-02",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "GKN Automotive opens STEM Innovation Lab in Pune, India",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2428b4250e69ee38ab1b5701cc792b3757f358174f20aa39243948db4d450d06",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/2026/the-circular-economy-is-key-to-reaching-net-zero/": {
+   "title": "Insight Friday, January 30, 2026 The circular economy is key to reaching net zero",
+   "source": "https://www.gknautomotive.com/",
+   "date": "2026-01-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "The circular economy is key to reaching net zero",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c617446dabb547d3547b27efa44a7d9fdd06692a906f2b0180733a73df042821",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gknautomotive.com/media/xgvpngvi/dauch_responsible-minerals-sourcing-policy-statement.pdf": {
+   "title": "Responsible Minerals Sourcing Policy",
+   "source": "https://www.gknautomotive.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "31ebc9685dd00c276be2c76bae8f17daf09aeb4a2c4b93d3ec3b8955105bb6c8",
+    "pages": 3,
+    "hashes": [
+     "8bf8d8c243ddaec3d7d7d3f73f7acc84ca4a839fdeba19ce6fb7c6158948b233",
+     "dad8c2698ef492c471f3b9334787da12085a2f1e839ed453f9321d9ca21a8ee0",
+     "3a9be2845768dff4e1634449bd679d9b632b20eabf50541cb4f7385ba3c52ffd"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c2a1081b0a06e83cb4c571672311e663d0f05b14cced3376c74afab831c90362",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gknautomotive.com/media/qawnb2e0/modern-slavery-statement-financial-year-2023.pdf": {
+   "title": "Modern slavery statement",
+   "source": "https://www.gknautomotive.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "caa94965b5e823aad97dbc349c524dc698d39644bcc44028a298388e5dc56af9",
+    "pages": 11,
+    "hashes": [
+     "7440d76490f30114b9bbbe6d5368a2da6c0a4d1ed72d12b61485b160ffb0d4c8",
+     "69ad7ef2d414e35459d8383445c352d2275dafdbdf9d125016835fef3bc2127e",
+     "6a7b914ab4ae4ea8b99f5db2c78dc4bf9be4c3da833cea6b756e6085a8f64c79",
+     "d492e7187c03772aebc8b95999bb306999abc464fb592c67cf353a7ac9fbfa5e",
+     "bbbeb4fe66947c5a1386e7509404b386878ec154fe4f2985b0f6f8867f00490d",
+     "63ead077fc2551925cdc97bec08e69ef179e9d046b67855c9c702d6dc0c1e91d",
+     "88e075e84285f898297e20972011799f6ef9c660f143381eeb2e8a01dc5ea416",
+     "173ba413be941df3016d8df7bc6596fd1ef73e2104be825535002461b2bcf056",
+     "90eb3a25ae1659a9caf231933b229fde0d610aa6e2f138a589205768ab210d4f",
+     "69dd1b73eaa51d2f66527ab6587b69e7bd5e3a157c172df9aaac618cffea2bf4",
+     "86843babd0fd9c5047e28f0df9f66b7f88eb1ead174b964a15b88ace1a85539d"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "90%",
+    "50%"
+   ],
+   "topic": false,
+   "digest": "1b82cc910d9839d9d90d29610d9e8c65ee629cb22c9b77daec61bba13dd0fc44",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gknautomotive.com/media/b5rpwvx1/dow013_gkn-asp-report-2025.pdf": {
+   "title": "GKN Automotive Sustainability Progress Report 2025",
+   "source": "https://www.gknautomotive.com/en/who-we-are/sustainability/reports-and-publications/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "oversize",
+   "attempt": "2027-01-01"
+  },
+  "https://www.gknautomotive.com/media/ctyd00bg/gkn-automotive-sustainability-progress-report-2024-web-ready-pdf-2.pdf": {
+   "title": "2024 Sustainability Report Highlights (PDF 908KB)",
+   "source": "https://www.gknautomotive.com/en/who-we-are/sustainability/reports-and-publications/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "oversize",
+   "attempt": "2027-01-01"
+  },
+  "https://www.gknautomotive.com/media/fetdfkz3/gkn-automotive-sustainability-progress-report.pdf": {
+   "title": "Download our 2023 report",
+   "source": "https://www.gknautomotive.com/en/who-we-are/sustainability/reports-and-publications/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.gknautomotive.com/media/sc3napn3/gkn-automotive-sustainability-report-2022-1.pdf": {
+   "title": "Download our 2022 report",
+   "source": "https://www.gknautomotive.com/en/who-we-are/sustainability/reports-and-publications/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/?current=tabpanel-type&type=1": {
+   "title": "View all news",
+   "source": "https://www.gknautomotive.com/en/news-and-media/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/2025/celebrating-15-years-of-zero-lost-time-accidents-at-gkn-automotive-s-nagoya-tokoname-operations/": {
+   "title": "News Tuesday, November 25, 2025 Celebrating 15 Years of Zero Lost Time Accidents at GKN Automotive’s Nagoya Tokoname Operations",
+   "source": "https://www.gknautomotive.com/en/news-and-media/",
+   "date": "2025-11-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/?current=tabpanel-type&type=2": {
+   "title": "View all insights",
+   "source": "https://www.gknautomotive.com/en/news-and-media/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/2025/sideshaft-remanufacturing-part-3-creating-a-circular-economy/": {
+   "title": "Insight Thursday, December 18, 2025 Sideshaft Remanufacturing – Part 3: Creating a circular economy Tom Salisbury",
+   "source": "https://www.gknautomotive.com/en/news-and-media/",
+   "date": "2025-12-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/2025/sideshaft-remanufacturing-part-2-the-gkn-automotive-process/": {
+   "title": "Insight Wednesday, December 10, 2025 Sideshaft Remanufacturing – Part 2: The GKN Automotive process Arne Berger",
+   "source": "https://www.gknautomotive.com/en/news-and-media/",
+   "date": "2025-12-10",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

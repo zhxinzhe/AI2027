@@ -1,0 +1,99 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.inovance-automotive.com/news_info-id-27": {
+   "title": "2026/09/15 可靠不止于运行，更在于一路同行",
+   "source": "https://www.inovance-automotive.com/index",
+   "date": "2026-09-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "external_link",
+   "attempt": "2027-01-01",
+   "heading": "可靠不止于运行，更在于一路同行",
+   "published": null
+  },
+  "https://www.inovance-automotive.com/news_info-id-25": {
+   "title": "2026/04/28 向质而行，向新而进：从2025财报看联合动力的能力进阶 数字记录过去，趋势指向未来。 一组数据，是一年的答卷； 一份财报，是发展的轨迹。规模在变化，能力在累积，2025联合动力从规模增长走向体系进阶。",
+   "source": "https://www.inovance-automotive.com/index",
+   "date": "2026-04-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "external_link",
+   "attempt": "2027-01-01",
+   "heading": "一季度财报",
+   "published": null
+  },
+  "https://www.inovance-automotive.com/news_info-id-26": {
+   "title": "2026/04/18 筑牢安全底座，联合动力全新增混系统获颁2026新质卓越驱动系统 4月18日，在由中国消费品质量安全促进会、中汽研新能源检验中心及多家公司联合举办的中国消费品质量安全提升系列行动2026启动仪式上，联合动力第五代单电机串并联增混系统正式获颁2026新质卓越驱动系统。",
+   "source": "https://www.inovance-automotive.com/index",
+   "date": "2026-04-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "2026新质卓越驱动系统",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "40kg",
+    "30%",
+    "15%",
+    "40%",
+    "93.5%",
+    "400V",
+    "800V",
+    "4000Nm"
+   ],
+   "topic": false,
+   "digest": "da9dde198ccf7598763f31768ee7841ea4e4942c323921e10172efe8f9e51089",
+   "last_success": "2027-01-01"
+  },
+  "https://www.inovance-automotive.com/news_info-id-23": {
+   "title": "2025/12/26 智造新速度，联合动力2025年第一百万台电驱总成下线！ 2025年12月26日，联合动力在中国常州工厂迎来年度第100万台电驱总成下线。这不仅标志着联合动力成功实现从单一部件向系统集成的单年百万级量产跨越，更是迈向全球新能源汽车核心供应商行列的重要里程碑。",
+   "source": "https://www.inovance-automotive.com/index",
+   "date": "2025-12-26",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "智造新速度，联合动力2025年第一百万台电驱总成下线！",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "20%",
+    "15%",
+    "93.5%",
+    "100%"
+   ],
+   "topic": false,
+   "digest": "545a50236789f4e060d78f1beb0804aee516ce7d084f89e9f5821bd2477594f7",
+   "last_success": "2027-01-01"
+  },
+  "https://www.inovance-automotive.com/news_info-id-24": {
+   "title": "2025/12/13 聚势启新，感恩同行|联合动力2025年供应商大会圆满举行 2025年12月13日，汇川技术与联合动力于苏州成功举办年度供应商大会。本次大会以“数驱质领、聚势全球、共创未来”为主题，与各界伙伴一同展望工业发展新图景。会议期间，联合动力围绕新能源汽车核心动力部件领域召开专场会议，携手汽车产业链核心伙伴，共同探讨行业可持续发展路径。",
+   "source": "https://www.inovance-automotive.com/index",
+   "date": "2025-12-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "聚势启新，感恩同行|联合动力2025年供应商大会圆满举行",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "4ec9b56af02ba9fe367ac860c43c2a93807c69e8e4cb9730c8b097c17b96dc00",
+   "last_success": "2027-01-01"
+  }
+ }
+}

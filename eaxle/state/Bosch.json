@@ -1,0 +1,235 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.bosch-presse.de/pressportal/de/en/bosch-rigid-eaxle-284439.html": {
+   "title": "",
+   "source": "https://www.bosch-mobility.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Bosch Rigid eAxle",
+   "published": "2026-08-26",
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "751ff1f11fcd4b14828bacc04163c9374d88f5e22cea2b52381edd4692e320d4",
+   "last_success": "2027-01-01"
+  },
+  "https://www.bosch-mobility.com/en/solutions/electric-motors/eaxle/": {
+   "title": "",
+   "source": "https://www.bosch-mobility.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "eAxle systems",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "93%",
+    "300 kW",
+    "800 V",
+    "400 V",
+    "800 V",
+    "300 kW"
+   ],
+   "topic": true,
+   "digest": "d85377efd38c9910aecd0803e113896e69c9c6880c8b28d261b6503635368003",
+   "last_success": "2027-01-01"
+  },
+  "https://www.bosch-mobility.com/en/solutions/power-electronics/eaxle/": {
+   "title": "E-axle",
+   "source": "https://www.bosch-mobility.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "eAxle systems",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "93%",
+    "300 kW",
+    "800 V",
+    "400 V",
+    "800 V",
+    "300 kW"
+   ],
+   "topic": true,
+   "digest": "d85377efd38c9910aecd0803e113896e69c9c6880c8b28d261b6503635368003",
+   "last_success": "2027-01-01"
+  },
+  "https://www.bosch-mobility.com/en/solutions/powertrain/battery-electric/eaxle/": {
+   "title": "eAxle",
+   "source": "https://www.bosch-mobility.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "eAxle systems",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "93%",
+    "300 kW",
+    "800 V",
+    "400 V",
+    "800 V",
+    "300 kW"
+   ],
+   "topic": true,
+   "digest": "d85377efd38c9910aecd0803e113896e69c9c6880c8b28d261b6503635368003",
+   "last_success": "2027-01-01"
+  },
+  "https://www.bosch-mobility.com/en/solutions/actuators/pressure-or-flow-activated-direct-electric-shift-control/": {
+   "title": "Pressure- or flow-activated direct electric shift control",
+   "source": "https://www.bosch-mobility.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Pressure- or flow-activated direct electric shift control",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "80 %"
+   ],
+   "topic": false,
+   "digest": "85f20aa82537fa8f5ed654048e76eb38b58d6e50454f8945dc9394e56d93db9d",
+   "last_success": "2027-01-01"
+  },
+  "https://www.bosch-mobility.com/en/solutions/transmission-technology/pressure-or-flow-activated-direct-electric-shift-control/": {
+   "title": "Pressure- or flow-activated direct electric shift control",
+   "source": "https://www.bosch-mobility.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Pressure- or flow-activated direct electric shift control",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "80 %"
+   ],
+   "topic": false,
+   "digest": "85f20aa82537fa8f5ed654048e76eb38b58d6e50454f8945dc9394e56d93db9d",
+   "last_success": "2027-01-01"
+  },
+  "https://www.bosch-mobility.com/en/solutions/infotainment/cockpit-integration-platform/": {
+   "title": "Cockpit integration platform",
+   "source": "https://www.bosch-mobility.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Cockpit integration platform",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a0f3e3ce775e1cbd8739ea113d362429870d72e607066a2c9ddae9d9f553de0b",
+   "last_success": "2027-01-01"
+  },
+  "https://www.bosch-mobility.com/en/solutions/infotainment/cockpit-integration-platform-cv/": {
+   "title": "Cockpit integration platform for commercial vehicles",
+   "source": "https://www.bosch-mobility.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Cockpit integration platform for commercial vehicles",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f86105c4c835d9f1fc59aeef08aaa0194db00c27868d1b16f2abe02566f0795f",
+   "last_success": "2027-01-01"
+  },
+  "https://www.bosch-mobility.com/en/solutions/infotainment/infotainment-systems-coach/": {
+   "title": "Infotainment systems (Coach)",
+   "source": "https://www.bosch-mobility.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.bosch-mobility.com/en/solutions/sensors/pressure-tube-sensor/": {
+   "title": "Pressure tube sensor",
+   "source": "https://www.bosch-mobility.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.bosch-mobility.com/en/solutions/sensors/pressure-based-air-flow-meter/": {
+   "title": "Pressure-based air-flow meter",
+   "source": "https://www.bosch-mobility.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.bosch-mobility.com/media/global/solutions/commercial-vehicles/powertrain-solutions/double-dosing/ps_summary_exhaust-gas-treatment_tf-volvo_rgb_en_rgb_20220420.pdf": {
+   "title": "Summary (PDF, 205,02 KB)",
+   "source": "https://www.bosch-mobility.com/en/solutions/exhaust-gas-treatment/exhaust-gas-treatment-with-double-injection-technology-cv/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.bosch-mobility.com/media/global/solutions/passenger-cars-and-light-commercial-vehicles/powertrain-solutions/double-dosing/di-scr_onepager_en.pdf": {
+   "title": "Summary Exhaust-gas treatment (PDF, 574,96 KB)",
+   "source": "https://www.bosch-mobility.com/en/solutions/exhaust-gas-treatment/exhaust-gas-treatment-with-double-injection-technology/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.bosch-mobility.com/media/global/solutions/passenger-cars-and-light-commercial-vehicles/powertrain-solutions/transmission-technology/pressure-or-flow-activated-direct-electric-shift-control/productdatasheet_pressure-or-flow-activated-direct-electric-shift-control.pdf": {
+   "title": "Read more (PDF, 305,61 KB)",
+   "source": "https://www.bosch-mobility.com/en/solutions/actuators/pressure-or-flow-activated-direct-electric-shift-control/",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  }
+ }
+}

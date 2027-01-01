@@ -1,0 +1,632 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.isuzu.co.jp/product/elf/ev/jinkai/": {
+   "title": "",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ELF EV | じんかい車 | ISUZU：エルフ（小型トラック）",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "6kW",
+    "50kW",
+    "100kW",
+    "25kW",
+    "100V",
+    "150kW"
+   ],
+   "topic": false,
+   "digest": "18fb33965cd0787e9e57d8532465686eb7030d1863fe0ad9d701cc30f8c7c136",
+   "last_success": "2027-01-01"
+  },
+  "https://www.isuzu.co.jp/newsroom/search/result?category=customer": {
+   "title": "メンテナンス情報",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "タグ検索結果一覧",
+   "published": "2026-11-06",
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ee589174f136364e9775f723646f368e38a9197a2415df634255e2a9eefac1f0",
+   "last_success": "2027-01-01"
+  },
+  "https://www.isuzu.co.jp/newsroom/search/result?category=update": {
+   "title": "更新情報",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "タグ検索結果一覧",
+   "published": "2026-12-25",
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "9d16bf85777def48500887f4ea8a7c7f7c4502f017566bfec637a0635a0f0b8a",
+   "last_success": "2027-01-01"
+  },
+  "https://www.isuzu.co.jp/product/elfmio/": {
+   "title": "エルフミオ（普通免許対応小型トラック）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ISUZU：エルフミオ（普通免許対応小型トラック）",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ff233c7ca5f41a3fbfd0a6b670265accd7532fc955eb0a593ffc95111a5bc46f",
+   "last_success": "2027-01-01"
+  },
+  "https://www.isuzu.co.jp/product/elf/ev/": {
+   "title": "エルフ EV（小型EVトラック）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ELF EV | カーゴ系 | ISUZU：エルフ（小型トラック）",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "6kW",
+    "50kW",
+    "100kW",
+    "25kW",
+    "100V",
+    "90kW",
+    "1050kg",
+    "110kW",
+    "2000kg",
+    "150kW",
+    "2950kg",
+    "3000kg"
+   ],
+   "topic": false,
+   "digest": "618d256c50dffefed7fd8e18a75d748f4f376613da8ed351e7018aa5ec257a1e",
+   "last_success": "2027-01-01"
+  },
+  "https://www.isuzu.co.jp/product/forward_post/": {
+   "title": "フォワード（中型トラック）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ISUZU：フォワード（中型トラック）",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "47066a856b1a469b5a6ceaa3be5e14a022fabe21d2599a8ba5e5d10863dc789d",
+   "last_success": "2027-01-01"
+  },
+  "https://www.isuzu.co.jp/product/giga/": {
+   "title": "ギガ（大型トラック）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "エルフ 小型トラック16年連続販売台数小型トラックNo.1",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6c03f223ebb6510f473eec55dcc716787141be620c68adc29880e416dc2acd23",
+   "last_success": "2027-01-01"
+  },
+  "https://www.isuzu.co.jp/product/giga-tractor/": {
+   "title": "ギガトラクタ(大型トラック)",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "New Five Star GIGA",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c50eefbfc2ee17997258380a3ee2cedb992a016eccfa4b4d52901b05e99fce20",
+   "last_success": "2027-01-01"
+  },
+  "https://www.isuzu.co.jp/product/bus/ergaduo/": {
+   "title": "ERGADUO （連節バス）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/bus/erga_ev/": {
+   "title": "ERGA EV （大型路線EVバス）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/bus/erga_fcv/": {
+   "title": "ERGA FCV （大型路線FCVバス）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/bus/erga_rt/": {
+   "title": "ERGA （大型路線・送迎バス）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/bus/ergamio_rt/": {
+   "title": "ERGAmio （中型路線バス）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/bus/gala/": {
+   "title": "GALA （大型貸切・高速路線バス）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/bus/galamio/": {
+   "title": "GALAmio （中型観光・自家用・ 送迎バス）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/onebox/": {
+   "title": "COMO（ワンボックス）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/i_engine/industrial_engines/": {
+   "title": "ISUZU INDUSTRIAL DIESEL ENGINE",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/engine/": {
+   "title": "マリン用ディーゼルエンジン",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/p_car/": {
+   "title": "D-MAX（海外向け）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/truck/": {
+   "title": "トラック",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/preism/": {
+   "title": "ISUZU PREISM",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.isuzu.co.jp/product/elf/ev/pdf/ev_bodysoubi.pdf": {
+   "title": "",
+   "source": "https://www.isuzu.co.jp/product/elf/ev/jinkai/",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/product/elf/ev/pdf/ev_tenkai.pdf": {
+   "title": "車型展開",
+   "source": "https://www.isuzu.co.jp/product/elf/ev/jinkai/",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20260421_1.pdf": {
+   "title": "【バス版】「床下(部品)の防錆メンテナンス実施」のお願い [PDF:2.3 MB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20230615_01.pdf": {
+   "title": "デュアルリレーバルブの定期的なメンテナンスのお知らせ [PDF:176.2 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20210331_01.pdf": {
+   "title": "駐車ブレーキ用リレーバルブの定期的なメンテナンスのお知らせ（再掲載） [PDF:374.8 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20210712_01.pdf": {
+   "title": "洗車時の注意事項について [PDF:406.2 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20210226_01.pdf": {
+   "title": "ブレーキロック機構搭載車(エアオイル複合式ブレーキ車)走行中にブレーキロック表示灯(赤)点灯時の取り扱いについて [PDF:580.7 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20201001_01.pdf": {
+   "title": "リコールステッカー貼付廃止のお知らせ [PDF:147.0 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20200924_01.pdf": {
+   "title": "長期間使用車の樹脂製グリップ使用上の注意について [PDF:1.5 MB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20200226_01.pdf": {
+   "title": "アクスルシャフト/ファイナルドライブに過大な力を与えないために [PDF:443.5 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20190726_01.pdf": {
+   "title": "CNG車ガス容器くず化マニュアル [PDF:6.6 MB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20181115_01.pdf": {
+   "title": "「トラックのシャシ（部品）、バスの床下（部品）の防錆メンテナンス実施」のお願い （改定版） [PDF:1.4 MB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20181108_01.pdf": {
+   "title": "エンジン関連の日常点検について [PDF:238.1 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20180906_01.pdf": {
+   "title": "被水・冠水した恐れのある車両の取扱いについて [PDF:329.3 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20180903_01.pdf": {
+   "title": "旧スプリアス規格に基づいて製造されたETC車載器について [PDF:311.7 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20180820_01.pdf": {
+   "title": "大型トラック・バスのスペアタイヤ及びツールボックスの点検が義務化 [PDF:235.2 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20180710_01.pdf": {
+   "title": "被水・冠水した恐れのある車両の取扱いについて [PDF:303.8 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20180131_01.pdf": {
+   "title": "日常点検時にエンジンオイル量を確認してください [PDF:940.4 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20170428_01.pdf": {
+   "title": "燃料フィルターの交換はお済みですか？ [PDF:241.5 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20170216_01.pdf": {
+   "title": "大型車・車輪脱落事故防止のお願い（2月は事故発生のピーク！） [PDF:269.8 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20160826_01.pdf": {
+   "title": "大型観光バス（LV7型車）ショックアブソーバー取り付け部の点検方法についてのお知らせ [PDF:266.0 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20160425_01.pdf": {
+   "title": "バス火災事故防止のための点検整備のポイントについて [PDF:240.9 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20160120_02.pdf": {
+   "title": "塵芥架装車両の適切な積載方法・運転操作とは [PDF:607.9 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20151126_01.pdf": {
+   "title": "「トラックのシャシ（部品）、バスの床下（部品）の防錆メンテナンス実施」のお願い（改定版） [PDF:1.4 MB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20151002_01.pdf": {
+   "title": "ディスチャージヘッドランプ不調時の注意点とは [PDF:564.4 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20151001_01.pdf": {
+   "title": "大型車・車輪脱落事故防止のお願い [PDF:233.4 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20150911_01.pdf": {
+   "title": "被水・冠水した恐れのある車両の取扱いについて [PDF:410.5 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20150416_01.pdf": {
+   "title": "エルフをお使いのお客様へ 日常点検時に、エンジンオイル量を確認してください。 [PDF:546.9 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20140826_01.pdf": {
+   "title": "中・大型トラック、バス ブレーキ・ペダルの点検に関するお願い [PDF:266.3 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20140602_01.pdf": {
+   "title": "エンジンの適切な始動方法とは [PDF:671.2 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20140402_02.pdf": {
+   "title": "エルフ「ステアリングシャフト脱着手順」についてのお知らせ [PDF:397.0 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20140402_01.pdf": {
+   "title": "けん引フックを使用する時の注意点とは [PDF:235.4 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20130927_01.pdf": {
+   "title": "ブレーキ点検が必要なサインとは [PDF:659.2 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20130905_01.pdf": {
+   "title": "クラッチを長持ちさせるには [PDF:808.3 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20130628_01.pdf": {
+   "title": "エアブレーキ車のブレーキ操作について [PDF:130.1 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20121226_01.pdf": {
+   "title": "DPF（黒煙除去フィルタ）など後処理装置付き車の正しい使用のお願い －（国土交通省、大型自動車メーカー4社、全日本トラック協会からのお知らせ） [PDF:541.9 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20121221_01.pdf": {
+   "title": "新・ISO方式ホイール装着車をお使いのお客様へ [PDF:646.4 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20121128_01.pdf": {
+   "title": "ターボチャージャーのメンテナンスについて [PDF:1.5 MB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20120703_01.pdf": {
+   "title": "DPD定期メンテナンスのお願い －（いすゞからのお願い） [PDF:694.7 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/elf_hybrid_rescue.pdf": {
+   "title": "エルフハイブリッド車レスキュー時の取り扱い及びハイブリッドバッテリーの取り外しについて [PDF:2.6 MB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20110426_01.pdf": {
+   "title": "津波などにより被水・冠水した恐れのある車両の点検・修理について [PDF:397.6 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20110325_01.pdf": {
+   "title": "津波などにより被水・冠水した恐れのある車両の取扱いについて [PDF:421.2 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.isuzu.co.jp/newsroom/assets/pdf/20040420_01.pdf": {
+   "title": "大型車をご使用の皆様へ＜お客様ご自身による緊急点検実施のお願い＞ [PDF:684.9 KB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  }
+ }
+}

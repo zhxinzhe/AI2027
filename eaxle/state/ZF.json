@@ -1,0 +1,27 @@
+{
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "seen": {
+  "https://press.zf.com/press/en/releases/release_54912.html": {
+   "title": "",
+   "source": "https://press.zf.com/press/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "baseline",
+   "check": "host_deferred",
+   "attempt": "2027-01-01"
+  },
+  "https://www.zf.com/products/en/cv/products_75782.html": {
+   "title": "",
+   "source": "https://press.zf.com/press/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "baseline",
+   "check": "host_deferred",
+   "attempt": "2027-01-01"
+  }
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.allisontransmission.com/applications--products/products/egen-power": {
+   "title": "",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "eGen Power®",
+   "published": null,
+   "review_tags": [
+    "regen"
+   ],
+   "models": [
+    "eGen Power"
+   ],
+   "values": [
+    "100%"
+   ],
+   "topic": true,
+   "digest": "569ec9e83c7b6266b19ba1262d4dbea2ffae740579e63bc4df9b12d1954535cc",
+   "last_success": "2027-01-01"
+  },
+  "https://www.allisontransmission.com/newsroom/allison-in-action": {
+   "title": "Allison in Action",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Allison in Action",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "91f2b9cfeb74d37a3af8da0334c36c4b43204802766f8a97ab81dd494d321520",
+   "last_success": "2027-01-01"
+  },
+  "https://www.allisontransmission.com/newsroom/article/2026/12/10/allison-transmission-and-huta-stalowa-wola-s.a.-enter-agreement-to-localize-production-of-cross-drive-transmissions-in-poland": {
+   "title": "Read More",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Allison Transmission and Huta Stalowa Wola S.A. Enter Agreement to Localize Production of Cross-Drive Transmissions in Poland | Allison Transmission",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "507d2d3db0926eac82bcd157fb57f5d22ee05644d59e6741aa22ab07518a331a",
+   "last_success": "2027-01-01"
+  },
+  "https://www.allisontransmission.com/newsroom/article/2026/11/11/allison-transmission-secures--67-million-contract-to-deliver-propulsion-systems-for-2027-u.s.-army-abrams-tank-orders": {
+   "title": "Read More",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Allison Transmission Secures $67 Million Contract to Deliver Propulsion Systems for 2027 U.S. Army Abrams Tank Orders | Allison Transmission",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5f433eaba9cfa2aac41833d2cfcf330f29bc89b84b81d46ab47d9ce0984fd306",
+   "last_success": "2027-01-01"
+  },
+  "https://www.allisontransmission.com/newsroom/article/2026/10/27/allison-transmission-named-supplier-of-the-year-by-idealease": {
+   "title": "Read More",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Allison Transmission Named Supplier of the Year by Idealease | Allison Transmission",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "100%"
+   ],
+   "topic": false,
+   "digest": "aef34e5fb1b007d94502958a999bdb2261f29d7e899e3bc735a60cd7f8f35bb9",
+   "last_success": "2027-01-01"
+  },
+  "https://www.allisontransmission.com/newsroom/article/2026/10/21/allison-unveils-go-forward-brand-architecture-following-acquisition-of-dana-s-off-highway-drive---motion-systems-business": {
+   "title": "Read More",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Allison Unveils Go-Forward Brand Architecture Following Acquisition of Dana’s Off-Highway Drive & Motion Systems Business | Allison Transmission",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b23d0b8cf2ab5a073f0213ec34624b3dc41463e52690304b0f3b73266ebb55b4",
+   "last_success": "2027-01-01"
+  },
+  "https://www.allisontransmission.com/applications--products/products/1000-series-2000-series": {
+   "title": "1000 Series™ + 2000 Series™",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "1000 Series™ + 2000 Series™",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "272 kW"
+   ],
+   "topic": false,
+   "digest": "acc09d8530930610710200d09f97bcb59f5b8943cad8f230098d51281fa7ac2b",
+   "last_success": "2027-01-01"
+  },
+  "https://www.allisontransmission.com/applications--products/products/9-speed": {
+   "title": "9-Speed",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "9-Speed",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "283 kW",
+    "1,220 N·m",
+    "25,855 kg"
+   ],
+   "topic": false,
+   "digest": "18862824bbadb2a0db75e4ee6f784b99b526e9a02a622c17d855bee3c51b6dd3",
+   "last_success": "2027-01-01"
+  },
+  "https://www.allisontransmission.com/applications--products/products/3000-series": {
+   "title": "3000 Series™",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "3000 Series™",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "336 kW"
+   ],
+   "topic": false,
+   "digest": "843d6208bc16817d5ad2db6bc3e8ead8375578dafcf0e9c77892b6f0bb9fc1fc",
+   "last_success": "2027-01-01"
+  },
+  "https://www.allisontransmission.com/applications--products/products/4000-series": {
+   "title": "4000 Series™",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "4000 Series™",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "7f1a1509086a092dbbb45d48c92210e1a033380e7dc46241795558bb99513f94",
+   "last_success": "2027-01-01"
+  },
+  "https://www.allisontransmission.com/applications--products/products/6000-series": {
+   "title": "6000 Series™",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "6000 Series™",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "3,729 N·m"
+   ],
+   "topic": false,
+   "digest": "2b25ec718cdc96046a1a07922d039c9c599f908a5b0881cbca9a46a38f2c0256",
+   "last_success": "2027-01-01"
+  },
+  "https://www.allisontransmission.com/applications--products/products/8000-series": {
+   "title": "8000 Series™",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "8000 Series™",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "895 kW"
+   ],
+   "topic": false,
+   "digest": "7a433abf0d12fbf940a0cb46c247977564e4213f9dec5730c540d861751c74d8",
+   "last_success": "2027-01-01"
+  },
+  "https://www.allisontransmission.com/applications--products/products/9000-series": {
+   "title": "9000 Series™",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.allisontransmission.com/applications--products/products/fractran": {
+   "title": "FracTran®",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.allisontransmission.com/applications--products/products/x-models": {
+   "title": "X Models",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.allisontransmission.com/applications--products/products/egen-flex": {
+   "title": "eGen Flex®",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.allisontransmission.com/applications--products/products/egen-force": {
+   "title": "eGen Force™",
+   "source": "https://www.allisontransmission.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

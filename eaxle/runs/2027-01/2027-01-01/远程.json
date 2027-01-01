@@ -1,0 +1,22 @@
+{
+ "name": "远程",
+ "group": "国内配套",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 1,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.geelycv.com/"
+ ],
+ "checked": [
+  "https://www.geelycv.com/"
+ ],
+ "external": [],
+ "items": []
+}

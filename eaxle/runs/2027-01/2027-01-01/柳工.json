@@ -1,0 +1,25 @@
+{
+ "name": "柳工",
+ "group": "国内商用车",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.liugong.com/",
+   "SSLError"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.liugong.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

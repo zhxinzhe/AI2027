@@ -1,0 +1,29 @@
+{
+ "name": "PACCAR",
+ "group": "海外商用车",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.paccar.com/news/",
+   "render_sparse_or_dynamic"
+  ],
+  [
+   "https://www.paccar.com/news/",
+   "no_links"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.paccar.com/news/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

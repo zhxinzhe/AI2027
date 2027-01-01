@@ -1,0 +1,346 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://en.yutong.com/technology/industry-insights/products/2026/2041706821445619712.shtml": {
+   "title": "March 25,2026 What Is Yutong EV Long-Life Tech?",
+   "source": "https://en.yutong.com/technology/new-energy-buses/",
+   "date": "2026-03-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "What Is Yutong EV Long-Life Tech?_Product-Yutong",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "50%",
+    "40%",
+    "65%",
+    "75%",
+    "98%",
+    "99.8%",
+    "7%",
+    "5%"
+   ],
+   "topic": false,
+   "digest": "3a58f1100906582155045eae558dee3624389d3364724eca949f1f280488da0f",
+   "last_success": "2027-01-01"
+  },
+  "https://en.yutong.com/technology/industry-insights/products/2026/2020749946373935104.shtml": {
+   "title": "February 09,2026 Yutong left-hand drive diesel coach T12 debuts: superior reliability for premium travel",
+   "source": "https://en.yutong.com/technology/new-energy-buses/",
+   "date": "2026-02-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Yutong left-hand drive diesel coach T12 debuts: superior reliability for premium travel_Product-Yutong",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "60%",
+    "5%",
+    "70%",
+    "80%"
+   ],
+   "topic": false,
+   "digest": "5d34cd7fd6e856730961751297776ede704b29e8bd48b4d56f2e4d5893ed63aa",
+   "last_success": "2027-01-01"
+  },
+  "https://en.yutong.com/technology/industry-insights/products/2026/2017115739336609792.shtml": {
+   "title": "January 30,2026 Yutong V6 van, The Professional van That Conquers the Blizzard, Wins Global Customers' Trust and Delivers Better Operation",
+   "source": "https://en.yutong.com/technology/new-energy-buses/",
+   "date": "2026-01-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Yutong V6 van, The Professional van That Conquers the Blizzard, Wins Global Customers' Trust and Delivers Better Operation_Product-Yutong",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "55%",
+    "70%"
+   ],
+   "topic": false,
+   "digest": "42c1875fd9ba94c69b279e3b022bebc4749e30e2a91cd0ca7dbd34f27a8865d2",
+   "last_success": "2027-01-01"
+  },
+  "https://en.yutong.com/products/e-bus/": {
+   "title": "E-Bus",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "E-Bus",
+   "published": null,
+   "review_tags": [
+    "integrated"
+   ],
+   "models": [],
+   "values": [
+    "99.5%",
+    "50%",
+    "5%",
+    "38%",
+    "40%"
+   ],
+   "topic": true,
+   "digest": "c6650f3f46f4ab6a4df336ee25f25fd94bf049a1949a47410785cdddb770a272",
+   "last_success": "2027-01-01"
+  },
+  "https://en.yutong.com/products/e-coach/": {
+   "title": "E-Coach",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "E-Coach",
+   "published": null,
+   "review_tags": [
+    "integrated"
+   ],
+   "models": [],
+   "values": [
+    "99.5%",
+    "50%",
+    "5%",
+    "38%",
+    "40%"
+   ],
+   "topic": true,
+   "digest": "6f7e0262b28a242669258b2e1b13cb250c22512bd328ddc017f76d8265851851",
+   "last_success": "2027-01-01"
+  },
+  "https://en.yutong.com/products/city-bus/": {
+   "title": "City Bus",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "City Bus",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "41c36962c33066bc379a17cf3fdb5e19a7c9d3a42164c7403fd4d8989bcf710d",
+   "last_success": "2027-01-01"
+  },
+  "https://en.yutong.com/products/coach/": {
+   "title": "Coach",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Coach",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d49d9af53267de0d39867549638057fc931e6f823f2369c567b6dc3638a6c337",
+   "last_success": "2027-01-01"
+  },
+  "https://en.yutong.com/products/airfield-buses/": {
+   "title": "Apron bus",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Apron bus",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2e4e9eef1ba4f805d2cb3e43e9bf146024439b0143b0c602ac62081e0ad4c8ba",
+   "last_success": "2027-01-01"
+  },
+  "https://en.yutong.com/products/special-vehicles/": {
+   "title": "Specialty Vehicles",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/T14Left.shtml": {
+   "title": "",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/IC12E_2026.shtml": {
+   "title": "",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/H10.shtml": {
+   "title": "",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/T12.shtml": {
+   "title": "",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/C12PRO.shtml": {
+   "title": "Read More",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/T14.shtml": {
+   "title": "Read More",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/U12.shtml": {
+   "title": "Read More",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/E7S.shtml": {
+   "title": "Read More",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/T12E.shtml": {
+   "title": "Read More",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/C13E.shtml": {
+   "title": "Read More",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/T15E.shtml": {
+   "title": "Read More",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/ZK6890HG.shtml": {
+   "title": "Read More",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/AB14E.shtml": {
+   "title": "Read More",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/products/AB14.shtml": {
+   "title": "Read More",
+   "source": "https://en.yutong.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/pressmedia/news/2137448499090952192.shtml": {
+   "title": "News December 28, 2026 Media Voices |Yutong's DMT Hybrid Fuel Efficiency in Real-World Urban Operations",
+   "source": "https://en.yutong.com/",
+   "date": "2026-12-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/pressmedia/news/2130942354457235456.shtml": {
+   "title": "News December 10, 2026 Strengthening Service Capabilities: Yutong Enhances Overseas Operational Support",
+   "source": "https://en.yutong.com/",
+   "date": "2026-12-10",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://en.yutong.com/pressmedia/news/2129030381687672832.shtml": {
+   "title": "News December 04, 2026 One Bus, One Tree | Planting Green Hope Together with Global Partners",
+   "source": "https://en.yutong.com/",
+   "date": "2026-12-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

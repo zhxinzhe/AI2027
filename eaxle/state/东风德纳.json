@@ -1,0 +1,676 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.dfmc.com.cn/news/company/news_20240109_1017.html": {
+   "title": "",
+   "source": "https://www.dana.com/zh/china",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "baseline",
+   "check": "HTTP_404",
+   "attempt": "2027-01-01"
+  },
+  "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-third-quarter-results-eaton-mobility-transaction-on-track-increases-share-repurchases/": {
+   "title": "Dana Incorporated Reports Strong Third-Quarter Results; Eaton Mobility Transaction on Track; Increases Share Repurchases",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Press Releases",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "10.6%"
+   ],
+   "topic": false,
+   "digest": "c3c1d8dc2d4771624dd839addb29f86d5834550fe7236319b1ab8b78913d2254",
+   "last_success": "2027-01-01"
+  },
+  "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-second-quarter-results-increases-full-year-guidance-restarts-share-repurchase-program/": {
+   "title": "Dana Incorporated Reports Strong Second-Quarter Results; Increases Full-Year Guidance; Restarts Share Repurchase Program",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Press Releases",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "10.6%"
+   ],
+   "topic": false,
+   "digest": "0ccca7911b9e3ca3f8d2620624e385332887c83a713cff840753439390c8b3e4",
+   "last_success": "2027-01-01"
+  },
+  "https://www.dana.com/newsroom/press-releases/dana-incorporated-announces-agreement-to-combine-with-eatons-mobility-business-strengthens-danas-position-as-a-leading-global-powertrain-systems-provider/": {
+   "title": "Dana Incorporated Announces Agreement to Combine with Eaton's Mobility Business, Strengthens Dana's Position as a Leading Global Powertrain Systems Provider",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Press Releases",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "15%",
+    "50.1%",
+    "49.9%",
+    "18%",
+    "8%",
+    "9%",
+    "14%",
+    "6%"
+   ],
+   "topic": false,
+   "digest": "3ff619d51887dae0464d56914c568aafa59ddda972aff4afef40b4a12b4d4f45",
+   "last_success": "2027-01-01"
+  },
+  "https://www.dana.com/newsroom/press-releases/dana-and-paccar-announce-formation-of-joint-venture-for-commercial-vehicle-axle-and-driveline-manufacturing/": {
+   "title": "Dana and PACCAR Announce Formation of Joint Venture for Commercial Vehicle Axle and Driveline Manufacturing",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Press Releases",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ac99fd1955c52515decf8fbf2164aa03dc11ab06d6e105e0175e5e116a2a8774",
+   "last_success": "2027-01-01"
+  },
+  "https://www.dana.com/newsroom/press-releases/dana-prices-$1.7-billion-senior-notes-offering": {
+   "title": "Dana Prices $1.7 Billion Senior Notes Offering",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Press Releases",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "7.125%",
+    "7.500%",
+    "3.000%",
+    "4.250%",
+    "4.500%",
+    "100%"
+   ],
+   "topic": false,
+   "digest": "a5cd12e8fc4f5f8112b44c6dd219c65fb3a7108218a1d71f77e5c16c862981f9",
+   "last_success": "2027-01-01"
+  },
+  "https://www.dana.com/products/light-vehicle/": {
+   "title": "轻型车",
+   "source": "https://www.dana.com/zh/china",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Light Vehicle",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [
+    "eS9000r"
+   ],
+   "values": [
+    "48V"
+   ],
+   "topic": true,
+   "digest": "eceb3f9ff575d2ad2814cc43d2500b8fb482c8847d99c7f98e093a6def3edc9f",
+   "last_success": "2027-01-01"
+  },
+  "https://www.dana.com/products/commercial-vehicle/": {
+   "title": "商用车",
+   "source": "https://www.dana.com/zh/china",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Commercial Vehicle",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "55df16b0f0ea12b5583d9ef118c5ccf3015145288202cf7de0be60693205ce4e",
+   "last_success": "2027-01-01"
+  },
+  "https://www.dana.com/products/hydraulics/": {
+   "title": "Hydraulics",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Hydraulics",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "05dea612806304b08f107bc813e8345e796e3df18372b77d7c750fe805ddfb84",
+   "last_success": "2027-01-01"
+  },
+  "https://www.dana.com/products/light-vehicle/passenger-car/": {
+   "title": "Passenger Car",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Passenger Car",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "48V"
+   ],
+   "topic": false,
+   "digest": "a0e152c2fb5e9378c2708dfedf41cc960d15905390c112c97e21c8cef1ffba02",
+   "last_success": "2027-01-01"
+  },
+  "https://www.dana.com/products/light-vehicle/light-truck/": {
+   "title": "Light Truck",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Light Truck",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "48V"
+   ],
+   "topic": false,
+   "digest": "dddf1e4afee3ec990d7f37fbd7686c2f138b60b46c38516cd12d3073f9b5f0f7",
+   "last_success": "2027-01-01"
+  },
+  "https://www.dana.com/products/light-vehicle/suv-cuv/": {
+   "title": "SUV/CUV",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "SUV/CUV",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "48V"
+   ],
+   "topic": false,
+   "digest": "d78e87c023f47193a6b8b91d01a8654f163c44037bcb74acb72865c63376ae83",
+   "last_success": "2027-01-01"
+  },
+  "https://www.dana.com/products/light-vehicle/high-performance-vehicle/": {
+   "title": "High-Performance Vehicle",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dana.com/products/light-vehicle/van/": {
+   "title": "Van",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dana.com/products/light-vehicle/specialty-electric-vehicle/": {
+   "title": "Specialty Electric Vehicle",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dana.com/products/light-vehicle/defense/": {
+   "title": "Defense",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dana.com/products/commercial-vehicle/linehaul/": {
+   "title": "Linehaul",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dana.com/products/commercial-vehicle/heavy-haul/": {
+   "title": "Heavy-Haul",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dana.com/products/commercial-vehicle/medium-duty/": {
+   "title": "Medium-Duty",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dana.com/products/commercial-vehicle/vocational/": {
+   "title": "Vocational",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dana.com/products/commercial-vehicle/defense/": {
+   "title": "Defense",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dana.com/newsroom/events/": {
+   "title": "Read All",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dana.com/newsroom/get-news/": {
+   "title": "Get News",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dana.com/newsroom/media-contact/": {
+   "title": "Contact Us",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312280664661.html": {
+   "title": "中共中央政治局常务委员会召开会议 2026.12.22 中共中央政治局常务委员会12月22日召开会议，研究部署甘肃会宁抗震救灾工作。中共中央总书记习近平主持...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312250418344.html": {
+   "title": "中央农村工作会议在京召开 2026.12.18 中央农村工作会议17日至18日在北京召开。会议以习近平新时代中国特色社会主义思想为指导，深入贯彻党的...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312213833201.html": {
+   "title": "习近平对高校思想政治工作作出重要指示 2026.12.16 中共中央总书记、国家主席、中央军委主席习近平近日对高校思想政治工作作出重要指示指出，党的十八大以来，...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312181310157.html": {
+   "title": "习近平：扎扎实实建设现代化产业体系 一 我国经济已由高速增长阶段转向高质量发展阶段，正处在转变发展方式、优化经济结构、转换增长动力的攻关... 2026.12.15",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312071382482.html": {
+   "title": "国务院国资委党委传达学习贯彻习近平总书记近期重要文章重要指示精神 2026.12.22 12月21日，国务院国资委党委召开扩大会议，传达学习贯彻习近平总书记在《求是》杂志发表的重要文章《扎...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312034198217.html": {
+   "title": "国务院国资委党委传达学习贯彻习近平总书记重要指示研究部署12.14会宁地震抗震救灾工作 2026.12.14 12月14日，国务院国资委党委召开专题会议，传达学习贯彻习近平总书记对甘肃白银市会宁县5.8级地震作...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122311585969658.html": {
+   "title": "国务院国资委党委传达学习中央经济工作会议精神 2026.12.12 12月11日，国务院国资委党委召开扩大会议，传达学习习近平总书记在中央经济工作会议上的重要讲话精神，...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-12",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910190550886.html": {
+   "title": "国务院国资委党委举办理论学习中心组集体学习暨厅局级干部研修班 12月4日至5日，国务院国资委党委举办理论学习中心组集体学习暨厅局级干部研修班，进一步深入学习贯彻党... 2026.12.06",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910171239823.html": {
+   "title": "国务院国资委启动“十五五”中央企业创新联合体升级行动 12月2日，国务院国资委启动“十五五”中央企业创新联合体升级行动，推动中央企业创新联合体全面升级，并... 2026.12.03",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-03",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/30/article_2026123009210890095.html": {
+   "title": "东风岚图安全体验馆揭牌 2026.12.30 12月23日，东风岚图安全体验馆在云峰工厂落成。体验馆面积约400平方米，设安全教育区、VR消防体验区、实操训练区、应急救援区四大功能区，配置VR火灾灭火模拟、...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/29/article_2026122910095869875.html": {
+   "title": "郑州日产批量交付百台新能源皮卡 2026.12.29 12月24日，郑州日产在甘肃庆阳向长庆油田批量交付100台新能源皮卡。这批皮卡由Z9新能源皮卡·悦享版与锐骐纯电皮卡ZNA RICH组成，是郑州日产面向能源行业...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/29/article_2026122910095618538.html": {
+   "title": "东风华神VASOL门店在墨西哥开业 2026.12.29 近日，东风进出口公司在墨西哥恰帕斯州贝里奥萨巴尔市举行东风华神VASOL（VASOL是东风华神产品平台）门店开业仪式，这是东风进出口深化墨西哥东南部市场布局的重...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/28/article_2026122809300250054.html": {
+   "title": "东风猛士X700首批出口订单产品下线 12月22日，东风猛士X700首批1000台出口订单产品下线仪式在猛士汽车襄阳基地举行。此次出口订单客户来自阿联酋、沙特、卡塔尔、科威特等国，这是东风猛士X70... 2026.12.28",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/28/article_2026122809270856030.html": {
+   "title": "东风纯电重卡性能“看得见” 新能源重卡在降雨降雪、湿滑路面等极端环境下，还能不能撑得住？电耗、续航会不会大打折扣？近日，“东风纯电，宁聚同行”——东风天龙KH新一代纯电牵引车媒体众测活动举... 2026.12.28",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/15/article_2026121510361927543.html": {
+   "title": "《工人日报》头版报道东风汽车“三核六型”班组建设经验 2026.12.15 【编者按】 班组，是企业管理的“最小细胞”，也是一线职工建功立业、成长成才的重要阵地。近日，《工人日...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/14/article_2026121409123160562.html": {
+   "title": "岚图人形机器人“小岚”上岗 2026.12.14 两颗黑色螺栓摊开在工程师的手掌上。 工程师问记者：“你看得出有什么区别吗？” 记者凑近看，正面都是圆...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/08/article_2026120809361173669.html": {
+   "title": "一盏马灯，点亮一个国家的汽车梦想 2026.12.08 【编者按】 近日，中共湖北省委政研室《政策》杂志主办的理论学习和思想交流平台“楚鸣”，在《何以长路有...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-08",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/04/article_2026120409434682529.html": {
+   "title": "《学习时报》刊发公司党委书记、董事长杨青署名文章 【编者按】 11月30日出版的《学习时报》在“大国顶梁柱 奋进新征程”专栏刊发公司党委书记、董事长杨... 2026.12.04",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/04/article_2026120410014041184.html": {
+   "title": "《人民日报》报道“深山沟里的汽车城” 【编者按】11月30日出版的《人民日报》，以《深山沟里的汽车城 十堰二汽留住“奋斗的记忆”》为题，报... 2026.12.01",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-01",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-10/08/article_2026100814080636036.html": {
+   "title": "东风汽车集团有限公司召回部分纳米06、风神L8、eπ007、eπ008汽车 2026.08.21",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-08-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-06/23/article_2026062321061943547.html": {
+   "title": "东风汽车集团股份有限公司奕派汽车科技分公司 东风集团新能源汽车生产制造成都基地设施设备技改项目 报批前... 2026.06.09",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-06-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-06/23/article_2026062321043351489.html": {
+   "title": "东风汽车集团股份有限公司奕派汽车科技分公司东风集团新能源汽车生产制造成都基地设施设备技改项目第二次环... 2026.05.13",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-05-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-03/19/article_2026031912100999437.html": {
+   "title": "东风汽车采购招投标交易平台评标专家社会招募公告 2026.03.05",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-03-05",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-03/29/article_0ceb8a166bc04f9fb917facf51c0f9ca.html": {
+   "title": "东风汽车集团股份有限公司 奕派汽车科技分公司东风集团新能源汽车生产制造成都基地设施设备技改项目环境影响... 2026.02.02",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-02-02",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-03/29/article_f44d276aba5148758f59d960bf3d3d59.html": {
+   "title": "关于公布拖欠中小企业账款问题投诉方式的公告 2025.05.30",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2025-05-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312143775473.html": {
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312110543567.html": {
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910302415585.html": {
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910283696294.html": {
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/28/article_2026122809242572548.html": {
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/qyxw/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/25/article_2026122510284854923.html": {
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/qyxw/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-12/25/article_2026122510262228303.html": {
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/qyxw/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-11/27/article_2026112709430316587.html": {
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zxjj/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-11/16/article_2026111612060921226.html": {
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zxjj/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.dfmc.com.cn/dfmc/2026-11/16/article_2026111612083229703.html": {
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zxjj/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

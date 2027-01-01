@@ -1,0 +1,127 @@
+{
+ "name": "厦门金旅",
+ "group": "国内商用车",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 2,
+ "candidates": 7,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 4
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.goldendragonbus.com/",
+  "https://www.goldendragonbus.com/news"
+ ],
+ "checked": [
+  "https://www.goldendragonbus.com/",
+  "https://www.goldendragonbus.com/news"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.goldendragonbus.com/news/golden-dragon-news",
+   "title": "Golden Dragon News",
+   "source": "https://www.goldendragonbus.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "News",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "145c8363ea4000fffea047ea999b18e5700c5cc3e1dee7b7b24a370b7088ec7d",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.goldendragonbus.com/news/34",
+   "title": "Golden Dragon Bus GC Wins First User Praise in Tianjin Explore",
+   "source": "https://www.goldendragonbus.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Golden Dragon Bus GC Wins First User Praise in Tianjin",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "90%"
+   ],
+   "topic": false,
+   "digest": "9a0c4e44440d172f3867592c333c2933a3810a0394c1fef2b13879864255357f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.goldendragonbus.com/news/36",
+   "title": "Golden Dragon E-Buses Shine at Nordic-Africa EV Summit, Localisation Drives Africa's Green Mobility Explore",
+   "source": "https://www.goldendragonbus.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Golden Dragon E-Buses Shine at Nordic-Africa EV Summit, Localisation Drives Africa's Green Mobility",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0efa2e02903154e1fff10519bfeb901fe3015985488a121c82b08a8aed4af3e9",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.goldendragonbus.com/news/35",
+   "title": "Golden Dragon E-Buses Ace 1,600-km East Africa Test Explore",
+   "source": "https://www.goldendragonbus.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.goldendragonbus.com/news/12",
+   "title": "NEW ENERGY, GREENER FUTURE Sep 23, 2026",
+   "source": "https://www.goldendragonbus.com/news",
+   "date": "2026-09-23",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.goldendragonbus.com/news/13",
+   "title": "GOLDEN DRAGON ACTIVITY Sep 22, 2026",
+   "source": "https://www.goldendragonbus.com/news",
+   "date": "2026-09-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.goldendragonbus.com/news/14",
+   "title": "GLOBAL EXTREME CHALLENGES Sep 21, 2026",
+   "source": "https://www.goldendragonbus.com/news",
+   "date": "2026-09-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

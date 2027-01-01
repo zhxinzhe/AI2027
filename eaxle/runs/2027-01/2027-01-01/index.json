@@ -1,0 +1,1576 @@
+{
+ "day": "2027-01-01",
+ "sources": [
+  {
+   "name": "汉德车桥",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 11,
+   "sections": 5,
+   "candidates": 26,
+   "parsed": 12,
+   "issues": [],
+   "checks": {
+    "parsed": 12,
+    "pending": 14
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "东风德纳",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 1,
+   "sections": 6,
+   "candidates": 59,
+   "parsed": 11,
+   "issues": [],
+   "checks": {
+    "HTTP_404": 1,
+    "parsed": 11,
+    "pending": 47
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "青特集团",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 5,
+   "sections": 4,
+   "candidates": 21,
+   "parsed": 12,
+   "issues": [],
+   "checks": {
+    "parsed": 12,
+    "pending": 9
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "方盛车桥",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 1,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.gxfssy.com/",
+     "SSLError"
+    ]
+   ],
+   "checks": {
+    "host_deferred": 1
+   },
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "诸城义和",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 8,
+   "sections": 2,
+   "candidates": 28,
+   "parsed": 12,
+   "issues": [],
+   "checks": {
+    "parsed": 12,
+    "pending": 16
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "ZF",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 2,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://press.zf.com/press/en/",
+     "HTTP_403"
+    ],
+    [
+     "https://www.zf.com/products/en/cv/",
+     "HTTP_403"
+    ]
+   ],
+   "checks": {
+    "host_deferred": 2
+   },
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "Dana",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 1,
+   "sections": 6,
+   "candidates": 33,
+   "parsed": 12,
+   "issues": [],
+   "checks": {
+    "parsed": 12,
+    "pending": 21
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Cummins_Meritor",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 2,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.cummins.com/news",
+     "HTTP_403"
+    ],
+    [
+     "https://www.accelerazero.com/",
+     "HTTP_403"
+    ]
+   ],
+   "checks": {
+    "host_deferred": 2
+   },
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "Allison",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 1,
+   "sections": 4,
+   "candidates": 17,
+   "parsed": 12,
+   "issues": [
+    [
+     "https://www.allisontransmission.com/about-allison/investors",
+     "external_link"
+    ]
+   ],
+   "checks": {
+    "parsed": 12,
+    "pending": 5
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "FPT_Industrial",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 1,
+   "sections": 5,
+   "candidates": 7,
+   "parsed": 7,
+   "issues": [],
+   "checks": {
+    "parsed": 7,
+    "pending": 2
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "SAF-Holland",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 1,
+   "sections": 1,
+   "candidates": 1,
+   "parsed": 1,
+   "issues": [],
+   "checks": {
+    "parsed": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "BPW",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 2,
+   "sections": 5,
+   "candidates": 28,
+   "parsed": 12,
+   "issues": [],
+   "checks": {
+    "parsed": 12,
+    "pending": 63
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "比亚迪",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 3,
+   "candidates": 9,
+   "parsed": 5,
+   "issues": [
+    [
+     "https://en.byd.com/feed/",
+     "ReadTimeout"
+    ],
+    [
+     "https://en.byd.com/comments/feed/",
+     "HTTP_500"
+    ]
+   ],
+   "checks": {
+    "parsed": 5,
+    "oversize": 1,
+    "short_body": 1,
+    "ReadTimeout": 1,
+    "pending": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "汇川联合动力",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 4,
+   "candidates": 5,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "external_link": 2,
+    "parsed": 3
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "精进电动",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 2,
+   "sections": 4,
+   "candidates": 9,
+   "parsed": 7,
+   "issues": [],
+   "checks": {
+    "short_body": 1,
+    "parsed": 7,
+    "pending": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "特百佳",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.shtopgear.com/",
+     "HTTP_403"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "法士特",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 4,
+   "candidates": 9,
+   "parsed": 1,
+   "issues": [],
+   "checks": {
+    "parsed": 1,
+    "oversize": 7,
+    "pending": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "一汽解放",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.fawjiefang.com.cn/",
+     "SSLError"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "中国重汽",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.cnhtc.com.cn/",
+     "HTTP_418"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "陕汽",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 5,
+   "candidates": 22,
+   "parsed": 8,
+   "issues": [],
+   "checks": {
+    "parsed": 8,
+    "pending": 14
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "东风商用车",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 4,
+   "candidates": 32,
+   "parsed": 8,
+   "issues": [
+    [
+     "https://www.dfcv.com.cn/cn/501",
+     "HTTP_500"
+    ]
+   ],
+   "checks": {
+    "parsed": 8,
+    "pending": 24
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "福田",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 3,
+   "sections": 3,
+   "candidates": 10,
+   "parsed": 8,
+   "issues": [],
+   "checks": {
+    "parsed": 8,
+    "pending": 2
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "远程",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 1,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "宇通",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 2,
+   "sections": 3,
+   "candidates": 26,
+   "parsed": 8,
+   "issues": [
+    [
+     "https://www.yutong.com/",
+     "robots_redirect"
+    ],
+    [
+     "https://en.yutong.com/technology/",
+     "external_link"
+    ]
+   ],
+   "checks": {
+    "parsed": 8,
+    "pending": 18
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "BorgWarner",
+   "group": "海外配套",
+   "priority": "focus",
+   "topic_pages": 1,
+   "sections": 4,
+   "candidates": 28,
+   "parsed": 8,
+   "issues": [],
+   "checks": {
+    "parsed": 8,
+    "pending": 48
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Bosch",
+   "group": "海外配套",
+   "priority": "focus",
+   "topic_pages": 4,
+   "sections": 4,
+   "candidates": 13,
+   "parsed": 8,
+   "issues": [],
+   "checks": {
+    "parsed": 8,
+    "pending": 6
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Schaeffler",
+   "group": "海外配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 1,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.schaeffler.com/en/media/press-releases/",
+     "HTTP_403"
+    ]
+   ],
+   "checks": {
+    "HTTP_403": 1
+   },
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "GKN_Automotive",
+   "group": "海外配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 4,
+   "candidates": 15,
+   "parsed": 6,
+   "issues": [],
+   "checks": {
+    "parsed": 6,
+    "oversize": 2,
+    "pending": 7
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Daimler_Truck",
+   "group": "海外配套",
+   "priority": "focus",
+   "topic_pages": 1,
+   "sections": 4,
+   "candidates": 61,
+   "parsed": 8,
+   "issues": [],
+   "checks": {
+    "parsed": 8,
+    "pending": 53
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Volvo_Trucks",
+   "group": "海外配套",
+   "priority": "focus",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 20,
+   "parsed": 7,
+   "issues": [],
+   "checks": {
+    "parsed": 7,
+    "external_link": 1,
+    "pending": 12
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Scania",
+   "group": "海外配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 4,
+   "candidates": 22,
+   "parsed": 7,
+   "issues": [],
+   "checks": {
+    "external_link": 1,
+    "parsed": 7,
+    "pending": 14
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "MAN",
+   "group": "海外配套",
+   "priority": "focus",
+   "topic_pages": 1,
+   "sections": 4,
+   "candidates": 90,
+   "parsed": 8,
+   "issues": [],
+   "checks": {
+    "parsed": 8,
+    "pending": 82
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Isuzu",
+   "group": "海外配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 1,
+   "candidates": 21,
+   "parsed": 8,
+   "issues": [],
+   "checks": {
+    "parsed": 8,
+    "pending": 56
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "BRIST",
+   "group": "海外配套",
+   "priority": "focus",
+   "topic_pages": 2,
+   "sections": 2,
+   "candidates": 15,
+   "parsed": 7,
+   "issues": [
+    [
+     "https://bristaxle.com/comments/feed/",
+     "no_feed_items"
+    ]
+   ],
+   "checks": {
+    "parsed": 7,
+    "HTTP_404": 1,
+    "pending": 7
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "ConMet",
+   "group": "海外配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 3,
+   "candidates": 9,
+   "parsed": 8,
+   "issues": [
+    [
+     "https://conmet.com/comments/feed/",
+     "no_feed_items"
+    ]
+   ],
+   "checks": {
+    "parsed": 8,
+    "pending": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "江淮",
+   "group": "国内商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.jac.com.cn/",
+     "HTTP_418"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "江铃",
+   "group": "国内商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 1,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "中集车辆",
+   "group": "国内商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 13,
+   "parsed": 2,
+   "issues": [],
+   "checks": {
+    "HTTP_500": 1,
+    "parsed": 2,
+    "pending": 10
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "金龙客车",
+   "group": "国内商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "海格客车",
+   "group": "国内商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 1,
+   "parsed": 0,
+   "issues": [],
+   "checks": {
+    "oversize": 1
+   },
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "中通客车",
+   "group": "国内商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.zhongtong.com/",
+     "HTTP_418"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "厦门金旅",
+   "group": "国内商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 7,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 4
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "东风柳汽",
+   "group": "国内商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 4,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "徐工",
+   "group": "国内商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 3,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "三一集团",
+   "group": "国内商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 20,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 17
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "中联重科",
+   "group": "国内商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 47,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 44
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "柳工",
+   "group": "国内商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.liugong.com/",
+     "SSLError"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "DAF",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 16,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 33
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "IVECO",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.iveco.com/",
+     "robots_redirect"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "Renault_Trucks",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 4,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Mitsubishi_Fuso",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 1,
+   "candidates": 180,
+   "parsed": 3,
+   "issues": [
+    [
+     "https://www.mitsubishi-fuso.com/en/feed/",
+     "no_feed_items"
+    ],
+    [
+     "https://www.mitsubishi-fuso.com/en/comments/feed/",
+     "no_feed_items"
+    ]
+   ],
+   "checks": {
+    "parsed": 3,
+    "pending": 177
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Hino",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.hino.co.jp/corp/news/",
+     "no_links"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "UD_Trucks",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 11,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 8
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Hyundai",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 2,
+   "parsed": 2,
+   "issues": [],
+   "checks": {
+    "parsed": 2
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Tata_Motors",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.tatamotors.com/press-releases/",
+     "HTTP_403"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "Ashok_Leyland",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 160,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 157
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "PACCAR",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.paccar.com/news/",
+     "render_sparse_or_dynamic"
+    ],
+    [
+     "https://www.paccar.com/news/",
+     "no_links"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "Kenworth",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.kenworth.com/news/",
+     "render_sparse_or_dynamic"
+    ],
+    [
+     "https://www.kenworth.com/news/",
+     "no_links"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "Peterbilt",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 3,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "International",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 1,
+   "parsed": 1,
+   "issues": [],
+   "checks": {
+    "parsed": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Mack_Trucks",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 1,
+   "candidates": 3,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Freightliner",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 10,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 7
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "New_Flyer",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 7,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 4
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Solaris",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 1,
+   "parsed": 0,
+   "issues": [],
+   "checks": {
+    "oversize": 1
+   },
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "VDL_Bus",
+   "group": "海外商用车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.vdlbuscoach.com/",
+     "robots_redirect"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "Schmitz_Cargobull",
+   "group": "挂车及非道路",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 5,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 2
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Krone",
+   "group": "挂车及非道路",
+   "priority": "standard",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 1,
+   "parsed": 1,
+   "issues": [],
+   "checks": {
+    "parsed": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Trailer_Dynamics",
+   "group": "挂车及非道路",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 64,
+   "parsed": 0,
+   "issues": [],
+   "checks": {
+    "short_body": 3,
+    "pending": 61
+   },
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "Range_Energy",
+   "group": "挂车及非道路",
+   "priority": "standard",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 1,
+   "parsed": 1,
+   "issues": [],
+   "checks": {
+    "parsed": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Hendrickson",
+   "group": "挂车及非道路",
+   "priority": "standard",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 2,
+   "parsed": 2,
+   "issues": [],
+   "checks": {
+    "parsed": 2,
+    "pending": 4
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Carraro",
+   "group": "挂车及非道路",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 5,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 4
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "JCB",
+   "group": "挂车及非道路",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.jcb.com/",
+     "HTTP_403"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "John_Deere",
+   "group": "挂车及非道路",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.deere.com/",
+     "render_Error"
+    ],
+    [
+     "https://www.deere.com/",
+     "no_links"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "Caterpillar",
+   "group": "挂车及非道路",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.caterpillar.com/",
+     "HTTP_403"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "Volvo_CE",
+   "group": "挂车及非道路",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 7,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 6
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Valeo",
+   "group": "电驱系统",
+   "priority": "standard",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 56,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 53
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Nidec",
+   "group": "电驱系统",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 104,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 101
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "AISIN",
+   "group": "电驱系统",
+   "priority": "standard",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 52,
+   "parsed": 1,
+   "issues": [],
+   "checks": {
+    "parsed": 1,
+    "oversize": 1,
+    "short_body": 1,
+    "pending": 49
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "BluE_Nexus",
+   "group": "电驱系统",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 10,
+   "parsed": 3,
+   "issues": [
+    [
+     "https://www.blue-nexus.co.jp/comments/feed/",
+     "no_feed_items"
+    ]
+   ],
+   "checks": {
+    "parsed": 3,
+    "pending": 7
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Magna",
+   "group": "电驱系统",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 5,
+   "parsed": 2,
+   "issues": [],
+   "checks": {
+    "parsed": 2,
+    "oversize": 1,
+    "pending": 2
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  }
+ ],
+ "duplicates": [
+  [
+   [
+    "东风德纳",
+    "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-third-quarter-results-eaton-mobility-transaction-on-track-increases-share-repurchases/"
+   ],
+   [
+    "Dana",
+    "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-third-quarter-results-eaton-mobility-transaction-on-track-increases-share-repurchases/"
+   ]
+  ],
+  [
+   [
+    "东风德纳",
+    "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-second-quarter-results-increases-full-year-guidance-restarts-share-repurchase-program/"
+   ],
+   [
+    "Dana",
+    "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-second-quarter-results-increases-full-year-guidance-restarts-share-repurchase-program/"
+   ]
+  ],
+  [
+   [
+    "东风德纳",
+    "https://www.dana.com/newsroom/press-releases/dana-incorporated-announces-agreement-to-combine-with-eatons-mobility-business-strengthens-danas-position-as-a-leading-global-powertrain-systems-provider/"
+   ],
+   [
+    "Dana",
+    "https://www.dana.com/newsroom/press-releases/dana-incorporated-announces-agreement-to-combine-with-eatons-mobility-business-strengthens-danas-position-as-a-leading-global-powertrain-systems-provider/"
+   ]
+  ],
+  [
+   [
+    "东风德纳",
+    "https://www.dana.com/newsroom/press-releases/dana-and-paccar-announce-formation-of-joint-venture-for-commercial-vehicle-axle-and-driveline-manufacturing/"
+   ],
+   [
+    "Dana",
+    "https://www.dana.com/newsroom/press-releases/dana-and-paccar-announce-formation-of-joint-venture-for-commercial-vehicle-axle-and-driveline-manufacturing/"
+   ]
+  ],
+  [
+   [
+    "东风德纳",
+    "https://www.dana.com/newsroom/press-releases/dana-prices-$1.7-billion-senior-notes-offering"
+   ],
+   [
+    "Dana",
+    "https://www.dana.com/newsroom/press-releases/dana-prices-$1.7-billion-senior-notes-offering"
+   ]
+  ],
+  [
+   [
+    "陕汽",
+    "https://www.sxqc.com/product/pro_list.htm?id=109440"
+   ],
+   [
+    "陕汽",
+    "https://www.sxqc.com/product/pro_list.htm?id=109421"
+   ],
+   [
+    "陕汽",
+    "https://www.sxqc.com/product/pro_list.htm?id=109442"
+   ],
+   [
+    "陕汽",
+    "https://www.sxqc.com/product/pro_list.htm?id=109422"
+   ],
+   [
+    "陕汽",
+    "https://www.sxqc.com/product/pro_list.htm?id=109441"
+   ]
+  ],
+  [
+   [
+    "Bosch",
+    "https://www.bosch-mobility.com/en/solutions/electric-motors/eaxle/"
+   ],
+   [
+    "Bosch",
+    "https://www.bosch-mobility.com/en/solutions/power-electronics/eaxle/"
+   ],
+   [
+    "Bosch",
+    "https://www.bosch-mobility.com/en/solutions/powertrain/battery-electric/eaxle/"
+   ]
+  ],
+  [
+   [
+    "Bosch",
+    "https://www.bosch-mobility.com/en/solutions/actuators/pressure-or-flow-activated-direct-electric-shift-control/"
+   ],
+   [
+    "Bosch",
+    "https://www.bosch-mobility.com/en/solutions/transmission-technology/pressure-or-flow-activated-direct-electric-shift-control/"
+   ]
+  ]
+ ]
+}

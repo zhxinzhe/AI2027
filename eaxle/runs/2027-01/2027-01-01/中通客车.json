@@ -1,0 +1,25 @@
+{
+ "name": "中通客车",
+ "group": "国内商用车",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.zhongtong.com/",
+   "HTTP_418"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.zhongtong.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

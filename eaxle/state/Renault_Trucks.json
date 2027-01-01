@@ -1,0 +1,74 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.renault-trucks.com/en/newsroom/news/renault-trucks-shares-its-climate-change-adaptation-strategy": {
+   "title": "4 December 2026 Renault Trucks shares its climate change adaptation strategy Heatwaves, droughts, floods and hailstorms: climate change is already affecting industry. It threatens employees, equipment, producti",
+   "source": "https://www.renault-trucks.com/en/",
+   "date": "2026-12-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Renault Trucks shares its climate change adaptation strategy",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "8afaf82886cbdbf30d0a3609ae2d45481abe8bcac2766af2a619a283cfb61694",
+   "last_success": "2027-01-01"
+  },
+  "https://www.renault-trucks.com/en/newsroom/news/renault-trucks-d-awarded-4-star-euro-ncap-rating-plus-citysafe-label": {
+   "title": "1 December 2026 The Renault Trucks D is awarded a 4-star Euro NCAP rating plus the CitySafe label The Renault Trucks D 12-tonne has earned 4-stars in Euro NCAP tests, in addition to the CitySafe label, which re",
+   "source": "https://www.renault-trucks.com/en/",
+   "date": "2026-12-01",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "The Renault Trucks D is awarded a 4-star Euro NCAP rating plus the CitySafe label",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "78%",
+    "62%",
+    "80%"
+   ],
+   "topic": false,
+   "digest": "3edf3e999b773006eca058fbb91d77274acf32c0213ab166ec4ff4012ebbd4c2",
+   "last_success": "2027-01-01"
+  },
+  "https://www.renault-trucks.com/en/newsroom/news/tecHER-2026": {
+   "title": "20 November 2026 Renault Trucks encourages more women to pursue careers in science and technology Women are still under-represented in science and technology, and on 19 November 2026, in a bid to help change th",
+   "source": "https://www.renault-trucks.com/en/",
+   "date": "2026-11-20",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Renault Trucks encourages more women to pursue careers in science and technology",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "15e909f79e90a6fde13c258dd3e657f2b2c238085cf276cd6334d76e841eac71",
+   "last_success": "2027-01-01"
+  },
+  "https://www.renault-trucks.com/en/newsroom/press-releases/csr-renault-trucks-earns-ecovadis-platinum-joining-top-1-companies": {
+   "title": "12 October 2026 CSR: Renault Trucks earns the Ecovadis Platinum, joining the top 1% of companies",
+   "source": "https://www.renault-trucks.com/en/",
+   "date": "2026-10-12",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

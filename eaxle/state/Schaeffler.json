@@ -1,0 +1,17 @@
+{
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "seen": {
+  "https://www.schaeffler.us/us/products-and-solutions/powertrain-chassis/products-at-a-glance/electric-axle/": {
+   "title": "",
+   "source": "https://www.schaeffler.com/en/media/press-releases/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "baseline",
+   "check": "HTTP_403",
+   "attempt": "2027-01-01"
+  }
+ }
+}

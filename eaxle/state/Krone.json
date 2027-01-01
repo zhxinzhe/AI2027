@@ -1,0 +1,27 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.krone-trailer.com/news/detail/krone-auf-der-iaa-transportation-2026/": {
+   "title": "mehr erfahren",
+   "source": "https://www.krone-trailer.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "KRONE auf der IAA Transportation 2026",
+   "published": "2026-07-22",
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "fe617131d251948317cb769a8e25adce82722b186387f7338c543735174f2c25",
+   "last_success": "2027-01-01"
+  }
+ }
+}

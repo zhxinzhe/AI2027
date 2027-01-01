@@ -1,0 +1,29 @@
+{
+ "name": "John_Deere",
+ "group": "挂车及非道路",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.deere.com/",
+   "render_Error"
+  ],
+  [
+   "https://www.deere.com/",
+   "no_links"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.deere.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

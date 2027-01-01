@@ -1,0 +1,85 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.cargobull.com/en/press/2025_/interview-britta-sprey": {
+   "title": "To the interview",
+   "source": "https://www.cargobull.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "“As a full-service provider, we ensure high trailer uptime.”",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c74985416a845700ea8a7536c958fea1f8e741657332985dfdd0e770291296bb",
+   "last_success": "2027-01-01"
+  },
+  "https://www.cargobull.com/en/press/2024/2024-170-dpn": {
+   "title": "",
+   "source": "https://www.cargobull.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Schmitz Cargobull ausgezeichnet mit dem Deutschen Nachhaltigkeitspreis Unternehmen 2025",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "04e6398a61d71c2271f03de651b2c677c7bbea91c748f26cafde0fbb59747050",
+   "last_success": "2027-01-01"
+  },
+  "https://www.cargobull.com/en/press/2026/2026-156-refurbishment": {
+   "title": "Read more",
+   "source": "https://www.cargobull.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Schmitz Cargobull expands refurbishment offering for extended trailer use",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "04d8ab7f6ad60cb3387b7b9be8d4a302cf3742a1ba0fb7f2ac38fac7d2bf1afc",
+   "last_success": "2027-01-01"
+  },
+  "https://www.cargobull.com/en/press/2026/2026-522-city-logistik": {
+   "title": "Read more",
+   "source": "https://www.cargobull.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.cargobull.com/en/press/2026/2026---155-cargobull-operating-system-und-ctd": {
+   "title": "Read more",
+   "source": "https://www.cargobull.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

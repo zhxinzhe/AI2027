@@ -1,0 +1,82 @@
+{
+ "name": "Mack_Trucks",
+ "group": "海外商用车",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 1,
+ "candidates": 3,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.macktrucks.com/"
+ ],
+ "checked": [
+  "https://www.macktrucks.com/"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.macktrucks.com/magazine/articles/2026/march/new-mack-granite-offers-comfort-durability-quality",
+   "title": "Read Article >",
+   "source": "https://www.macktrucks.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Comfort, Durability & Quality are Hallmarks of the New Granite",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "fb7259cdbde891f342ee65fb20be54239d8e024148252689e840ec819863fa9d",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.macktrucks.com/magazine/articles/2026/march/boosted-power-and-performance",
+   "title": "Read Article >",
+   "source": "https://www.macktrucks.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Boosted Power and Performance",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6bee68550fca60f917b48a54c588aa9719d8bc31bccd95955b131fc12c87b728",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.macktrucks.com/magazine/articles/2026/march/tech-upgrades-boost-granites-communication",
+   "title": "Read Article >",
+   "source": "https://www.macktrucks.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Technological Improvements Elevate Granite’s Ability to Communicate",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "52a31362d27651413c5736024c8dcbd47b58208dab7e56ac4e985db1df29349b",
+   "last_success": "2027-01-01"
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "name": "ConMet",
+ "group": "海外配套",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 3,
+ "candidates": 9,
+ "parsed": 8,
+ "issues": [
+  [
+   "https://conmet.com/comments/feed/",
+   "no_feed_items"
+  ]
+ ],
+ "checks": {
+  "parsed": 8,
+  "pending": 1
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://conmet.com/",
+  "https://conmet.com/feed/",
+  "https://conmet.com/comments/feed/",
+  "https://conmet.com/?s=News"
+ ],
+ "checked": [
+  "https://conmet.com/",
+  "https://conmet.com/feed/",
+  "https://conmet.com/?s=News"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://conmet.com/eu/conmets-preset-plus-ehub-system-wins-hdt-award/",
+   "title": "",
+   "source": "https://conmet.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ConMet's PreSet Plus® eHub™ Wins HDT Award",
+   "published": "2022-02-25",
+   "review_tags": [
+    "wheel_end",
+    "regen",
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f7b46b997a124677f9e68e0ac95339eeef3a61264d401e9d62ddad0395b57752",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://conmet.com/commercial-vehicle-technical-service-resources/",
+   "title": "ConMet expands technical service resources to support fleet maintenance and uptime",
+   "source": "https://conmet.com/feed/",
+   "date": "Thu, 17 Dec 2026 16:00:00 +0000",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ConMet Expands Commercial Vehicle Technical Service Resources | ConMet",
+   "published": "2026-12-17",
+   "review_tags": [
+    "wheel_end"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0c04a7f4ed4d9049f84b4bbc5d1449c98a5e6229eb17cc44b9ab77a53b4fa02a",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://conmet.com/preset-plus-spindle-nut-lifetime-warranty/",
+   "title": "ConMet introduces limited lifetime warranty for PreSet Plus Spindle Nut",
+   "source": "https://conmet.com/feed/",
+   "date": "Tue, 17 Nov 2026 16:00:00 +0000",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ConMet announces PreSet Plus Spindle Nut lifetime warranty | ConMet",
+   "published": "2026-11-17",
+   "review_tags": [
+    "wheel_end",
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "90%"
+   ],
+   "topic": false,
+   "digest": "756106effc896da5e74f04ebf25803793b82430d06416dc036ad6f61b1d6a688",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://conmet.com/conmet-promotes-luke-penskar/",
+   "title": "ConMet promotes Luke Penskar to executive vice president and chief strategy officer",
+   "source": "https://conmet.com/feed/",
+   "date": "Thu, 05 Nov 2026 16:00:00 +0000",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ConMet Promotes Luke Penskar to EVP and CSO | ConMet",
+   "published": "2026-11-05",
+   "review_tags": [
+    "wheel_end"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "4f867f69ca404d97ef52a4773a048cbfa944f3d248cbbb6a73d95dc8f0325b09",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://conmet.com/conmet-fleetpride-2025-supplier-of-the-year/",
+   "title": "ConMet named FleetPride’s 2025 Supplier of the Year",
+   "source": "https://conmet.com/feed/",
+   "date": "Mon, 02 Nov 2026 16:00:00 +0000",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ConMet Named FleetPride 2025 Supplier of the Year | ConMet",
+   "published": "2026-11-02",
+   "review_tags": [
+    "wheel_end",
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "e92c46a7db09666d02693dd173219949e3d39a455716829fd922d75a0eebea88",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://conmet.com/conmet-names-chris-marr-president/",
+   "title": "ConMet Names Chris Marr President as John Waters Announces Retirement",
+   "source": "https://conmet.com/feed/",
+   "date": "Tue, 27 Oct 2026 17:42:48 +0000",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ConMet Names Chris Marr President | ConMet",
+   "published": "2026-10-27",
+   "review_tags": [
+    "wheel_end"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "9f57cfe994e4624f3a21dc4c784b54ac4c6dcbfacfa984b772d4dacaefc0dbfd",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://conmet.com/european-wheel-end-engineering-iaa-2026/",
+   "title": "European OEMs gain a proven option for wheel end engineering and production",
+   "source": "https://conmet.com/feed/",
+   "date": "Thu, 10 Sep 2026 07:05:00 +0000",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "European wheel end engineering at IAA 2026 | ConMet",
+   "published": "2026-09-10",
+   "review_tags": [
+    "wheel_end",
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "100%"
+   ],
+   "topic": false,
+   "digest": "86e9d5528c5617b5a8ff6e615013fc8a996ee3275d2fc9f309818cea5537ca80",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://conmet.com/conmet-expands-brake-portfolio-with-trucast-brake-drums/",
+   "title": "ConMet Expands Brake Portfolio With New TruCast™ Brake Drums",
+   "source": "https://conmet.com/feed/",
+   "date": "Wed, 22 Jul 2026 15:00:00 +0000",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ConMet Expands Brake Portfolio With TruCast Brake Drums | ConMet",
+   "published": "2026-07-22",
+   "review_tags": [
+    "wheel_end",
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "498453e0586c8fb8aedb82fa14e3ecdb5cb780c269e742edaaf89449b5398d02",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://conmet.com/conmet-wheel-end-solutions-jsae-2026/",
+   "title": "ConMet Showcases Wheel End Solutions at JASE 2026 in Yokohama",
+   "source": "https://conmet.com/feed/",
+   "date": "Wed, 27 May 2026 15:00:00 +0000",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

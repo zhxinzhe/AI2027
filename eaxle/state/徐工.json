@@ -1,0 +1,63 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.xcmg.com/aboutus/news-detail-1129059.htm": {
+   "title": "",
+   "source": "https://www.xcmg.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "【铲业之最】XC9750XE：全球最大，见证不凡",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "23734b12d58f22a8d9c2262fa468923f52ae87604898461b5c772889038d11df",
+   "last_success": "2027-01-01"
+  },
+  "https://www.xcmg.com/aboutus/news-detail-1129058.htm": {
+   "title": "",
+   "source": "https://www.xcmg.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新品200吨、9节臂全伸，到底能吊多高多远？徐工这台上新了",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "200吨"
+   ],
+   "topic": false,
+   "digest": "c2cce783243350dc48af5cd955d4e78f04c7ecd5aeb172b5172b5e0577904e33",
+   "last_success": "2027-01-01"
+  },
+  "https://www.xcmg.com/info/xin-xi-gong-shi.htm": {
+   "title": "信息公示",
+   "source": "https://www.xcmg.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "信息公示",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ddb045da9ee35e6ceb9edd2a4f6c224e7ec65cdc9224282498e70a5111595cb8",
+   "last_success": "2027-01-01"
+  }
+ }
+}

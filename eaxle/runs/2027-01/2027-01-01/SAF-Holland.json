@@ -1,0 +1,56 @@
+{
+ "name": "SAF-Holland",
+ "group": "核心车桥",
+ "priority": "core",
+ "topic_pages": 1,
+ "sections": 1,
+ "candidates": 1,
+ "parsed": 1,
+ "issues": [],
+ "checks": {
+  "parsed": 1
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://safholland.com/"
+ ],
+ "checked": [
+  "https://safholland.com/"
+ ],
+ "external": [
+  "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-PS40053UM-en-DE_Rev_C.pdf",
+  "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-PS40050BM-en-DE_Rev_E.pdf",
+  "https://knowledge-hub-api.safholland.com/api/v1/download/public/XL-MP40039SB-en-DE_Rev_G.pdf"
+ ],
+ "items": [
+  {
+   "url": "https://safholland.com/mide/en/products/saf-trakr",
+   "title": "",
+   "source": "https://safholland.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "SAF TRAKr",
+   "published": null,
+   "review_tags": [
+    "regen",
+    "trailer"
+   ],
+   "models": [
+    "SAF TRAKr"
+   ],
+   "values": [
+    "20 kW",
+    "16 kW"
+   ],
+   "topic": true,
+   "digest": "f79b56bfdd6a4b53dd623d13e58bd259f44f2c57f1866a344c2b4eb4c4fa3200",
+   "last_success": "2027-01-01"
+  }
+ ]
+}

@@ -1,0 +1,651 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.daimlertruck.com/en/newsroom/pressrelease/production-start-for-central-components-of-the-new-eactros-600-at-the-gaggenau-and-kassel-plants-52906864": {
+   "title": "",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Production start for central components of the new eActros 600 at the Gaggenau and Kassel plants",
+   "published": null,
+   "review_tags": [
+    "wheel_end",
+    "passenger"
+   ],
+   "models": [
+    "eActros 600",
+    "eActros 300"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "0660897f044b4662f3848799cd4ce2744993d9105a54b0ea9c9e51f014989507",
+   "last_success": "2027-01-01"
+  },
+  "https://www.daimlertruck.com/en/newsroom/media-contacts": {
+   "title": "Media Contacts",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Media Contacts",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "4a44fb03471f414ce9589bcb776d884d71a3a32b1a9e121ae42b0257f3a18c23",
+   "last_success": "2027-01-01"
+  },
+  "https://www.daimlertruck.com/en/newsroom/pressrelease/74-mercedes-benz-electric-buses-for-ulm-and-neu-ulm-daimler-buses-completes-deliveries-to-municipal-utilities-53706214": {
+   "title": "21.12.2026 eCitaro 74 Mercedes-Benz Electric Buses for Ulm and Neu-Ulm: Daimler Buses Completes Deliveries to Municipal Utilities Daimler Buses has completed deliveries to Stadtwerke Ulm/Neu-Ulm Verkehr GmbH (S",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": "2026-12-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "74 Mercedes-Benz Electric Buses for Ulm and Neu-Ulm: Daimler Buses Completes Deliveries to Municipal Utilities",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ac82b9f344404b8a47142d5a0b493579afd2810fa6a983e1179952832c5cc6fc",
+   "last_success": "2027-01-01"
+  },
+  "https://www.daimlertruck.com/en/newsroom/pressrelease/new-driving-force-for-recruitment-first-of-six-new-mercedes-benz-actros-delivered-to-the-german-armed-forces-53703871": {
+   "title": "16.12.2026 Actros New Driving Force for Recruitment: First of Six New Mercedes-Benz Actros Delivered to the German Armed Forces Six new Mercedes-Benz Actros tractor units featuring the ProCabin will soon be dep",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "New Driving Force for Recruitment: First of Six New Mercedes-Benz Actros Delivered to the German Armed Forces",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "330 kW"
+   ],
+   "topic": false,
+   "digest": "753154ce846868442b40941e78e35c51365de3daf9e7efdc445d9ce8e5d8e3fa",
+   "last_success": "2027-01-01"
+  },
+  "https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-substantially-strengthens-its-own-retail-presence-in-the-uk-with-10-site-acquisition-53703567": {
+   "title": "15.12.2026 Corporate Daimler Truck substantially strengthens its Own Retail presence in the UK with 10-site acquisition Daimler Truck is expanding its Own Retail and service network in Europe: with the acquisit",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": "2026-12-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Daimler Truck substantially strengthens its Own Retail presence in the UK with 10-site acquisition",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a3be794d08f09c9b4ef270ca48f727a925494487c6ee322b618694854195495c",
+   "last_success": "2027-01-01"
+  },
+  "https://www.daimlertruck.com/en/newsroom/pressrelease/bayer-takes-delivery-of-23-mercedes-benz-ecitaro-buses-and-opens-new-depot-53701145": {
+   "title": "14.12.2026 eCitaro Bayer takes delivery of 23 Mercedes-Benz eCitaro buses and opens new depot Bus operator Bayer is taking delivery of 23 new Mercedes-Benz eCitaro buses, further advancing the electrification o",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": "2026-12-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Bayer takes delivery of 23 Mercedes-Benz eCitaro buses and opens new depot",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "70%",
+    "55%"
+   ],
+   "topic": false,
+   "digest": "ae33fb327c3ff997681d3aad44254448ab3e1fda43b167e8c3835f0d2270ea67",
+   "last_success": "2027-01-01"
+  },
+  "https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-marks-five-years-as-independent-company-reaffirms-stronger-2030-ambitions-53699884": {
+   "title": "11.12.2026 Corporate Daimler Truck marks five years as independent company, reaffirms “Stronger 2030” ambitions Five years after its stock market debut, Daimler Truck Holding AG (“Daimler Truck”) has grown into",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Daimler Truck marks five years as independent company, reaffirms “Stronger 2030” ambitions",
+   "published": null,
+   "review_tags": [],
+   "models": [
+    "eActros 600"
+   ],
+   "values": [
+    "80%",
+    "63%",
+    "12%",
+    "50%",
+    "60%"
+   ],
+   "topic": false,
+   "digest": "f65bf1c483487540f5d6e1c65f6c3a4864f639232448effd6909c3d2de0ef48f",
+   "last_success": "2027-01-01"
+  },
+  "https://www.daimlertruck.com/en/newsroom/pressrelease/from-gaggenau-to-the-world-new-truck-transmission-assembly-line-starts-operations-at-mercedes-benz-plant-gaggenau-53697408": {
+   "title": "10.12.2026 Mercedes-Benz Trucks From Gaggenau to the World: New Truck Transmission Assembly Line Starts Operations at Mercedes-Benz Plant Gaggenau Production of a new generation of heavy-duty truck transmission",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "From Gaggenau to the World: New Truck Transmission Assembly Line Starts Operations at Mercedes-Benz Plant Gaggenau",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d10775a6e67ff64d7de547738a81c8f7f51af92f055dfb22d64e20b940d172cd",
+   "last_success": "2027-01-01"
+  },
+  "https://www.daimlertruck.com/en/newsroom/events/2026/around-the-world-in-80-charges-with-the-eactros-600": {
+   "title": "16.12.2026 eActros 600 world tour Around the world in 80 charges with the eActros 600 Mercedes-Benz Trucks is embarking on an extraordinary project together with content creator and professional truck driver To",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/newsroom/events/2026/daimler-buses-emobility-days-2026": {
+   "title": "10.11.2026 Buses Daimler Buses eMobility Days 2026 Welcome to the Daimler Buses eMobility Days 2026. Here you will find the latest press information, images and further media content covering the topics and inn",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/newsroom/events/2026/daimler-truck-at-the-iaa-transportation-2026": {
+   "title": "13.09.2026 IAA Transportation 2026 Daimler Truck at the IAA Transportation 2026 130 YEARS OF FORWARD. 130 years after inventing the world's first truck, Daimler Truck is looking in only one direction: forward. ",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": "2026-09-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/newsroom/media-center?modal=53658424&tx_solr%5Bq%5D=53658424": {
+   "title": "Daimler Buses presents the first near-production prototype of the next-generation Mercedes-Benz eCitaro Daimler Buses präsentiert ersten seriennahen Prototypen der nächsten Generation des Mercedes-Benz eCitaro",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/newsroom/media-center?modal=53658429&tx_solr%5Bq%5D=53658429": {
+   "title": "Daimler Buses presents the first near-production prototype of the next-generation Mercedes-Benz eCitaro",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/newsroom/media-center?modal=53700659&tx_solr%5Bq%5D=53700659": {
+   "title": "Daimler Truck marks five years as independent company, reaffirms “Stronger 2030” ambitions",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/newsroom/media-center?modal=53701168&tx_solr%5Bq%5D=53701168": {
+   "title": "Bayer takes delivery of 23 Mercedes-Benz eCitaro buses and opens new depot",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/pressemitteilung/74-mercedes-benz-elektrobusse-fuer-ulm-und-neu-ulm-daimler-buses-schliesst-auslieferung-an-die-stadtwerke-ab-53706214": {
+   "title": "21.12.2026 eCitaro 74 Mercedes-Benz Elektrobusse für Ulm und Neu-Ulm: Daimler Buses schließt Auslieferung an die Stadtwerke ab Daimler Buses schließt mit der Übergabe des 37. Mercedes-Benz eCitaro und eCitaro G",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": "2026-12-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/pressemitteilung/neue-zugkraft-fuer-die-personalgewinnung-erster-von-sechs-neuen-mercedes-benz-actros-an-bundeswehr-uebergeben-53703871": {
+   "title": "16.12.2026 Actros Neue Zugkraft für die Personalgewinnung: Erster von sechs neuen Mercedes-Benz Actros an Bundeswehr übergeben Sechs neue Mercedes-Benz Actros Sattelzugmaschinen mit ProCabin sind künftig bei de",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/pressemitteilung/daimler-truck-staerkt-eigenes-vertriebsnetz-in-grossbritannien-deutlich-uebernahme-von-zehn-standorten-53703567": {
+   "title": "15.12.2026 Unternehmen Daimler Truck stärkt eigenes Vertriebsnetz in Großbritannien deutlich: Übernahme von zehn Standorten Daimler Truck baut sein eigenes Vertriebs- und Servicenetz in Europa weiter aus: Mit d",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": "2026-12-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/pressemitteilung/bayer-uebernimmt-23-mercedes-benz-ecitaro-und-eroeffnet-neuen-betriebshof-53701145": {
+   "title": "14.12.2026 eCitaro Bayer übernimmt 23 Mercedes-Benz eCitaro und eröffnet neuen Betriebshof Das Busunternehmen Bayer übernimmt 23 neue Mercedes-Benz eCitaro und treibt damit die Elektrifizierung seines Linienver",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": "2026-12-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/pressemitteilung/daimler-truck-feiert-fuenf-jahre-eigenstaendigkeit-und-bekraeftigt-ambitionen-der-strategie-stronger-2030-53699884": {
+   "title": "11.12.2026 Unternehmen Daimler Truck feiert fünf Jahre Eigenständigkeit und bekräftigt Ambitionen der Strategie „Stronger 2030“ Fünf Jahre nach seinem Börsendebüt hat sich die Daimler Truck Holding AG („Daimler",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/pressemitteilung/aus-gaggenau-in-die-welt-neue-lkw-getriebemontage-geht-im-mercedes-benz-werk-gaggenau-in-betrieb-53697408": {
+   "title": "10.12.2026 Mercedes-Benz Trucks Aus Gaggenau in die Welt: Neue Lkw-Getriebemontage geht im Mercedes-Benz Werk Gaggenau in Betrieb Im Mercedes-Benz Werk Gaggenau ist die Produktion einer neuen Generation schwere",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/events/2026/mit-dem-eactros-600-in-80-ladungen-um-die-welt": {
+   "title": "16.12.2026 eActros 600 Welttour Mit dem eActros 600 in 80 Ladungen um die Welt Mercedes-Benz Trucks geht gemeinsam mit dem Content Creator und Berufskraftfahrer Tobias Wagner ein außergewöhnliches Projekt an: D",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/events/2026/daimler-buses-emobility-days-2026": {
+   "title": "10.11.2026 Buses Daimler Buses eMobility Days 2026 Bei den Daimler Buses eMobility Days 2026 stehen aktuelle Entwicklungen rund um die Elektromobilität im Stadtbusverkehr und die nächste Generation des Mercedes",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/events/2026/daimler-truck-auf-der-iaa-transportation-2026": {
+   "title": "13.09.2026 IAA Transportation 2026 Daimler Truck auf der IAA Transportation 2026 130 YEARS OF FORWARD. 130 Jahre nach der Erfindung des weltweit ersten Lkw blickt Daimler Truck nur in eine Richtung: nach vorn. ",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": "2026-09-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/media-center?modal=53658424&tx_solr%5Bq%5D=53658424": {
+   "title": "Daimler Buses präsentiert ersten seriennahen Prototypen der nächsten Generation des Mercedes-Benz eCitaro Daimler Buses präsentiert ersten seriennahen Prototypen der nächsten Generation des Mercedes-Benz eCitar",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/media-center?modal=53658429&tx_solr%5Bq%5D=53658429": {
+   "title": "Daimler Buses präsentiert ersten seriennahen Prototypen der nächsten Generation des Mercedes-Benz eCitaro",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/media-center?modal=53700659&tx_solr%5Bq%5D=53700659": {
+   "title": "Daimler Truck feiert fünf Jahre Eigenständigkeit und bekräftigt Ambitionen der Strategie „Stronger 2030“",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/media-center?modal=53701168&tx_solr%5Bq%5D=53701168": {
+   "title": "Bayer übernimmt 23 Mercedes-Benz eCitaro und eröffnet neuen Betriebshof",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/newsroom/news-stories": {
+   "title": "News & Stories",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/newsroom/media-center": {
+   "title": "Media Center",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/newsroom/download-center": {
+   "title": " 0",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/trucks": {
+   "title": "Trucks",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/trucks/freightliner": {
+   "title": "Freightliner",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/trucks/westernstar": {
+   "title": "Western Star",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/trucks/mercedes-benz": {
+   "title": "Mercedes-Benz",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/trucks/bharatbenz": {
+   "title": "BharatBenz",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/buses": {
+   "title": "Buses",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/buses/thomas-built-buses": {
+   "title": "Thomas Built Buses",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/buses/mercedes-benz": {
+   "title": "Mercedes-Benz",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/buses/bharatbenz": {
+   "title": "BharatBenz",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/buses/setra": {
+   "title": "Setra",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/financial-services": {
+   "title": "Financial Services",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/financial-services/services": {
+   "title": "Services",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/en/products/financial-services/germany": {
+   "title": "Germany",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/news-stories": {
+   "title": "News & Stories",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/media-center": {
+   "title": "Media Center",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/medienkontakte": {
+   "title": "Medienkontakte",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/newsroom/download-center": {
+   "title": " 0",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/dokumente/unternehmen/datenschutz/Principles_of_processing_feedback.pdf": {
+   "title": "here",
+   "source": "https://www.daimlertruck.com/en/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/dokumente/unternehmen/datenschutz/Grundsaetze_der_Bearbeitung_von_Feedback.pdf": {
+   "title": "hier",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/documents/company/corporate-governance/declarations/2026_Declaration_of_Compliance_with_GCGC.pdf": {
+   "title": "Declaration § 161 AktG (As of 12/2026) PDF\n                    (0,16 MB)",
+   "source": "https://www.daimlertruck.com/en/company/corporate-governance/declarations-reports",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/documents/company/corporate-governance/declarations/DTH_AG_Declaration_of_Compliance_with_GCGC_2025.pdf": {
+   "title": "Declaration § 161 AktG (As of 12/2025)",
+   "source": "https://www.daimlertruck.com/en/company/corporate-governance/declarations-reports",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/documents/company/corporate-governance/declarations/Daimler_Truck_Holding_AG_Declaration_of_Compliance_with_GCGC_2024.pdf": {
+   "title": "Declaration § 161 AktG (As of 12/2024)",
+   "source": "https://www.daimlertruck.com/en/company/corporate-governance/declarations-reports",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/documents/company/corporate-governance/declarations/Daimler_Truck_Holding_AG_-_Declaration_of_Compliance_2023.pdf": {
+   "title": "Declaration § 161 AktG (As of 12/2023)",
+   "source": "https://www.daimlertruck.com/en/company/corporate-governance/declarations-reports",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/documents/company/corporate-governance/declarations/daimler-truck-holding-ag-declaration-of-compliance-2022.pdf": {
+   "title": "Declaration § 161 AktG (As of 12/2022)",
+   "source": "https://www.daimlertruck.com/en/company/corporate-governance/declarations-reports",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/documents/company/corporate-governance/declarations/daimler-truck-holding-ag-declaration-161-aktg-12-2021.pdf": {
+   "title": "Declaration § 161 AktG (As of 12/2021)",
+   "source": "https://www.daimlertruck.com/en/company/corporate-governance/declarations-reports",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/documents/company/corporate-governance/declarations/Daimler_Truck_Holding_AG_Declaration_on_Corporate_Governance_2025.pdf": {
+   "title": "Declaration on Corporate Governance 2025 (from Annual Report Daimler Truck Holding AG 2025, p. 162-180) PDF\n                    (0,21 MB)",
+   "source": "https://www.daimlertruck.com/en/company/corporate-governance/declarations-reports",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/documents/company/corporate-governance/declarations/Daimler-Truck-Holding-AG_Declaration-on-Corporate-Governance_2024.pdf": {
+   "title": "Declaration on Corporate Governance 2024",
+   "source": "https://www.daimlertruck.com/en/company/corporate-governance/declarations-reports",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/documents/company/corporate-governance/declarations/Daimler-Truck-Holding-AG-Declaration-on-Corporate-Governance-2023.pdf": {
+   "title": "Declaration on Corporate Governance 2023",
+   "source": "https://www.daimlertruck.com/en/company/corporate-governance/declarations-reports",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/documents/company/corporate-governance/declarations/Daimler-Truck-Holding-AG-Declaration-on-Corporate-Governance-2022.pdf": {
+   "title": "Declaration on Corporate Governance 2022",
+   "source": "https://www.daimlertruck.com/en/company/corporate-governance/declarations-reports",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.daimlertruck.com/fileadmin/user_upload/documents/company/corporate-governance/declarations/daimlertruck-cg-docg-2021.pdf": {
+   "title": "Declaration on Corporate Governance 2021",
+   "source": "https://www.daimlertruck.com/en/company/corporate-governance/declarations-reports",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "name": "金龙客车",
+ "group": "国内商用车",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 2,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.king-long.com/",
+  "https://www.king-long.com/col4/list"
+ ],
+ "checked": [
+  "https://www.king-long.com/",
+  "https://www.king-long.com/col4/list"
+ ],
+ "external": [],
+ "items": []
+}
