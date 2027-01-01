@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/sofc.yml', 'monitor/*.py', 'monitor/v2/*.py', 'monitor/v2/config.json', 'monitor/sources.json']
+    paths: ['.github/workflows/sofc.yml', 'monitor/*.py', 'monitor/spiders/*.py', 'monitor/v2/*.py', 'monitor/v2/config.json', 'monitor/sources.json']
 permissions:
   contents: write
 concurrency:
@@ -26,7 +26,7 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install 'requests>=2.32.4,<3' 'beautifulsoup4>=4.13,<5'
       - run: python monitor/test_scan.py
-      - run: python monitor/scan.py
+      - run: python monitor/spiders/shared.py
       - name: Install optional document and browser tools
         continue-on-error: true
         timeout-minutes: 5
@@ -42,6 +42,13 @@ jobs:
         run: |
           python monitor/v2/test_collect.py
           python monitor/v2/collect.py
+      - name: Publisher-specific news and document extraction
+        id: spiders
+        timeout-minutes: 14
+        continue-on-error: true
+        run: |
+          python monitor/spiders/test_profiles.py
+          python monitor/spiders/run.py
       - name: Archive public index and snapshots
         env:
           GH_TOKEN: ${{ github.token }}
@@ -61,5 +68,5 @@ jobs:
           done
           exit 1
       - name: Flag incomplete extension after saving static results
-        if: steps.enhanced.outcome == 'failure'
+        if: steps.enhanced.outcome == 'failure' || steps.spiders.outcome == 'failure'
         run: exit 1
