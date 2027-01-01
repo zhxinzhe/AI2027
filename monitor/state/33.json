@@ -18,7 +18,7 @@
    "https://cookiedatabase.org/tcf/purposes/": "Read more about these purposes"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://www.genvia.com/news-press/": {
   "title": "In the news - Genvia",
@@ -52,11 +52,11 @@
    "https://cookiedatabase.org/tcf/purposes/": "Read more about these purposes"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://www.genvia.com/publications/": {
   "title": "Our published work on SOEC, stacks, cells, modules and systems",
-  "sha": "c5a9bb610434b5b76a18ac5d2df8a85d13c5942167db0bc097da359c6085705b",
+  "sha": "bd084c9d48db780cc143787033c2f5b2be74f032a0f078adaba342985cce576b",
   "links": {
    "https://www.genvia.com/": "Home",
    "https://www.genvia.com/solution/": "Solution",
@@ -71,7 +71,7 @@
    "https://cookiedatabase.org/tcf/purposes/": "Read more about these purposes"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://www.genvia.com/eu-collaborations/": {
   "title": "Our Clean Hydrogen Partnership projects",
@@ -94,6 +94,6 @@
    "https://cookiedatabase.org/tcf/purposes/": "Read more about these purposes"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  }
 }

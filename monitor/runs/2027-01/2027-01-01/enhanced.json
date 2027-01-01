@@ -1,0 +1,148 @@
+{
+ "date": "2027-01-01",
+ "results": [
+  {
+   "kind": "pdf",
+   "company": "Ceres Power",
+   "url": "https://ceres.tech/media/rsrbfjhx/ceres-endura-fuel-cell-data-sheet-december-2026.pdf",
+   "status": "baseline",
+   "file_sha": "9f121dccb50de1a78ebcffd8833e2d76abac3b4407a798b75855d9f3c311eaa2",
+   "pages": 2,
+   "ocr": [
+    1,
+    2
+   ],
+   "unreadable": [],
+   "truncated": false,
+   "keyword_pages": [
+    1
+   ]
+  },
+  {
+   "kind": "rss",
+   "company": "Convion",
+   "url": "https://convion.fi/feed/",
+   "status": "baseline",
+   "count": 10,
+   "items": []
+  },
+  {
+   "kind": "rss",
+   "company": "Elcogen",
+   "url": "https://elcogen.com/feed/",
+   "status": "baseline",
+   "count": 10,
+   "items": []
+  },
+  {
+   "kind": "rss",
+   "company": "First Ammonia",
+   "url": "https://firstammonia.com/feed/",
+   "status": "baseline",
+   "count": 8,
+   "items": []
+  },
+  {
+   "kind": "rss",
+   "company": "Nexceris",
+   "url": "https://nexceris.com/feed/",
+   "status": "baseline",
+   "count": 3,
+   "items": []
+  },
+  {
+   "kind": "rss",
+   "company": "Reverion",
+   "url": "https://reverion.com/feed/",
+   "status": "baseline",
+   "count": 10,
+   "items": []
+  },
+  {
+   "kind": "rss",
+   "company": "WATT Fuel Cell",
+   "url": "https://wattfuelcell.com/feed/",
+   "status": "baseline",
+   "count": 10,
+   "items": []
+  },
+  {
+   "kind": "pdf",
+   "company": "WATT Fuel Cell",
+   "url": "https://wattfuelcell.com/wp-content/uploads/WATT-HOME-specifications-sheet.pdf",
+   "status": "baseline",
+   "file_sha": "53115d8b37511dd79e2620b49c08250f3059af7936e5e9a83cf57ffc6e802b5d",
+   "pages": 4,
+   "ocr": [
+    4
+   ],
+   "unreadable": [],
+   "truncated": false,
+   "keyword_pages": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "kind": "rss",
+   "company": "Bloom Energy",
+   "url": "https://www.bloomenergy.com/feed/",
+   "status": "baseline",
+   "count": 10,
+   "items": []
+  },
+  {
+   "kind": "pdf",
+   "company": "Bloom Energy",
+   "url": "https://www.bloomenergy.com/wp-content/uploads/bloom-energy-natural-gas-specification.pdf",
+   "status": "baseline",
+   "file_sha": "0a0ef665b1cca3c64aab53809e103560740977982bfd7cfc55a8b063828c923a",
+   "pages": 1,
+   "ocr": [],
+   "unreadable": [],
+   "truncated": false,
+   "keyword_pages": []
+  },
+  {
+   "kind": "rss",
+   "company": "Topsoe",
+   "url": "https://www.topsoe.com/news/rss.xml",
+   "status": "baseline",
+   "count": 10,
+   "items": []
+  },
+  {
+   "kind": "render",
+   "company": "HD Hydrogen",
+   "url": "https://hdhydrogen.com/kr/news-room/list",
+   "status": "failed",
+   "reason": "render_no_links"
+  },
+  {
+   "kind": "render",
+   "company": "台达电子",
+   "url": "https://www.deltaww.com/en-US/investors",
+   "status": "baseline",
+   "count": 1,
+   "items": []
+  },
+  {
+   "kind": "render",
+   "company": "Doosan Fuel Cell",
+   "url": "https://www.doosanfuelcell.com/kr/ir/inve-0401/",
+   "status": "baseline",
+   "count": 64,
+   "items": []
+  },
+  {
+   "kind": "render",
+   "company": "Samchully ES",
+   "url": "https://www.samchullyes.co.kr/news/news_iframe",
+   "status": "failed",
+   "reason": "iframe_or_dynamic"
+  }
+ ],
+ "signals": []
+}

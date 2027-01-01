@@ -4,7 +4,7 @@
   {
    "section": "首页或主入口",
    "url": "https://www.topsoe.com/",
-   "previous_success": "2027-01-01T17:15:31+08:00",
+   "previous_success": "2027-01-01T17:20:08+08:00",
    "title": "TOPSOE l Advanced technology and solutions for the energy transition",
    "changes": [],
    "iframe": false,
@@ -14,7 +14,7 @@
   {
    "section": "News",
    "url": "https://www.topsoe.com/news",
-   "previous_success": "2027-01-01T17:15:31+08:00",
+   "previous_success": "2027-01-01T17:20:08+08:00",
    "title": "All press & financial releases",
    "changes": [],
    "iframe": false,
@@ -24,7 +24,7 @@
   {
    "section": "Events",
    "url": "https://www.topsoe.com/events",
-   "previous_success": "2027-01-01T17:15:31+08:00",
+   "previous_success": "2027-01-01T17:20:08+08:00",
    "title": "Events | Topsoe",
    "changes": [],
    "iframe": true,
@@ -34,7 +34,7 @@
   {
    "section": "Press room",
    "url": "https://www.topsoe.com/press-room",
-   "previous_success": "2027-01-01T17:15:31+08:00",
+   "previous_success": "2027-01-01T17:20:08+08:00",
    "title": "Press room | Topsoe",
    "changes": [],
    "iframe": false,
@@ -44,7 +44,7 @@
   {
    "section": "Financial reports",
    "url": "https://www.topsoe.com/investors/financial-reports",
-   "previous_success": "2027-01-01T17:15:31+08:00",
+   "previous_success": "2027-01-01T17:20:08+08:00",
    "title": "Financial reports | Topsoe",
    "changes": [],
    "iframe": true,
@@ -54,7 +54,7 @@
   {
    "section": "Financial releases",
    "url": "https://www.topsoe.com/investors/financial-releases",
-   "previous_success": "2027-01-01T17:15:31+08:00",
+   "previous_success": "2027-01-01T17:20:08+08:00",
    "title": "Financial Releases | Topsoe",
    "changes": [],
    "iframe": false,
@@ -64,7 +64,7 @@
   {
    "section": "Technical articles",
    "url": "https://www.topsoe.com/knowledge-and-insights/technical-articles",
-   "previous_success": "2027-01-01T17:15:31+08:00",
+   "previous_success": "2027-01-01T17:20:08+08:00",
    "title": "Published technical articles | Topsoe",
    "changes": [],
    "iframe": true,

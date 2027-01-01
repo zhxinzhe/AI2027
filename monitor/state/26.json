@@ -15,14 +15,14 @@
    "https://sunfire.de/en/career/": "Together for Our Vision Join the team"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://sunfire.de/en/newsroom/": {
   "title": "Sunfire Newsroom ▶ Latest Updates on Green Hydrogen",
   "sha": "286c4f2a8d62121897a83016422d24b04b9c44acbc9c5b865291a7b14a0162e2",
   "links": {},
   "iframe": false,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://sunfire.de/en/newsroom/media-center/": {
   "title": "Sunfire Media Center ▶ Green Hydrogen Resources",
@@ -35,7 +35,7 @@
    "https://sunfire.de/en/privacy/": "Privacy policy and terms of data processing"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://sunfire.de/en/newsroom/events/": {
   "title": "Sunfire Events ▶ Latest Green Hydrogen Events & Updates",
@@ -44,7 +44,7 @@
    "https://sunfire.de/en/privacy/": "Privacy policy and terms of data processing"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://sunfire.de/en/products/sunfire-hylink-soec/": {
   "title": "Sunfire HyLink SOEC ▶ High-Temperature Electrolyzer",
@@ -58,6 +58,6 @@
    "https://sunfire.de/en/privacy/": "Privacy policy and terms of data processing"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  }
 }

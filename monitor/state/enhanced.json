@@ -1,0 +1,446 @@
+{
+ "https://ceres.tech/media/rsrbfjhx/ceres-endura-fuel-cell-data-sheet-december-2026.pdf": {
+  "file_sha": "9f121dccb50de1a78ebcffd8833e2d76abac3b4407a798b75855d9f3c311eaa2",
+  "pages": 2,
+  "hashes": [
+   "5422b94d0ef7d13ba9a9df386d6ea40f676313e163f4b6294d5ef65aea6caef8",
+   "3e1cf08422ede5631a563166d7bc584f34e7fec9df0f532e3bb571d37278076a"
+  ],
+  "ocr": [
+   1,
+   2
+  ],
+  "unreadable": [],
+  "truncated": false,
+  "keyword_pages": [
+   1
+  ]
+ },
+ "https://convion.fi/feed/": {
+  "links": {
+   "https://convion.fi/convion-efcf-2026-soc-scaling-implementation/": {
+    "title": "Convion at EFCF 2026: Advancing Innovation Into Implementation",
+    "date": "Tue, 30 Jun 2026 07:07:58 +0000"
+   },
+   "https://convion.fi/meet-us-at-the-world-hydrogen-summit-exhibition-2026/": {
+    "title": "Meet us at the World Hydrogen Summit & Exhibition 2026",
+    "date": "Tue, 19 May 2026 10:38:23 +0000"
+   },
+   "https://convion.fi/convion-welcomes-eero-paunonen-as-chief-commercial-officer-to-accelerate-growth/": {
+    "title": "Convion Welcomes Eero Paunonen as Chief Commercial Officer to Accelerate Growth",
+    "date": "Fri, 19 Dec 2025 09:30:31 +0000"
+   },
+   "https://convion.fi/convion-moves-to-new-larger-premises/": {
+    "title": "Convion moves to new, larger premises",
+    "date": "Fri, 14 Nov 2025 13:22:46 +0000"
+   },
+   "https://convion.fi/join-us-at-the-world-hydrogen-2025-summit-expo/": {
+    "title": "Join Us at the World Hydrogen 2025 Summit & Expo",
+    "date": "Sun, 18 May 2025 20:54:50 +0000"
+   },
+   "https://convion.fi/convion-at-h2-fuel-cell-expo-2025/": {
+    "title": "Convion at H2 & Fuel Cell Expo 2025",
+    "date": "Sun, 16 Feb 2025 22:35:06 +0000"
+   },
+   "https://convion.fi/hd-korea-shipbuilding-offshore-engineering-acquires-majority-in-convion/": {
+    "title": "HD Korea Shipbuilding & Offshore Engineering acquires majority in Convion",
+    "date": "Mon, 26 Aug 2024 05:07:14 +0000"
+   },
+   "https://convion.fi/convion-to-exhibit-at-h2-fc-expo-in-tokyo/": {
+    "title": "Convion to Exhibit at H2 & FC Expo in Tokyo",
+    "date": "Tue, 20 Feb 2024 09:33:48 +0000"
+   },
+   "https://convion.fi/convion-and-elcogen-celebrate-a-key-development-milestone-in-green-hydrogen-production-technology/": {
+    "title": "Convion and Elcogen celebrate a key development milestone in green hydrogen production technology",
+    "date": "Thu, 21 Dec 2023 07:37:09 +0000"
+   },
+   "https://convion.fi/q-power-and-convion-collaborate-to-transform-biogas-plants-with-high-efficiency-methanation-and-hydrogen-technology-for-doubling-the-output-of-biogas-plants/": {
+    "title": "Q Power and Convion Collaborate to Transform Biogas Plants with High-Efficiency Methanation and Hydrogen Technology, for Doubling the Output of Biogas plants",
+    "date": "Thu, 12 Oct 2023 05:35:11 +0000"
+   }
+  }
+ },
+ "https://elcogen.com/feed/": {
+  "links": {
+   "https://elcogen.com/elcogen-signs-mou-with-hygreen-energy-to-integrate-solid-oxide-stack-technology-into-its-electrolyser-portfolio-for-global-markets/": {
+    "title": "Elcogen signs MoU with Hygreen Energy to integrate solid oxide stack technology into its electrolyser portfolio for global markets",
+    "date": "Mon, 02 Nov 2026 10:27:09 +0000"
+   },
+   "https://elcogen.com/what-could-electrification-mean-for-the-chemical-industry/": {
+    "title": "What could electrification mean for the chemical industry?",
+    "date": "Tue, 06 Oct 2026 08:45:42 +0000"
+   },
+   "https://elcogen.com/the-case-for-solid-oxide-electrolysis-technology/": {
+    "title": "The Case for Solid Oxide Electrolysis Technology",
+    "date": "Wed, 23 Sep 2026 12:34:48 +0000"
+   },
+   "https://elcogen.com/elcogen-and-metrosert-enter-multi-year-cooperation-to-strengthen-solid-oxide-technology-testing/": {
+    "title": "Elcogen and Metrosert enter multi-year cooperation to strengthen solid oxide technology testing",
+    "date": "Mon, 21 Sep 2026 10:21:19 +0000"
+   },
+   "https://elcogen.com/elcogen-and-shanghai-hyenergy-advance-collaboration-on-commercial-deployment-of-solid-oxide-cell-technologies-in-china/": {
+    "title": "Elcogen and Shanghai HyEnergy advance collaboration on commercial deployment of solid oxide cell technologies in China",
+    "date": "Tue, 15 Sep 2026 08:21:39 +0000"
+   },
+   "https://elcogen.com/could-one-fuel-cell-system-power-shippings-multi-fuel-future-join-fuelsome-project-seminar-on-october-7th/": {
+    "title": "Could one fuel cell system power shipping’s multi-fuel future? Join Fuelsome project seminar on October 7th!",
+    "date": "Tue, 08 Sep 2026 12:18:25 +0000"
+   },
+   "https://elcogen.com/elcogen-and-china-southern-power-grid-group-company-sign-mou-on-solid-oxide-technology/": {
+    "title": "Elcogen and China Southern Power Grid group company sign MoU on solid oxide technology",
+    "date": "Mon, 31 Aug 2026 08:39:33 +0000"
+   },
+   "https://elcogen.com/indias-green-hydrogen-race-enters-the-execution-phase/": {
+    "title": "India’s green hydrogen race enters the execution phase",
+    "date": "Mon, 03 Aug 2026 09:53:19 +0000"
+   },
+   "https://elcogen.com/elcogen-recognised-for-advancing-china-eu-clean-energy-collaboration/": {
+    "title": "Elcogen recognised for advancing China-EU clean energy collaboration",
+    "date": "Tue, 30 Jun 2026 09:14:39 +0000"
+   },
+   "https://elcogen.com/inside-the-challenge-of-scaling-clean-power-with-elcogen-coo-stefano-piscitelli/": {
+    "title": "Inside the challenge of scaling clean power with Elcogen COO Stefano Piscitelli",
+    "date": "Mon, 15 Jun 2026 07:00:45 +0000"
+   }
+  }
+ },
+ "https://firstammonia.com/feed/": {
+  "links": {
+   "https://firstammonia.com/topsoe-to-provide-ammonia-technology-for-first-ammonias-green-ammonia-project-in-texas/": {
+    "title": "Topsoe to provide ammonia technology for First Ammonia’s green ammonia project in Texas",
+    "date": "Tue, 11 Aug 2026 13:58:41 +0000"
+   },
+   "https://firstammonia.com/first-ammonia-is-proud-to-partner-with-cox-group-usa/": {
+    "title": "First Ammonia is proud to partner with Cox Group USA",
+    "date": "Tue, 12 May 2026 15:39:39 +0000"
+   },
+   "https://firstammonia.com/first-ammonia-to-select-new-supplier-for-hydrogen-equipment/": {
+    "title": "First Ammonia to select new supplier for hydrogen equipment",
+    "date": "Thu, 26 Mar 2026 16:47:20 +0000"
+   },
+   "https://firstammonia.com/worley-to-support-first-ammonia-in-delivering-electric-ammonia-project/": {
+    "title": "Worley to support First Ammonia in delivering electric ammonia project",
+    "date": "Mon, 27 Jan 2025 19:54:55 +0000"
+   },
+   "https://firstammonia.com/first-ammonias-texas-plant-reaches-another-milestone-with-the-launch-of-the-fabrication-of-the-first-100-mw-of-topsoe-solid-oxide-electrolyzers/": {
+    "title": "First Ammonia’s Texas plant reaches another milestone with the launch of the fabrication of the first 100 MW of Topsoe solid oxide electrolyzers",
+    "date": "Wed, 30 Oct 2024 09:30:14 +0000"
+   },
+   "https://firstammonia.com/first-ammonia-series-b-advances-its-flagship-facility-in-victoria-texas-and-establishes-ties-to-asia/": {
+    "title": "First Ammonia Series B advances its flagship facility in Victoria, Texas and establishes ties to Asia",
+    "date": "Mon, 09 Sep 2024 15:43:03 +0000"
+   },
+   "https://firstammonia.com/first-ammonia-and-uniper-announced-cooperation-on-green-ammonia-project-in-texas/": {
+    "title": "First Ammonia and Uniper announced cooperation on green ammonia project in Texas",
+    "date": "Tue, 31 Oct 2023 09:30:34 +0000"
+   },
+   "https://firstammonia.com/haldor-topsoe-and-aquamarine-enter-into-a-memorandum-of-understanding-with-the-purpose-of-building-a-green-ammonia-facility-based-on-soec-electrolysis/": {
+    "title": "Haldor Topsoe and Aquamarine enter into a Memorandum of Understanding with the purpose of building a green ammonia facility based on SOEC electrolysis",
+    "date": "Thu, 18 Mar 2021 19:17:18 +0000"
+   }
+  }
+ },
+ "https://nexceris.com/feed/": {
+  "links": {
+   "https://nexceris.com/article/how-to-source-500-kg-skid-scale-catalyst/": {
+    "title": "How to source 500 kg of skid-scale catalyst",
+    "date": "Mon, 21 Sep 2026 15:52:42 +0000"
+   },
+   "https://nexceris.com/article/large-scale-sofc-reforming-feedstock-architecture/": {
+    "title": "Large-scale SOFC reforming by feedstock and architecture",
+    "date": "Mon, 21 Sep 2026 15:51:19 +0000"
+   },
+   "https://nexceris.com/article/de-risking-catalyst-scale-up-for-pilot-reactors/": {
+    "title": "De-risking catalyst scale-up for pilot reactors",
+    "date": "Fri, 18 Sep 2026 17:14:12 +0000"
+   }
+  }
+ },
+ "https://reverion.com/feed/": {
+  "links": {
+   "https://reverion.com/reverion-schliesst-zweites-closing-der-series-b-ab-aviva-investors-rwe-generation-und-de-hoge-dennen-steigen-ein/": {
+    "title": "Reverion vervollständigt Series B: Aviva Investors, RWE Generation und De Hoge Dennen steigen ein",
+    "date": "Thu, 17 Dec 2026 15:00:26 +0000"
+   },
+   "https://reverion.com/energydecentral-2026/": {
+    "title": "EnergyDecentral 2026",
+    "date": "Wed, 04 Nov 2026 15:06:30 +0000"
+   },
+   "https://reverion.com/reverion-x-munich-climate-week/": {
+    "title": "Reverion x Munich Climate Week",
+    "date": "Thu, 08 Oct 2026 12:11:35 +0000"
+   },
+   "https://reverion.com/175-millionen-dollar-fuer-reverion-megafactory-soll-produktion-des-effizientesten-kraftwerks-der-welt-verzehnfachen/": {
+    "title": "175 Millionen Dollar für Reverion: Megafactory soll Produktion des effizientesten Kraftwerks der Welt verzehnfachen",
+    "date": "Mon, 28 Sep 2026 15:52:45 +0000"
+   },
+   "https://reverion.com/reverion-fuer-den-deutschen-zukunftspreis-2026-nominiert/": {
+    "title": "Reverion für den Deutschen Zukunftspreis 2026 nominiert",
+    "date": "Wed, 16 Sep 2026 12:42:17 +0000"
+   },
+   "https://reverion.com/reverion-und-doosan-fuel-cell-partnerschaft-fuer-grossvolumige-brennstoffzellenlieferung/": {
+    "title": "Reverion und Doosan Fuel Cell: Partnerschaft für großvolumige Brennstoffzellenlieferung",
+    "date": "Tue, 11 Aug 2026 11:49:30 +0000"
+   },
+   "https://reverion.com/red-iii-webinar-thg-quote-rfnbo-in-deutschland-reverion/": {
+    "title": "Reverion Webinar: Neue THG- und RFNBO-Quote 2026",
+    "date": "Mon, 08 Jun 2026 15:57:40 +0000"
+   },
+   "https://reverion.com/hertechnetwork-%c2%b7-courage-in-tech/": {
+    "title": "HerTechNetwork · Courage in Tech",
+    "date": "Wed, 03 Jun 2026 11:01:01 +0000"
+   },
+   "https://reverion.com/vom-weltrekord-zur-serienproduktion-reverion-sucht-raum-fuer-die-energiezukunft/": {
+    "title": "Vom Weltrekord zur Serienproduktion: Reverion sucht Raum für die Energiezukunft",
+    "date": "Fri, 29 May 2026 08:31:06 +0000"
+   },
+   "https://reverion.com/reverion-ernennt-andreas-aepli-zum-chief-financial-officer/": {
+    "title": "Reverion ernennt Andreas Aepli zum Chief Financial Officer",
+    "date": "Thu, 05 Mar 2026 14:02:31 +0000"
+   }
+  }
+ },
+ "https://wattfuelcell.com/feed/": {
+  "links": {
+   "https://wattfuelcell.com/news/watt-home-backup-power-now-available-to-pittsburgh-area-homeowners-through-1-tom-plumber/": {
+    "title": "WATT HOME™ Backup Power Now Available to Pittsburgh-Area Homeowners Through 1-Tom-Plumber",
+    "date": "Wed, 16 Dec 2026 14:34:30 +0000"
+   },
+   "https://wattfuelcell.com/news/watt-fuel-cell-assessed-awardable-for-department-of-war-work-in-the-cdaos-tradewinds-solutions-marketplace/": {
+    "title": "WATT Fuel Cell Assessed Awardable for Department of War Work in the CDAO’s Tradewinds Solutions Marketplace",
+    "date": "Thu, 27 Aug 2026 14:21:29 +0000"
+   },
+   "https://wattfuelcell.com/news/watt-fuel-cell-closes-equity-financing-to-accelerate-commercial-growth/": {
+    "title": "WATT Fuel Cell Closes Equity Financing to Accelerate Commercial Growth",
+    "date": "Thu, 23 Jul 2026 16:18:25 +0000"
+   },
+   "https://wattfuelcell.com/news/watt-fuel-cell-advances-commercial-rollout-with-first-2-kw-watt-home-installation-in-clarksburg-and-initial-shipments-to-hope-gas-ahead-of-2026-residential-launch/": {
+    "title": "WATT Fuel Cell Advances Commercial Rollout with First 2 kW WATT HOME™ Installation in Clarksburg and Initial Shipments to Hope Gas Ahead of 2026 Residential Launch",
+    "date": "Wed, 17 Dec 2025 19:11:23 +0000"
+   },
+   "https://wattfuelcell.com/news/hawaii-pacific-alliance-for-worldwide-advancement-and-watt-fuel-cell-partner-to-deliver-clean-energy-residential-microgrids-for-hawaii/": {
+    "title": "Hawaii Pacific Alliance for Worldwide Advancement and WATT Fuel Cell Partner to Deliver Clean Energy Residential Microgrids for Hawaii",
+    "date": "Wed, 05 Nov 2025 15:05:31 +0000"
+   },
+   "https://wattfuelcell.com/news/hope-gas-and-watt-fuel-cell-launch-innovative-watt-home-solid-oxide-fuel-cell-backup-power-leasing-program-to-strengthen-grid-resiliency-across-west-virginia/": {
+    "title": "Hope Gas and WATT Fuel Cell Launch Innovative WATT HOME™ Solid Oxide Fuel Cell Backup Power Leasing Program to Strengthen Grid Resiliency Across West Virginia",
+    "date": "Tue, 24 Jun 2025 14:43:19 +0000"
+   },
+   "https://wattfuelcell.com/news/watt-fuel-cell-completes-installation-of-its-latest-generation-fuel-cell-system-watt-home-within-peoples-natural-gas-service-territory/": {
+    "title": "WATT Fuel Cell Completes Installation of its Latest Generation Fuel Cell System, WATT HOME™, within Peoples Natural Gas Service Territory",
+    "date": "Tue, 27 May 2025 18:11:53 +0000"
+   },
+   "https://wattfuelcell.com/news/watt-fuel-cell-and-redhawk-energy-systems-forge-agreement-to-expand-innovative-remote-power-solutions-increasing-watt-remote-system-availability/": {
+    "title": "WATT Fuel Cell and RedHawk Energy Systems Forge Agreement to Expand Innovative Remote Power Solutions Increasing WATT REMOTE System Availability",
+    "date": "Thu, 06 Feb 2025 17:20:05 +0000"
+   },
+   "https://wattfuelcell.com/news/watt-fuel-cell-completes-first-integration-of-its-watt-remote-system-into-clearview-asset-protections-smarttower-technology/": {
+    "title": "WATT Fuel Cell Completes First Integration of its WATT REMOTE System into ClearView Asset Protection’s SmartTower Technology",
+    "date": "Wed, 04 Dec 2024 17:19:01 +0000"
+   },
+   "https://wattfuelcell.com/news/watt-fuel-cell-earns-frost-sullivans-2024-north-america-technology-innovation-leadership-award/": {
+    "title": "WATT Fuel Cell Earns Frost & Sullivan’s 2024 North America Technology Innovation Leadership Award",
+    "date": "Wed, 06 Nov 2024 21:58:42 +0000"
+   }
+  }
+ },
+ "https://wattfuelcell.com/wp-content/uploads/WATT-HOME-specifications-sheet.pdf": {
+  "file_sha": "53115d8b37511dd79e2620b49c08250f3059af7936e5e9a83cf57ffc6e802b5d",
+  "pages": 4,
+  "hashes": [
+   "cf432527704d85fdd346abaf9284eb16a41a94ffbdd715304a19e719bd9ec772",
+   "3810bdd78d190d34cc52f029c85a808f7e188578f89746c225e8d16c0d827219",
+   "53af075bd4ba948ab56ce8a444cab1e1d2cf828dd498dd563d99b844748eaba2",
+   "55862752e00f9d59bba1ce664d7cff71d3bd1be55f5e0ffc9b553997ab8edd90"
+  ],
+  "ocr": [
+   4
+  ],
+  "unreadable": [],
+  "truncated": false,
+  "keyword_pages": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "https://www.bloomenergy.com/feed/": {
+  "links": {
+   "https://www.bloomenergy.com/blog/communities-have-spoken-theres-a-better-way-to-power-growth/": {
+    "title": "Communities Have Spoken. There’s a Better Way to Power Growth",
+    "date": "Mon, 30 Nov 2026 18:49:56 +0000"
+   },
+   "https://www.bloomenergy.com/blog/why-time-to-power-is-the-new-silver-bullet-for-economic-development/": {
+    "title": "Why Time to Power is the New ‘Silver Bullet’ for Economic Development",
+    "date": "Mon, 02 Nov 2026 19:37:33 +0000"
+   },
+   "https://www.bloomenergy.com/blog/data-centers-new-800-vdc-power-architecture-demands-new-power-generation-solutions/": {
+    "title": "Data Centers’ New 800V DC Power Architecture Demands New Power Generation Solutions",
+    "date": "Thu, 24 Sep 2026 12:29:24 +0000"
+   },
+   "https://www.bloomenergy.com/blog/why-power-now-leads-the-manufacturing-growth-plan/": {
+    "title": "Why Power Now Leads the Manufacturing Growth Plan",
+    "date": "Tue, 01 Sep 2026 15:47:15 +0000"
+   },
+   "https://www.bloomenergy.com/blog/grid-prices-are-rising-and-reliability-is-falling-for-power-intensive-industries-theres-a-better-way/": {
+    "title": "Grid Prices Are Rising and Reliability Is Falling. For Power-Intensive Industries, There’s a Better Way",
+    "date": "Thu, 27 Aug 2026 23:11:35 +0000"
+   },
+   "https://www.bloomenergy.com/blog/why-data-centers-are-turning-to-onsite-power/": {
+    "title": "Why data centers are turning to onsite power",
+    "date": "Mon, 10 Aug 2026 16:08:21 +0000"
+   },
+   "https://www.bloomenergy.com/blog/communities-are-right-to-ask-about-the-water-use-of-ai-infrastructure/": {
+    "title": "Communities Are Right to Ask About the Water Use of AI Infrastructure",
+    "date": "Mon, 03 Aug 2026 12:00:54 +0000"
+   },
+   "https://www.bloomenergy.com/blog/the-ratepayer-protection-pledge/": {
+    "title": "The Ratepayer Protection Pledge Is a Turning Point—But Onsite Power Will Determine Whether It Succeeds",
+    "date": "Wed, 29 Jul 2026 00:08:12 +0000"
+   },
+   "https://www.bloomenergy.com/blog/the-bring-your-own-power-byop-solution-for-industrial-power-uncertainty/": {
+    "title": "The Bring Your Own Power (BYOP) Solution for Industrial Power Uncertainty",
+    "date": "Mon, 27 Jul 2026 12:00:32 +0000"
+   },
+   "https://www.bloomenergy.com/blog/building-ai-infrastructure-takes-a-village/": {
+    "title": "Building AI Infrastructure Takes a Village",
+    "date": "Mon, 20 Jul 2026 16:05:59 +0000"
+   }
+  }
+ },
+ "https://www.bloomenergy.com/wp-content/uploads/bloom-energy-natural-gas-specification.pdf": {
+  "file_sha": "0a0ef665b1cca3c64aab53809e103560740977982bfd7cfc55a8b063828c923a",
+  "pages": 1,
+  "hashes": [
+   "158a1b3e9c444c76bc54e90b418913e6105e08189104d4d76b0affa5c4053933"
+  ],
+  "ocr": [],
+  "unreadable": [],
+  "truncated": false,
+  "keyword_pages": []
+ },
+ "https://www.topsoe.com/news/rss.xml": {
+  "links": {
+   "https://www.topsoe.com/news/topsoe-named-to-corporate-knights-25-most-sustainable-private-corporations-in-the-world": {
+    "title": "Topsoe named to Corporate Knights’ 25 most sustainable private corporations in the world",
+    "date": "Wed, 25 Nov 2026 11:07:57 GMT"
+   },
+   "https://www.topsoe.com/news/topsoe-secures-technology-contract-for-pupuk-indonesias-ammonia-project-in-indonesia": {
+    "title": "Topsoe secures technology contract for Pupuk Indonesia’s ammonia project in Indonesia",
+    "date": "Mon, 16 Nov 2026 08:27:55 GMT"
+   },
+   "https://www.topsoe.com/news/topsoe-and-sasol-selected-for-e-saf-project-in-sweden": {
+    "title": "Topsoe and Sasol selected for e-SAF project in Sweden",
+    "date": "Thu, 12 Nov 2026 08:35:36 GMT"
+   },
+   "https://www.topsoe.com/news/low-carbon-power-for-data-centers-in-texas-with-topsoe-technology": {
+    "title": "Low-carbon power for data centers in Texas with Topsoe technology",
+    "date": "Thu, 29 Oct 2026 08:01:36 GMT"
+   },
+   "https://www.topsoe.com/news/topsoe-secures-technology-contract-for-bharat-petroleums-saf-project-in-india": {
+    "title": "Topsoe secures technology contract for Bharat Petroleum’s SAF project in India",
+    "date": "Wed, 14 Oct 2026 08:06:20 GMT"
+   },
+   "https://www.topsoe.com/news/topsoe-wins-contract-for-unipers-e-methanol-facility-in-sweden": {
+    "title": "Topsoe wins contract for Uniper’s e-methanol facility in Sweden",
+    "date": "Mon, 31 Aug 2026 08:08:15 GMT"
+   },
+   "https://www.topsoe.com/news/topsoe-2026-half-year-results-impacted-by-challenging-market": {
+    "title": "Topsoe 2026 half-year results impacted by challenging market",
+    "date": "Thu, 27 Aug 2026 10:41:56 GMT"
+   },
+   "https://www.topsoe.com/news/topsoe-updates-financial-outlook-for-2026": {
+    "title": "Topsoe updates financial outlook for 2026",
+    "date": "Thu, 27 Aug 2026 10:40:15 GMT"
+   },
+   "https://www.topsoe.com/news/topsoe-to-provide-ammonia-technology-for-first-ammonias-green-ammonia-project-in-texas": {
+    "title": "Topsoe to provide ammonia technology for First Ammonia’s green ammonia project in Texas",
+    "date": "Tue, 11 Aug 2026 13:20:39 GMT"
+   },
+   "https://www.topsoe.com/news/topsoe-and-sasol-bring-advanced-saf-technology-to-allied-biofuels-landmark-project-in-uzbekistan": {
+    "title": "Topsoe and Sasol bring advanced SAF technology to Allied Biofuels' landmark project in Uzbekistan",
+    "date": "Tue, 14 Jul 2026 08:00:35 GMT"
+   }
+  }
+ },
+ "https://www.deltaww.com/en-US/investors": {
+  "title": "Investors - Delta",
+  "sha": "3af737942f86d5523226d3ef76a4293e1e6dd0f12b0604ee26fac667b9886eb8",
+  "links": {
+   "https://www.deltaww.com/en-US": "Back to Home"
+  },
+  "iframe": false
+ },
+ "https://www.doosanfuelcell.com/kr/ir/inve-0401/": {
+  "title": "투자정보 - 공시",
+  "sha": "535011778dfea3e4cbf69b9398f4d6a066baea6f4f4460e9040424a0da9ffc2f",
+  "links": {
+   "https://www.doosanfuelcell.com/kr/tech/tech-0101/": "연료전지란",
+   "https://www.doosanfuelcell.com/kr/tech/tech-0102/": "두산퓨얼셀 기술",
+   "https://www.doosanfuelcell.com/kr/tech/tech-0201/": "고객가치",
+   "https://www.doosanfuelcell.com/kr/tech/tech-0202/": "검증된 안전성",
+   "https://www.doosanfuelcell.com/kr/tech/tech-0203/": "높은 생산성",
+   "https://www.doosanfuelcell.com/kr/tech/tech-0204/": "안정적 에너지",
+   "https://www.doosanfuelcell.com/kr/prod/prod-0101/": "PAFC",
+   "https://www.doosanfuelcell.com/kr/prod/prod-0102/": "M400 Hydrogen",
+   "https://www.doosanfuelcell.com/kr/prod/prod-0103/": "M400 LPG",
+   "https://www.doosanfuelcell.com/kr/prod/prod-0201/": "SOFC",
+   "https://www.doosanfuelcell.com/kr/prod/prod-0301/": "PEMWE",
+   "https://www.doosanfuelcell.com/kr/intro/intr-0201/": "비전",
+   "https://www.doosanfuelcell.com/kr/intro/intr-0301/": "역사",
+   "https://www.doosanfuelcell.com/kr/intro/intr-0401/": "두산퓨얼셀의 활약상",
+   "https://www.doosanfuelcell.com/kr/intro/intr-0501/": "CI",
+   "https://www.doosanfuelcell.com/kr/media-center/medi-0101/": "뉴스",
+   "https://www.doosanfuelcell.com/kr/media-center/medi-0201/": "카탈로그 & 영상",
+   "https://www.doosanfuelcell.com/kr/ir/inve-0101/": "IR자료",
+   "https://www.doosanfuelcell.com/kr/ir/inve-0201/": "거버넌스",
+   "https://www.doosanfuelcell.com/kr/ir/inve-0202/": "이사회",
+   "https://www.doosanfuelcell.com/kr/ir/inve-0203/": "감사기구",
+   "https://www.doosanfuelcell.com/kr/ir/inve-0204/": "지배구조등급",
+   "https://www.doosanfuelcell.com/kr/ir/inve-0301/": "보고서",
+   "https://www.doosanfuelcell.com/kr/ir/inve-0501/": "전자공고",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0101/": "개요/보고서",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0102/": "ESG 추진체계",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0103/": "보고서",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0104/": "대외평가",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0201/": "환경경영",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0202/": "환경 목표 및 주요추진활동",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0203/": "인증현황",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0301/": "안전보건",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0302/": "안전보건 목표 및 주요추진활동​",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0303/": "인증현황",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0401/": "인권경영",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0402/": "UNGC",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0501/": "품질경영",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0502/": "인증현황",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0601/": "동반성장",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0602/": "공정거래",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0603/": "협력사 Help Desk",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0701/": "공급망 ESG 관리",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0702/": "공급망 ESG 평가",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0703/": "리스크 관리",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0801/": "사회공헌",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0802/": "사람의 성장",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0803/": "지역 사회 기여",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0804/": "보유 역량 활용",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0901/": "윤리경영",
+   "https://www.doosanfuelcell.com/kr/sustainability/sust-0902/": "사이버 신고센터",
+   "http://career.doosan.com/": "커리어 두산",
+   "https://www.doosanfuelcell.com/kr/serv-0101/": "Contact Us",
+   "https://www.doosanfuelcell.com/kr/serv-0201/": "사업장 위치",
+   "https://www.doosanfuelcell.com/kr/serv-0301/": "법적고지",
+   "https://www.doosanfuelcell.com/kr/serv-0501/": "개인정보처리방침",
+   "https://www.doosanfuelcell.com/kr/serv-0401/": "이용약관",
+   "http://visitor.doosanfuelcell.com/fuelcell/visit/personCollectView.do": "익산공장 방문등록",
+   "https://visit.doosan.com/": "두산타워 방문등록",
+   "https://www.doosanfuelcell.com/kr/serv-0701/": "사이트맵",
+   "https://www.doosanfuelcell.com/kr": "홈",
+   "https://www.doosanfuelcell.com/download/ir/inve-0401/FC_210531_공시정보관리규정.pdf": "공시정보 관리규정",
+   "http://www.doosan.com/kr": "두산그룹",
+   "http://www.doosanfuelcellamerica.com/": "HyAxiom",
+   "http://www.doosanmobility.com/kr": "두산모빌리티이노베이션"
+  },
+  "iframe": true
+ }
+}

@@ -20,13 +20,12 @@
    "https://www.bloomenergy.com/contact/sales/": "Contact us"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://www.bloomenergy.com/newsroom/": {
   "title": "Newsroom | Press Releases, Articles, and Events - Bloom Energy",
-  "sha": "134e48636a702cde70e33783f79d840125cfe5d579b96ac9638300a4d3b783b4",
+  "sha": "12b71809c5d44a848621ecf490aabfb5d018cf7d131205cba77c59eb0feb68b2",
   "links": {
-   "https://www.bloomenergy.com/us-c-and-i-power-report/": "Download the 2026 U.S. C&I Power Report",
    "https://www.bloomenergy.com/news/more-than-half-of-u-s-commercial-and-industrial-businesses-are-pursuing-onsite-power-as-grid-constraints-intensify-bloom-energy-survey-finds/": "More Than Half of U.S. Commercial and Industrial Businesses Are Pursuing Onsite Power as Grid Constraints Intensify, Bloom Energy Survey Finds",
    "https://www.bloomenergy.com/news/bloom-energy-joins-nashville-firefighters-to-support-local-students-and-families-ahead-of-tennessee-vanderbilt-matchup/": "Bloom Energy Joins Nashville Firefighters to Support Local Students and Families Ahead of Tennessee-Vanderbilt Matchup",
    "https://www.bloomenergy.com/news/bloom-energy-supports-lincoln-fire-rescue-ahead-of-ohio-state-nebraska-matchup/": "Bloom Energy Supports Lincoln Fire & Rescue Ahead of Ohio State-Nebraska Matchup",
@@ -56,7 +55,7 @@
    "https://www.bloomenergy.com/press-kit/": "Access the full press kit here"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://investor.bloomenergy.com/overview/default.aspx": {
   "title": "Bloom Energy - Investors",
@@ -72,7 +71,7 @@
    "https://www.q4inc.com/Powered-by-Q4/": "Powered By Q4 Inc. 5.195.2.1 (opens in new window)"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://www.bloomenergy.com/technology/": {
   "title": "Technology - Bloom Energy",
@@ -84,7 +83,7 @@
    "https://www.bloomenergy.com/customers/": "See it in action"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://www.bloomenergy.com/events/": {
   "title": "Events - Bloom Energy",
@@ -122,7 +121,7 @@
    "https://www.bloomenergy.com/events/unlock-distributed-power-generation-to-support-rapid-data-center-growth/": "View Replay"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://www.bloomenergy.com/industries/data-center-power/": {
   "title": "Reliable Data Center Power Solutions - Bloom Energy",
@@ -135,7 +134,7 @@
    "https://www.bloomenergy.com/resource/800vdc-technical-whitepaper/": "Learn More"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://www.bloomenergy.com/resources": {
   "title": "Bloom Energy Server Resources - Bloom Energy",
@@ -227,7 +226,7 @@
    "https://www.bloomenergy.com/resource/the-bloom-energy-server-brochure/": "The Bloom Energy Server®"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://investor.bloomenergy.com/financials-and-filings/sec-filings/default.aspx": {
   "title": "Bloom Energy - Financials & Filings - SEC Filings",
@@ -242,6 +241,6 @@
    "https://www.q4inc.com/Powered-by-Q4/": "Powered By Q4 Inc. 5.195.2.1 (opens in new window)"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  }
 }

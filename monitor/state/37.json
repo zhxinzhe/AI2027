@@ -29,7 +29,7 @@
    "https://us10.list-manage.com/subscribe?u=322d02f8555e8bb1afe7bc397&id=23313d4e73": "Newsletter subscription"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://www.centrica.com/media-centre/news": {
   "title": "News",
@@ -44,7 +44,7 @@
    "https://www.centrica.com/media-centre/news/stories/": "Story"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  },
  "https://www.centrica.com/investors": {
   "title": "Investors",
@@ -65,6 +65,6 @@
    "https://www.centrica.com/investors/shareholder-centre/shareholder-faqs/": "Shareholder FAQs"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:20:08+08:00"
+  "asof": "2027-01-01T17:26:38+08:00"
  }
 }

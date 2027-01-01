@@ -5,28 +5,28 @@
    "section": "首页或主入口",
    "url": "https://www.hkfcchina.com",
    "previous_success": null,
-   "reason": "sparse_or_dynamic",
+   "reason": "ConnectTimeout",
    "status": "failed"
   },
   {
    "section": "xwzx",
    "url": "https://www.hkfcchina.com/xwzx",
    "previous_success": null,
-   "reason": "sparse_or_dynamic",
+   "reason": "ConnectTimeout",
    "status": "failed"
   },
   {
    "section": "cpzx",
    "url": "https://www.hkfcchina.com/cpzx",
    "previous_success": null,
-   "reason": "sparse_or_dynamic",
+   "reason": "ConnectTimeout",
    "status": "failed"
   },
   {
    "section": "sofcjs",
    "url": "https://www.hkfcchina.com/sofcjs",
    "previous_success": null,
-   "reason": "sparse_or_dynamic",
+   "reason": "ConnectTimeout",
    "status": "failed"
   }
  ],
