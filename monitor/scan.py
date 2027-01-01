@@ -33,7 +33,7 @@ def clean(base, href):
 def parse(url, data):
     h = BeautifulSoup(data,'html.parser')
     title = h.title.get_text(' ',strip=True) if h.title else ''
-    if re.search('access denied|just a moment|captcha|维护中|forbidden|page not found|not acceptable|robot check|attention required|security check|404 not found',title,re.I):
+    if re.search('access denied|just a moment|captcha|维护中|forbidden|page not found|not acceptable|robot check|attention required|security check|404 not found|ページが見つかりません|페이지를 찾을 수 없|页面不存在',title,re.I):
         raise ValueError('blocked_or_maintenance')
     frame = bool(h.find('iframe'))
     for x in h.select('script,style,noscript,svg,nav,footer,header'):
@@ -125,11 +125,16 @@ def write(p,data):
     p.write_text(json.dumps(data,ensure_ascii=False,indent=1)+'\n',encoding='utf8')
 
 
+def marker(url,title):
+    # Per-page link fingerprints for bootstrapping the first hosted run only.
+    return hashlib.sha256((url+'\n'+title).encode()).hexdigest()[:12]
+
+
 def delta(new,old):
     if not old:return 'baseline',[]
     changes=[dict(url=u,title=t,kind='added' if u not in old['links'] else 'retitled',
                   relevant=bool(KEY.search(t+' '+u))) for u,t in new['links'].items()
-             if old['links'].get(u)!=t]
+             if old['links'].get(u)!=t and marker(u,t) not in old.get('markers',set())]
     changes.sort(key=lambda a:not a['relevant'])
     return ('changed' if changes or old['sha']!=new['sha'] or old['title']!=new['title'] else 'same'),changes
 
@@ -137,7 +142,7 @@ def delta(new,old):
 def main():
     global HOSTS
     sources=read(ROOT/'sources.json',[])
-    assert len({s['id'] for s in sources})==61
+    assert len({s['id'] for s in sources})==len(sources) and len(sources)>=61
     groups={}
     for x in sources:
         for u in x['pages']:groups.setdefault(urlsplit(u).netloc,[]).append(u)
@@ -148,6 +153,7 @@ def main():
     results={}
     with cf.ThreadPoolExecutor(10) as pool:
         for data in pool.map(scan_host,groups.values()):results.update(data)
+    initial=read(ROOT/'baseline.json',{'pages':{}})
     index=[]
     for x in sources:
         k=str(x['id']).zfill(2)
@@ -158,6 +164,10 @@ def main():
         for url,section in x['pages'].items():
             value=results[url]
             old=state.get(url)
+            if old is None and url in initial['pages']:
+                digest,title,keys=initial['pages'][url]
+                old=dict(sha=digest,title=title,links={},asof=initial['date'],
+                         markers={keys[i:i+12] for i in range(0,len(keys),12)})
             record=dict(section=section,url=url,previous_success=old and old.get('asof'))
             if isinstance(value,str):
                 status='failed'
