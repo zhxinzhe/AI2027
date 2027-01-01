@@ -14,13 +14,12 @@
 
 ## 2027 年 1 月 1 日本地初检
 
-共 62 个跟踪对象，其中包含项目客户、合作方、历史业务和间接来源。韩国 [STX Energy Solution 已于 2024 年 7 月完成清算](https://kind.krx.co.kr/external/2026/03/16/002135/20260316006113/11011.htm)，仅跟踪历史披露。[三浦工业](https://www.miuraz.co.jp/news/newsrelease/index.php)另列。
+初检时共 62 个跟踪对象，其中包含项目客户、合作方、历史业务和间接来源。韩国 [STX Energy Solution 已于 2024 年 7 月完成清算](https://kind.krx.co.kr/external/2026/03/16/002135/20260316006113/11011.htm)，仅跟踪历史披露。[三浦工业](https://www.miuraz.co.jp/news/newsrelease/index.php)另列。
 
-本地扫描解析了 247 个固定入口中的 194 个。下表仅记录初检情况。每日云端结果以 runs 目录为准。
+本地扫描解析了 247 个固定入口中的 194 个。当前保留 61 个跟踪对象、242 个固定入口。下表仅列保留对象的初检情况。每日云端结果以 runs 目录为准。
 
 | 编号 | 跟踪对象 | 来源 | 解析数 / 配置数 | 未完成原因 |
 |---|---|---|---:|---|
-| 01 | 潍柴动力 | 企业入口 | 5 / 5 | — |
 | 02 | 潮州三环 | 企业入口 | 0 / 2 | HTTP_404、blocked_or_maintenance |
 | 03 | 壹石通 | 企业入口 | 3 / 3 | — |
 | 04 | 稀陶能源 | 企业入口 | 6 / 6 | — |
@@ -85,7 +84,6 @@
 
 ## 栏目直达
 
-- **潍柴动力**　[首页或主入口](https://www.weichai.com/) · [新闻与事件](https://www.weichai.com/group/weichai/cn/media-hub/news2/index.html) · [固体氧化物燃料电池](https://product.weichai.com/group/product/cn/products/energy-power/sofc/index.html) · [招标采购](https://www.weichai.com/group/weichai/cn/media-hub/tendering/index.html) · [信息公开](https://www.weichai.com/group/weichai/cn/media-hub/information-disclosure/index.html)
 - **潮州三环**　[首页或主入口](https://www.cctc.cc/) · [news_en.html](https://www.cctc.cc/news_en.html)
 - **壹石通**　[首页或主入口](https://www.estonegroup.com/) · [企业新闻](https://www.estonegroup.com/info.php?class_id=103101) · [投资者关系](https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688733)
 - **稀陶能源**　[首页或主入口](https://www.xtalenergy.com/) · [SOFC发电系统](https://www.xtalenergy.com/zh-cn/SOFC_System) · [SOC电堆](https://www.xtalenergy.com/zh-cn/SOC_Stack) · [电池片](https://www.xtalenergy.com/zh-cn/SOC_Cell) · [电解制氢](https://www.xtalenergy.com/zh-cn/hydrogen_production) · [稀陶技术](https://www.xtalenergy.com/zh-cn/Technical)
