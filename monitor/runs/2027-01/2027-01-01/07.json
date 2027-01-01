@@ -1,5 +1,26 @@
 {
  "name": "浙江臻泰能源",
- "pages": [],
+ "pages": [
+  {
+   "section": "历史投资方西子洁能，非独立官网",
+   "url": "https://www.xizice.com/",
+   "previous_success": "2027-01-01",
+   "title": "西子洁能—成为全球领先的清洁能源装备及解决方案供应商",
+   "changes": [],
+   "iframe": false,
+   "link_count": 81,
+   "status": "same"
+  },
+  {
+   "section": "西子洁能新闻（关联）",
+   "url": "https://www.xizice.com/news1/",
+   "previous_success": "2027-01-01",
+   "title": "新闻中心_西子洁能—成为全球领先的清洁能源装备及解决方案供应商",
+   "changes": [],
+   "iframe": false,
+   "link_count": 93,
+   "status": "same"
+  }
+ ],
  "signals": []
 }

@@ -19,7 +19,7 @@
    "https://investor.equinix.com/news-events/press-releases/rss": "rss_feed News RSS"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  },
  "https://investor.equinix.com/financial-information": {
   "title": "Financial Information :: Equinix, Inc. (EQIX)",
@@ -39,7 +39,7 @@
    "https://investor.equinix.com/financial-information/cash-flow": "View Cash Flow"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  },
  "https://investor.equinix.com/sec-filings/annual-reports": {
   "title": "Annual Reports :: Equinix, Inc. (EQIX)",
@@ -96,6 +96,6 @@
    "https://investor.equinix.com/sec-filings/annual-reports?page=6": "Page 6"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  }
 }

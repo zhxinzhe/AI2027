@@ -34,7 +34,7 @@
    "https://nexceris.com/shop/catalog/?ref=fcm_popup": "Explore Products"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  },
  "https://nexceris.com/newsroom/": {
   "title": "News, Press & Updates | Nexceris",
@@ -55,7 +55,7 @@
    "https://nexceris.com/shop/catalog/?ref=fcm_popup": "Explore Products"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  },
  "https://nexceris.com/events/": {
   "title": "Events | Nexceris",
@@ -71,7 +71,7 @@
    "https://nexceris.com/event/hydrogen-technology-world-expo-2027/": "Request a meeting"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  },
  "https://nexceris.com/industries/fuel-cells-electrolysis/": {
   "title": "SOFC, SOEC & PCFC Materials | Fuel Cell Scale-Up | Nexceris",
@@ -88,7 +88,7 @@
    "https://nexceris.com/shop/": "Shop Products"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  },
  "https://nexceris.com/resources/": {
   "title": "Resource Library | Technical Insights & Data | Nexceris",
@@ -106,6 +106,6 @@
    "https://nexceris.com/wp-content/uploads/2026/03/case-study-metal-air-battery-scale-up.pdf": "Download PDF →"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  }
 }

@@ -22,7 +22,7 @@
    "https://ceres.tech/get-in-touch/": "Let's talk"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  },
  "https://ceres.tech/newsroom/": {
   "title": "Newsroom - Ceres Power Holdings plc",
@@ -49,7 +49,7 @@
    "https://ceres.tech/get-in-touch/": "Let's talk"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  },
  "https://ceres.tech/investors/regulatory-news/": {
   "title": "Regulatory news - Ceres Power Holdings plc",
@@ -64,7 +64,7 @@
    "https://ceres.tech/get-in-touch/": "Let's talk"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  },
  "https://ceres.tech/investors/results-reports-and-presentations/": {
   "title": "Results, reports and presentations - Ceres Power Holdings plc",
@@ -211,7 +211,7 @@
    "https://ceres.tech/get-in-touch/": "Let's talk"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  },
  "https://ceres.tech/press/": {
   "title": "Press - Ceres Power Holdings plc",
@@ -226,7 +226,7 @@
    "https://ceres.tech/get-in-touch/": "Let's talk"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  },
  "https://ceres.tech/newsroom/events/": {
   "title": "Events - Ceres Power Holdings plc",
@@ -235,7 +235,7 @@
    "https://ceres.tech/": "Home",
    "https://ceres.tech/newsroom/": "Newsroom",
    "https://www.worldfutureenergysummit.com/en-gb.html": "View more details",
-   "https://ceres.tech/newsroom/events/?title=World+Future+Energy+Summit&date=12.01.27&enddate=14.01.27&id=-1399968720&desc=&location=": "Download Google ICAL",
+   "https://ceres.tech/newsroom/events/?title=World+Future+Energy+Summit&date=12.01.27&enddate=14.01.27&id=2114796150&desc=&location=": "Download Google ICAL",
    "https://web.cvent.com/event/ebfafc1c-1fa0-40a6-aa01-3f65f5c0aeca/summary": "Link",
    "https://aiincriticalinfrastructure.co.uk/": "Link",
    "https://events.gs.com/2026/crbn/parco": "Link",
@@ -347,7 +347,7 @@
    "https://ceres.tech/get-in-touch/": "Let's talk"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  },
  "https://ceres.tech/products-and-applications/products/": {
   "title": "Products - Ceres Power Holdings plc",
@@ -371,6 +371,6 @@
    "https://ceres.tech/get-in-touch/": "Let's talk"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:10:46+08:00"
+  "asof": "2027-01-01T17:15:31+08:00"
  }
 }

@@ -1,5 +1,13 @@
 {
  "name": "陕西氢能超燃动力",
- "pages": [],
+ "pages": [
+  {
+   "section": "陕西氢能集团关联入口，非独立官网",
+   "url": "https://www.sxqn.cn/",
+   "previous_success": null,
+   "reason": "ConnectTimeout",
+   "status": "failed"
+  }
+ ],
  "signals": []
 }
