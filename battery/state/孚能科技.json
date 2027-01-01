@@ -8,8 +8,8 @@
    "source": "https://www.farasis.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "公司新闻 - 孚能科技 Farasis Energy",
    "published": null,
@@ -25,8 +25,8 @@
    "source": "https://www.farasis.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "孚能科技党委书记、总裁董立刚2027年新年致辞：以实干赴山海，向全球开新局 - 公司新闻 - 孚能科技 Farasis Energy",
    "published": null,
@@ -42,8 +42,8 @@
    "source": "https://www.farasis.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "同心致远 价值同行丨孚能科技举办2026投资者开放日活动 - 公司新闻 - 孚能科技 Farasis Energy",
    "published": null,
@@ -59,31 +59,49 @@
    "source": "https://www.farasis.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "锚定双碳目标 孚能科技Wind ESG评级连续两年AA级 - 公司新闻 - 孚能科技 Farasis Energy",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "6.37%",
+    "41%",
+    "64%",
+    "8.4%",
+    "20%",
+    "100%"
+   ],
+   "topic": true,
+   "digest": "fb17944c3f0961c837a3b13bfddffcfed39ef6feb7111d576562bdf3501b8fcd",
+   "last_success": "2027-01-01"
   },
   "https://www.farasis.com/upload/files/20260506/2025 ESG Report.pdf": {
    "title": "2025 ESG Report",
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "known",
+   "check": "oversize",
+   "attempt": "2027-01-01"
   },
   "https://www.farasis.com/upload/files/20260506/2025年ESG报告.pdf": {
    "title": "2025年ESG报告",
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "known",
+   "check": "oversize",
+   "attempt": "2027-01-01"
   },
   "https://www.farasis.com/upload/newsfile/202012/16073972080dqgki3o.pdf": {
    "title": "信息披露管理办法",
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/files/20251211/人权与多元化政策.pdf": {
@@ -91,7 +109,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/files/20251210/董事会多元化政策.pdf": {
@@ -99,7 +117,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/files/20250430/2024 ESG Report.pdf": {
@@ -107,7 +125,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/files/20250430/2024年ESG报告.pdf": {
@@ -115,7 +133,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/files/20241205/举报与举报人保护规定.pdf": {
@@ -123,7 +141,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/files/20241008/孚能科技合规准则2024 Code of Compliance of Farasis 2024.pdf": {
@@ -131,7 +149,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/newsfile/202405/1716777922yudf7wnp.pdf": {
@@ -139,7 +157,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/newsfile/202405/17167779031id8npy6.pdf": {
@@ -147,7 +165,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/newsfile/202305/1683624803nlhz1xbk.pdf": {
@@ -155,7 +173,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/newsfile/202305/1683624788oep02dxw.pdf": {
@@ -163,7 +181,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/files/20260717/孚能科技职业健康安全管理声明.pdf": {
@@ -171,7 +189,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/files/20260717/孚能科技环境管理声明.pdf": {
@@ -179,7 +197,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/newsfile/202012/1607571463vazisici.pdf": {
@@ -187,7 +205,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.farasis.com/upload/newsfile/202012/1607397218ama61vpr.pdf": {
@@ -195,7 +213,7 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

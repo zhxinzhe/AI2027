@@ -23,13 +23,177 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.smm.co.jp/news/release/2026/12/002234.html",
+   "title": "2026.12.9 サステナビリティ CDP2026「水セキュリティ」分野で、最高評価の「A」に初めて選定",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-12-09",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "CDP2026「水セキュリティ」分野で、最高評価の「A」に初めて選定",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "3a32b3c104da7235db1be36cc97713a205275dc2c8cb8f1833a8e4f09ab742c5",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/12/002228.html",
+   "title": "2026.12.1 事業・製品 貼り合わせSiC基板「SiCkrest」を使用したパワー半導体で最大11％の電力損失低減を確認",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-12-01",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "貼り合わせSiC基板「SiCkrest」を使用したパワー半導体で最大11％の電力損失低減を確認",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "175℃"
+   ],
+   "topic": false,
+   "digest": "3fa0482f0f6045d1c5cc02397026d88c49c7e7cb847260dfb7577e3eb362455e",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/11/002226.html",
+   "title": "2026.11.30 サステナビリティ タガニートHPALニッケル社とコーラルベイニッケル社、フィリピン政府から計4つの賞を受賞",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-11-30",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "タガニートHPALニッケル社とコーラルベイニッケル社、フィリピン政府から計4つの賞を受賞",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "bcfe2fad3b717584843ae568963ec8f390a960be22cd62fc6656fbe9f3a5ecbe",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/11/002224.html",
+   "title": "2026.11.26 サステナビリティ 「PRIDE指標」最高位のゴールドに3年連続認定",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-11-26",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/11/002223.html",
+   "title": "2026.11.24 事業・製品 豪州カルグーリー・ニッケル・プロジェクト グーンガリー・ハブの開発計画が進展",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-11-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/11/002220.html",
+   "title": "2026.11.24 株主・投資家 自己株式の取得状況および取得終了に関するお知らせ",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-11-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/11/002212.html",
+   "title": "2026.11.10 株主・投資家 2026年度（2027年3月期）第2四半期決算短信",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-11-10",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/11/002211.html",
+   "title": "2026.11.10 株主・投資家 自己株式取得に係る事項等の決定および自己株式の保有方針の決定に関するお知らせ",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-11-10",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/11/002210.html",
+   "title": "2026.11.10 株主・投資家 減損損失の計上に関するお知らせ",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-11-10",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/uploaded_files/261028_CGR.pdf",
+   "title": "2026.10.29 株主・投資家 コーポレートガバナンス報告書を更新しました",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-10-29",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/10/002206.html",
+   "title": "2026.10.29 事業・製品 SOLAMENTの農業プロジェクト「絶滅危惧野菜を救え」が、「Jolbors Awards International 2026」の金賞を受賞",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-10-29",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/10/002205.html",
+   "title": "2026.10.28 企業情報 四阪製錬所の通勤用高速船「はくすい」の進水式を開催",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-10-28",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/10/002202.html",
+   "title": "2026.10.23 サステナビリティ TNFDの開示枠組みなどに基づく自然関連情報を公開しました",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-10-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/uploaded_files/20261221_PressRelease1_JP.pdf",
+   "title": "Coral Bay Nickel Corporationの生産終了に関するお知らせ",
+   "source": "https://www.smm.co.jp/news/release/2026/12/002238.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "known"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/uploaded_files/20261221_PressRelease2_JP.pdf",
+   "title": "自己株式の消却に関するお知らせ",
+   "source": "https://www.smm.co.jp/news/release/2026/12/002236.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "known"
+  },
+  {
    "url": "https://www.smm.co.jp/news/release/2026/12/002240.html",
    "title": "2026.12.22 事業・製品 タガニートHPALニッケル社の株式を取得",
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-12-22",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "タガニートHPALニッケル社の株式を取得",
    "published": null,
@@ -50,8 +214,8 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-12-21",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Coral Bay Nickel Corporationの生産終了に関するお知らせ",
    "published": null,
@@ -68,8 +232,8 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-12-21",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "自己株式の消却に関するお知らせ",
    "published": null,
@@ -79,141 +243,6 @@
    "topic": false,
    "digest": "b5629d02433614509b11b3921bdc5508bfe0e462a95a1912dc9c71927089f0f3",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/12/002234.html",
-   "title": "2026.12.9 サステナビリティ CDP2026「水セキュリティ」分野で、最高評価の「A」に初めて選定",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-12-09",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/12/002228.html",
-   "title": "2026.12.1 事業・製品 貼り合わせSiC基板「SiCkrest」を使用したパワー半導体で最大11％の電力損失低減を確認",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-12-01",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/11/002226.html",
-   "title": "2026.11.30 サステナビリティ タガニートHPALニッケル社とコーラルベイニッケル社、フィリピン政府から計4つの賞を受賞",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-11-30",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/11/002224.html",
-   "title": "2026.11.26 サステナビリティ 「PRIDE指標」最高位のゴールドに3年連続認定",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-11-26",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/11/002223.html",
-   "title": "2026.11.24 事業・製品 豪州カルグーリー・ニッケル・プロジェクト グーンガリー・ハブの開発計画が進展",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-11-24",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/11/002220.html",
-   "title": "2026.11.24 株主・投資家 自己株式の取得状況および取得終了に関するお知らせ",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-11-24",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/11/002212.html",
-   "title": "2026.11.10 株主・投資家 2026年度（2027年3月期）第2四半期決算短信",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-11-10",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/11/002211.html",
-   "title": "2026.11.10 株主・投資家 自己株式取得に係る事項等の決定および自己株式の保有方針の決定に関するお知らせ",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-11-10",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/11/002210.html",
-   "title": "2026.11.10 株主・投資家 減損損失の計上に関するお知らせ",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-11-10",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/uploaded_files/261028_CGR.pdf",
-   "title": "2026.10.29 株主・投資家 コーポレートガバナンス報告書を更新しました",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-10-29",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/10/002206.html",
-   "title": "2026.10.29 事業・製品 SOLAMENTの農業プロジェクト「絶滅危惧野菜を救え」が、「Jolbors Awards International 2026」の金賞を受賞",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-10-29",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/10/002205.html",
-   "title": "2026.10.28 企業情報 四阪製錬所の通勤用高速船「はくすい」の進水式を開催",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-10-28",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/10/002202.html",
-   "title": "2026.10.23 サステナビリティ TNFDの開示枠組みなどに基づく自然関連情報を公開しました",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-10-23",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/uploaded_files/20261221_PressRelease1_JP.pdf",
-   "title": "Coral Bay Nickel Corporationの生産終了に関するお知らせ",
-   "source": "https://www.smm.co.jp/news/release/2026/12/002238.html",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/uploaded_files/20261221_PressRelease2_JP.pdf",
-   "title": "自己株式の消却に関するお知らせ",
-   "source": "https://www.smm.co.jp/news/release/2026/12/002236.html",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
   }
  ]
 }

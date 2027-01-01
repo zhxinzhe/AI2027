@@ -4,9 +4,9 @@
 
 |主体|可读栏目|候选|已解析|连续缺口天数|栏目异常数|
 |---|---:|---:|---:|---:|---:|
-|[Solid_Power](Solid_Power.json)|8|2|2|0|0|
-|[Factorial_Energy](Factorial_Energy.json)|7|13|8|0|2|
-|[QuantumScape](QuantumScape.json)|4|83|9|0|1|
+|[Solid_Power](Solid_Power.json)|8|3|3|0|1|
+|[Factorial_Energy](Factorial_Energy.json)|2|3|3|0|4|
+|[QuantumScape](QuantumScape.json)|2|31|12|0|3|
 |[宁德时代](宁德时代.json)|3|18|3|0|0|
 |[比亚迪](比亚迪.json)|3|0|0|1|0|
 |[中创新航](中创新航.json)|2|7|3|0|0|
@@ -17,7 +17,7 @@
 |[卫蓝](卫蓝.json)|0|0|0|1|2|
 |[太蓝](太蓝.json)|0|0|0|1|1|
 |[亿纬锂能](亿纬锂能.json)|2|3|3|0|0|
-|[孚能科技](孚能科技.json)|2|21|3|0|0|
+|[孚能科技](孚能科技.json)|2|21|1|0|0|
 |[力神](力神.json)|1|11|3|0|0|
 |[鹏辉能源](鹏辉能源.json)|2|19|3|0|0|
 |[正力新能](正力新能.json)|2|0|0|1|0|
@@ -32,7 +32,7 @@
 |[Murata](Murata.json)|2|42|3|0|0|
 |[Ilika](Ilika.json)|0|0|0|1|1|
 |[Ionic_Materials](Ionic_Materials.json)|1|0|0|1|0|
-|[Blue_Solutions](Blue_Solutions.json)|0|0|0|1|1|
+|[Blue_Solutions](Blue_Solutions.json)|2|23|3|0|0|
 |[Niterra](Niterra.json)|2|33|3|0|0|
 |[上汽](上汽.json)|2|19|3|0|0|
 |[广汽](广汽.json)|0|0|0|1|1|
@@ -41,14 +41,14 @@
 |[Honda](Honda.json)|2|23|3|0|0|
 |[Nissan](Nissan.json)|2|26|3|0|0|
 |[BMW](BMW.json)|0|0|0|1|1|
-|[Mercedes-Benz](Mercedes-Benz.json)|3|4|3|0|0|
+|[Mercedes-Benz](Mercedes-Benz.json)|3|4|1|0|0|
 |[Volkswagen](Volkswagen.json)|2|105|3|0|0|
 |[Stellantis](Stellantis.json)|0|0|0|1|1|
 |[Hyundai](Hyundai.json)|2|38|3|0|0|
 |[Kia](Kia.json)|0|0|0|1|1|
 |[Ford](Ford.json)|0|0|0|1|1|
 |[一汽](一汽.json)|2|0|0|1|0|
-|[东风](东风.json)|2|30|3|0|0|
+|[东风](东风.json)|0|0|0|1|1|
 |[出光兴产](出光兴产.json)|1|0|0|1|1|
 |[三井金属](三井金属.json)|1|9|3|0|2|
 |[住友金属矿山](住友金属矿山.json)|2|16|3|0|0|
@@ -57,7 +57,7 @@
 |[天齐锂业](天齐锂业.json)|0|0|0|1|1|
 |[当升科技](当升科技.json)|0|0|0|1|1|
 |[容百科技](容百科技.json)|2|180|3|0|0|
-|[贝特瑞](贝特瑞.json)|2|22|2|0|0|
+|[贝特瑞](贝特瑞.json)|2|22|0|1|0|
 |[杉杉股份](杉杉股份.json)|1|4|3|0|0|
 |[恩捷股份](恩捷股份.json)|2|170|3|0|0|
 |[新宙邦](新宙邦.json)|2|16|3|0|0|
@@ -67,11 +67,11 @@
 |[LG_Chem](LG_Chem.json)|0|0|0|1|1|
 |[BASF](BASF.json)|2|9|0|1|0|
 |[Umicore](Umicore.json)|2|31|3|0|0|
-|[AGC](AGC.json)|2|11|2|0|0|
+|[AGC](AGC.json)|2|11|1|0|0|
 |[Toray](Toray.json)|2|0|0|1|0|
 |[先导智能](先导智能.json)|2|18|3|0|0|
 |[赢合科技](赢合科技.json)|2|16|3|0|0|
-|[海目星](海目星.json)|0|0|0|1|1|
+|[海目星](海目星.json)|2|32|3|0|0|
 |[曼恩斯特](曼恩斯特.json)|2|21|3|0|0|
 |[利元亨](利元亨.json)|1|1|1|0|0|
 |[联赢激光](联赢激光.json)|2|40|3|0|0|
@@ -79,8 +79,8 @@
 |[杭可科技](杭可科技.json)|2|1|0|1|0|
 |[科恒股份](科恒股份.json)|0|0|0|1|1|
 |[璞泰来](璞泰来.json)|2|47|3|0|0|
-|[Quintus_Technologies](Quintus_Technologies.json)|0|0|0|1|2|
-|[Bühler](Bühler.json)|2|11|3|0|0|
+|[Quintus_Technologies](Quintus_Technologies.json)|1|15|3|0|2|
+|[Bühler](Bühler.json)|2|10|3|0|0|
 |[Dürr](Dürr.json)|3|28|3|0|0|
 |[Hirano_Tecseed](Hirano_Tecseed.json)|2|16|3|0|0|
 |[PNT](PNT.json)|2|0|0|1|0|

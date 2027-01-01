@@ -2,11 +2,16 @@
  "name": "Solid_Power",
  "group": "US",
  "sections": 8,
- "candidates": 2,
- "parsed": 2,
- "issues": [],
+ "candidates": 3,
+ "parsed": 3,
+ "issues": [
+  [
+   "https://www.solidpowerbattery.com/investor-relations/investor-news/default.aspx",
+   "render_render_deferred"
+  ]
+ ],
  "checks": {
-  "parsed": 2
+  "parsed": 3
  },
  "day": "2027-01-01",
  "gap": 0,
@@ -34,12 +39,34 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.solidpowerbattery.com/investor-relations/investor-news/news-details/2026/Solid-Power-Announces-Significant-Advancement-in-Commercial-Pathway-Commissioning-MOBIUS-Continuous-Electrolyte-Manufacturing-Line/default.aspx",
+   "title": "Solid-Power-Announces-Significant-Advancement-in-Commercial-Pathway-Commissioning-MOBIUS-Continuous-Electrolyte-Manufacturing-Line",
+   "source": "https://www.solidpowerbattery.com/investor-relations/investor-news/default.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Solid Power Inc. - Solid Power Announces Significant Advancement in Commercial Pathway, Commissioning MOBIUS™ Continuous Electrolyte Manufacturing Line",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [
+    "MOBIUS"
+   ],
+   "values": [
+    "150%"
+   ],
+   "topic": true,
+   "digest": "b3e7c345a5b9d8c4e533ef463b39f40c1d69d0cd2d40e62081b63291cdc54deb",
+   "last_success": "2027-01-01"
+  },
+  {
    "url": "https://www.solidpowerbattery.com/all-solid-state-batteries/default.aspx",
    "title": "All-Solid-State Batteries",
    "source": "https://www.solidpowerbattery.com/overview/default.aspx",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Solid Power Inc. - Solid Power’s  All-Solid-State  Battery Cell Technology",
@@ -59,21 +86,23 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://www.solidpowerbattery.com/investor-relations/resources/information-request-form/default.aspx",
-   "title": "Information Request Form",
-   "source": "https://www.solidpowerbattery.com/overview/default.aspx",
+   "url": "https://www.solidpowerbattery.com/investor-relations/investor-news/news-details/2026/Solid-Power-Reports-Third-Quarter-2026-Results/default.aspx",
+   "title": "Solid-Power-Reports-Third-Quarter-2026-Results",
+   "source": "https://www.solidpowerbattery.com/investor-relations/investor-news/default.aspx",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "candidate",
    "check": "parsed",
    "attempt": "2027-01-01",
-   "heading": "Solid Power Inc. - Investor Resources - Information Request Form",
+   "heading": "Solid Power Inc. - Solid Power Reports Third Quarter 2026 Results",
    "published": null,
    "route": "unconfirmed",
-   "models": [],
+   "models": [
+    "MOBIUS"
+   ],
    "values": [],
    "topic": true,
-   "digest": "3515bf910591925c54e2edd4e0ef62ede95f7d0b767b830bab38b3c41d1f1e02",
+   "digest": "29e34e7ad3e097b927c207463ecabc76f3380e5181ffb52776c4e44683780fda",
    "last_success": "2027-01-01"
   }
  ]

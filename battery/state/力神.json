@@ -8,8 +8,8 @@
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻中心",
    "published": null,
@@ -25,8 +25,8 @@
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻中心",
    "published": null,
@@ -42,8 +42,8 @@
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻中心",
    "published": null,
@@ -59,31 +59,58 @@
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2e0eba75104dd8023fd39637f1fa81327e19285f079119e78b221ebfb75cad64",
+   "last_success": "2027-01-01"
   },
   "https://www.lishen.com.cn/content/details_540_2142.html": {
    "title": "祝贺！力神电池获评中央企业品牌引领行动第二批创建成果",
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "f28896b7f5d0799c0a40078f1ef9f61104c0192ae2eb55ae3b4e2e7bdfbbc72c",
+   "last_success": "2027-01-01"
   },
   "https://www.lishen.com.cn/content/details_549_912.html": {
    "title": "力神电池（苏州）有限公司圆型次品、梯次品竞价销售公告（2026-01-01次) 01-20 .2026",
    "source": "https://www.lishen.com.cn/",
    "date": "2026-01-01",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ed61837844179a6db95934aafc3527c862d2d12009f41700782eb252bd84f362",
+   "last_success": "2027-01-01"
   },
   "https://www.lishen.com.cn/content/details_540_3011.html": {
    "title": "力神电池亮相第三十九届中国国际五金博览会 04-07 . .2026",
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.lishen.com.cn/content/details_540_3010.html": {
@@ -91,7 +118,7 @@
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.lishen.com.cn/content/details_540_3009.html": {
@@ -99,7 +126,7 @@
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.lishen.com.cn/content/details_540_3008.html": {
@@ -107,7 +134,7 @@
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.lishen.com.cn/News_1/667.html": {
@@ -115,8 +142,16 @@
    "source": "https://www.lishen.com.cn/",
    "date": "2025-11-01",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
+  },
+  "https://www.lishen.com.cn/upload/file/2026/01/20/91d543e5-53ae-450b-8b0d-e6ea6cb9904b.pdf": {
+   "title": "力神电池（苏州）有限公司圆型次品、梯次品竞价销售公告（2026-01-01次)-公告版.pdf",
+   "source": "https://www.lishen.com.cn/content/details_549_912.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
   }
  }
 }

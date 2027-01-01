@@ -7,7 +7,7 @@
  "issues": [],
  "checks": {
   "parsed": 3,
-  "pending": 8
+  "pending": 9
  },
  "day": "2027-01-01",
  "gap": 0,
@@ -21,13 +21,112 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.lishen.com.cn/content/details_540_2143.html",
+   "title": "力神电池与中国十五冶签订战略合作协议",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2e0eba75104dd8023fd39637f1fa81327e19285f079119e78b221ebfb75cad64",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.lishen.com.cn/content/details_540_2142.html",
+   "title": "祝贺！力神电池获评中央企业品牌引领行动第二批创建成果",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "f28896b7f5d0799c0a40078f1ef9f61104c0192ae2eb55ae3b4e2e7bdfbbc72c",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.lishen.com.cn/content/details_549_912.html",
+   "title": "力神电池（苏州）有限公司圆型次品、梯次品竞价销售公告（2026-01-01次) 01-20 .2026",
+   "source": "https://www.lishen.com.cn/",
+   "date": "2026-01-01",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ed61837844179a6db95934aafc3527c862d2d12009f41700782eb252bd84f362",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.lishen.com.cn/content/details_540_3011.html",
+   "title": "力神电池亮相第三十九届中国国际五金博览会 04-07 . .2026",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.lishen.com.cn/content/details_540_3010.html",
+   "title": "力神电池召开经营分析与运营承接能力提升专题培训会 03-26 . .2026",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.lishen.com.cn/content/details_540_3009.html",
+   "title": "张强会见中国能建葛洲坝二公司党委书记、董事长王良军一行 03-24 . .2026",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.lishen.com.cn/content/details_540_3008.html",
+   "title": "郭祥玉总经理赴力神电池开展调研 03-12 . .2026",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.lishen.com.cn/News_1/667.html",
+   "title": "力神电池（苏州）有限公司圆型次品、梯次品竞价销售公告（2025-11-01次) 11-14 . 2025",
+   "source": "https://www.lishen.com.cn/",
+   "date": "2025-11-01",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.lishen.com.cn/category/news.html",
    "title": "新闻中心",
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻中心",
    "published": null,
@@ -44,8 +143,8 @@
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻中心",
    "published": null,
@@ -62,8 +161,8 @@
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻中心",
    "published": null,
@@ -75,76 +174,13 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://www.lishen.com.cn/content/details_540_2143.html",
-   "title": "力神电池与中国十五冶签订战略合作协议",
-   "source": "https://www.lishen.com.cn/",
+   "url": "https://www.lishen.com.cn/upload/file/2026/01/20/91d543e5-53ae-450b-8b0d-e6ea6cb9904b.pdf",
+   "title": "力神电池（苏州）有限公司圆型次品、梯次品竞价销售公告（2026-01-01次)-公告版.pdf",
+   "source": "https://www.lishen.com.cn/content/details_549_912.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.lishen.com.cn/content/details_540_2142.html",
-   "title": "祝贺！力神电池获评中央企业品牌引领行动第二批创建成果",
-   "source": "https://www.lishen.com.cn/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.lishen.com.cn/content/details_549_912.html",
-   "title": "力神电池（苏州）有限公司圆型次品、梯次品竞价销售公告（2026-01-01次) 01-20 .2026",
-   "source": "https://www.lishen.com.cn/",
-   "date": "2026-01-01",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.lishen.com.cn/content/details_540_3011.html",
-   "title": "力神电池亮相第三十九届中国国际五金博览会 04-07 . .2026",
-   "source": "https://www.lishen.com.cn/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.lishen.com.cn/content/details_540_3010.html",
-   "title": "力神电池召开经营分析与运营承接能力提升专题培训会 03-26 . .2026",
-   "source": "https://www.lishen.com.cn/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.lishen.com.cn/content/details_540_3009.html",
-   "title": "张强会见中国能建葛洲坝二公司党委书记、董事长王良军一行 03-24 . .2026",
-   "source": "https://www.lishen.com.cn/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.lishen.com.cn/content/details_540_3008.html",
-   "title": "郭祥玉总经理赴力神电池开展调研 03-12 . .2026",
-   "source": "https://www.lishen.com.cn/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.lishen.com.cn/News_1/667.html",
-   "title": "力神电池（苏州）有限公司圆型次品、梯次品竞价销售公告（2025-11-01次) 11-14 . 2025",
-   "source": "https://www.lishen.com.cn/",
-   "date": "2025-11-01",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   }
  ]
 }

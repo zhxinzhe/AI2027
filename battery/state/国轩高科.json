@@ -8,7 +8,7 @@
    "source": "https://www.gotion.com.cn/",
    "date": "2026-12-30",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "国轩高科",
@@ -25,8 +25,8 @@
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "国轩高科",
    "published": null,
@@ -44,8 +44,8 @@
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "国轩高科",
    "published": null,
@@ -63,23 +63,45 @@
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
   },
   "https://www.gotion.com.cn/sustainable?id=5": {
    "title": "可持续发展动态",
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
   },
   "https://www.gotion.com.cn/sustainable?id=6": {
    "title": "报告与政策",
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.gotion.com.cn/sustainable?id=7": {
@@ -87,7 +109,7 @@
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.gotion.com.cn/newsInfo/1018": {
@@ -95,7 +117,7 @@
    "source": "https://www.gotion.com.cn/",
    "date": "2026-12-31",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.gotion.com.cn/newsInfo/1016": {
@@ -103,7 +125,7 @@
    "source": "https://www.gotion.com.cn/",
    "date": "2026-12-25",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.gotion.com.cn/newsInfo/1015": {
@@ -111,7 +133,7 @@
    "source": "https://www.gotion.com.cn/",
    "date": "2026-12-10",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.gotion.com.cn/newsInfo/1014": {
@@ -119,7 +141,7 @@
    "source": "https://www.gotion.com.cn/",
    "date": "2026-12-10",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.gotion.com.cn/newsInfo/1012": {
@@ -127,7 +149,7 @@
    "source": "https://www.gotion.com.cn/",
    "date": "2026-12-04",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.gotion.com.cn/newsInfo/1013": {
@@ -135,7 +157,7 @@
    "source": "https://www.gotion.com.cn/",
    "date": "2026-12-03",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.gotion.com.cn/newsInfo/1011": {
@@ -143,7 +165,7 @@
    "source": "https://www.gotion.com.cn/",
    "date": "2026-12-03",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

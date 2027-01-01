@@ -1,27 +1,197 @@
 {
  "name": "Quintus_Technologies",
  "group": "设备",
- "sections": 0,
- "candidates": 0,
- "parsed": 0,
+ "sections": 1,
+ "candidates": 15,
+ "parsed": 3,
  "issues": [
   [
-   "https://quintustechnologies.com/",
-   "render_sparse_or_dynamic"
+   "https://quintustechnologies.com/feed/",
+   "no_feed_items"
   ],
   [
-   "https://quintustechnologies.com/",
-   "no_links"
+   "https://quintustechnologies.com/comments/feed/",
+   "no_feed_items"
   ]
  ],
- "checks": {},
+ "checks": {
+  "parsed": 3,
+  "pending": 12
+ },
  "day": "2027-01-01",
- "gap": 1,
- "last": null,
+ "gap": 0,
+ "last": "2027-01-01",
  "entries": [
+  "https://quintustechnologies.com/",
+  "https://quintustechnologies.com/feed/",
+  "https://quintustechnologies.com/comments/feed/"
+ ],
+ "checked": [
   "https://quintustechnologies.com/"
  ],
- "checked": [],
  "external": [],
- "items": []
+ "items": [
+  {
+   "url": "https://quintustechnologies.com/products/battery-processing-systems/",
+   "title": "Battery Processing Systems Battery Processing Systems All-solid-state battery (ASSB) technology has been under development for years, offering significant improvements in safety, charging times, and energy dens",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Battery Processing Systems",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "0ad696fda2ccacb736a08d7169f4d8f068045cf72764db1ee7dc6bf91ece7d1e",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/largest-hpp-juice-wakefresh/",
+   "title": "Read more",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Quintus supplies world’s largest High Pressure Processing system to leading HPP juice producer",
+   "published": "2026-09-28",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b28988dc17b259a34bf52668bb6d99e5fd4a710bf9bfb072d487272e923123af",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/quintus-technologies-hot-isostatic-press-deepens-fraunhofer-institutes-expertise-in-high-performance-materials/",
+   "title": "Read more",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Quintus Technologies Hot Isostatic Press Deepens Fraunhofer Institute’s Expertise in High-Performance Materials.",
+   "published": "2026-11-06",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "bdcd0c09db59a49e330978d939bbb35a3c1f22118a56bb1952493b5ba7bcfc23",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/quintus-technologies-hot-isostatic-press-with-advanced-features-goes-to-t-a-g-medical-products/",
+   "title": "Read more",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/hpp-nova-harvest-pr/",
+   "title": "Read more",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/quintus-technologies-high-pressure-flexform-press-gives-airframe-manufacturer-lauak-group-a-competitive-edge/",
+   "title": "Read more",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/mega-hip-chinas-itp-precious-metals/",
+   "title": "Read more",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/wallwork-second-hip/",
+   "title": "Read more",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/frubaca-quintus-hpp-clean-juice/",
+   "title": "Read more",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/lesc-battery-research-partnership/",
+   "title": "Read more",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/worlds-fastest-fan-driven-hip-from-quintus-technologies-supports-am-post-production-for-pres-x/",
+   "title": "Read more",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/sheet-metal-press-floridas-pimco/",
+   "title": "Read more",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/quintus-supplier-day-2026/",
+   "title": "Quintus Supplier Day 2026 Strengthens partnerships for future growth November 13, 2026 Nov 13, 2026",
+   "source": "https://quintustechnologies.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/the-golden-age-advancing-implant-performance-nitriding-in-hip/",
+   "title": "Material Densification The golden age of implants: advancing implant performance through nitriding in HIP November 6, 2026 Nov 6, 2026",
+   "source": "https://quintustechnologies.com/",
+   "date": "2026-11-06",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://quintustechnologies.com/news/quintus-invests-in-vasteras-headquarters/",
+   "title": "Quintus Technologies invests in its Västerås headquarters for the future October 28, 2026 Oct 28, 2026",
+   "source": "https://quintustechnologies.com/",
+   "date": "2026-10-28",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  }
+ ]
 }

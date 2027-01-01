@@ -8,8 +8,8 @@
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "上汽集团",
    "published": null,
@@ -25,8 +25,8 @@
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "上汽集团",
    "published": null,
@@ -65,8 +65,8 @@
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "上汽集团",
    "published": null,
@@ -85,31 +85,76 @@
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "上汽集团",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "67.3%",
+    "54%",
+    "24.7%",
+    "177%",
+    "44%",
+    "127%",
+    "61.5%",
+    "58.3%",
+    "45.6%",
+    "33.2%",
+    "50%"
+   ],
+   "topic": true,
+   "digest": "64715f6586d971bfbd0dc89190a30f24dc0c9c3ef9567b98ddcbb825dbc31c89",
+   "last_success": "2027-01-01"
   },
   "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66057.shtml": {
    "title": "",
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "上汽集团",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "36℃",
+    "40.2%",
+    "52.6%"
+   ],
+   "topic": true,
+   "digest": "fa6444628c63bb6d2e032f9d7e557315f13b7078dbc0b102325c9ce4998bea1c",
+   "last_success": "2027-01-01"
   },
   "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66052.shtml": {
    "title": "上汽大通TF7交付破百辆，携大众交通共塑申城品质出行新标杆",
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "上汽集团",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "33%"
+   ],
+   "topic": false,
+   "digest": "6277c81f52ab64eb9fb665864b25cc33d075b64be2ccb11a7cf9b17c0827862c",
+   "last_success": "2027-01-01"
   },
   "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66047.shtml": {
    "title": "上汽弄潮：瀚海扬帆，链通四海",
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66042.shtml": {
@@ -117,7 +162,7 @@
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66040.shtml": {
@@ -125,7 +170,7 @@
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/12/1/FF0C6BDECF4C496BB5DBD89AF88D3355.pdf": {
@@ -133,7 +178,7 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-12-02",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/11/6/7F34741F45364C25BC0C0AA782800356.pdf": {
@@ -141,7 +186,7 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-11-07",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/11/5/3658CACD0F7346C7B9E71C99FBF3ADC4.pdf": {
@@ -149,7 +194,7 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-11-06",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/11/2/CA9812873ED04105AD54EDA4D43C5566.pdf": {
@@ -157,7 +202,7 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-11-02",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/10/29/E129AC5F804349018B0EF25914664CA7.pdf": {
@@ -165,7 +210,7 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-10-30",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/10/29/66E6D80DDA3A43D192AC19F8B64C7EC7.pdf": {
@@ -173,7 +218,7 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-10-30",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/10/28/8FEDB884BD304BD2BA37C24FD78FA75E.pdf": {
@@ -181,7 +226,7 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-10-29",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/10/22/5BDA14535DD942CF8158784D4115FCCA.pdf": {
@@ -189,7 +234,7 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-10-23",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/10/8/BD98D1CC29B94FE8BAB0D442DE50F21D.pdf": {
@@ -197,7 +242,7 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-10-08",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.saicmotor.com/chinese/xwzx/xwk/2026/65823.shtml": {
@@ -205,7 +250,7 @@
    "source": "https://www.saicmotor.com/chinese/xwzx/index.shtml",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

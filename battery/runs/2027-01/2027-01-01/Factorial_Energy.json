@@ -1,13 +1,21 @@
 {
  "name": "Factorial_Energy",
  "group": "US",
- "sections": 7,
- "candidates": 13,
- "parsed": 8,
+ "sections": 2,
+ "candidates": 3,
+ "parsed": 3,
  "issues": [
   [
-   "https://factorialenergy.com/news/",
-   "HTTP_404"
+   "https://ir.factorialenergy.com/",
+   "HTTP_403"
+  ],
+  [
+   "https://ir.factorialenergy.com/financials-filings/sec-filings",
+   "host_deferred"
+  ],
+  [
+   "https://ir.factorialenergy.com/news-events/news-releases",
+   "host_deferred"
   ],
   [
    "https://factorialenergy.com/technology/",
@@ -15,9 +23,8 @@
   ]
  ],
  "checks": {
-  "parsed": 8,
-  "oversize": 4,
-  "pending": 1
+  "parsed": 3,
+  "host_deferred": 5
  },
  "day": "2027-01-01",
  "gap": 0,
@@ -25,21 +32,13 @@
  "entries": [
   "https://ir.factorialenergy.com/",
   "https://factorialenergy.com/",
-  "https://factorialenergy.com/news/",
+  "https://ir.factorialenergy.com/financials-filings/sec-filings",
   "https://ir.factorialenergy.com/news-events/news-releases",
-  "https://factorialenergy.com/technology/",
-  "https://ir.factorialenergy.com/financials-filings/quarterly-results",
-  "https://ir.factorialenergy.com/news-events/presentations",
-  "https://ir.factorialenergy.com/investor-relations"
+  "https://factorialenergy.com/technology/"
  ],
  "checked": [
-  "https://ir.factorialenergy.com/",
   "https://factorialenergy.com/",
-  "https://ir.factorialenergy.com/news-events/news-releases",
-  "https://factorialenergy.com/technology/",
-  "https://ir.factorialenergy.com/financials-filings/quarterly-results",
-  "https://ir.factorialenergy.com/news-events/presentations",
-  "https://ir.factorialenergy.com/investor-relations"
+  "https://factorialenergy.com/technology/"
  ],
  "external": [],
  "items": [
@@ -49,7 +48,7 @@
    "source": "https://factorialenergy.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Factorial Signs Joint Development Agreement with Top 10 Global Automaker to Advance Solstice™ All-Solid-State Battery Technology",
@@ -70,104 +69,14 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://ir.factorialenergy.com/news-releases/news-release-details/factorial-announces-third-quarter-2026-results-begins-generating",
-   "title": "Earnings Release",
-   "source": "https://ir.factorialenergy.com/",
+   "url": "https://ir.factorialenergy.com/static-files/e513a5d1-dd98-47ed-a4a2-69e4f9134c96",
+   "title": "Shareholder Letter - June 30",
+   "source": "https://ir.factorialenergy.com/news-events/presentations",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "News & Events",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [
-    "FEST",
-    "Solstice"
-   ],
-   "values": [
-    "450 Wh/kg"
-   ],
-   "topic": true,
-   "digest": "1642a8c6a181bc0819d490325bf14d7916b0cef8e8ea85e4298b583d000aae88",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://ir.factorialenergy.com/static-files/246df252-d5e5-4fe4-93f0-a14b488fff9c",
-   "title": "Shareholder Letter",
-   "source": "https://ir.factorialenergy.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "oversize",
+   "event": "known",
+   "check": "host_deferred",
    "attempt": "2027-01-01"
-  },
-  {
-   "url": "https://ir.factorialenergy.com/news-releases/news-release-details/factorial-participate-fireside-chat-bernstein-insights-5th",
-   "title": "",
-   "source": "https://ir.factorialenergy.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "News & Events",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [
-    "FEST",
-    "Solstice"
-   ],
-   "values": [],
-   "topic": true,
-   "digest": "e4588105ec03cdc7222f72d62589ce1e51e2cb1149e01413d13d731afdc53da3",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://ir.factorialenergy.com/news-releases/news-release-details/factorial-signs-joint-development-agreement-top-10-global",
-   "title": "",
-   "source": "https://ir.factorialenergy.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "News & Events",
-   "published": null,
-   "route": "explicit_wording_review",
-   "models": [
-    "Solstice",
-    "PowerCo",
-    "FEST"
-   ],
-   "values": [
-    "49%",
-    "450 Wh/kg"
-   ],
-   "topic": true,
-   "digest": "8af76804420a5d1c4cf80b46fab3986411fb33042ad7cd5717b79212fd460f11",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://ir.factorialenergy.com/news-releases/news-release-details/factorial-set-join-russell-2000r-and-russell-3000r-indexes",
-   "title": "",
-   "source": "https://ir.factorialenergy.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "News & Events",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [
-    "FEST",
-    "Solstice"
-   ],
-   "values": [],
-   "topic": true,
-   "digest": "b376e218888cd68a42c1dbf1e1a2f25820268bee6b701e4caea9b02659ccccc4",
-   "last_success": "2027-01-01"
   },
   {
    "url": "https://factorialenergy.com/press-releases/factorial-launches-faerotm-debuting-with-anode-free-design-for-high-energy-and-high-power-aerospace-missions/",
@@ -175,7 +84,7 @@
    "source": "https://factorialenergy.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Factorial Launches FAERO™, Debuting with Anode-Free Design for High Energy and High Power Aerospace Missions",
@@ -198,7 +107,7 @@
    "source": "https://factorialenergy.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "PEUGEOT RCZ VISION: EMOTION AT THE HEART OF THE FUTURE OF PEUGEOT",
@@ -217,27 +126,14 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://ir.factorialenergy.com/news-releases/news-release-details/factorial-announces-second-quarter-2026-results",
-   "title": "Earnings Release",
-   "source": "https://ir.factorialenergy.com/financials-filings/quarterly-results",
+   "url": "https://ir.factorialenergy.com/static-files/246df252-d5e5-4fe4-93f0-a14b488fff9c",
+   "title": "Shareholder Letter",
+   "source": "https://ir.factorialenergy.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "News & Events",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [
-    "FEST",
-    "Solstice"
-   ],
-   "values": [
-    "77 Ah"
-   ],
-   "topic": true,
-   "digest": "bd27924f5114decbc4a78b1e3ddb33cbe2774bcc1c59fd96bf448a2e77cf27b9",
-   "last_success": "2027-01-01"
+   "event": "known",
+   "check": "host_deferred",
+   "attempt": "2027-01-01"
   },
   {
    "url": "https://ir.factorialenergy.com/static-files/9c507e1f-28ca-42b9-b562-657e1a46885f",
@@ -245,8 +141,8 @@
    "source": "https://ir.factorialenergy.com/financials-filings/quarterly-results",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "oversize",
+   "event": "known",
+   "check": "host_deferred",
    "attempt": "2027-01-01"
   },
   {
@@ -255,8 +151,8 @@
    "source": "https://ir.factorialenergy.com/news-events/presentations",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "oversize",
+   "event": "known",
+   "check": "host_deferred",
    "attempt": "2027-01-01"
   },
   {
@@ -265,18 +161,9 @@
    "source": "https://ir.factorialenergy.com/news-events/presentations",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "oversize",
+   "event": "known",
+   "check": "host_deferred",
    "attempt": "2027-01-01"
-  },
-  {
-   "url": "https://ir.factorialenergy.com/static-files/e513a5d1-dd98-47ed-a4a2-69e4f9134c96",
-   "title": "Shareholder Letter - June 30",
-   "source": "https://ir.factorialenergy.com/news-events/presentations",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

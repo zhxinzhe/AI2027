@@ -8,8 +8,8 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "「三井金属」をかたったリサイクル事業への投資勧誘にご注意ください | 三井金属株式会社",
    "published": null,
@@ -25,8 +25,8 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "97d952812b1ed4d010d40a04c2788c136a0f31e0304ab22db89c59dfa3555e56",
@@ -52,8 +52,8 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "52f269e499e4036a3ea3b610718866974de008392b7fa8a429bb43a67487e07d",
@@ -79,31 +79,58 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ニュース | 三井金属株式会社",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "b430e33e0de6fd791a74a4d26195f52ed418ae2b581d4f08fd854ba3feeb29ac",
+   "last_success": "2027-01-01"
   },
   "https://www.mitsui-kinzoku.com/news_a/?dispmid=1073&itemid=2027": {
    "title": "子育てサポート企業として「くるみん認定」を初取得",
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ニュース | 三井金属株式会社",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "b430e33e0de6fd791a74a4d26195f52ed418ae2b581d4f08fd854ba3feeb29ac",
+   "last_success": "2027-01-01"
   },
   "https://www.mitsui-kinzoku.com/news_a/?dispmid=1073&itemid=2026": {
    "title": "亜鉛製品のカーボンフットプリント、第三者保証取得を拡大",
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ニュース | 三井金属株式会社",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "b430e33e0de6fd791a74a4d26195f52ed418ae2b581d4f08fd854ba3feeb29ac",
+   "last_success": "2027-01-01"
   },
   "https://www.mitsui-kinzoku.com/Portals/0/IR%20News/2026/fq3cizdTTQ9TWsE4cwUbjMwuxBrGl6Jc/261217gijiroku.pdf": {
    "title": "2026年12月17日 事業創造本部説明会 質疑応答",
    "source": "https://www.mitsui-kinzoku.com/",
    "date": "2026-12-17",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.mitsui-kinzoku.com/Portals/0/IR%20News/2026/OL4uswolgS6KtNWkXh0DPp4CNsUPyfjE/261217setsumei.pdf": {
@@ -111,7 +138,7 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.mitsui-kinzoku.com/Portals/0/images/toushi/lib/business_report/102th/102th_houkoku261215.pdf": {
@@ -119,7 +146,7 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

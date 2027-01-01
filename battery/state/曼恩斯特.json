@@ -8,7 +8,7 @@
    "source": "https://manst.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "企业新闻_涂布模头_涂布技术_涂布设备_涂布配件_涂布头【深圳市曼恩斯特科技股份有限公司】",
@@ -30,8 +30,8 @@
    "source": "https://manst.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "企业新闻_涂布模头_涂布技术_涂布设备_涂布配件_涂布头【深圳市曼恩斯特科技股份有限公司】",
    "published": null,
@@ -47,8 +47,8 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "企业新闻_涂布模头_涂布技术_涂布设备_涂布配件_涂布头【深圳市曼恩斯特科技股份有限公司】",
    "published": null,
@@ -69,23 +69,49 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "企业新闻_涂布模头_涂布技术_涂布设备_涂布配件_涂布头【深圳市曼恩斯特科技股份有限公司】",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "3%",
+    "8%",
+    "2.5%",
+    "30%",
+    "99.5%"
+   ],
+   "topic": true,
+   "digest": "e5fdb8661b64050c87df9301d8675a8fed2ea6fb32b9707b0ae1f71150e1f473",
+   "last_success": "2027-01-01"
   },
   "https://manst.com/nshow/893.html": {
    "title": "曼恩斯特湿法电解质薄涂系统：以自研技术助推固态电池量产",
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "企业新闻_涂布模头_涂布技术_涂布设备_涂布配件_涂布头【深圳市曼恩斯特科技股份有限公司】",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "60μm"
+   ],
+   "topic": true,
+   "digest": "fa73bf579a7e956578bb9303f357fe35d6738f6a53f6aa7418387a8983a457da",
+   "last_success": "2027-01-01"
   },
   "https://manst.com/news/427_1.html": {
    "title": "企业新闻",
    "source": "https://manst.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/426_1.html": {
@@ -93,7 +119,7 @@
    "source": "https://manst.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_2.html": {
@@ -101,7 +127,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_3.html": {
@@ -109,7 +135,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_4.html": {
@@ -117,7 +143,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_5.html": {
@@ -125,7 +151,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_6.html": {
@@ -133,7 +159,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_7.html": {
@@ -141,7 +167,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_8.html": {
@@ -149,7 +175,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_9.html": {
@@ -157,7 +183,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_10.html": {
@@ -165,7 +191,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_11.html": {
@@ -173,7 +199,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_12.html": {
@@ -181,7 +207,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_13.html": {
@@ -189,7 +215,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_14.html": {
@@ -197,7 +223,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://manst.com/news/427_15.html": {
@@ -205,7 +231,7 @@
    "source": "https://manst.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

@@ -23,13 +23,76 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.basf.com/global/en/media/news-releases/2026/12/p211-26",
+   "title": "Read more",
+   "source": "https://www.basf.com/global/en/media/news-releases",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "BASF starts up new plant for Cavipor clay foam at its Ludwigshafen site",
+   "published": null
+  },
+  {
+   "url": "https://www.basf.com/global/en/media/news-releases/2026/12/p195-26",
+   "title": "Read more",
+   "source": "https://www.basf.com/global/en/media/news-releases",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "Cellasto ® boosts production capacity in India amid growing market demand",
+   "published": null
+  },
+  {
+   "url": "https://www.basf.com/global/en/media/news-releases/2026/12/p210-26",
+   "title": "Read more",
+   "source": "https://www.basf.com/global/en/media/news-releases",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "BASF once again achieves Leadership status in CDP reporting",
+   "published": null
+  },
+  {
+   "url": "https://www.basf.com/global/en/media/news-releases.html",
+   "title": "Latest News",
+   "source": "https://www.basf.com/global/en/media",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.basf.com/global/en/media/events/2026/third-quarter-results",
+   "title": "Find out more",
+   "source": "https://www.basf.com/global/en/media",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.basf.com/global/en/media/events/2026/full-year-2025-results",
+   "title": "Annual Press Conference",
+   "source": "https://www.basf.com/global/en/media",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.basf.com/global/en/media/news-releases/2026/11/p-26-200",
    "title": "Read more",
    "source": "https://www.basf.com/global/en/media/news-releases",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "short_body",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BASF makes strong progress on its Winning Ways strategy",
    "published": null
@@ -40,8 +103,8 @@
    "source": "https://www.basf.com/global/en/media/news-releases",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "short_body",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BASF receives funding approval for the construction of an electric boiler at its Ludwigshafen site",
    "published": null
@@ -52,65 +115,11 @@
    "source": "https://www.basf.com/global/en/media/news-releases",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "short_body",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BASF expands Intermediates portfolio with launch of n-pentyl chloroformate",
    "published": null
-  },
-  {
-   "url": "https://www.basf.com/global/en/media/news-releases/2026/12/p211-26",
-   "title": "Read more",
-   "source": "https://www.basf.com/global/en/media/news-releases",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.basf.com/global/en/media/news-releases/2026/12/p195-26",
-   "title": "Read more",
-   "source": "https://www.basf.com/global/en/media/news-releases",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.basf.com/global/en/media/news-releases/2026/12/p210-26",
-   "title": "Read more",
-   "source": "https://www.basf.com/global/en/media/news-releases",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.basf.com/global/en/media/news-releases.html",
-   "title": "Latest News",
-   "source": "https://www.basf.com/global/en/media",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.basf.com/global/en/media/events/2026/third-quarter-results",
-   "title": "Find out more",
-   "source": "https://www.basf.com/global/en/media",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.basf.com/global/en/media/events/2026/full-year-2025-results",
-   "title": "Annual Press Conference",
-   "source": "https://www.basf.com/global/en/media",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

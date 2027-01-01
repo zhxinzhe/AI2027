@@ -27,7 +27,7 @@
    "source": "https://www.poscofuturem.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "oversize",
    "attempt": "2027-01-01"
   }

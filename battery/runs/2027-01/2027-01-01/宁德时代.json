@@ -25,13 +25,177 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.catl.com/news/10478.html",
+   "title": "蔚来公司与宁德时代全面深化战略合作 2026-12-23",
+   "source": "https://www.catl.com/news/",
+   "date": "2026-12-23",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "蔚来公司与宁德时代全面深化战略合作",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "31af484f5b6427ba11f5da1ff315c05b42c6070a6dcf34e4e701207d9af8cd1d",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.catl.com/news/10473.html",
+   "title": "全国首次！普通集装箱整列运输锂电池 2026-12-20",
+   "source": "https://www.catl.com/news/",
+   "date": "2026-12-20",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "全国首次！普通集装箱整列运输锂电池",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "4c15bde1523ca5ace4ae42866adafb6abc75f59234a72e01ec75c83f60885cd7",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.catl.com/news/10466.html",
+   "title": "宁德时代与CIP签约，拿下墨西哥首个GWh级储能大单 2026-12-16",
+   "source": "https://www.catl.com/news/",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "宁德时代与CIP签约，拿下墨西哥首个GWh级储能大单",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1.64GWh"
+   ],
+   "topic": false,
+   "digest": "d30929aa546d65462aa96a012bd000297c42bd18ff709d4430705687ae1424bc",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.catl.com/news/10467.html",
+   "title": "又一百万级换电合作！长安汽车与宁德时代签约 2026-12-11",
+   "source": "https://www.catl.com/news/",
+   "date": "2026-12-11",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.catl.com/news/10402.html",
+   "title": "五城公交客运集团与宁德时代签约 2026-12-09",
+   "source": "https://www.catl.com/news/",
+   "date": "2026-12-09",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.catl.com/news/10401.html",
+   "title": "柳钢集团与宁德时代签约 2026-12-07",
+   "source": "https://www.catl.com/news/",
+   "date": "2026-12-07",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.catl.com/news/index_2.html",
+   "title": "2",
+   "source": "https://www.catl.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.catl.com/news/index_3.html",
+   "title": "3",
+   "source": "https://www.catl.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.catl.com/news/index_4.html",
+   "title": "4",
+   "source": "https://www.catl.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.catl.com/news/index_5.html",
+   "title": "5",
+   "source": "https://www.catl.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.catl.com/news/index_6.html",
+   "title": "6",
+   "source": "https://www.catl.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.catl.com/news/index_7.html",
+   "title": "7",
+   "source": "https://www.catl.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.catl.com/news/index_8.html",
+   "title": "8",
+   "source": "https://www.catl.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.catl.com/news/index_9.html",
+   "title": "9",
+   "source": "https://www.catl.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.catl.com/news/index_71.html",
+   "title": "",
+   "source": "https://www.catl.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.catl.com/news/10484.html",
    "title": "宁家服务24城同步开业，累计完成180城签约 2026-12-29",
    "source": "https://www.catl.com/news/",
    "date": "2026-12-29",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "宁家服务24城同步开业，累计完成180城签约",
    "published": null,
@@ -48,8 +212,8 @@
    "source": "https://www.catl.com/news/",
    "date": "2026-12-28",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Entech与宁德时代签署钠电合作备忘录",
    "published": null,
@@ -69,8 +233,8 @@
    "source": "https://www.catl.com/news/",
    "date": "2026-12-25",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "宁德时代副总裁孟祥峰获首都生态文明奖先进个人",
    "published": null,
@@ -80,141 +244,6 @@
    "topic": false,
    "digest": "041e2dd2b358c08152238d8c484af355a888c01f95303eaa346a9fa7bdd74eee",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.catl.com/news/10478.html",
-   "title": "蔚来公司与宁德时代全面深化战略合作 2026-12-23",
-   "source": "https://www.catl.com/news/",
-   "date": "2026-12-23",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/10473.html",
-   "title": "全国首次！普通集装箱整列运输锂电池 2026-12-20",
-   "source": "https://www.catl.com/news/",
-   "date": "2026-12-20",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/10466.html",
-   "title": "宁德时代与CIP签约，拿下墨西哥首个GWh级储能大单 2026-12-16",
-   "source": "https://www.catl.com/news/",
-   "date": "2026-12-16",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/10467.html",
-   "title": "又一百万级换电合作！长安汽车与宁德时代签约 2026-12-11",
-   "source": "https://www.catl.com/news/",
-   "date": "2026-12-11",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/10402.html",
-   "title": "五城公交客运集团与宁德时代签约 2026-12-09",
-   "source": "https://www.catl.com/news/",
-   "date": "2026-12-09",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/10401.html",
-   "title": "柳钢集团与宁德时代签约 2026-12-07",
-   "source": "https://www.catl.com/news/",
-   "date": "2026-12-07",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/index_2.html",
-   "title": "2",
-   "source": "https://www.catl.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/index_3.html",
-   "title": "3",
-   "source": "https://www.catl.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/index_4.html",
-   "title": "4",
-   "source": "https://www.catl.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/index_5.html",
-   "title": "5",
-   "source": "https://www.catl.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/index_6.html",
-   "title": "6",
-   "source": "https://www.catl.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/index_7.html",
-   "title": "7",
-   "source": "https://www.catl.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/index_8.html",
-   "title": "8",
-   "source": "https://www.catl.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/index_9.html",
-   "title": "9",
-   "source": "https://www.catl.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/index_71.html",
-   "title": "",
-   "source": "https://www.catl.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

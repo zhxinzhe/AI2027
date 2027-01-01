@@ -3,15 +3,14 @@
  "group": "材料",
  "sections": 2,
  "candidates": 22,
- "parsed": 2,
+ "parsed": 0,
  "issues": [],
  "checks": {
-  "parsed": 2,
-  "short_body": 1,
+  "short_body": 3,
   "pending": 19
  },
  "day": "2027-01-01",
- "gap": 0,
+ "gap": 1,
  "last": "2027-01-01",
  "entries": [
   "https://www.btrchina.com/",
@@ -24,13 +23,193 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1373",
+   "title": "2026.04.29 贝特瑞董事长贺雪琴获评“2025福布斯中国ESG影响力企业人物” 贝特瑞董事长贺雪琴获评“2025福布斯中国ESG影响力企业人物”",
+   "source": "https://www.btrchina.com/",
+   "date": "2026-04-29",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=844",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1364",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1362",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1342",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1267",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1266",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1226",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1221",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1211",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1202",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=846",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=845",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1444",
+   "title": "省级绿色工厂+3！贝特瑞绿色制造体系建设再提速",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1443",
+   "title": "贝特瑞CDP气候评级跃升至领导力级，持续深化全价值链低碳管理",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1442",
+   "title": "深圳卫视聚焦贝特瑞：当“深圳标准”成为世界“通用语言”",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1439",
+   "title": "媒体聚焦 | 贝特瑞材料如何成为亚太绿电的\"时间银行\"",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1440",
+   "title": "贝特瑞“链式出海”，登上新华社英文全媒头条",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1438",
+   "title": "储能钠电负极产业化提速：贝特瑞从产品验证迈向产能保障",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.btrchina.com/informagainst/informagainst.html",
    "title": "投诉举报",
    "source": "https://www.btrchina.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "{{ t('title') }}",
    "published": null,
@@ -47,8 +226,8 @@
    "source": "https://www.btrchina.com/",
    "date": "2026-10-16",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻动态-贝特瑞新材料集团股份有限公司",
    "published": null,
@@ -65,182 +244,11 @@
    "source": "https://www.btrchina.com/",
    "date": "2026-09-14",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "short_body",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "",
    "published": null
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1373",
-   "title": "2026.04.29 贝特瑞董事长贺雪琴获评“2025福布斯中国ESG影响力企业人物” 贝特瑞董事长贺雪琴获评“2025福布斯中国ESG影响力企业人物”",
-   "source": "https://www.btrchina.com/",
-   "date": "2026-04-29",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1364",
-   "title": "",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1362",
-   "title": "",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1342",
-   "title": "",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1267",
-   "title": "",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1266",
-   "title": "",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1226",
-   "title": "",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1221",
-   "title": "",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1211",
-   "title": "",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1202",
-   "title": "",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=846",
-   "title": "",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=845",
-   "title": "",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=844",
-   "title": "",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1444",
-   "title": "省级绿色工厂+3！贝特瑞绿色制造体系建设再提速",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1443",
-   "title": "贝特瑞CDP气候评级跃升至领导力级，持续深化全价值链低碳管理",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1442",
-   "title": "深圳卫视聚焦贝特瑞：当“深圳标准”成为世界“通用语言”",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1439",
-   "title": "媒体聚焦 | 贝特瑞材料如何成为亚太绿电的\"时间银行\"",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1440",
-   "title": "贝特瑞“链式出海”，登上新华社英文全媒头条",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1438",
-   "title": "储能钠电负极产业化提速：贝特瑞从产品验证迈向产能保障",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

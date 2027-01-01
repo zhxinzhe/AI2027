@@ -8,8 +8,8 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Media corner",
    "published": null,
@@ -25,8 +25,8 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Media downloads",
    "published": null,
@@ -42,8 +42,8 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Ad hoc announcements",
    "published": null,
@@ -59,31 +59,60 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Bühler introduces the Maltomat IV at BrauBeviale in Nuremberg",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "81d7ccd7dc3218c004c4804133e36f2e68c57d744296ddba44c4f76aa4b1c052",
+   "last_success": "2027-01-01"
   },
   "https://www.buhlergroup.com/global/en/media/media-releases/china-feed-20th-anniversary.html": {
    "title": "As feed production faces growing pressures, Bühler Changzhou helps producers do more with less",
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "As feed production faces growing pressures, Bühler Changzhou helps producers do more with less",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "2.9%"
+   ],
+   "topic": false,
+   "digest": "f67dbd25f0a1771fb5cdb76207054d79be49893e0081ee73effc6544695a2417",
+   "last_success": "2027-01-01"
   },
   "https://www.buhlergroup.com/global/en/media/media-releases/buhler-megacasting-volvo-ex60.html": {
    "title": "Bühler megacasting hits the road in the new Volvo EX60",
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Bühler megacasting hits the road in the new Volvo EX60",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "bfaa0067b5934d0d5826f1504473bfc0346173c39058e50a7db3742ba2f445fe",
+   "last_success": "2027-01-01"
   },
   "https://www.buhlergroup.com/global/en/media/media-releases/buhler-at-worldskills-shanghai-2026.html": {
    "title": "Bühler’s talent win Gold and Best of Nation at WorldSkills Shanghai 2026",
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.buhlergroup.com/global/en/media/media-releases/olfc-new-flaker-system-for-processing-oilseeds.html": {
@@ -91,7 +120,7 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.buhlergroup.com/global/en/media/media-releases/die-casting-collaboration-with-hyundai.html": {
@@ -99,7 +128,7 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.buhlergroup.com/content/buhlergroup/global/en/legal/privacy-policy.html": {
@@ -115,7 +144,7 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

@@ -23,12 +23,58 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.volkswagen-group.com/en/press-releases/alexander-schmitt-appointed-new-chief-procurement-officer-of-powerco-se-19994",
+   "title": "Alexander Schmitt appointed new Chief Procurement Officer of PowerCo SE",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 17 Nov 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Alexander Schmitt appointed new Chief Procurement Officer of PowerCo SE",
+   "published": "2025-11-17",
+   "route": "unconfirmed",
+   "models": [
+    "PowerCo",
+    "powerco"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "b9966a72195295f66737f16ac1337af632fb1c38355d41ae24d8d9c95cb1acbe",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/made-in-europe-volkswagen-powerco-and-elli-launch-pioneering-battery-and-energy-technologies-19801",
+   "title": "Made in Europe: Volkswagen, PowerCo and Elli launch pioneering battery and energy technologies",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 8 Sep 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Made in Europe: Volkswagen, PowerCo and Elli launch pioneering battery and energy technologies",
+   "published": "2025-09-08",
+   "route": "unconfirmed",
+   "models": [
+    "PowerCo",
+    "powerco",
+    "QSE-5"
+   ],
+   "values": [
+    "660 Wh/l",
+    "40 MWh"
+   ],
+   "topic": true,
+   "digest": "4da9e2754d2931ce54666f73879a7ff7d78583adc33a78e34a9b8f945adca0c0",
+   "last_success": "2027-01-01"
+  },
+  {
    "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-powerco-and-gotion-deepen-strategic-partnership-20710",
    "title": "Volkswagen Group, PowerCo and Gotion deepen strategic partnership",
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 28 Sep 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Volkswagen Group, PowerCo and Gotion deepen strategic partnership",
@@ -52,8 +98,8 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 25 Mar 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "René Reif appointed new Chief Operations Officer of PowerCo SE",
    "published": "2026-03-25",
@@ -73,8 +119,8 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 17 Dec 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Start of European battery cell production: PowerCo commissions Salzgitter gigafactory",
    "published": "2025-12-17",
@@ -94,30 +140,12 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://www.volkswagen-group.com/en/press-releases/alexander-schmitt-appointed-new-chief-procurement-officer-of-powerco-se-19994",
-   "title": "Alexander Schmitt appointed new Chief Procurement Officer of PowerCo SE",
-   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
-   "date": "Mon, 17 Nov 2025 00:00:00 +0000",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.volkswagen-group.com/en/press-releases/made-in-europe-volkswagen-powerco-and-elli-launch-pioneering-battery-and-energy-technologies-19801",
-   "title": "Made in Europe: Volkswagen, PowerCo and Elli launch pioneering battery and energy technologies",
-   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
-   "date": "Mon, 8 Sep 2025 00:00:00 +0000",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
    "url": "https://www.volkswagen-group.com/en/media-15771",
    "title": "Media",
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -126,7 +154,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -135,7 +163,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -144,7 +172,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -153,7 +181,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -162,7 +190,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": "2026-12-17",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -171,7 +199,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": "2026-12-16",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -180,7 +208,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": "2026-12-15",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -189,7 +217,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -198,7 +226,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -207,7 +235,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -216,7 +244,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": "2026-11-30",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -225,7 +253,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": "2026-11-27",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -234,7 +262,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": "2026-11-24",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -243,7 +271,7 @@
    "source": "https://www.volkswagen-group.com/en/press-releases",
    "date": "2026-11-24",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -252,7 +280,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 19 Nov 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -261,7 +289,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 11 Nov 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -270,7 +298,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 29 Oct 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -279,7 +307,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 28 Oct 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -288,7 +316,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 28 Oct 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -297,7 +325,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 26 Oct 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -306,7 +334,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 23 Oct 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -315,7 +343,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 12 Oct 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -324,7 +352,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Sun, 11 Oct 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -333,7 +361,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Sun, 11 Oct 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -342,7 +370,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 1 Oct 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -351,7 +379,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 30 Sep 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -360,7 +388,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 7 Sep 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -369,7 +397,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 3 Sep 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -378,7 +406,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 3 Sep 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -387,7 +415,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 3 Sep 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -396,7 +424,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 2 Sep 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -405,7 +433,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 24 Jul 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -414,7 +442,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 10 Jul 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -423,7 +451,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 9 Jul 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -432,7 +460,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 25 Jun 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -441,7 +469,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 24 Jun 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -450,7 +478,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 23 Jun 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -459,7 +487,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 18 Jun 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -468,7 +496,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 18 Jun 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -477,7 +505,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 11 Jun 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -486,7 +514,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 28 May 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -495,7 +523,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 6 May 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -504,7 +532,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 30 Apr 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -513,7 +541,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 24 Apr 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -522,7 +550,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 21 Apr 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -531,7 +559,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 16 Apr 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -540,7 +568,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 14 Apr 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -549,7 +577,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 13 Apr 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -558,7 +586,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 6 Apr 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -567,7 +595,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 27 Mar 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -576,7 +604,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 24 Mar 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -585,7 +613,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 20 Mar 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -594,7 +622,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 13 Mar 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -603,7 +631,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 10 Mar 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -612,7 +640,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 9 Mar 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -621,7 +649,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 5 Mar 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -630,7 +658,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 2 Mar 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -639,7 +667,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 18 Feb 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -648,7 +676,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 9 Feb 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -657,7 +685,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 28 Jan 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -666,7 +694,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 20 Jan 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -675,7 +703,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 15 Jan 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -684,7 +712,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 8 Jan 2026 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -693,7 +721,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 12 Dec 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -702,7 +730,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 28 Nov 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -711,7 +739,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 25 Nov 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -720,7 +748,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 24 Nov 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -729,7 +757,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 18 Nov 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -738,7 +766,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 12 Nov 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -747,7 +775,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 30 Oct 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -756,7 +784,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 23 Oct 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -765,7 +793,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 17 Oct 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -774,7 +802,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 10 Oct 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -783,7 +811,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 30 Sep 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -792,7 +820,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 23 Sep 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -801,7 +829,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 10 Sep 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -810,7 +838,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 9 Sep 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -819,7 +847,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 9 Sep 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -828,7 +856,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 8 Sep 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -837,7 +865,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 8 Sep 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -846,7 +874,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Sun, 7 Sep 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -855,7 +883,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 1 Sep 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -864,7 +892,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 28 Aug 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -873,7 +901,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 26 Aug 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -882,7 +910,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 7 Aug 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -891,7 +919,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 25 Jul 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -900,7 +928,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 10 Jul 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -909,7 +937,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 9 Jul 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -918,7 +946,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 4 Jul 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -927,7 +955,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 4 Jul 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -936,7 +964,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 3 Jul 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -945,7 +973,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 2 Jul 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -954,7 +982,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 1 Jul 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -963,7 +991,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 2 Jun 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -972,7 +1000,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Fri, 16 May 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -981,7 +1009,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Mon, 12 May 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -990,7 +1018,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Wed, 30 Apr 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -999,7 +1027,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Tue, 22 Apr 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -1008,7 +1036,7 @@
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
    "date": "Thu, 17 Apr 2025 00:00:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  ]

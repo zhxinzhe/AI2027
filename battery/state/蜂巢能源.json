@@ -8,7 +8,7 @@
    "source": "https://www.svolt.cn/",
    "date": "2026-12-22",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "魏牌V9X/V8X EV正式上市！蜂巢能源龙鳞甲混合固液超充电池，托起高端纯电出行的从容底气",
@@ -33,7 +33,7 @@
    "source": "https://www.svolt.cn/",
    "date": "2026-12-07",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "全球动力电池装机量稳居前十，蜂巢能源海外增长近100%",
@@ -63,8 +63,8 @@
    "source": "https://www.svolt.cn/",
    "date": "2026-12-04",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "蜂巢能源蜂行短刀电池护航欧拉7：续航、低温性能与安全全面进阶",
    "published": null,
@@ -92,8 +92,26 @@
    "source": "https://www.svolt.cn/",
    "date": "2026-11-30",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "广州车展｜看魏牌V9X EV：蜂巢能源龙鳞甲混合固液超充电池，解锁纯电出行新体验",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "155℃",
+    "1200℃",
+    "100%",
+    "10%",
+    "80%",
+    "37%",
+    "20%",
+    "3000次循环"
+   ],
+   "topic": true,
+   "digest": "b6f6c2446d0e7a7b3413e157886a2ae2c03b821be14f05a617e0e8080ddba37c",
+   "last_success": "2027-01-01"
   }
  }
 }

@@ -28,7 +28,7 @@
    "source": "https://www.jsqingtao.com/News/list.aspx",
    "date": "2023-05-24",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "清陶（昆山）能源发展集团股份有限公司",
@@ -46,7 +46,7 @@
    "source": "https://www.jsqingtao.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "固态电池、锂电池、储能、电芯、电池应用、新能源-清陶（昆山）能源发展集团股份有限公司",
@@ -64,7 +64,7 @@
    "source": "https://www.jsqingtao.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "固态电池、锂电池、储能、电芯、电池应用、新能源-清陶（昆山）能源发展集团股份有限公司",
@@ -82,7 +82,7 @@
    "source": "https://www.jsqingtao.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -91,7 +91,7 @@
    "source": "https://www.jsqingtao.com/News/list.aspx",
    "date": "2023-05-25",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -100,7 +100,7 @@
    "source": "https://www.jsqingtao.com/News/list.aspx",
    "date": "2023-05-09",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -109,7 +109,7 @@
    "source": "https://www.jsqingtao.com/News/list.aspx",
    "date": "2022-07-19",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  ]

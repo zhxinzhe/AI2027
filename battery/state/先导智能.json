@@ -8,7 +8,7 @@
    "source": "https://www.leadintelligent.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "先导智能温等静压设备成功交付",
@@ -31,7 +31,7 @@
    "source": "https://www.leadintelligent.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "先导智能为国内头部车企全固态电池中试线提供固态湿法涂布设备，助力硫化物固态电池产业化提速",
@@ -52,8 +52,8 @@
    "source": "https://www.leadintelligent.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "先导智能-致力于成为全球智能装备领军企业",
    "published": null,
@@ -79,15 +79,34 @@
    "source": "https://www.leadintelligent.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "产品和解决方案 - 先导智能",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "587Ah",
+    "100%",
+    "60%",
+    "30%",
+    "20%",
+    "26.5%",
+    "95%",
+    "50%",
+    "99%"
+   ],
+   "topic": true,
+   "digest": "254637b7d404fff596bdd52584240f8cc80157dab04996ad7ffb831c01e4e880",
+   "last_success": "2027-01-01"
   },
   "https://www.leadintelligent.com/product-list2?cid=96&id=1": {
    "title": "化成分容解决方案",
    "source": "https://www.leadintelligent.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/480": {
@@ -95,7 +114,7 @@
    "source": "https://www.leadintelligent.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/560": {
@@ -103,7 +122,7 @@
    "source": "https://www.leadintelligent.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/563": {
@@ -111,7 +130,7 @@
    "source": "https://www.leadintelligent.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/589": {
@@ -119,7 +138,7 @@
    "source": "https://www.leadintelligent.com/",
    "date": "2026-12-28",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/588": {
@@ -127,7 +146,7 @@
    "source": "https://www.leadintelligent.com/",
    "date": "2026-12-25",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/587": {
@@ -135,7 +154,7 @@
    "source": "https://www.leadintelligent.com/",
    "date": "2026-12-25",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/586": {
@@ -143,7 +162,7 @@
    "source": "https://www.leadintelligent.com/",
    "date": "2026-12-18",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/585": {
@@ -151,7 +170,7 @@
    "source": "https://www.leadintelligent.com/",
    "date": "2026-12-18",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/584": {
@@ -159,7 +178,7 @@
    "source": "https://www.leadintelligent.com/",
    "date": "2026-12-18",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/574": {
@@ -167,7 +186,7 @@
    "source": "https://www.leadintelligent.com/sustainability4/1",
    "date": "2026-11-20",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/570": {
@@ -175,7 +194,7 @@
    "source": "https://www.leadintelligent.com/sustainability4/1",
    "date": "2026-11-13",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/565": {
@@ -183,7 +202,7 @@
    "source": "https://www.leadintelligent.com/sustainability4/1",
    "date": "2026-10-23",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.leadintelligent.com/news-detail/548": {
@@ -191,7 +210,7 @@
    "source": "https://www.leadintelligent.com/sustainability4/1",
    "date": "2026-09-04",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

@@ -5,11 +5,16 @@
    "name": "Solid_Power",
    "group": "US",
    "sections": 8,
-   "candidates": 2,
-   "parsed": 2,
-   "issues": [],
+   "candidates": 3,
+   "parsed": 3,
+   "issues": [
+    [
+     "https://www.solidpowerbattery.com/investor-relations/investor-news/default.aspx",
+     "render_render_deferred"
+    ]
+   ],
    "checks": {
-    "parsed": 2
+    "parsed": 3
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -18,13 +23,21 @@
   {
    "name": "Factorial_Energy",
    "group": "US",
-   "sections": 7,
-   "candidates": 13,
-   "parsed": 8,
+   "sections": 2,
+   "candidates": 3,
+   "parsed": 3,
    "issues": [
     [
-     "https://factorialenergy.com/news/",
-     "HTTP_404"
+     "https://ir.factorialenergy.com/",
+     "HTTP_403"
+    ],
+    [
+     "https://ir.factorialenergy.com/financials-filings/sec-filings",
+     "host_deferred"
+    ],
+    [
+     "https://ir.factorialenergy.com/news-events/news-releases",
+     "host_deferred"
     ],
     [
      "https://factorialenergy.com/technology/",
@@ -32,9 +45,8 @@
     ]
    ],
    "checks": {
-    "parsed": 8,
-    "oversize": 4,
-    "pending": 1
+    "parsed": 3,
+    "host_deferred": 5
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -43,19 +55,26 @@
   {
    "name": "QuantumScape",
    "group": "US",
-   "sections": 4,
-   "candidates": 83,
-   "parsed": 9,
+   "sections": 2,
+   "candidates": 31,
+   "parsed": 12,
    "issues": [
     [
+     "https://ir.quantumscape.com/",
+     "HTTP_403"
+    ],
+    [
+     "https://ir.quantumscape.com/news-events/news-releases",
+     "host_deferred"
+    ],
+    [
      "https://ir.quantumscape.com/financial-information/sec-filings",
-     "redirect_limit"
+     "host_deferred"
     ]
    ],
    "checks": {
-    "parsed": 9,
-    "oversize": 3,
-    "pending": 71
+    "parsed": 12,
+    "pending": 25
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -220,10 +239,11 @@
    "group": "国内电池",
    "sections": 2,
    "candidates": 21,
-   "parsed": 3,
+   "parsed": 1,
    "issues": [],
    "checks": {
-    "parsed": 3,
+    "parsed": 1,
+    "oversize": 2,
     "pending": 18
    },
    "day": "2027-01-01",
@@ -239,7 +259,7 @@
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 8
+    "pending": 9
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -254,7 +274,7 @@
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 20
+    "pending": 21
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -300,8 +320,8 @@
     ]
    ],
    "checks": {
-    "parsed": 2,
     "HTTP_404": 1,
+    "parsed": 2,
     "pending": 1
    },
    "day": "2027-01-01",
@@ -458,19 +478,17 @@
   {
    "name": "Blue_Solutions",
    "group": "海外及其他电池",
-   "sections": 0,
-   "candidates": 0,
-   "parsed": 0,
-   "issues": [
-    [
-     "https://www.blue-solutions.com/",
-     "ConnectTimeout"
-    ]
-   ],
-   "checks": {},
+   "sections": 2,
+   "candidates": 23,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 20
+   },
    "day": "2027-01-01",
-   "gap": 1,
-   "last": null
+   "gap": 0,
+   "last": "2027-01-01"
   },
   {
    "name": "Niterra",
@@ -481,7 +499,7 @@
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 30
+    "pending": 132
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -600,11 +618,12 @@
    "group": "整车",
    "sections": 3,
    "candidates": 4,
-   "parsed": 3,
+   "parsed": 1,
    "issues": [],
    "checks": {
-    "parsed": 3,
-    "pending": 11
+    "parsed": 1,
+    "oversize": 2,
+    "pending": 8
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -706,16 +725,21 @@
   {
    "name": "东风",
    "group": "整车",
-   "sections": 2,
-   "candidates": 30,
-   "parsed": 3,
-   "issues": [],
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.dfmc.com.cn/",
+     "ConnectionError"
+    ]
+   ],
    "checks": {
-    "parsed": 3,
-    "pending": 27
+    "host_deferred": 3,
+    "pending": 2
    },
    "day": "2027-01-01",
-   "gap": 0,
+   "gap": 1,
    "last": "2027-01-01"
   },
   {
@@ -863,15 +887,14 @@
    "group": "材料",
    "sections": 2,
    "candidates": 22,
-   "parsed": 2,
+   "parsed": 0,
    "issues": [],
    "checks": {
-    "parsed": 2,
-    "short_body": 1,
+    "short_body": 3,
     "pending": 19
    },
    "day": "2027-01-01",
-   "gap": 0,
+   "gap": 1,
    "last": "2027-01-01"
   },
   {
@@ -1017,11 +1040,12 @@
    "group": "材料",
    "sections": 2,
    "candidates": 11,
-   "parsed": 2,
+   "parsed": 1,
    "issues": [],
    "checks": {
-    "short_body": 1,
-    "parsed": 2,
+    "parsed": 1,
+    "ocr_sparse": 1,
+    "oversize": 1,
     "pending": 9
    },
    "day": "2027-01-01",
@@ -1073,19 +1097,17 @@
   {
    "name": "海目星",
    "group": "设备",
-   "sections": 0,
-   "candidates": 0,
-   "parsed": 0,
-   "issues": [
-    [
-     "https://www.hymson.com/",
-     "ConnectTimeout"
-    ]
-   ],
-   "checks": {},
+   "sections": 2,
+   "candidates": 32,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 29
+   },
    "day": "2027-01-01",
-   "gap": 1,
-   "last": null
+   "gap": 0,
+   "last": "2027-01-01"
   },
   {
    "name": "曼恩斯特",
@@ -1195,34 +1217,37 @@
   {
    "name": "Quintus_Technologies",
    "group": "设备",
-   "sections": 0,
-   "candidates": 0,
-   "parsed": 0,
+   "sections": 1,
+   "candidates": 15,
+   "parsed": 3,
    "issues": [
     [
-     "https://quintustechnologies.com/",
-     "render_sparse_or_dynamic"
+     "https://quintustechnologies.com/feed/",
+     "no_feed_items"
     ],
     [
-     "https://quintustechnologies.com/",
-     "no_links"
+     "https://quintustechnologies.com/comments/feed/",
+     "no_feed_items"
     ]
    ],
-   "checks": {},
+   "checks": {
+    "parsed": 3,
+    "pending": 12
+   },
    "day": "2027-01-01",
-   "gap": 1,
-   "last": null
+   "gap": 0,
+   "last": "2027-01-01"
   },
   {
    "name": "Bühler",
    "group": "设备",
    "sections": 2,
-   "candidates": 11,
+   "candidates": 10,
    "parsed": 3,
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 8
+    "pending": 7
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -1252,7 +1277,7 @@
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 19
+    "pending": 18
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -1275,11 +1300,25 @@
   [
    [
     "国轩高科",
-    "https://www.gotion.com.cn/sustainable?id=1"
+    "https://www.gotion.com.cn/sustainable?id=4"
    ],
    [
     "国轩高科",
-    "https://www.gotion.com.cn/sustainable?id=3"
+    "https://www.gotion.com.cn/sustainable?id=5"
+   ]
+  ],
+  [
+   [
+    "三井金属",
+    "https://www.mitsui-kinzoku.com/news_a/?dispmid=1073&itemid=2028"
+   ],
+   [
+    "三井金属",
+    "https://www.mitsui-kinzoku.com/news_a/?dispmid=1073&itemid=2027"
+   ],
+   [
+    "三井金属",
+    "https://www.mitsui-kinzoku.com/news_a/?dispmid=1073&itemid=2026"
    ]
   ]
  ]

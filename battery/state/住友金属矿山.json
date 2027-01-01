@@ -8,8 +8,8 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-12-22",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "タガニートHPALニッケル社の株式を取得",
    "published": null,
@@ -29,8 +29,8 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-12-21",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Coral Bay Nickel Corporationの生産終了に関するお知らせ",
    "published": null,
@@ -46,8 +46,8 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-12-21",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "自己株式の消却に関するお知らせ",
    "published": null,
@@ -63,31 +63,60 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-12-09",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "CDP2026「水セキュリティ」分野で、最高評価の「A」に初めて選定",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "3a32b3c104da7235db1be36cc97713a205275dc2c8cb8f1833a8e4f09ab742c5",
+   "last_success": "2027-01-01"
   },
   "https://www.smm.co.jp/news/release/2026/12/002228.html": {
    "title": "2026.12.1 事業・製品 貼り合わせSiC基板「SiCkrest」を使用したパワー半導体で最大11％の電力損失低減を確認",
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-12-01",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "貼り合わせSiC基板「SiCkrest」を使用したパワー半導体で最大11％の電力損失低減を確認",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "175℃"
+   ],
+   "topic": false,
+   "digest": "3fa0482f0f6045d1c5cc02397026d88c49c7e7cb847260dfb7577e3eb362455e",
+   "last_success": "2027-01-01"
   },
   "https://www.smm.co.jp/news/release/2026/11/002226.html": {
    "title": "2026.11.30 サステナビリティ タガニートHPALニッケル社とコーラルベイニッケル社、フィリピン政府から計4つの賞を受賞",
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-30",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "タガニートHPALニッケル社とコーラルベイニッケル社、フィリピン政府から計4つの賞を受賞",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "bcfe2fad3b717584843ae568963ec8f390a960be22cd62fc6656fbe9f3a5ecbe",
+   "last_success": "2027-01-01"
   },
   "https://www.smm.co.jp/news/release/2026/11/002224.html": {
    "title": "2026.11.26 サステナビリティ 「PRIDE指標」最高位のゴールドに3年連続認定",
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-26",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.smm.co.jp/news/release/2026/11/002223.html": {
@@ -95,7 +124,7 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-24",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.smm.co.jp/news/release/2026/11/002220.html": {
@@ -103,7 +132,7 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-24",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.smm.co.jp/news/release/2026/11/002212.html": {
@@ -111,7 +140,7 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-10",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.smm.co.jp/news/release/2026/11/002211.html": {
@@ -119,7 +148,7 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-10",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.smm.co.jp/news/release/2026/11/002210.html": {
@@ -127,7 +156,7 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-10",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.smm.co.jp/news/release/uploaded_files/261028_CGR.pdf": {
@@ -135,7 +164,7 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-10-29",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.smm.co.jp/news/release/2026/10/002206.html": {
@@ -143,7 +172,7 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-10-29",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.smm.co.jp/news/release/2026/10/002205.html": {
@@ -151,7 +180,7 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-10-28",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.smm.co.jp/news/release/2026/10/002202.html": {
@@ -159,7 +188,7 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-10-23",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.smm.co.jp/news/release/uploaded_files/20261221_PressRelease1_JP.pdf": {
@@ -168,7 +197,7 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known"
   },
   "https://www.smm.co.jp/news/release/uploaded_files/20261221_PressRelease2_JP.pdf": {
    "title": "自己株式の消却に関するお知らせ",
@@ -176,7 +205,7 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known"
   }
  }
 }

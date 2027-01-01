@@ -23,13 +23,220 @@
  "external": [],
  "items": [
   {
+   "url": "https://global.honda/en/newsroom/news/2026/c261210beng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Honda Motor Co., Ltd. Announces New President",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b824a66359cc6c8adbf22691637f8ac777d0371f8754526be417d091a087b04b",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261210aeng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Notice Concerning Changes in Representative Executive Officers and Related Changes in Directors",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "498200eeeeba76d1cdd8e6600975d4fcd4344eee77adac005e71f4a473072cf3",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.honda/en/topics/2026/c_2026-12-05eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Honda to Hold Official e-Motorsports Event “Honda Racing eMS 2026 Online Time Trial”",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d0015bc9f0654e617da9c4377abd65640b92b70add358d5d27ab032c8373a9cb",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261127eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/4261120eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261110ceng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261110beng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/2261106eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/2261103eeng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/2261103deng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Fcorporate",
+   "title": "#Corporate management",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Fbusiness",
+   "title": "#Business",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Ftechnology",
+   "title": "#Technology, R&D",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Fcollaboration",
+   "title": "#Collaboration, Investment",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group3%3Anews%3Atopic%2Fcarbon",
+   "title": "#Carbon neutrality",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group3%3Anews%3Atopic%2Felectification",
+   "title": "#Electification",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group3%3Anews%3Atopic%2Fev",
+   "title": "#EV",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group3%3Anews%3Atopic%2Fhydrogen",
+   "title": "#Hydrogen",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/investors/news.html",
+   "title": "IR News",
+   "source": "https://global.honda/en/investors/financial_data.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://global.honda/en/newsroom/news/2026/c261224eng.html",
    "title": "",
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Production, Sales and Export Results for November 2026",
    "published": null,
@@ -63,8 +270,8 @@
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Overview of Honda Booth Exhibit at Tokyo Auto Salon 2027",
    "published": null,
@@ -81,8 +288,8 @@
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Honda to Open “Honda Welcome Plaza: Hub” in Aoyama, Tokyo as New Hub for Brand Communication",
    "published": null,
@@ -92,186 +299,6 @@
    "topic": true,
    "digest": "45ed9a9f7195f99d1cbf1468d6841cb50a644b24b486ff37d168d94b99293002",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/c261210beng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/c261210aeng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/topics/2026/c_2026-12-05eng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/c261127eng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/4261120eng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/c261110ceng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/c261110beng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/2261106eng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/2261103eeng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/2261103deng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Fcorporate",
-   "title": "#Corporate management",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Fbusiness",
-   "title": "#Business",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Ftechnology",
-   "title": "#Technology, R&D",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Fcollaboration",
-   "title": "#Collaboration, Investment",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/search.html?ssr=group3%3Anews%3Atopic%2Fcarbon",
-   "title": "#Carbon neutrality",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/search.html?ssr=group3%3Anews%3Atopic%2Felectification",
-   "title": "#Electification",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/search.html?ssr=group3%3Anews%3Atopic%2Fev",
-   "title": "#EV",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/search.html?ssr=group3%3Anews%3Atopic%2Fhydrogen",
-   "title": "#Hydrogen",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.honda/en/investors/news.html",
-   "title": "IR News",
-   "source": "https://global.honda/en/investors/financial_data.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

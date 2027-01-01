@@ -29,12 +29,36 @@
  "external": [],
  "items": [
   {
+   "url": "https://prologium.com/mercedes-benz-and-prologium-have-entered-into-a-joint-testing-agreement-including-a-preliminary-platform-evaluation-of-of-prologiums-latest-gen4-superfluidized-all-inorganic-solid-state-batt/",
+   "title": "Mercedes-Benz and ProLogium have entered into a joint testing agreement, including a preliminary technology evaluation of ProLogium’s latest Gen4 Superfluidized All Inorganic Solid State Battery Cell Technology",
+   "source": "https://prologium.com/feed/",
+   "date": "Thu, 24 Sep 2026 15:30:27 +0000",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Mercedes-Benz and ProLogium have entered into a joint testing agreement, including a preliminary technology evaluation of ProLogium’s latest Gen4 Superfluidized All Inorganic Solid State Battery Cell ",
+   "published": "2026-09-24",
+   "route": "unconfirmed",
+   "models": [
+    "C-sample"
+   ],
+   "values": [
+    "44 GWh",
+    "4.0 GWh",
+    "44.0 GWh"
+   ],
+   "topic": true,
+   "digest": "da882f287f8718a939ec756dc0577de4b66bd03c8524a4de6221117ffaf5f0a1",
+   "last_success": "2027-01-01"
+  },
+  {
    "url": "https://prologium.com/prologium-technology-teams-up-with-germanys-fev-group-at-ces-to-showcase-next-generation-solid-state-battery-module/",
    "title": "",
    "source": "https://prologium.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "ProLogium Teams Up with Germany’s FEV Group at CES to Showcase Next-Generation Solid-State Battery Module - ProLogium Technology Co., Ltd",
@@ -55,7 +79,7 @@
    "source": "https://prologium.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "CEA & ProLogium: Toward New Removable and Recyclable Solid-State Battery Modules - ProLogium Technology Co., Ltd",
@@ -76,8 +100,8 @@
    "source": "https://prologium.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "ProLogium and Mercedes-Benz entered into a technology cooperation agreement - ProLogium Technology Co., Ltd",
    "published": "2022-01-27",
@@ -89,21 +113,12 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://prologium.com/mercedes-benz-and-prologium-have-entered-into-a-joint-testing-agreement-including-a-preliminary-platform-evaluation-of-of-prologiums-latest-gen4-superfluidized-all-inorganic-solid-state-batt/",
-   "title": "Mercedes-Benz and ProLogium have entered into a joint testing agreement, including a preliminary technology evaluation of ProLogium’s latest Gen4 Superfluidized All Inorganic Solid State Battery Cell Technology",
-   "source": "https://prologium.com/feed/",
-   "date": "Thu, 24 Sep 2026 15:30:27 +0000",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
    "url": "https://prologium.com/prologium-and-tdac-provide-update-on-proposed-business-combination/",
    "title": "ProLogium and TDAC Provide Update on Proposed Business Combination",
    "source": "https://prologium.com/feed/",
    "date": "Fri, 18 Dec 2026 03:46:16 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -112,7 +127,7 @@
    "source": "https://prologium.com/feed/",
    "date": "Mon, 14 Dec 2026 12:00:31 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -121,7 +136,7 @@
    "source": "https://prologium.com/feed/",
    "date": "Tue, 24 Nov 2026 04:32:48 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -130,7 +145,7 @@
    "source": "https://prologium.com/feed/",
    "date": "Fri, 20 Nov 2026 04:42:46 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -139,7 +154,7 @@
    "source": "https://prologium.com/feed/",
    "date": "Mon, 02 Nov 2026 03:09:38 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -148,7 +163,7 @@
    "source": "https://prologium.com/feed/",
    "date": "Mon, 12 Oct 2026 07:00:56 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -157,7 +172,7 @@
    "source": "https://prologium.com/feed/",
    "date": "Thu, 08 Oct 2026 13:12:00 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -166,7 +181,7 @@
    "source": "https://prologium.com/feed/",
    "date": "Thu, 08 Oct 2026 08:40:04 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -175,7 +190,7 @@
    "source": "https://prologium.com/feed/",
    "date": "Tue, 29 Sep 2026 07:00:57 +0000",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  ]

@@ -28,7 +28,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Lifestyle",
@@ -46,7 +46,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "David de Rothschild on Rewilding Everyday Life",
@@ -64,7 +64,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Hyundai CRATER Concept Conquers New Terrain in The Crew™ Motorfest",
@@ -82,7 +82,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -91,7 +91,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-23",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -100,7 +100,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-23",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -109,7 +109,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-18",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -118,7 +118,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-03",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -127,7 +127,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-11-30",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -136,7 +136,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -145,7 +145,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -154,7 +154,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-09",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -163,7 +163,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-02",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -172,7 +172,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-23",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -181,7 +181,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-28",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -190,7 +190,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-18",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -199,7 +199,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-17",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -208,7 +208,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-17",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -217,7 +217,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-14",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -226,7 +226,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-09",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -235,7 +235,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-02",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -244,7 +244,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-02",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -253,7 +253,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-12-01",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -262,7 +262,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -271,7 +271,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -280,7 +280,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -289,7 +289,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -298,7 +298,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -307,7 +307,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -316,7 +316,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -325,7 +325,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -334,7 +334,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -343,7 +343,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -352,7 +352,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -361,7 +361,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -370,7 +370,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -379,7 +379,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-08-17",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -388,7 +388,7 @@
    "source": "https://www.hyundai.com/worldwide/en/newsroom/",
    "date": "2026-08-18",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  ]

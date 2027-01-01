@@ -8,7 +8,7 @@
    "source": "https://factorialenergy.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Factorial Signs Joint Development Agreement with Top 10 Global Automaker to Advance Solstice™ All-Solid-State Battery Technology",
@@ -55,8 +55,8 @@
    "source": "https://ir.factorialenergy.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "oversize",
+   "event": "known",
+   "check": "host_deferred",
    "attempt": "2027-01-01"
   },
   "https://ir.factorialenergy.com/news-releases/news-release-details/factorial-participate-fireside-chat-bernstein-insights-5th": {
@@ -128,7 +128,7 @@
    "source": "https://factorialenergy.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Factorial Launches FAERO™, Debuting with Anode-Free Design for High Energy and High Power Aerospace Missions",
@@ -150,7 +150,7 @@
    "source": "https://factorialenergy.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "PEUGEOT RCZ VISION: EMOTION AT THE HEART OF THE FUTURE OF PEUGEOT",
@@ -195,8 +195,8 @@
    "source": "https://ir.factorialenergy.com/financials-filings/quarterly-results",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "oversize",
+   "event": "known",
+   "check": "host_deferred",
    "attempt": "2027-01-01"
   },
   "https://ir.factorialenergy.com/static-files/3fd9731e-2294-44e8-880e-891f6ecf3cfb": {
@@ -204,8 +204,8 @@
    "source": "https://ir.factorialenergy.com/news-events/presentations",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "oversize",
+   "event": "known",
+   "check": "host_deferred",
    "attempt": "2027-01-01"
   },
   "https://ir.factorialenergy.com/static-files/846ff08d-e586-415f-8643-ddc0ef226c61": {
@@ -213,8 +213,8 @@
    "source": "https://ir.factorialenergy.com/news-events/presentations",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "oversize",
+   "event": "known",
+   "check": "host_deferred",
    "attempt": "2027-01-01"
   },
   "https://ir.factorialenergy.com/static-files/e513a5d1-dd98-47ed-a4a2-69e4f9134c96": {
@@ -222,8 +222,9 @@
    "source": "https://ir.factorialenergy.com/news-events/presentations",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "known",
+   "check": "host_deferred",
+   "attempt": "2027-01-01"
   }
  }
 }

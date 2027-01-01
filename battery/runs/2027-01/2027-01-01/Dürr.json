@@ -25,13 +25,265 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-receives-the-e-mobility-production-award-2026-for-its-xcellify-dc-dry-coating-technology-143916",
+   "title": "Dürr receives the E-Mobility Production Award 2026 for its X.Cellify DC dry coating technology Read more",
+   "source": "https://www.durr.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Dürr receives the E-Mobility Production Award 2026 for its X.Cellify DC dry coating technology",
+   "published": "2026-10-21",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0fdc395488826ad5be366e808da2b22c527323a3dc8be7c1562139e3eacfeb72",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/new-ecometer-xs-dosing-system-applies-the-smallest-quantities-of-adhesives-and-sealants-new6ac37671eae31228367158",
+   "title": "New EcoMeter XS dosing system applies the smallest quantities of adhesives and sealants Read more",
+   "source": "https://www.durr.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "New EcoMeter XS dosing system applies the smallest quantities of adhesives and sealants",
+   "published": "2026-10-06",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b4076a51efd62fffc2690512b5c14c2ef539e9b1a84df3ec0ef5e506cbed41b2",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerrs-ecors-generation-2-combines-process-quality-and-flexibility-in-the-paint-shop-143819",
+   "title": "Dürr's EcoRS Generation 2 combines process quality and flexibility in the paint shop Read more",
+   "source": "https://www.durr.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Dürr's EcoRS Generation 2 combines process quality and flexibility in the paint shop",
+   "published": "2026-09-14",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c4a83ff44cc187a84bd1eabc8fc581f5fcaf6d9ac251312961c426d8318ec3e7",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-equips-new-electric-car-plant-with-state-of-the-art-final-assembly-technology-143720",
+   "title": "Dürr equips new electric car plant with state-of-the-art final assembly technology Read more",
+   "source": "https://www.durr.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/newsletter-registration",
+   "title": "Newsletter Keep up to date with the latest news on our products, services, special projects and events Subscribe",
+   "source": "https://www.durr.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/ecogun-ace-pro-improves-industrial-paint-application-98797",
+   "title": "",
+   "source": "https://www.durr.com/en/media",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/cpm-and-olpiduerr-merge-to-form-duerr-systems-italy-spa-96943",
+   "title": "",
+   "source": "https://www.durr.com/en/media",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-builds-turnkey-paint-shop-for-pt-handal-indonesia-motor-95158",
+   "title": "",
+   "source": "https://www.durr.com/en/media",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-delivers-turnkey-paint-shop-for-thanh-cong-groups-landmark-skoda-plant-in-vietnam-95034",
+   "title": "",
+   "source": "https://www.durr.com/en/media",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/more-innovation-with-70-percent-less-energy-consumption-94937",
+   "title": "More innovation with 70 percent less energy consumption",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Tue, 07 Oct 2025 08:00:00 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/xcellify-dc-enables-dry-coating-with-free-standing-film-94934",
+   "title": "X.Cellify DC enables dry coating with free-standing film",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Mon, 06 Oct 2025 09:04:02 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-building-a-co2-efficient-paint-shop-as-a-turnkey-project-for-volkswagen-94466",
+   "title": "Dürr building a CO2-efficient paint shop as a turnkey project for Volkswagen",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Mon, 01 Sep 2025 09:00:00 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-and-chinas-automotive-industry-three-decades-of-partnership-94407",
+   "title": "Dürr and China's automotive industry: three decades of partnership",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Wed, 30 Jul 2025 08:54:00 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/partnership-between-duerr-and-cetec-expands-the-range-of-liquid-painting-solutions-for-industries-93878",
+   "title": "Partnership between Dürr and Cetec expands the range of liquid painting solutions for industries",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Tue, 15 Jul 2025 08:26:00 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-celebrates-partnership-with-selettra-and-designs-new-technology-solutions-93818",
+   "title": "Dürr celebrates partnership with Selettra and designs new technology solutions",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Wed, 02 Jul 2025 08:00:00 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-group-sells-its-environmental-technology-business-to-stellex-capital-management-93806",
+   "title": "Dürr Group sells its environmental technology business to Stellex Capital Management",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Mon, 30 Jun 2025 08:14:11 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-expands-training-center-in-bietigheim-bissingen-93768",
+   "title": "Dürr expands training center in Bietigheim-Bissingen",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Wed, 25 Jun 2025 13:07:00 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-develops-vertical-high-tech-farm-93568",
+   "title": "Dürr develops vertical high-tech farm",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Wed, 11 Jun 2025 09:00:00 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/more-innovation-on-50-percent-less-production-space-93512",
+   "title": "More innovation on 50 percent less production space",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Tue, 03 Jun 2025 16:56:00 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerrs-19000th-robot-to-be-delivered-to-byds-first-european-plant-93481",
+   "title": "Dürr’s 19,000th robot to be delivered to BYD's first European plant",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Thu, 22 May 2025 09:00:00 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-expands-ecoprowet-pretreatment-system-to-include-cathodic-electrocoating-93429",
+   "title": "Dürr expands EcoProWet pretreatment system to include cathodic electrocoating",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Tue, 06 May 2025 10:07:00 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/duerrs-revolutionary-booth-concept-ecoprobooth-honored-with-pace-pilot-award-2025-93074",
+   "title": "Dürr's revolutionary booth concept EcoProBooth honored with Pace Pilot Award 2025",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Thu, 17 Apr 2025 15:12:00 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/efficient-environmental-technology-oxix-re-system-from-duerr-purifying-solvent-laden-exhaust-air-at-orafol-93020",
+   "title": "Efficient environmental technology: Oxi.X RE system from Dürr purifying solvent-laden exhaust air at Orafol",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Wed, 02 Apr 2025 10:15:00 +0200",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/dxq-solution-saves-energy-through-more-flexible-temperature-and-humidity-control-92960",
+   "title": "DXQ solution saves energy through more flexible temperature and humidity control",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Thu, 27 Mar 2025 09:00:00 +0100",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.durr.com/en/media/news/news-detail/view/production-technology-for-battery-cells-duerr-and-grob-deepen-strategic-partnership-93524",
+   "title": "Production technology for battery cells: Dürr and GROB deepen strategic partnership",
+   "source": "https://www.durr.com/en/media/feed.rss",
+   "date": "Thu, 20 Mar 2025 16:19:00 +0100",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-and-univercell-test-dry-coating-technology-for-battery-cells-144220",
    "title": "Dürr and UniverCell test dry coating technology for battery cells Read more",
    "source": "https://www.durr.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Dürr and UniverCell test dry coating technology for battery cells",
    "published": "2026-12-17",
@@ -48,8 +300,8 @@
    "source": "https://www.durr.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Major investment at Dürr headquarters: Groundbreaking for the Heinz Dürr Innovation Center",
    "published": "2026-11-27",
@@ -66,8 +318,8 @@
    "source": "https://www.durr.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Dürr delivers 20,000th painting robot",
    "published": "2026-11-02",
@@ -77,231 +329,6 @@
    "topic": false,
    "digest": "e2eb75780c3439b079c5381831d873b3fffdd07cd04d391c6868ad95d90745c4",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-receives-the-e-mobility-production-award-2026-for-its-xcellify-dc-dry-coating-technology-143916",
-   "title": "Dürr receives the E-Mobility Production Award 2026 for its X.Cellify DC dry coating technology Read more",
-   "source": "https://www.durr.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/new-ecometer-xs-dosing-system-applies-the-smallest-quantities-of-adhesives-and-sealants-new6ac37671eae31228367158",
-   "title": "New EcoMeter XS dosing system applies the smallest quantities of adhesives and sealants Read more",
-   "source": "https://www.durr.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerrs-ecors-generation-2-combines-process-quality-and-flexibility-in-the-paint-shop-143819",
-   "title": "Dürr's EcoRS Generation 2 combines process quality and flexibility in the paint shop Read more",
-   "source": "https://www.durr.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-equips-new-electric-car-plant-with-state-of-the-art-final-assembly-technology-143720",
-   "title": "Dürr equips new electric car plant with state-of-the-art final assembly technology Read more",
-   "source": "https://www.durr.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/newsletter-registration",
-   "title": "Newsletter Keep up to date with the latest news on our products, services, special projects and events Subscribe",
-   "source": "https://www.durr.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/ecogun-ace-pro-improves-industrial-paint-application-98797",
-   "title": "",
-   "source": "https://www.durr.com/en/media",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/cpm-and-olpiduerr-merge-to-form-duerr-systems-italy-spa-96943",
-   "title": "",
-   "source": "https://www.durr.com/en/media",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-builds-turnkey-paint-shop-for-pt-handal-indonesia-motor-95158",
-   "title": "",
-   "source": "https://www.durr.com/en/media",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-delivers-turnkey-paint-shop-for-thanh-cong-groups-landmark-skoda-plant-in-vietnam-95034",
-   "title": "",
-   "source": "https://www.durr.com/en/media",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/more-innovation-with-70-percent-less-energy-consumption-94937",
-   "title": "More innovation with 70 percent less energy consumption",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Tue, 07 Oct 2025 08:00:00 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/xcellify-dc-enables-dry-coating-with-free-standing-film-94934",
-   "title": "X.Cellify DC enables dry coating with free-standing film",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Mon, 06 Oct 2025 09:04:02 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-building-a-co2-efficient-paint-shop-as-a-turnkey-project-for-volkswagen-94466",
-   "title": "Dürr building a CO2-efficient paint shop as a turnkey project for Volkswagen",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Mon, 01 Sep 2025 09:00:00 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-and-chinas-automotive-industry-three-decades-of-partnership-94407",
-   "title": "Dürr and China's automotive industry: three decades of partnership",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Wed, 30 Jul 2025 08:54:00 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/partnership-between-duerr-and-cetec-expands-the-range-of-liquid-painting-solutions-for-industries-93878",
-   "title": "Partnership between Dürr and Cetec expands the range of liquid painting solutions for industries",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Tue, 15 Jul 2025 08:26:00 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-celebrates-partnership-with-selettra-and-designs-new-technology-solutions-93818",
-   "title": "Dürr celebrates partnership with Selettra and designs new technology solutions",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Wed, 02 Jul 2025 08:00:00 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-group-sells-its-environmental-technology-business-to-stellex-capital-management-93806",
-   "title": "Dürr Group sells its environmental technology business to Stellex Capital Management",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Mon, 30 Jun 2025 08:14:11 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-expands-training-center-in-bietigheim-bissingen-93768",
-   "title": "Dürr expands training center in Bietigheim-Bissingen",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Wed, 25 Jun 2025 13:07:00 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-develops-vertical-high-tech-farm-93568",
-   "title": "Dürr develops vertical high-tech farm",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Wed, 11 Jun 2025 09:00:00 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/more-innovation-on-50-percent-less-production-space-93512",
-   "title": "More innovation on 50 percent less production space",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Tue, 03 Jun 2025 16:56:00 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerrs-19000th-robot-to-be-delivered-to-byds-first-european-plant-93481",
-   "title": "Dürr’s 19,000th robot to be delivered to BYD's first European plant",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Thu, 22 May 2025 09:00:00 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerr-expands-ecoprowet-pretreatment-system-to-include-cathodic-electrocoating-93429",
-   "title": "Dürr expands EcoProWet pretreatment system to include cathodic electrocoating",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Tue, 06 May 2025 10:07:00 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/duerrs-revolutionary-booth-concept-ecoprobooth-honored-with-pace-pilot-award-2025-93074",
-   "title": "Dürr's revolutionary booth concept EcoProBooth honored with Pace Pilot Award 2025",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Thu, 17 Apr 2025 15:12:00 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/efficient-environmental-technology-oxix-re-system-from-duerr-purifying-solvent-laden-exhaust-air-at-orafol-93020",
-   "title": "Efficient environmental technology: Oxi.X RE system from Dürr purifying solvent-laden exhaust air at Orafol",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Wed, 02 Apr 2025 10:15:00 +0200",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/dxq-solution-saves-energy-through-more-flexible-temperature-and-humidity-control-92960",
-   "title": "DXQ solution saves energy through more flexible temperature and humidity control",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Thu, 27 Mar 2025 09:00:00 +0100",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.durr.com/en/media/news/news-detail/view/production-technology-for-battery-cells-duerr-and-grob-deepen-strategic-partnership-93524",
-   "title": "Production technology for battery cells: Dürr and GROB deepen strategic partnership",
-   "source": "https://www.durr.com/en/media/feed.rss",
-   "date": "Thu, 20 Mar 2025 16:19:00 +0100",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

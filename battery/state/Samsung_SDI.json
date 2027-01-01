@@ -8,7 +8,7 @@
    "source": "https://www.samsungsdi.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "",
@@ -28,7 +28,7 @@
    "source": "https://www.samsungsdi.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "",
@@ -45,8 +45,8 @@
    "source": "https://www.samsungsdi.com/",
    "date": "2022-08-16",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "HTTP_404",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01"
   },
   "https://www.samsungsdi.com/ir/sdi_now/news_view.html": {
@@ -54,8 +54,9 @@
    "source": "https://www.samsungsdi.com/ir/financial/index.html",
    "date": "2022-08-16",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "known",
+   "check": "HTTP_404",
+   "attempt": "2027-01-01"
   }
  }
 }

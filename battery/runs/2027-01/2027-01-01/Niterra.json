@@ -7,7 +7,7 @@
  "issues": [],
  "checks": {
   "parsed": 3,
-  "pending": 30
+  "pending": 132
  },
  "day": "2027-01-01",
  "gap": 0,
@@ -23,13 +23,321 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.niterragroup.com/resource/pdf/multi_stakeholder.pdf",
+   "title": "Multi-Stakeholder Policy",
+   "source": "https://www.niterragroup.com/english/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "43726ab2c7e1788e7d3c15623b4e07b5063780830e43c5cbc8ef5e5a18529b17",
+    "pages": 3,
+    "hashes": [
+     "62dc24410f4d0612749d48d2487c985469608120fe833fce3f310eac4b7018f8",
+     "734d0ffecd4de9326313cad2823417a80019be00448b9b9374c68234d2a0e775",
+     "5a8dd45e2e31784ada47c7471966461abc60803cdab725a58b7dcc4a6260a295"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "aca8223fc3eb08d240d91eeba0be1ea999d3bf949bd54acdbeff7222e9aa298c",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2026.html",
+   "title": "2026",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "News",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "7b31f452b12d07fed1c74a09ba3d925b8d336e0b3666cc215f5f0f1620db7a4a",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2025.html",
+   "title": "2025",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "News",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "9a04349f3b6fab17d8dc9dfdc74dc985f88ad98e51bc29fc8dfa43f318a5389d",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2024.html",
+   "title": "2024",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2023.html",
+   "title": "2023",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2022.html",
+   "title": "2022",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2021.html",
+   "title": "2021",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2020.html",
+   "title": "2020",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2019.html",
+   "title": "2019",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2018.html",
+   "title": "2018",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2017.html",
+   "title": "2017",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2016.html",
+   "title": "2016",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2015.html",
+   "title": "2015",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2014.html",
+   "title": "2014",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2013.html",
+   "title": "2013",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2012.html",
+   "title": "2012",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2011.html",
+   "title": "2011",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2010.html",
+   "title": "2010",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2009.html",
+   "title": "2009",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2008.html",
+   "title": "2008",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2007.html",
+   "title": "2007",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2006.html",
+   "title": "2006",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/2005.html",
+   "title": "2005 and earlier",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/detail/0003750.html",
+   "title": "2026年12月23日 イベント 「東京オートサロン2027」出展のお知らせ（2027年1月15日～1月17日）",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-12-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/detail/0003724.html",
+   "title": "2026年11月06日 トピックス 創立90周年を記念した特別動画を公開",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-11-06",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/105f4b44588793c6e38ece88b56fb643.pdf",
+   "title": "2026年10月30日 企業情報 役員所管業務変更ならびに人事異動について 101.6KB",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-10-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/detail/003142.html",
+   "title": "2026年10月29日 トピックス Announcement of Publication of \"Niterra Report 2026\"",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-10-29",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/detail/003141.html",
+   "title": "2026年10月14日 サステナビリティ 第14回 日本特殊陶業ファミリーミュージカル 12月26日（土）に開催、3,600名を無料でご招待",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-10-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/english/news/detail/003140.html",
+   "title": "On October 1, 2026, NGK Spark Niterra Co., Ltd. published its \"Health White Paper 2026\" for sustainability.",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-10-01",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/b44a72ad9802fd45156ce2aff96f6829.pdf",
+   "title": "September 30, 2026 Company information Regarding personnel changes 89.7KB",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-09-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.niterragroup.com/english/news/detail/0003731.html",
    "title": "2026年11月16日 トピックス 日本特殊陶業、創立90周年の感謝を込め「可搬型SOFC発電機」を 7自治体へ寄贈  ～独自技術を結集した\"静かで途切れない自律電源\"で、地域の防災力向上に貢献～",
    "source": "https://www.niterragroup.com/english/",
    "date": "2026-11-16",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "日本特殊陶業、創立90周年の感謝を込め「可搬型SOFC発電機」を 7自治体へ寄贈 ～独自技術を結集した\"静かで途切れない自律電源\"で、地域の防災力向上に貢献～",
    "published": null,
@@ -46,8 +354,8 @@
    "source": "https://www.niterragroup.com/english/",
    "date": "2026-11-11",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Announcement of the Renewal of  Corporate Website",
    "published": null,
@@ -64,8 +372,8 @@
    "source": "https://www.niterragroup.com/english/",
    "date": "2026-11-09",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "ff84f3c294ebf6f81c4f426d60d5cc7b10494a34c1f25aa4a3fdbf0feaebaaa8",
@@ -88,274 +396,922 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://www.niterragroup.com/resource/pdf/multi_stakeholder.pdf",
-   "title": "Multi-Stakeholder Policy",
-   "source": "https://www.niterragroup.com/english/",
+   "url": "https://www.niterragroup.com/news/upload/8bf3cd19e1b066ce03b23f9d9e35c5c8.pdf",
+   "title": "2026年09月16日 その他 【日本特殊陶業・日立プラントサービス・高圧ガス工業】工場から排出されるCO₂の液化・利活用実証試験を開始～来春の商用提供開始に向け、装置販売から液化CO₂のサプライチェーンまでの一貫体制を構築～ 423.7KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2026.html",
-   "title": "2026",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/9a99024723bbe56da4164a9a34c96cc6.pdf",
+   "title": "2026年06月30日 企業情報 人事異動について 92.0KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2025.html",
-   "title": "2025",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/610b8488a17750f493ac402c14793a53.pdf",
+   "title": "2026年03月23日 イベント 「第53回 東京モーターサイクルショー 2026」出展のお知らせ（2026年3月27日～3月29日） 319.9KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2024.html",
-   "title": "2024",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/879f9ab355a87590e9a1ab4aa3801373.pdf",
+   "title": "2026年03月19日 企業情報 「令和7年度Nextなでしこ共働き・共育て支援企業」に初選定 196.2KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2023.html",
-   "title": "2023",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/b08e4ab72c0143f70d393f0f7c77fc59.pdf",
+   "title": "2026年03月18日 トピックス 2026 第110回インディ500に参戦するレーシングドライバー 佐藤琢磨選手へのスポンサー契約を継続 188.1KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2022.html",
-   "title": "2022",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/d6586afab130f9ea342aa9bdd3c19beb.pdf",
+   "title": "2026年03月12日 イベント 2026年 全日本スーパーフォーミュラ選手権 第4戦・第5戦に冠スポンサーとして協賛 168.0KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2021.html",
-   "title": "2021",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/bdefe8cf92d2eccc4c351826b824ffca.pdf",
+   "title": "2026年03月09日 企業情報 「健康経営銘柄」に2度目の選定、「健康経営優良法人（ホワイト500）」に9度目の認定 253.5KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2020.html",
-   "title": "2020",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/dcba045860b12cc56c19392b2548db7f.pdf",
+   "title": "2026年02月26日 サステナビリティ S&P Global社による「The Sustainability Yearbook 2026」にて5年連続「Yearbook Member」に選定 169.3KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2019.html",
-   "title": "2019",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/20260226_Niterra Selected for Fifth Consecutive Year as Member of S&P Global's Sustainability Yearbook 2026v2.pdf",
+   "title": "2026年02月26日 サステナビリティ Niterra Selected for Fifth Consecutive Year as Member of S&P Global's Sustainability Yearbook 2026 214.8KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2018.html",
-   "title": "2018",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/91538f2407519e5201a55e4f1fd3a43a.pdf",
+   "title": "2026年02月24日 企業情報 組織変更ならびに役員所管業務変更、人事異動について 231.1KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2017.html",
-   "title": "2017",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/ceef6f6de9ea2fa04d8f364f7abef0c9_1.pdf",
+   "title": "2026年02月12日 イベント 【株式会社Niterra AQUA】「国際水産養殖技術展（第23回シーフードショー大阪）」出展のお知らせ（2026年2月25日・26日） 319.2KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2016.html",
-   "title": "2016",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/963d98f0e7dfb2a90ecdaa162757a0fb.pdf",
+   "title": "2026年02月04日 トピックス 2026年シーズン SUPER GT GT500クラス「NISMO」とスポンサー契約を締結 460.3KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2015.html",
-   "title": "2015",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/a7450d420604ad31d9973855872f0f8f.pdf",
+   "title": "2026年01月30日 企業情報 組織変更ならびに役員所管業務変更、人事異動について 117.4KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2014.html",
-   "title": "2014",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/3a248fc31ec066f5e3a915066b0ce3ed.pdf",
+   "title": "2026年01月14日 イベント 「TechGALA Japan 2026」協賛・出展のお知らせ（2026年1月27日～1月29日） 346.6KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2013.html",
-   "title": "2013",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/dbefd847b1ab0665cb6e0813ddb8ca18.pdf",
+   "title": "2026年01月12日 サステナビリティ 当社主催ファミリーミュージカルに対し名古屋市から感謝状 324.5KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2012.html",
-   "title": "2012",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/550560f69855b7ffdc695b28377cc8e6_1.pdf",
+   "title": "2026年01月08日 イベント 【日本特殊陶業株式会社、NTKセラミック株式会社共同出展】「第40回ネプコンジャパン」出展のお知らせ（2026年1月21日～1月23日） 225.1KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2011.html",
-   "title": "2011",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/85e7c54fc804e80eb6e33a55efc6146d.pdf",
+   "title": "2026年01月05日 トピックス 2026年 年頭挨拶 141.5KB",
+   "source": "https://www.niterragroup.com/english/news/2026.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2010.html",
-   "title": "2010",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/0e4c032b14991f69df6f6a64a705e7fa.pdf",
+   "title": "December 26, 2025 Company information Regarding personnel changes 86.3KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2009.html",
-   "title": "2009",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/f2209f662b5b3e9f4807b2d5b1f5c297.pdf",
+   "title": "December 25, 2025 event Announcement of our participation in \"Tokyo Auto Salon 2026\" (January 9th - January 11th, 2026) 347.2KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2008.html",
-   "title": "2008",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/775dfba6c686c75cb9f6ba94773a9fba.pdf",
+   "title": "2025年12月25日 トピックス Announcement of Publication of \"Niterra Report 2025\" 321.2KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2007.html",
-   "title": "2007",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/270573ea02c630e2b655196413bf5d4e_1.pdf",
+   "title": "December 18, 2025 Topics: \"What is Niterra?\" Niterra Group Business Introduction Video Released - Introducing the Niterra Group's initiatives from the perspectives of our group's focus domains: \"Mobility,\" \"Sem",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2006.html",
-   "title": "2006",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/3a0a566b847baed59927923fc2c279f3.pdf",
+   "title": "On December 17, 2025, we were selected for the A List, the highest rating in the Sustainability CDP Climate Change Disclosure category. 169.1KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/2005.html",
-   "title": "2005 and earlier",
-   "source": "https://www.niterragroup.com/english/news/",
+   "url": "https://www.niterragroup.com/news/upload/7d8e4a76d188f19a6594076724203af1.pdf",
+   "title": "December 16, 2025 Topics Announcement of the publication of the integrated report \"Niterra Report 2025\" 257.2KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/detail/0003750.html",
-   "title": "2026年12月23日 イベント 「東京オートサロン2027」出展のお知らせ（2027年1月15日～1月17日）",
-   "source": "https://www.niterragroup.com/english/news/",
-   "date": "2026-12-23",
+   "url": "https://www.niterragroup.com/news/upload/7ea0126c88c115cf1d561d0924fce405.pdf",
+   "title": "On December 4, 2025, the company was awarded 4 stars for the sixth consecutive year in the Nikkei Sustainable Comprehensive Survey, SDGs Management Edition. 353.6KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/detail/0003724.html",
-   "title": "2026年11月06日 トピックス 創立90周年を記念した特別動画を公開",
-   "source": "https://www.niterragroup.com/english/news/",
-   "date": "2026-11-06",
+   "url": "https://www.niterragroup.com/news/upload/2e11320dfb3c56463b491d07884a0e2c.pdf",
+   "title": "November 28, 2025 Company information Regarding personnel changes 85.0KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/news/upload/105f4b44588793c6e38ece88b56fb643.pdf",
-   "title": "2026年10月30日 企業情報 役員所管業務変更ならびに人事異動について 101.6KB",
-   "source": "https://www.niterragroup.com/english/news/",
-   "date": "2026-10-30",
+   "url": "https://www.niterragroup.com/news/upload/cdbf70d24b6072187b85f7690516a102.pdf",
+   "title": "November 17, 2025 Sustainability Regarding continued support for the traditional craft \"Wajima lacquerware\" 210.4KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/detail/003142.html",
-   "title": "2026年10月29日 トピックス Announcement of Publication of \"Niterra Report 2026\"",
-   "source": "https://www.niterragroup.com/english/news/",
-   "date": "2026-10-29",
+   "url": "https://www.niterragroup.com/news/upload/94eca1399d9706582dec89f296212774.pdf",
+   "title": "November 6, 2025 Company information Announcement of the formulation of the \"Medium-Term Management Plan 2030\" 279.0KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/detail/003141.html",
-   "title": "2026年10月14日 サステナビリティ 第14回 日本特殊陶業ファミリーミュージカル 12月26日（土）に開催、3,600名を無料でご招待",
-   "source": "https://www.niterragroup.com/english/news/",
-   "date": "2026-10-14",
+   "url": "https://www.niterragroup.com/news/upload/20251106_Announcement of Formulation of the Mid-Term Management Plan 2030_rev3.pdf",
+   "title": "2025年11月06日 企業情報 Announcement of the Formulation of the \"Medium-Term Management Plan 2030\" 341.3KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/english/news/detail/003140.html",
-   "title": "On October 1, 2026, NGK Spark Niterra Co., Ltd. published its \"Health White Paper 2026\" for sustainability.",
-   "source": "https://www.niterragroup.com/english/news/",
-   "date": "2026-10-01",
+   "url": "https://www.niterragroup.com/news/upload/a659ffd9280edf5f2fa15a02265ac2c2.pdf",
+   "title": "October 31, 2025 Company information Regarding personnel changes 96.2KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
   },
   {
-   "url": "https://www.niterragroup.com/news/upload/b44a72ad9802fd45156ce2aff96f6829.pdf",
-   "title": "September 30, 2026 Company information Regarding personnel changes 89.7KB",
-   "source": "https://www.niterragroup.com/english/news/",
-   "date": "2026-09-30",
+   "url": "https://www.niterragroup.com/news/upload/aaa66a925156a57aeafc605ca2780c09_1.pdf",
+   "title": "October 24, 2025 Topics \"Designing a Future Society Where Life Shines\" - As the Osaka-Kansai Expo 2025 concludes, we express our deepest gratitude for your visit to see the Niterra Group's challenges and initia",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/20251024_Deep Gratitude for Visiting the Niterra Group's Challenge and Future Initiatives.pdf",
+   "title": "2025年10月24日 トピックス Niterra Group Outlines Future Initiatives Following Conclusion of Expo 2025 in Osaka, Kansai, Japan - The Group participated in the Expo with a display on Challenge and Future Initiatives in t",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/f11d7b04cdd00d2255aeddf93b18620d.pdf",
+   "title": "October 22, 2025 event Announcement of participation in \"JAPAN MOBILITY SHOW 2025\" (October 30th - November 9th, 2025) 359.0KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/047d9b16435484ebba9e560cf328b7f6.pdf",
+   "title": "October 8, 2025 Sustainability: The 13th Niterra Co., Ltd. Plug Family Musical will be held on Saturday, December 20th, with 3,600 people invited free of charge. 698.1KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/cf30ba67c42aa75e078346d8e0d2800c.pdf",
+   "title": "On October 2, 2025, NGK Spark Niterra Co., Ltd. published its \"Health White Paper 2025\" as part of its sustainability initiatives. 2,696.4KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/51db358fcbbe583d437ef84cc8658e56.pdf",
+   "title": "October 1, 2025 - Announcement of job offer for top athlete, archer Yuya Funahashi. 5,535.7KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/4d24570a51908164f374d4245a2688da.pdf",
+   "title": "September 30, 2025 Company information Organizational changes and personnel transfers 129.2KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/811b849e203263e04116bca36c49aa5c.pdf",
+   "title": "September 29, 2025 Topics: NGK Niterra Co., Ltd. signs Platinum Partner agreement with Toshiba Brave Lupus Tokyo for the 2025-26 season. 376.9KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/aa72d324325530715077a576b97cf48b_2.pdf",
+   "title": "Changes to the duties of executives responsible for corporate information, effective September 22, 2025. 128.5KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/beae392b02b3beb38263f4397ca2cf30.pdf",
+   "title": "September 16, 2025 Topics: Our company's athlete employee, Ruka Uehara, wins a silver medal in the women's team event at the Archery World Championships. 531.8KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/824748d01f52c1f2b9b462d206bde9d0.pdf",
+   "title": "On September 10, 2025, a Memorandum of Understanding (MOU) was signed to agree to the development and demonstration of a solid oxide electrolytic device for green ammonia synthesis in Poland . The SOEC demonstr",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/20250910_Niterra Co., Ltd. Signs a Memorandum of Understanding for a Demonstration Project aimed at Developing Solid Oxide Electrolysis Cells (SOEC) for Green Ammonia Synthesis in Poland.pdf",
+   "title": "2025年09月10日 その他 Niterra Co., Ltd. Signs a Memorandum of Understanding (MOU) for a Demonstration Project aimed at Developing Solid Oxide Electrolysis Cells (SOEC) for Green Ammonia Synthesis in Poland 420.0KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/4094e9c9c28485f402a06c073e4107b0.pdf",
+   "title": "September 9, 2025 - Corporate Information: Niterra Group Establishes New Company \"Niterra Electric Power Co., Ltd.\" - Contributing to Carbon Neutrality in Local Communities through \"Local Production and Consump",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/11e1220d1a5807103ed386ad45392217.pdf",
+   "title": "September 4, 2025 event Announcement of participation in \"CCUS EXPO ~Exhibition on CO2 Separation, Capture, Utilization, and Storage Technologies~\" (September 17th - September 19th, 2025) 346.0KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/d7e78385a8c467f97039c549cf5c0128_1.pdf",
+   "title": "July 25, 2025 Sustainability Selected for the iSTOXX MUTB Japan Platinum Career 150 Index for the third consecutive year. 179.4KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/742496b8870dc0b0a91db7ffb2df80c1.pdf",
+   "title": "July 17, 2025 Sustainability CDP's \"Supplier Engagement Assessment\" awards the highest rating, \"Supplier Engagement Leader,\" for the first time. 196.7KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/cd677ec5ab507ff8f9034d96fb546de3.pdf",
+   "title": "July 17, 2025 Sustainability Selected for the global ESG index \"FTSE4Good Index Series\" for the 23rd consecutive year, and continuously selected as a constituent stock of all ESG indices adopted by GPIF (Govern",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/b2315c52bff258993ad45d52ea89eddb.pdf",
+   "title": "On July 17, 2025, the company received a \"Silver\" rating for the third consecutive year in a sustainability survey conducted by EcoVadis. 171.9KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/20250717_Niterra Receives Silver Rating in EcoVadis Sustainability Assessment for the Third Consecutive Year.pdf",
+   "title": "2025年07月17日 サステナビリティ Niterra Co., Ltd. Receives Silver Rating in EcoVadis Sustainability Assessment for the Third Consecutive Year 271.2KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/20250717_Niterra Selected as Recipient of the Global ESG Index FTSE4Good Index Series for the 23rd Consecutive Year.pdf",
+   "title": "2025年07月17日 サステナビリティ Niterra Co., Ltd. Selected as Recipient of the Global ESG Index FTSE4Good Index Series for the 23rd Consecutive Year 273.6KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/20250717_Niterra Receives for the First Time as a Supplier Engagement Leader, the Highest Rating in CDP's Supplier Engagement Rating.pdf",
+   "title": "2025年07月17日 サステナビリティ Niterra Co., Ltd. Receives for the First Time as a Supplier Engagement Leader, the Highest Rating in CDP's Supplier Engagement Rating 457.8KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/201010a10517145232dd0c8c6ca5ce99.pdf",
+   "title": "July 15, 2025 Sustainability Selected as a climate change leader company in the Asia Pacific region for the third consecutive year. 157.6KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/250715_Niterra Co., Ltd. Selected as an Asia-Pacific Climate Change Leader_Rev.2.pdf",
+   "title": "2025年07月15日 サステナビリティ Niterra Co., Ltd. Selected as an Asia-Pacific Climate Change Leader For the Third Consecutive Year 434.1KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/0daa02317143c2729171e18a7a807fa0_1.pdf",
+   "title": "July 1, 2025 Topics We are a Gold Sponsor of the Marathon Festival Nagoya-Aichi 2026. 122.2KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/35e0a06ad558db42403386e58bc96d43.pdf",
+   "title": "Notice of discontinuation of the \"DoctorLink\" product service on June 30, 2025. 124.7KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/a2a969d98a8fbd2e0737b442d838f41e.pdf",
+   "title": "June 30, 2025 Company information Regarding personnel changes 117.1KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/c3224a80d474ae882657eb99d09122c5_5.pdf",
+   "title": "June 19, 2025 Sustainability Selected as a constituent stock of the ESG index \"SOMPO Sustainability Index\" for the sixth consecutive year. 151.1KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/e259a7c568f08393ea6549b13074d936_3.pdf",
+   "title": "June 19, 2025 Sustainability Received the highest \"AAA\" rating in the MSCI ESG Ratings for the third consecutive year. 170.8KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/2bf1e2c58a44045ff9222ec7f1c18d07.pdf",
+   "title": "2025年06月19日 サステナビリティ Niterra Co., Ltd. Awarded Top \"AAA\" Rating in MSCI ESG (Environmental, Social, and Governance) for the Third Consecutive Year 248.3KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/e8a5d511b7364719597ca2ef2dfe2949.pdf",
+   "title": "Changes to the duties of executives responsible for corporate information, effective June 2, 2025 130.8KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/2163eabc7aecbe3a8f2dc0f9c19a7f62.pdf",
+   "title": "June 2, 2025 Corporate Information: Announcement of Completion of Share Acquisition of Toshiba Materials Corporation 102.9KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/3ea9d51a7bb8e12e870552457b2748f7.pdf",
+   "title": "2025年06月02日 企業情報 Notice Concerning the Completion of the Acquisition of Shares of  Toshiba Materials Co., Ltd. 228.8KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/64a52a7d65ac580a8b7f4bc06d8cf053.pdf",
+   "title": "May 30, 2025 Company information Organizational changes and personnel transfers 135.5KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/cab92460daf8150a83a674eba6baabb4.pdf",
+   "title": "May 29, 2025 Other [Niterra Co., Ltd. Plug Co., Ltd. and Hitachi Plant Services Co., Ltd.] Agreement to begin demonstration test of liquefaction and utilization of CO₂ emitted from factories ~ Aiming to capture",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/4504f5b4ecf162fc07d4972e24d8fb3c_1.pdf",
+   "title": "May 29, 2025 Sustainability: Continuing support for Niterra Co., Ltd. Spark Plug's IoT smart trash can \"SmaGO\" 765.6KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/3d522834ef7b91154703c8a37f676e59.pdf",
+   "title": "2025年05月29日 その他 Niterra and Hitachi Plant Service Agree to Begin Demonstration Test for Liquefaction and Utilization of CO2 Emitted from Factories - Aiming to recover and liquefy up to 3 tons of CO2 per day fro",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/20250521AXIA%20EXPO%20rev5.pdf",
+   "title": "May 21, 2025 event Announcement of our participation in \"AXIA EXPO 2025\" (June 4th - June 6th, 2025) 186.9KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/bc2e5f5d5bd9e961bd6aa2d276bc45c8.pdf",
+   "title": "Announcement of participation in the \"Automotive Engineering Exposition 2025 YOKOHAMA\" event (May 21st - May 23rd, 2025 ) 415.3KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/f212aad3cef8127f93cb72b0d5011538.pdf",
+   "title": "April 10, 2025 event Announcement of participation in \"SHINAGAWA TECH SHOWCASE\" - Three days to experience cutting-edge technology and design the future (April 16th - April 18th, 2025) 402.8KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/9a658c35ef6e00982c25cd79774eb34a.pdf",
+   "title": "We will be exhibiting at the Aichi Expo 2025 \"Play and Learning Experience Field\" event on April 8th, 2025 ! ~April 29th, 2025 (Tuesday, National Holiday) at Aichi Expo Memorial Park~ 311.9KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/c6cd57bbc577a2e2f15e59117e293375.pdf",
+   "title": "April 8, 2025 - Corporate Information: SCSK and Niterra Co., Ltd., Ltd. agree to establish a joint venture to promote the medium- to long-term transformation of Niterra Co., Ltd. Plug's IT operations - A challe",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/20250408_SCSK and Niterra Agree to Establish Joint Venture_r1.pdf",
+   "title": "2025年04月08日 企業情報 SCSK and Niterra Establish Joint Venture to Drive Operations and Future Growth within the Manufacturing Industry 259.6KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/4925d62fd766f8a20b6849a8d0e1b20d.pdf",
+   "title": "April 1, 2025 Topics: 2025 New Employee Welcome Ceremony - President's Address 181.2KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/57a7c940878ff04756d86abb53c91d9d.pdf",
+   "title": "Notice Regarding the Transfer of Shares of a Consolidated Subsidiary ( April 1, 2025) 186.1KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/20250401_Notice Regarding the Transfer of Shares of a Consolidated Subsidiary_r1.pdf",
+   "title": "2025年04月01日 企業情報 Notice Regarding the Transfer of Shares of a Consolidated Subsidiary 265.4KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/6e5b777352af4c60c5eb29492a0ad4ac.pdf",
+   "title": "March 31, 2025 Company information Regarding some changes to personnel transfers 123.5KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/f679bfe62f0ddc701713cdacb7375518.pdf",
+   "title": "March 27, 2025 Other [MORIMURA SOFC TECHNOLOGY Co., Ltd.] Development of a compact, highly efficient monogeneration SOFC system - A next-generation power generation system anticipating the arrival of a hydrogen",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/20250327_Development of a Compact, High-Efficiency Monogenerator SOFC System_rev2.pdf",
+   "title": "2025年03月27日 その他 【MORIMURA SOFC TECHNOLOGY Co., Ltd.】Development of a Compact, High-Efficiency Mono-Generation SOFC System - A Next-Generation Power Generation System for the Coming Hydrogen Society - 391.2KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/0ba2b33b88a90d726ee36331966e9f94.pdf",
+   "title": "March 25, 2025: Corporate Information - Selected as a \"Nadeshiko Brand\" company for fiscal year 2024 as a company promoting the advancement of women. 314.8KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/b10abe6873f294e907d85def59da9627.pdf",
+   "title": "March 21, 2025 event Announcement of our participation in the 52nd Tokyo Motorcycle Show (March 28th - March 30th, 2025) 355.7KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/d1ef1949c483baa6205f6b109f727c11_2.pdf",
+   "title": "On March 17, 2025, we were selected as a \"Yearbook Member\" for the fourth consecutive year in \"The Sustainability Yearbook 2025\" by S&P Global. 218.7KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/20250317_Niterra Selected for Fourth Consecutive Year as Member of S&P Global's Sustainability Yearbook 2025.pdf",
+   "title": "2025年03月17日 サステナビリティ Niterra Selected for Fourth Consecutive Year as Member of S&P Global's Sustainability Yearbook 2025 176.6KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/f3e21ab2b445faaae1ced79af1614058.pdf",
+   "title": "March 12, 2025 Topics 2025: Sponsorship agreement with racing driver Takuma Sato, who will compete in the 109th Indy 500, will be continued. 282.9KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/7b954e692475c9d4536953e473de21e3.pdf",
+   "title": "On March 10, 2025, the company received its \"Health and Productivity Management Outstanding Organization (White 500)\" designation for the fourth consecutive year and eighth time overall. 142.4KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/65bde3d9017cd82e15665ee2776eecd8.pdf",
+   "title": "March 10, 2025 Topics: NGK Niterra Co., Ltd. Co., Ltd. unveils full details of its Osaka-Kansai Expo exhibit! ~Revealed at the \"City of the Future\" Pavilion completion ceremony on March 10~ 608.1KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/20250310_Niterra to Debut Entire Exhibit during Final Ceremony at Expo Osaka, Kansai, Japan.pdf",
+   "title": "2025年03月10日 トピックス Niterra to Debut Entire Exhibit during Final Ceremony at Expo 2025 Osaka, Kansai, Japan 647.6KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/03fc25f27646bbd8f7b8179d5b9f5267.pdf",
+   "title": "February 14, 2025 Company information Notice of discontinuation of production and closure of the Nagoya factory 134.5KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/(REVISED)20250214_Announcement of Closure and Cessation of Production at the Nagoya Plant.pdf",
+   "title": "2025年02月14日 企業情報 Announcement of the Closure and Cessation of Production at the Nagoya Plant 428.3KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/bc997e4b2c66bdc86b3275bf6d60fb6b.pdf",
+   "title": "February 10, 2025: Opening Ceremony Held for the Sustainability \"Hydrogen Forest\" Project Demonstration Field \"SUISO no MORI hub\" - Starting Co-creation with Startups Towards the Realization of a Hydrogen Socie",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/232c3ee06dacb25d5763637f4e808abe.pdf",
+   "title": "2025年02月10日 サステナビリティ \"SUISO no MORI hub\" Opening ceremony held Starting co-creation with startups to realize a hydrogen society and carbon recycling society 589.3KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/df95011232474b2b041548fdf1c548e8.pdf",
+   "title": "February 7, 2025 : Revision of the Human Resources System for Senior Employees in Sustainability – Enabling diverse work styles and providing an environment where skills and knowledge can be fully utilized. 183",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/9b3d35a18f98d8011682878b351075bf.pdf",
+   "title": "February 5, 2025 event Announcement of our participation in \"BATTERY JAPAN Secondary Battery Exhibition\" (February 19th - February 21st, 2025) 284.1KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/961cbb0511e0b757e661781e5be7ae4b.pdf",
+   "title": "February 4, 2025 Topics: Main sponsorship contract with NISMO NDDP team in the SUPER GT GT500 class for the 2025 season will be continued. 502.7KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/04650be73b80cd7e913dc432d6b155cc.pdf",
+   "title": "On February 3, 2025, the company was certified as a \"Sports Yell Company 2025\" Bronze by the Japan Sports Agency. 216.9KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/e861df2dc1fd14ede7a7a9c54d5d241d.pdf",
+   "title": "February 3, 2025: Company Information - Renewed certification as a Nagoya City Childcare Support Company, and received the \"Grand Prize\". 293.2KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/ab1e82b50db0a949e81ee8e7e28673fa.pdf",
+   "title": "January 31, 2025 Company information Organizational changes, changes in the responsibilities of executives, and personnel changes 293.0KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/da491fdc527d7d3f82d749fd8f9b0866.pdf",
+   "title": "January 21, 2025 Sustainability \"SDGs Future Conference\" Let's interview companies working on SDGs! Niterra Niterra Co., Ltd. 2024 Edition Released 170.4KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/1d1e55b10d3c62832cca72316cefa3dd.pdf",
+   "title": "January 15, 2025 Event: Announcement of participation in the 59th Supermarket Trade Show 2025 - Aiming to promote the widespread use of desiccant air conditioners that contribute to achieving carbon neutrality ",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/be45323c8901d2ce514f77a1f91f0ad9.pdf",
+   "title": "January 10, 2025 Company Information [Niterra AQUA Co., Ltd.] Nitto Kogyo and Niterra AQUA have agreed to begin demonstration experiments of a new land-based aquaculture system that solves energy challenges. 27",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/79db4473895585f4c871803234e1662c_1.pdf",
+   "title": "January 10, 2025 event [NTK CERAMIC CO., LTD.] Announcement of participation in the 39th NEPCON Japan (January 22nd - January 24th, 2025) 267.9KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/fcf3ef72433e3a98b1bc42483f1da80d.pdf",
+   "title": "January 10, 2025: Sustainability - Letter of Appreciation from Nagoya City for Family Musical Organized by Our Company 309.1KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/17ddc8c6fb9a287ce259304b312f3e42.pdf",
+   "title": "January 9, 2025 event Announcement of the \"2025 NGK Spark Plugs All Japan Super Formula Championship Round 1 & 2\" 226.2KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.niterragroup.com/news/upload/e4dccab32a6a04496728f8464be28504_2.pdf",
+   "title": "January 6, 2025 Topics: New Year's Greetings for 2025 159.4KB",
+   "source": "https://www.niterragroup.com/english/news/2025.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
   }
  ]
 }

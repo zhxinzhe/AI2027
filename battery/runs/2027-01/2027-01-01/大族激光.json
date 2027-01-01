@@ -23,13 +23,117 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.hanslaser.com/news-expo.html",
+   "title": "展会活动",
+   "source": "https://www.hanslaser.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "展会活动 - 大族激光 - 激光打标机|切割机|焊接机|激光器 - 智能制造装备整体解决方案",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "066330131c992d4818a7315a868a4e98b4a6f6ccc42cfff173a2934bc16ffd85",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.hanslaser.com/news-bidding.html",
+   "title": "招标公告",
+   "source": "https://www.hanslaser.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "招标公告 - 大族激光 - 激光打标机|切割机|焊接机|激光器 - 智能制造装备整体解决方案",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "daafdc063858886809a9e5c57c6cb450fffffd929fcb50b2e801a7bc4325d11d",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.hanslaser.com/news-status/416.html",
+   "title": "2026-11-18 三十而“砺”丨从过去，到现在，向未来，与大族激光共成长",
+   "source": "https://www.hanslaser.com/",
+   "date": "2026-11-18",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "三十而“砺”丨从过去，到现在，向未来，与大族激光共成长",
+   "published": "2026-11-18",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "77.3%",
+    "100%",
+    "130%",
+    "112%"
+   ],
+   "topic": false,
+   "digest": "5a1c5ce47ef2396795623a4daf1928211ba2c3da592c4c4c6ffb6521bfed151a",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.hanslaser.com/news-status/412.html",
+   "title": "2026-10-16 三十而“砺”，光启新程丨大族激光2026中国国际工业博览会参展回顾",
+   "source": "https://www.hanslaser.com/",
+   "date": "2026-10-16",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hanslaser.com/news-status/409.html",
+   "title": "2026-10-21 深耕绿色制造 践行低碳发展丨大族激光获评“市级绿色工厂”",
+   "source": "https://www.hanslaser.com/",
+   "date": "2026-10-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hanslaser.com/news-status/405.html",
+   "title": "2026-09-10 破界・新生，领创版500W一体化光纤绿光激光器全球首发",
+   "source": "https://www.hanslaser.com/",
+   "date": "2026-09-10",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hanslaser.com/news-status/400.html",
+   "title": "2026-07-31 定义“最具影响力”丨大族激光荣膺维科杯 · OFweek 2026激光行业年度",
+   "source": "https://www.hanslaser.com/",
+   "date": "2026-07-31",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hanslaser.com/news-status/399.html",
+   "title": "2026-07-16 权威认可丨大族激光ESG治理双突破：评级跃升与责任",
+   "source": "https://www.hanslaser.com/",
+   "date": "2026-07-16",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.hanslaser.com/news-status.html",
    "title": "新闻中心",
    "source": "https://www.hanslaser.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "集团动态 - 大族激光 - 激光打标机|切割机|焊接机|激光器 - 智能制造装备整体解决方案",
    "published": "2026-10-29",
@@ -51,8 +155,8 @@
    "source": "https://www.hanslaser.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "分子公司动态 - 大族激光 - 激光打标机|切割机|焊接机|激光器 - 智能制造装备整体解决方案",
    "published": "2026-09-16",
@@ -69,8 +173,8 @@
    "source": "https://www.hanslaser.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "视频动态 - 大族激光 - 激光打标机|切割机|焊接机|激光器 - 智能制造装备整体解决方案",
    "published": null,
@@ -80,78 +184,6 @@
    "topic": false,
    "digest": "9a9a470f6db29203594fecfa67aba2973eed40e0fc06dde583c34255f8ef34cc",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.hanslaser.com/news-expo.html",
-   "title": "展会活动",
-   "source": "https://www.hanslaser.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hanslaser.com/news-bidding.html",
-   "title": "招标公告",
-   "source": "https://www.hanslaser.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hanslaser.com/news-status/416.html",
-   "title": "2026-11-18 三十而“砺”丨从过去，到现在，向未来，与大族激光共成长",
-   "source": "https://www.hanslaser.com/",
-   "date": "2026-11-18",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hanslaser.com/news-status/412.html",
-   "title": "2026-10-16 三十而“砺”，光启新程丨大族激光2026中国国际工业博览会参展回顾",
-   "source": "https://www.hanslaser.com/",
-   "date": "2026-10-16",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hanslaser.com/news-status/409.html",
-   "title": "2026-10-21 深耕绿色制造 践行低碳发展丨大族激光获评“市级绿色工厂”",
-   "source": "https://www.hanslaser.com/",
-   "date": "2026-10-21",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hanslaser.com/news-status/405.html",
-   "title": "2026-09-10 破界・新生，领创版500W一体化光纤绿光激光器全球首发",
-   "source": "https://www.hanslaser.com/",
-   "date": "2026-09-10",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hanslaser.com/news-status/400.html",
-   "title": "2026-07-31 定义“最具影响力”丨大族激光荣膺维科杯 · OFweek 2026激光行业年度",
-   "source": "https://www.hanslaser.com/",
-   "date": "2026-07-31",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hanslaser.com/news-status/399.html",
-   "title": "2026-07-16 权威认可丨大族激光ESG治理双突破：评级跃升与责任",
-   "source": "https://www.hanslaser.com/",
-   "date": "2026-07-16",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

@@ -8,7 +8,7 @@
    "source": "https://www.capchem.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "产品中心",
@@ -28,8 +28,8 @@
    "source": "https://www.capchem.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "关于我们",
    "published": null,
@@ -45,8 +45,8 @@
    "source": "https://www.capchem.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻中心",
    "published": null,
@@ -62,23 +62,41 @@
    "source": "https://www.capchem.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "df98211620122e712f0c5d3f1cff0d123d5ea9f412902d1328eacb5a01944ff6",
+   "last_success": "2027-01-01"
   },
   "https://www.capchem.com/News_detail/122.html": {
    "title": "",
    "source": "https://www.capchem.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d60fb5c1b6025f66b6cfc2e46669e7c531c6759255b835788fd81f9f705855fa",
+   "last_success": "2027-01-01"
   },
   "https://www.capchem.com/news/127.html": {
    "title": "原材料轮番涨价 电解液2021“能者上”",
    "source": "https://www.capchem.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.capchem.com/News_detail/119.html": {
@@ -86,7 +104,7 @@
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.capchem.com/News_detail/115.html": {
@@ -94,7 +112,7 @@
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.capchem.com/News_detail/114.html": {
@@ -102,7 +120,7 @@
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.capchem.com/News_detail/113.html": {
@@ -110,7 +128,7 @@
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.capchem.com/News_detail/112.html": {
@@ -118,7 +136,7 @@
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.capchem.com/News/1723258938509971456-0-8.html": {
@@ -126,7 +144,7 @@
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.capchem.com/News/1723258938509971456-8-8.html": {
@@ -134,7 +152,7 @@
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.capchem.com/News/1723258938509971456-16-8.html": {
@@ -142,7 +160,7 @@
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.capchem.com/News/1723258938509971456-24-8.html": {
@@ -150,7 +168,7 @@
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.capchem.com/News/1723258938509971456-128-8.html": {
@@ -158,7 +176,7 @@
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

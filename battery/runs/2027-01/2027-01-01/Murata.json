@@ -23,13 +23,393 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.murata.com/en-global/news?main=%7B9713E6C0-D5CD-460C-976D-2D1F82211523%7D",
+   "title": "Noise Suppression Products / EMI Suppression Filters / TVS Diodes (ESD Protection Devices)",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Product & Event News | Murata Manufacturing Co., Ltd.",
+   "published": "2026-09-10",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "150°C"
+   ],
+   "topic": false,
+   "digest": "5efb965cb9a63b144c08a49603673de2fa70602c7227944e16ae8ced4e0f71db",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7BE8E492A6-6185-4579-B6FE-881FFAB08B5B%7D",
+   "title": "Thermistors (Temperature Sensors, Current Control)",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Product & Event News | Murata Manufacturing Co., Ltd.",
+   "published": "2026-10-20",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "226923a2fcac5d567817875c193c916aa3f1668727ce447a63999fb81a999a8f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7BB5D856F0-B9A9-4418-B6AC-52F9667198F4%7D",
+   "title": "Sensors",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Product & Event News | Murata Manufacturing Co., Ltd.",
+   "published": "2026-11-13",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "606b8b0d67b4f10ce23e755c2d0f69c260210bb7501199ab1a8529af7f52dff4",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B7038117F-DEF2-4D4C-B0A4-924EE1004CB8%7D",
+   "title": "Timing Devices (Crystal Unit / Ceramic Resonator)",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B82BA5F97-B4AA-495D-A60E-0579542624E3%7D",
+   "title": "Sound Components (Buzzer)",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7BDB0503D4-2455-4C43-8ABA-F5FD7E664510%7D",
+   "title": "Power Products",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B0A2F09CD-E12B-46B8-AD1D-D3F4ADE4B054%7D",
+   "title": "Transformers (Murata Power Solutions Products)",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7BD2AA0632-A4F3-429C-AA61-9742F5BBF33F%7D",
+   "title": "Small Energy Devices",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B3802626C-B4ED-4953-9818-0A7FD28976FD%7D",
+   "title": "Batteries",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B3702C68F-3974-40CC-A78A-70A3A626163F%7D",
+   "title": "Micro Mechatronics",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7BCB976DE7-1CB0-4950-A89D-74865CEF3E3E%7D",
+   "title": "RFID Products",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B1FD8D76A-5880-4226-A4AE-0F01EB9152E3%7D",
+   "title": "Matching Devices",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B1ED5CA7A-E303-4B6A-B331-989355EA4079%7D",
+   "title": "Printed Circuit Products",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7BF93250AE-5FF1-4D29-86BD-7A2A6ABAECEB%7D",
+   "title": "Balun",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B8ADFCF1F-AD4E-47F9-82F5-D2E62D4FE865%7D",
+   "title": "Coupler",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B0AD98AB5-0813-4145-AD09-BF87EDB288E3%7D",
+   "title": "Filters",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7BA4460FB2-8EAE-4148-AF9E-16181A7A53E0%7D",
+   "title": "Acoustic Wave Device",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B94D0CB0C-D826-4E25-8C1E-A04ADF908834%7D",
+   "title": "Connectors",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7BCC788FA9-9B33-4685-8BB4-1A3F18756A55%7D",
+   "title": "Antennas and related products",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B363A1390-1B9E-45FA-9625-1ECA584EDF4C%7D",
+   "title": "Front End Module",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7BC8DA1886-FCFC-4D86-AED4-89DB790B7962%7D",
+   "title": "Connectivity Modules",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B39641ED6-3697-475C-B033-4AD68070C76A%7D",
+   "title": "Wireless Connectivity Platforms",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B93D4A359-155F-438F-A9C7-9B1474A85326%7D",
+   "title": "Ionizers / Active Oxygen Module (Ozonizers)",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?main=%7B656ED45A-2BEB-4EE6-808D-5D21014E5812%7D",
+   "title": "Others",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?year=2027",
+   "title": "2027",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?year=2026",
+   "title": "2026",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?year=2025",
+   "title": "2025",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?year=2024",
+   "title": "2024",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news?year=2023",
+   "title": "2023",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news/event/other/2026/1202",
+   "title": "Connecting Everything Intelligent: Murata to Showcase Intelligent System Technologies for People, Machines and Environments at CES 2027",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news/power/isolated-gate-drive-power/2026/1116",
+   "title": "Murata Introduces New Series of Isolated DC-DC Converters for High-Voltage SiC Gate Drives",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news/sensor/gyro/2026/1113-1",
+   "title": "Murata Introduces SCI36LT Intelligent IMU Integrating High-Performance MEMS, Processor and Sensor Algorithm",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news/sensor/gyro/2026/1105",
+   "title": "Murata SCH16T-K30 IMU for High-Vibration Industrial Applications",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news/connector/switchconnector/2026/1029",
+   "title": "Murata Launches World’s Smallest RF / Microwave Coaxial Connectors with a Switch, Cutting PCB Mounting Area by Approximately 40%",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news/thermistor/ntc/2026/1020",
+   "title": "Murata Develops World’s Smallest 008004-inch Size (0.25mm × 0.125mm) NTC Thermistor for Space-Constrained Temperature Sensing",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news/event/other/2026/1006",
+   "title": "Murata Brings Intelligence to Life at electronica 2026 with New Technology and Immersive Demonstrations",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news/capacitor/ceramiccapacitor/2026/0930",
+   "title": "Murata Begins Mass Production of World’s Smallest 0201-inch Size Three-Terminal Low-ESL MLCCs",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news/event/other/2026/0928",
+   "title": "Murata Showcases ‘Powering AI Scalability’ at the 2026 OCP Global Summit",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.murata.com/en-global/news/event/other/2026/0917",
+   "title": "Murata to Showcase New Sensing Frontiers at CEATEC 2026",
+   "source": "https://www.murata.com/en-global/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.murata.com/en-global/news?main=%7BB2EDB1EF-1DB0-44B9-B818-05866A874CD2%7D",
    "title": "Event",
    "source": "https://www.murata.com/en-global/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Product & Event News | Murata Manufacturing Co., Ltd.",
    "published": "2026-12-02",
@@ -46,8 +426,8 @@
    "source": "https://www.murata.com/en-global/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Product & Event News | Murata Manufacturing Co., Ltd.",
    "published": "2026-09-30",
@@ -64,8 +444,8 @@
    "source": "https://www.murata.com/en-global/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Product & Event News | Murata Manufacturing Co., Ltd.",
    "published": "2026-09-07",
@@ -75,357 +455,6 @@
    "topic": false,
    "digest": "9901e8ffca525f083ff5df837b55e01a6312bf593ab5f6af0e3b94ef9a5a1b15",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B9713E6C0-D5CD-460C-976D-2D1F82211523%7D",
-   "title": "Noise Suppression Products / EMI Suppression Filters / TVS Diodes (ESD Protection Devices)",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7BE8E492A6-6185-4579-B6FE-881FFAB08B5B%7D",
-   "title": "Thermistors (Temperature Sensors, Current Control)",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7BB5D856F0-B9A9-4418-B6AC-52F9667198F4%7D",
-   "title": "Sensors",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B7038117F-DEF2-4D4C-B0A4-924EE1004CB8%7D",
-   "title": "Timing Devices (Crystal Unit / Ceramic Resonator)",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B82BA5F97-B4AA-495D-A60E-0579542624E3%7D",
-   "title": "Sound Components (Buzzer)",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7BDB0503D4-2455-4C43-8ABA-F5FD7E664510%7D",
-   "title": "Power Products",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B0A2F09CD-E12B-46B8-AD1D-D3F4ADE4B054%7D",
-   "title": "Transformers (Murata Power Solutions Products)",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7BD2AA0632-A4F3-429C-AA61-9742F5BBF33F%7D",
-   "title": "Small Energy Devices",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B3802626C-B4ED-4953-9818-0A7FD28976FD%7D",
-   "title": "Batteries",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B3702C68F-3974-40CC-A78A-70A3A626163F%7D",
-   "title": "Micro Mechatronics",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7BCB976DE7-1CB0-4950-A89D-74865CEF3E3E%7D",
-   "title": "RFID Products",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B1FD8D76A-5880-4226-A4AE-0F01EB9152E3%7D",
-   "title": "Matching Devices",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B1ED5CA7A-E303-4B6A-B331-989355EA4079%7D",
-   "title": "Printed Circuit Products",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7BF93250AE-5FF1-4D29-86BD-7A2A6ABAECEB%7D",
-   "title": "Balun",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B8ADFCF1F-AD4E-47F9-82F5-D2E62D4FE865%7D",
-   "title": "Coupler",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B0AD98AB5-0813-4145-AD09-BF87EDB288E3%7D",
-   "title": "Filters",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7BA4460FB2-8EAE-4148-AF9E-16181A7A53E0%7D",
-   "title": "Acoustic Wave Device",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B94D0CB0C-D826-4E25-8C1E-A04ADF908834%7D",
-   "title": "Connectors",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7BCC788FA9-9B33-4685-8BB4-1A3F18756A55%7D",
-   "title": "Antennas and related products",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B363A1390-1B9E-45FA-9625-1ECA584EDF4C%7D",
-   "title": "Front End Module",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7BC8DA1886-FCFC-4D86-AED4-89DB790B7962%7D",
-   "title": "Connectivity Modules",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B39641ED6-3697-475C-B033-4AD68070C76A%7D",
-   "title": "Wireless Connectivity Platforms",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B93D4A359-155F-438F-A9C7-9B1474A85326%7D",
-   "title": "Ionizers / Active Oxygen Module (Ozonizers)",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?main=%7B656ED45A-2BEB-4EE6-808D-5D21014E5812%7D",
-   "title": "Others",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?year=2027",
-   "title": "2027",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?year=2026",
-   "title": "2026",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?year=2025",
-   "title": "2025",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?year=2024",
-   "title": "2024",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news?year=2023",
-   "title": "2023",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news/event/other/2026/1202",
-   "title": "Connecting Everything Intelligent: Murata to Showcase Intelligent System Technologies for People, Machines and Environments at CES 2027",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news/power/isolated-gate-drive-power/2026/1116",
-   "title": "Murata Introduces New Series of Isolated DC-DC Converters for High-Voltage SiC Gate Drives",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news/sensor/gyro/2026/1113-1",
-   "title": "Murata Introduces SCI36LT Intelligent IMU Integrating High-Performance MEMS, Processor and Sensor Algorithm",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news/sensor/gyro/2026/1105",
-   "title": "Murata SCH16T-K30 IMU for High-Vibration Industrial Applications",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news/connector/switchconnector/2026/1029",
-   "title": "Murata Launches World’s Smallest RF / Microwave Coaxial Connectors with a Switch, Cutting PCB Mounting Area by Approximately 40%",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news/thermistor/ntc/2026/1020",
-   "title": "Murata Develops World’s Smallest 008004-inch Size (0.25mm × 0.125mm) NTC Thermistor for Space-Constrained Temperature Sensing",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news/event/other/2026/1006",
-   "title": "Murata Brings Intelligence to Life at electronica 2026 with New Technology and Immersive Demonstrations",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news/capacitor/ceramiccapacitor/2026/0930",
-   "title": "Murata Begins Mass Production of World’s Smallest 0201-inch Size Three-Terminal Low-ESL MLCCs",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news/event/other/2026/0928",
-   "title": "Murata Showcases ‘Powering AI Scalability’ at the 2026 OCP Global Summit",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.murata.com/en-global/news/event/other/2026/0917",
-   "title": "Murata to Showcase New Sensing Frontiers at CEATEC 2026",
-   "source": "https://www.murata.com/en-global/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

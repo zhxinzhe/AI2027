@@ -23,12 +23,36 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.sunwoda.com/article/1243/9.html",
+   "title": "公司新闻 2026-10-18 可持续商业届“奥斯卡”！欣旺达入围2026年edie能源与技术大奖",
+   "source": "https://www.sunwoda.com/",
+   "date": "2026-10-18",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "可持续商业届“奥斯卡”！欣旺达入围2026年edie能源与技术大奖",
+   "published": "2026-10-18"
+  },
+  {
+   "url": "https://www.sunwoda.com/article/1242/9.html",
+   "title": "公司新闻 2026-10-17 持证启航！欣旺达高倍率船用电池获得中国船级社型式认可",
+   "source": "https://www.sunwoda.com/",
+   "date": "2026-10-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "持证启航！欣旺达高倍率船用电池获得中国船级社型式认可",
+   "published": "2026-10-17"
+  },
+  {
    "url": "https://www.sunwoda.com/article/1244/9.html",
    "title": "查看详情",
    "source": "https://www.sunwoda.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "short_body",
    "attempt": "2027-01-01",
    "heading": "安永全球产业与能源高层代表团到访欣旺达，共话储能与AIDC新机遇",
@@ -40,8 +64,8 @@
    "source": "https://www.sunwoda.com/",
    "date": "2026-07-09",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "short_body",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "欣旺达全球新总部正式启用",
    "published": "2026-07-09"
@@ -52,29 +76,11 @@
    "source": "https://www.sunwoda.com/",
    "date": "2026-10-22",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "short_body",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "携手共进 向绿而行｜连云港港口集团与欣旺达签署合作框架协议",
    "published": "2026-10-22"
-  },
-  {
-   "url": "https://www.sunwoda.com/article/1243/9.html",
-   "title": "公司新闻 2026-10-18 可持续商业届“奥斯卡”！欣旺达入围2026年edie能源与技术大奖",
-   "source": "https://www.sunwoda.com/",
-   "date": "2026-10-18",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sunwoda.com/article/1242/9.html",
-   "title": "公司新闻 2026-10-17 持证启航！欣旺达高倍率船用电池获得中国船级社型式认可",
-   "source": "https://www.sunwoda.com/",
-   "date": "2026-10-17",
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

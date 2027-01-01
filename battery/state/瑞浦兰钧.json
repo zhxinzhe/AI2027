@@ -8,8 +8,8 @@
    "source": "https://www.reptbattero.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "REPT BATTERO Selected as BESS Supplier to Lebanon’s Presidential Palace",
    "published": "2026-12-30",
@@ -31,8 +31,8 @@
    "source": "https://www.reptbattero.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "REPT BATTERO Ships 33.44 MWh of Energy Storage Containers to Support Poland’s Renewable Integration and Grid Flexibility",
    "published": "2026-12-26",
@@ -53,8 +53,8 @@
    "source": "https://www.reptbattero.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "First ESS Shipment to Australia: REPT BATTERO and South Korea’s Hyosung Heavy Industries Enter Delivery Phase",
    "published": "2026-12-25",
@@ -77,31 +77,78 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "REPT BATTERO Signs 1.1 GWh Cell Sales Agreement with India’s SPML Infra Limited",
+   "published": "2026-12-24",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1.1 GWh",
+    "314Ah",
+    "2.5 GWh",
+    "5 GWh",
+    "1,000MWh",
+    "104.4 kWh",
+    "236 GWh",
+    "33.44 MWh",
+    "1 GWh"
+   ],
+   "topic": false,
+   "digest": "11474a68491a4575019fcca6aae040bd207e7858e26a167b520fa7cd14f04eab",
+   "last_success": "2027-01-01"
   },
   "https://www.reptbattero.com/news/rept-battero-and-hanwa-sign-1-gwh-energy-storage-product-sales-agreement/": {
    "title": "",
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "REPT BATTERO and Hanwa Sign 1 GWh Energy Storage Product Sales Agreement",
+   "published": "2026-12-21",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1 GWh",
+    "33.44 MWh",
+    "1.1 GWh"
+   ],
+   "topic": false,
+   "digest": "f759c3e3d2ebf73518b8b817c61be10c3587ee7920f0857e5defe691fca65a80",
+   "last_success": "2027-01-01"
   },
   "https://www.reptbattero.com/news/rept-battero-officially-unveils-greenhut-harnessing-green-energy-to-protect-biodiversity-in-shennongjia/": {
    "title": "",
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "REPT BATTERO Officially Unveils GreenHut: Harnessing Green Energy to Protect Biodiversity in Shennongjia",
+   "published": "2026-12-12",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "43 kWh",
+    "314Ah",
+    "5,000 kWh",
+    "33.44 MWh",
+    "1.1 GWh"
+   ],
+   "topic": false,
+   "digest": "89b0b8a29f68fbe5c0e0d6f30c248aeb66f1174308177ff51e7e98d1033f4748",
+   "last_success": "2027-01-01"
   },
   "https://www.reptbattero.com/news/page/10/": {
    "title": "10",
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.reptbattero.com/news/page/11/": {
@@ -109,7 +156,7 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.reptbattero.com/news/page/12/": {
@@ -117,7 +164,7 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.reptbattero.com/news/page/13/": {
@@ -125,7 +172,7 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.reptbattero.com/news/page/14/": {
@@ -133,7 +180,7 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.reptbattero.com/news/page/15/": {
@@ -141,7 +188,7 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.reptbattero.com/news/page/16/": {
@@ -149,7 +196,7 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

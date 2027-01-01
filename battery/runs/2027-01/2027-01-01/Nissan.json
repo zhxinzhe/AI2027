@@ -28,7 +28,7 @@
    "source": "https://global.nissannews.com/en/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "NISMO Festival 2026 brings 25,000 fans together to celebrate the passion, heritage and future of Nissan motorsports",
@@ -46,7 +46,7 @@
    "source": "https://global.nissannews.com/en/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Fans unveil Nissan Formula E Team’s GEN4 livery at NISMO Festival",
@@ -61,13 +61,229 @@
    "last_success": "2027-01-01"
   },
   {
+   "url": "https://global.nissannews.com/en/releases/261203-01-e",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "All-new Nissan Elgrand named 2026-2027 Japan Car of the Year",
+   "published": "2026-12-03",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "91c858e09851a79158bd8e39e61bf8f297ce767a93d79cfb79dc9a8ce2107d61",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/nissan-invests-one-point-four-billion-in-us-manufacturing-to-power-next-generation-suvs-trucks-and-hybrids",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/nissan-expands-electrified-lineup-in-latin-america-with-two-new-models",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/261118-01-e",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/261117-01-e",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/260414-vision",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/261111-01-e",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/261217-01-e",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/nissan-production-sales-exports-nov-2026",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/261222-01-e",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/nissan-wins-the-silver-prize-at-japan-sign-design-awards-2026",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c1160e9a55/download",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c1160e9a55?gallery=release-2e38177634616927c10fc1c1160e9a55&viewallTab=photos",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c1160e9a55?gallery=release-2e38177634616927c10fc1c1160e9a55&viewallTab=videos",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/release-230c00a79622763e9c93d7c1420d86cd/download",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/release-230c00a79622763e9c93d7c1420d86cd?gallery=release-230c00a79622763e9c93d7c1420d86cd&viewallTab=photos",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/261207-01-e",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c116045120/download",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c116045120?gallery=release-2e38177634616927c10fc1c116045120&viewallTab=photos",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c11600d38f/download",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c11600d38f?gallery=release-2e38177634616927c10fc1c11600d38f&viewallTab=photos",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c11600b47f/download",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.nissannews.com/en/channels/news?selectedTabId=news-photo-galleries",
+   "title": "Galleries",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://global.nissannews.com/en/releases/the-gt-spirit-lives-on_nissan-unveils-the-new-skyline",
    "title": "",
    "source": "https://global.nissannews.com/en/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "The GT spirit lives on: Nissan unveils the new Skyline",
    "published": "2026-12-14",
@@ -77,213 +293,6 @@
    "topic": false,
    "digest": "6506d9081032665cecf5b0072ab8768aa952fc0f99d83638be21cacb3f1b94e7",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/261203-01-e",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/nissan-invests-one-point-four-billion-in-us-manufacturing-to-power-next-generation-suvs-trucks-and-hybrids",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/nissan-expands-electrified-lineup-in-latin-america-with-two-new-models",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/261118-01-e",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/261117-01-e",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/260414-vision",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/261111-01-e",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/261217-01-e",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/nissan-production-sales-exports-nov-2026",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/261222-01-e",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/nissan-wins-the-silver-prize-at-japan-sign-design-awards-2026",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c1160e9a55/download",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c1160e9a55?gallery=release-2e38177634616927c10fc1c1160e9a55&viewallTab=photos",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c1160e9a55?gallery=release-2e38177634616927c10fc1c1160e9a55&viewallTab=videos",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/release-230c00a79622763e9c93d7c1420d86cd/download",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/release-230c00a79622763e9c93d7c1420d86cd?gallery=release-230c00a79622763e9c93d7c1420d86cd&viewallTab=photos",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/261207-01-e",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c116045120/download",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c116045120?gallery=release-2e38177634616927c10fc1c116045120&viewallTab=photos",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c11600d38f/download",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c11600d38f?gallery=release-2e38177634616927c10fc1c11600d38f&viewallTab=photos",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/release-2e38177634616927c10fc1c11600b47f/download",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://global.nissannews.com/en/channels/news?selectedTabId=news-photo-galleries",
-   "title": "Galleries",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

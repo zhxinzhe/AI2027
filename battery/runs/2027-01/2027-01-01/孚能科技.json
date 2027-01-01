@@ -3,10 +3,11 @@
  "group": "国内电池",
  "sections": 2,
  "candidates": 21,
- "parsed": 3,
+ "parsed": 1,
  "issues": [],
  "checks": {
-  "parsed": 3,
+  "parsed": 1,
+  "oversize": 2,
   "pending": 18
  },
  "day": "2027-01-01",
@@ -23,13 +24,193 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.farasis.com/content/details_32_1624.html",
+   "title": "锚定双碳目标 孚能科技Wind ESG评级连续两年AA级 近日，国内权威金融数据平台万得（Wind）更新上市公司ESG评级，孚能科技连续两年获评AA级，ESG综合得分升至8.12分（10分制），在424家电气部件与设备行业的同行企业中排名第22位，跻身行业前6.37%，ESG综合管理水平持续稳定处于行业前列。 查看更多",
+   "source": "https://www.farasis.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "锚定双碳目标 孚能科技Wind ESG评级连续两年AA级 - 公司新闻 - 孚能科技 Farasis Energy",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "6.37%",
+    "41%",
+    "64%",
+    "8.4%",
+    "20%",
+    "100%"
+   ],
+   "topic": true,
+   "digest": "fb17944c3f0961c837a3b13bfddffcfed39ef6feb7111d576562bdf3501b8fcd",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.farasis.com/upload/files/20260506/2025 ESG Report.pdf",
+   "title": "2025 ESG Report",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "oversize",
+   "attempt": "2027-01-01"
+  },
+  {
+   "url": "https://www.farasis.com/upload/files/20260506/2025年ESG报告.pdf",
+   "title": "2025年ESG报告",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "oversize",
+   "attempt": "2027-01-01"
+  },
+  {
+   "url": "https://www.farasis.com/upload/newsfile/202012/16073972080dqgki3o.pdf",
+   "title": "信息披露管理办法",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/files/20251211/人权与多元化政策.pdf",
+   "title": "人权与多元化政策",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/files/20251210/董事会多元化政策.pdf",
+   "title": "董事会多元化政策",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/files/20250430/2024 ESG Report.pdf",
+   "title": "2024 ESG Report",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/files/20250430/2024年ESG报告.pdf",
+   "title": "2024年ESG报告",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/files/20241205/举报与举报人保护规定.pdf",
+   "title": "举报与举报人保护规定",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/files/20241008/孚能科技合规准则2024 Code of Compliance of Farasis 2024.pdf",
+   "title": "孚能科技合规准则",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/newsfile/202405/1716777922yudf7wnp.pdf",
+   "title": "2023 ESG Report",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/newsfile/202405/17167779031id8npy6.pdf",
+   "title": "2023年ESG报告",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/newsfile/202305/1683624803nlhz1xbk.pdf",
+   "title": "2022 ESG Report",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/newsfile/202305/1683624788oep02dxw.pdf",
+   "title": "2022年ESG报告",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/files/20260717/孚能科技职业健康安全管理声明.pdf",
+   "title": "职业健康安全管理声明",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/files/20260717/孚能科技环境管理声明.pdf",
+   "title": "环境管理声明",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/newsfile/202012/1607571463vazisici.pdf",
+   "title": "公司章程",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.farasis.com/upload/newsfile/202012/1607397218ama61vpr.pdf",
+   "title": "投资者关系管理办法",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.farasis.com/index/news/cid/33/index.html",
    "title": "新闻媒体",
    "source": "https://www.farasis.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "公司新闻 - 孚能科技 Farasis Energy",
    "published": null,
@@ -46,8 +227,8 @@
    "source": "https://www.farasis.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "孚能科技党委书记、总裁董立刚2027年新年致辞：以实干赴山海，向全球开新局 - 公司新闻 - 孚能科技 Farasis Energy",
    "published": null,
@@ -64,8 +245,8 @@
    "source": "https://www.farasis.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "同心致远 价值同行丨孚能科技举办2026投资者开放日活动 - 公司新闻 - 孚能科技 Farasis Energy",
    "published": null,
@@ -75,168 +256,6 @@
    "topic": true,
    "digest": "2b013d24e1e8b418c9f0937c67110ca71dce7643aaa8fa94c7d3d3e248cd0dbd",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.farasis.com/content/details_32_1624.html",
-   "title": "锚定双碳目标 孚能科技Wind ESG评级连续两年AA级 近日，国内权威金融数据平台万得（Wind）更新上市公司ESG评级，孚能科技连续两年获评AA级，ESG综合得分升至8.12分（10分制），在424家电气部件与设备行业的同行企业中排名第22位，跻身行业前6.37%，ESG综合管理水平持续稳定处于行业前列。 查看更多",
-   "source": "https://www.farasis.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/files/20260506/2025 ESG Report.pdf",
-   "title": "2025 ESG Report",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/files/20260506/2025年ESG报告.pdf",
-   "title": "2025年ESG报告",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/newsfile/202012/16073972080dqgki3o.pdf",
-   "title": "信息披露管理办法",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/files/20251211/人权与多元化政策.pdf",
-   "title": "人权与多元化政策",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/files/20251210/董事会多元化政策.pdf",
-   "title": "董事会多元化政策",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/files/20250430/2024 ESG Report.pdf",
-   "title": "2024 ESG Report",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/files/20250430/2024年ESG报告.pdf",
-   "title": "2024年ESG报告",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/files/20241205/举报与举报人保护规定.pdf",
-   "title": "举报与举报人保护规定",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/files/20241008/孚能科技合规准则2024 Code of Compliance of Farasis 2024.pdf",
-   "title": "孚能科技合规准则",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/newsfile/202405/1716777922yudf7wnp.pdf",
-   "title": "2023 ESG Report",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/newsfile/202405/17167779031id8npy6.pdf",
-   "title": "2023年ESG报告",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/newsfile/202305/1683624803nlhz1xbk.pdf",
-   "title": "2022 ESG Report",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/newsfile/202305/1683624788oep02dxw.pdf",
-   "title": "2022年ESG报告",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/files/20260717/孚能科技职业健康安全管理声明.pdf",
-   "title": "职业健康安全管理声明",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/files/20260717/孚能科技环境管理声明.pdf",
-   "title": "环境管理声明",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/newsfile/202012/1607571463vazisici.pdf",
-   "title": "公司章程",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.farasis.com/upload/newsfile/202012/1607397218ama61vpr.pdf",
-   "title": "投资者关系管理办法",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

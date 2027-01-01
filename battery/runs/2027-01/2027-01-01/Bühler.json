@@ -2,12 +2,12 @@
  "name": "Bühler",
  "group": "设备",
  "sections": 2,
- "candidates": 11,
+ "candidates": 10,
  "parsed": 3,
  "issues": [],
  "checks": {
   "parsed": 3,
-  "pending": 8
+  "pending": 7
  },
  "day": "2027-01-01",
  "gap": 0,
@@ -23,13 +23,105 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.buhlergroup.com/global/en/media/media-releases/tradition-meets-transformation.html",
+   "title": "Bühler introduces the Maltomat IV at BrauBeviale in Nuremberg",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Bühler introduces the Maltomat IV at BrauBeviale in Nuremberg",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "81d7ccd7dc3218c004c4804133e36f2e68c57d744296ddba44c4f76aa4b1c052",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.buhlergroup.com/global/en/media/media-releases/china-feed-20th-anniversary.html",
+   "title": "As feed production faces growing pressures, Bühler Changzhou helps producers do more with less",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "As feed production faces growing pressures, Bühler Changzhou helps producers do more with less",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "2.9%"
+   ],
+   "topic": false,
+   "digest": "f67dbd25f0a1771fb5cdb76207054d79be49893e0081ee73effc6544695a2417",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.buhlergroup.com/global/en/media/media-releases/buhler-megacasting-volvo-ex60.html",
+   "title": "Bühler megacasting hits the road in the new Volvo EX60",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Bühler megacasting hits the road in the new Volvo EX60",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "bfaa0067b5934d0d5826f1504473bfc0346173c39058e50a7db3742ba2f445fe",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.buhlergroup.com/global/en/media/media-releases/buhler-at-worldskills-shanghai-2026.html",
+   "title": "Bühler’s talent win Gold and Best of Nation at WorldSkills Shanghai 2026",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.buhlergroup.com/global/en/media/media-releases/olfc-new-flaker-system-for-processing-oilseeds.html",
+   "title": "New Bühler OLFC flaker combines longer roll life, lower vibration, and smarter operation",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.buhlergroup.com/global/en/media/media-releases/die-casting-collaboration-with-hyundai.html",
+   "title": "Bühler celebrates 20 years of die-casting collaboration with Hyundai",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.buhlergroup.com/global/en/legal/information-security.html",
+   "title": "Information Security",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.buhlergroup.com/global/en/media.html",
    "title": "Media corner",
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Media corner",
    "published": null,
@@ -46,8 +138,8 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Media downloads",
    "published": null,
@@ -64,8 +156,8 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Ad hoc announcements",
    "published": null,
@@ -75,78 +167,6 @@
    "topic": false,
    "digest": "9f19e8f6bb3e383e6288199bae36fa84dc11f02d749e23cae9ece7e3e387e29a",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.buhlergroup.com/global/en/media/media-releases/tradition-meets-transformation.html",
-   "title": "Bühler introduces the Maltomat IV at BrauBeviale in Nuremberg",
-   "source": "https://www.buhlergroup.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.buhlergroup.com/global/en/media/media-releases/china-feed-20th-anniversary.html",
-   "title": "As feed production faces growing pressures, Bühler Changzhou helps producers do more with less",
-   "source": "https://www.buhlergroup.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.buhlergroup.com/global/en/media/media-releases/buhler-megacasting-volvo-ex60.html",
-   "title": "Bühler megacasting hits the road in the new Volvo EX60",
-   "source": "https://www.buhlergroup.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.buhlergroup.com/global/en/media/media-releases/buhler-at-worldskills-shanghai-2026.html",
-   "title": "Bühler’s talent win Gold and Best of Nation at WorldSkills Shanghai 2026",
-   "source": "https://www.buhlergroup.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.buhlergroup.com/global/en/media/media-releases/olfc-new-flaker-system-for-processing-oilseeds.html",
-   "title": "New Bühler OLFC flaker combines longer roll life, lower vibration, and smarter operation",
-   "source": "https://www.buhlergroup.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.buhlergroup.com/global/en/media/media-releases/die-casting-collaboration-with-hyundai.html",
-   "title": "Bühler celebrates 20 years of die-casting collaboration with Hyundai",
-   "source": "https://www.buhlergroup.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.buhlergroup.com/content/buhlergroup/global/en/legal/privacy-policy.html",
-   "title": "Bühler Privacy Policy",
-   "source": "https://www.buhlergroup.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.buhlergroup.com/global/en/legal/information-security.html",
-   "title": "Information Security",
-   "source": "https://www.buhlergroup.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

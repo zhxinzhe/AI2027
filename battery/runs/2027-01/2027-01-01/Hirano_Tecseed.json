@@ -7,7 +7,7 @@
  "issues": [],
  "checks": {
   "parsed": 3,
-  "pending": 19
+  "pending": 18
  },
  "day": "2027-01-01",
  "gap": 0,
@@ -23,13 +23,259 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.hirano-tec.co.jp/investors/news/2026/12/99ace665f2777d2c01fcf20f563bf0181eadf425.html",
+   "title": "2026年度第2四半期 決算説明会",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "2026年度第2四半期 決算説明会",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "62784490a40a1101a2d60d6e7cbee2fe6a60ee2f65aa96b09ff1d72236b00348",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/mt_asset/55c1743145a124c85fb8f7de899605e7f8f0c68b.pdf",
+   "title": "スポンサードリサーチレポート発行のお知らせ （PDF:227.9 KB）",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "b3a0b313cf31c9ef3734c3332a0dc26bb7fd0c57b393f1bcb75307ab766ddafa",
+    "pages": 1,
+    "hashes": [
+     "daac43388501729d7507590b71afa53f841d217835baee4be035145203bfaed7"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "03e95bb41b029143afe1a10de320e3b8e1f44ecd3e8f6c8ce1d11bacfa0f3b0c",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/mt_asset/InitiationReport_12_08_26_JP.pdf",
+   "title": "103期 スポンサードリサーチレポート 2Q （PDF:382.9 KB）",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "6745b2d536d5081dc13729426a01d8ff812c3169294642bc6a188dfae4a874ea",
+    "pages": 7,
+    "hashes": [
+     "18bfb69b330a62e468e2fee9baa589570f4f26cebab95c9847e056ab91ea1c08",
+     "082b19e6314dbb7a39ec50e85c830f2c2556f0f7913d4c258df88ce78c5bdbbf",
+     "a8a11eab9fef0a107c95ca54ced0d59736135b2384aa6551532ca7f1be1e2c3b",
+     "5477936bf5d1203c491ec488b695b5f1736c31955465e9b6f1e350ada3107e29",
+     "9c0c3409d4669eb64bcb1177b314549b859f980fa4bb85b270bcb3f9ab9b3d80",
+     "dcc9dfc1258205440045688e67530df2e972c31ffd94e9913048291e5cdc0345",
+     "3e899a1990b934598eb3985c7aa6982ed3460fab380b2dee67baa98aa8d4971a"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "16.5%",
+    "3.5%",
+    "60%",
+    "48.9%",
+    "28.8%",
+    "113.8%",
+    "608.6%",
+    "7.7%",
+    "114.8%",
+    "22.6%",
+    "426.3%",
+    "45.8%",
+    "31.3%",
+    "30.5%",
+    "7.1%",
+    "49.5%",
+    "294.5%",
+    "40%",
+    "66.6%",
+    "141.9%",
+    "23.6%",
+    "110.4%",
+    "25.0%",
+    "654.6%",
+    "50.8%",
+    "110.7%",
+    "140.2%",
+    "167.6%",
+    "326.8%",
+    "28.7%",
+    "2.4%",
+    "8%"
+   ],
+   "topic": false,
+   "digest": "383301a738a329eab836b2ea14b813417c5338b7e3fade056d98f7a3b641446b",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/news/2026/12/9a0ed29ada27abf8f3035a525245af66b58e80d1.html",
+   "title": "CONVERTECH2026.12　に出展いたします",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/news/2026/11/b6e8b226426ac5385af0457bc4ad1fa38ad71b37.html",
+   "title": "「キラッとビジネスチャンネル」で紹介されました",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/news/2026/10/9ad092d6abebf7109c7180d24befd5bfc57c9f42.html",
+   "title": "「キラッとビジネスチャンネル」放送のお知らせ",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/mt_asset/140120260702587077.pdf",
+   "title": "コーポレートガバナンスに関する報告書 （PDF:226.2 KB）",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/news/2026/02/ce7daae6b03176c10bc0599f0c3fac4eb8d04b99.html",
+   "title": "出前講座開催に関するご案内",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/news/2026/02/f634b4843a3a0a3c25a1e0b6cee926f7db9f0255.html",
+   "title": "コンバーテック2026　展示会開催のお礼",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/news/2025/12/52789ee88b4291b76366b8baa6f383f3791c86d8.html",
+   "title": "CONVERTECH2026　に出展いたします",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/news/2019/10/42b38f0d5070424d1178d91596a72d05b868b31a.html",
+   "title": "第10回高機能フィルム展へ出展",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/mt_asset/83e7e5de95afd001ca274b0ebc395894f58f095a.pdf",
+   "title": "2024 ISCST Symposium における学術発表のお知らせ （PDF:705.7 KB）",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/news/index.html",
+   "title": "一覧を見る",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/mt_asset/103_chukanjigyo.pdf",
+   "title": "103期 中間株主通信 （PDF:618.9 KB）",
+   "source": "https://www.hirano-tec.co.jp/investors/news/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "known"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/mt_asset/103_hanki.pdf",
+   "title": "103期 半期報告書 （PDF:111.1 KB）",
+   "source": "https://www.hirano-tec.co.jp/investors/news/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "known"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/mt_asset/103_02-kesan.pdf",
+   "title": "103期 第2四半期決算短信 （PDF:271.5 KB）",
+   "source": "https://www.hirano-tec.co.jp/investors/news/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "known"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/mt_asset/103_02-setsumei.pdf",
+   "title": "103期 第2四半期決算説明資料 （PDF:1.7 MB）",
+   "source": "https://www.hirano-tec.co.jp/investors/news/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "known"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/mt_asset/1ba2d0e46725eacdd3c26ddba2e5a45ca8812b7e.pdf",
+   "title": "2027年3月期第2四半期（中間期）及び通期連結業績予想の修正に関するお知らせ （PDF:150.1 KB）",
+   "source": "https://www.hirano-tec.co.jp/investors/news/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "known"
+  },
+  {
    "url": "https://www.hirano-tec.co.jp/investors/news/index.html",
    "title": "IRニュース",
    "source": "https://www.hirano-tec.co.jp/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "IRニュース",
    "published": null,
@@ -46,8 +292,8 @@
    "source": "https://www.hirano-tec.co.jp/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "情報セキュリティ基本方針",
    "published": null,
@@ -64,8 +310,8 @@
    "source": "https://www.hirano-tec.co.jp/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "2026年度第2四半期 決算説明会 文字起こし",
    "published": null,
@@ -75,177 +321,6 @@
    "topic": false,
    "digest": "8fa3cb6e2081eb26334d0b5b8f931c573c75ec71deacc95ed872c0e43e68be7b",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/investors/news/2026/12/99ace665f2777d2c01fcf20f563bf0181eadf425.html",
-   "title": "2026年度第2四半期 決算説明会",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/mt_asset/55c1743145a124c85fb8f7de899605e7f8f0c68b.pdf",
-   "title": "スポンサードリサーチレポート発行のお知らせ （PDF:227.9 KB）",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/mt_asset/InitiationReport_12_08_26_JP.pdf",
-   "title": "103期 スポンサードリサーチレポート 2Q （PDF:382.9 KB）",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/news/2026/12/9a0ed29ada27abf8f3035a525245af66b58e80d1.html",
-   "title": "CONVERTECH2026.12　に出展いたします",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/news/2026/11/b6e8b226426ac5385af0457bc4ad1fa38ad71b37.html",
-   "title": "「キラッとビジネスチャンネル」で紹介されました",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/news/2026/10/9ad092d6abebf7109c7180d24befd5bfc57c9f42.html",
-   "title": "「キラッとビジネスチャンネル」放送のお知らせ",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/mt_asset/140120260702587077.pdf",
-   "title": "コーポレートガバナンスに関する報告書 （PDF:226.2 KB）",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/news/2026/02/ce7daae6b03176c10bc0599f0c3fac4eb8d04b99.html",
-   "title": "出前講座開催に関するご案内",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/news/2026/02/f634b4843a3a0a3c25a1e0b6cee926f7db9f0255.html",
-   "title": "コンバーテック2026　展示会開催のお礼",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/news/2025/12/52789ee88b4291b76366b8baa6f383f3791c86d8.html",
-   "title": "CONVERTECH2026　に出展いたします",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/news/2019/10/42b38f0d5070424d1178d91596a72d05b868b31a.html",
-   "title": "第10回高機能フィルム展へ出展",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/mt_asset/83e7e5de95afd001ca274b0ebc395894f58f095a.pdf",
-   "title": "2024 ISCST Symposium における学術発表のお知らせ （PDF:705.7 KB）",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/news/index.html",
-   "title": "一覧を見る",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/mt_asset/103_chukanjigyo.pdf",
-   "title": "103期 中間株主通信 （PDF:618.9 KB）",
-   "source": "https://www.hirano-tec.co.jp/investors/news/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/mt_asset/103_hanki.pdf",
-   "title": "103期 半期報告書 （PDF:111.1 KB）",
-   "source": "https://www.hirano-tec.co.jp/investors/news/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/mt_asset/103_02-kesan.pdf",
-   "title": "103期 第2四半期決算短信 （PDF:271.5 KB）",
-   "source": "https://www.hirano-tec.co.jp/investors/news/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/mt_asset/103_02-setsumei.pdf",
-   "title": "103期 第2四半期決算説明資料 （PDF:1.7 MB）",
-   "source": "https://www.hirano-tec.co.jp/investors/news/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/mt_asset/1ba2d0e46725eacdd3c26ddba2e5a45ca8812b7e.pdf",
-   "title": "2027年3月期第2四半期（中間期）及び通期連結業績予想の修正に関するお知らせ （PDF:150.1 KB）",
-   "source": "https://www.hirano-tec.co.jp/investors/news/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/mt_asset/9b50d14165c62251d86e34b14ce5dc1cc83a4c2f.pdf",
-   "title": "スポンサードリサーチレポート発行のお知らせ （PDF:224.9 KB）",
-   "source": "https://www.hirano-tec.co.jp/investors/news/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
   }
  ]
 }
