@@ -11,7 +11,15 @@ Allison www.allisontransmission.com/ +www.allisontransmission.com/applications--
 FPT_Industrial www.fptindustrial.com/en/ +www.fptindustrial.com/en/products/ePowertrain/eAxles-and-Central-Drive/ePropulsions/eAX-375-R
 SAF-Holland safholland.com/ +safholland.com/mide/en/products/saf-trakr
 BPW www.bpw.de/en/ +www.bpw.de/en/products/axle-running-gears/epower
+零一汽车 www.zerontruck.com/ +zerontruck.com/explore/?type=1 +www.zerontruck.com/jingzhe/ +zerontruck.com/about/
 # 国内配套
+深向科技 www.deepway.com/ +deepway.com/about.html
+苇渡科技 www.windrose.tech/ +www.windrose.tech/about-us.html
+速豹科技 www.superpanther.com/ +www.superpanther.com/page115
+前晨汽车 www.newrizon.com/
+开沃汽车 www.skywellcorp.com/ +www.skywellcorp.com/vehicle
+徐工 www.xcmg.com/ www.xcmg.com/solution/transportation-equipment.htm +www.xcmg.com/aboutus/news-detail-1128985.htm
+三一集团 www.sanyglobal.com/ transmission.sany.com.cn/ +transmission.sany.com.cn/upload/file/2025/08/12/1109c80a-dced-4115-8d84-30ad01cb0958.pdf
 比亚迪 en.byd.com/newsroom/ www.byd.com/
 汇川联合动力 www.inovance-automotive.com/index
 精进电动 www.jjeglobal.com/ +www.jjeglobal.com/product/84.html
@@ -45,8 +53,6 @@ ConMet conmet.com/ +conmet.com/eu/conmets-preset-plus-ehub-system-wins-hdt-award
 中通客车 www.zhongtong.com/
 厦门金旅 www.goldendragonbus.com/
 东风柳汽 www.dflzm.com.cn/
-徐工 www.xcmg.com/
-三一集团 www.sanyglobal.com/
 中联重科 www.zoomlion.com/
 柳工 www.liugong.com/
 # 海外商用车
