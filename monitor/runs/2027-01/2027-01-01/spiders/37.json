@@ -1,0 +1,15 @@
+{
+ "id": "37",
+ "name": "Centrica",
+ "scope": "news",
+ "sections": [
+  "https://www.centrica.com/media-centre/news",
+  "https://www.centrica.com/media-centre/news/company-news/"
+ ],
+ "issues": [],
+ "parsed": 0,
+ "candidates": 0,
+ "pdf_links": 0,
+ "changes": [],
+ "items": []
+}

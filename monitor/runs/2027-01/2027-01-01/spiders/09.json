@@ -1,0 +1,24 @@
+{
+ "id": "09",
+ "name": "武汉华科福赛",
+ "scope": "news",
+ "sections": [
+  "https://www.hkfcchina.com",
+  "https://www.hkfcchina.com/xwzx"
+ ],
+ "issues": [
+  [
+   "https://www.hkfcchina.com",
+   "sparse_or_dynamic"
+  ],
+  [
+   "https://www.hkfcchina.com/xwzx",
+   "sparse_or_dynamic"
+  ]
+ ],
+ "parsed": 0,
+ "candidates": 0,
+ "pdf_links": 0,
+ "changes": [],
+ "items": []
+}

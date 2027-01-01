@@ -1,0 +1,350 @@
+{
+ "seen": {
+  "https://www.aisin.com/jp/news/2026/010534.html": {
+   "title": "2026.03.03 事業展開 家計負担を軽減する家庭用燃料電池「エネファームtype S」の太陽光優先仕様を新発売",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "家計負担を軽減する家庭用燃料電池「エネファームtype S」の太陽光優先仕様を新発売 | 株式会社アイシン　公式企業サイト",
+   "published": "2026-03-03",
+   "body_sha": "66113c09f420758d3df12929e7a30f8d9ba3ba0481ec428b836414c0beaf9464",
+   "chars": 1604,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "55%",
+    "53%",
+    "87%",
+    "85%",
+    "60 ℃",
+    "1kW",
+    "54%"
+   ],
+   "last_success": "2027-01-01"
+  },
+  "https://www.aisin.com/jp/news/2026/010773.html": {
+   "title": "2026.12.21 技術情報 防災・減災に貢献する「量子水準点インフラ」の研究開発がNEDO事業に採択 ～1cm級の高さ変化を常時観測する「量子水準点インフラ」の実現へ～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "防災・減災に貢献する「量子水準点インフラ」の研究開発がNEDO事業に採択  ～　1cm級の高さ変化を常時観測する「量子水準点インフラ」の実現へ　～ | 株式会社アイシン　公式企業サイト",
+   "published": "2026-12-21",
+   "body_sha": "035664ba79c6a997235cf97b88a40db54d9793f253a498e642fff235104471d8",
+   "chars": 1041,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.aisin.com/jp/news/2026/010767.html": {
+   "title": "2026.12.08 組織・人事・採用 組織変更ならびに役員・理事管掌の変更について",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010768.html": {
+   "title": "2026.12.08 サステナビリティ アイシン、メカトロニクス職種で金賞を受賞 ～第64回技能五輪全国大会～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010739.html": {
+   "title": "2026.11.02 技術情報 世界初、STT-MRAMを搭載した16nm AI SoCを開発 ―電源投入から65.7ミリ秒で物体検出AIモジュールを高速起動、従来比1/50の低消費エネルギーで物体検出を実現―※東北大学との共同リリースです。",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010736.html": {
+   "title": "2026.10.29 IR 2027年3月期 第2四半期決算発表を行いました",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010733.html": {
+   "title": "2026.10.28 技術情報 量子コンピュータを活用した材料開発基盤構築の研究を6社で開始 「量子技術を用いた革新的な材料開発基盤構築の研究開発」がNEDOに採択 量子コンピュータとAI技術を統合し、ユースケース創出に向けた実証を実施",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010729.html": {
+   "title": "2026.10.22 その他 外部サービス「Studio」への不正アクセスに伴う個人情報漏えいの可能性について",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010723.html": {
+   "title": "2026.10.16 サステナビリティ 東京都「グリーン水素率先利用事業者認証制度」の認証を取得 ～液体にエネルギーを貯める新技術－グリーン水素の製造・貯蔵・輸送・利用に関する実証実験が評価～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010722.html": {
+   "title": "2026.10.15 技術情報 アイシン、「2026年度グッドデザイン賞」を2つのテーマで受賞 ～ 2つのテーマが「グッドデザイン・ベスト100」に選出 ～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010718.html": {
+   "title": "2026.10.09 サステナビリティ 地域でのe-メタンの製造・供給やCO₂の固定化に関する実証事業を開始 〜環境省の令和8年度「民間事業者を主体とした地域での炭素循環事業モデル実証補助事業」に採択〜 ※東邦ガス株式会社、東洋建設株式会社、株式会社三井住友銀行との共同リリースです",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010709.html": {
+   "title": "2026.10.01 事業展開 地域とともにつくる持続可能な地域交通モデル「チョイソコ」が全国100自治体へ拡大",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010711.html": {
+   "title": "2026.09.30 IR 「統合報告書2026」発行のお知らせ",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010693.html": {
+   "title": "2026.08.27 技術情報 アイシンと日本電子、「バルク小型NMRシステム」を共同開発 ～ 冷媒不要・ポータブルで、研究現場のデスクサイド利用を実現 ～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010692.html": {
+   "title": "2026.08.27 事業展開 新開発「２モーターハイブリッド駆動モジュール」が STELLANTIS新型「Jeep Cherokee」に採用 ※株式会社BluE Nexus、株式会社デンソーとの共同リリースです。",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010690.html": {
+   "title": "2026.08.21 サステナビリティ アイシン、ペロブスカイト太陽電池の量産化に向けた取り組みが NEDOグリーンイノベーション基金事業に採択",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010687.html": {
+   "title": "2026.08.17 サステナビリティ 「令和8年熊本地震」の地震被害に対する地域支援について",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010682.html": {
+   "title": "2026.08.06 事業展開 水素利活用ビジネスモデルの成立性を検討するNEDO調査事業に採択 ～ 水素ステーション向けオンサイト水素製造モデルの実現可能性調査 ～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010680.html": {
+   "title": "2026.08.03 事業展開 「令和8年熊本地震」の影響に関するお知らせ（続報）",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010679.html": {
+   "title": "2026.08.03 サステナビリティ 「令和8年熊本地震」の地震被害に対する義援金について",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010676.html": {
+   "title": "2026.07.31 IR 2027年3月期 第1四半期決算発表を行いました",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010674.html": {
+   "title": "2026.07.29 事業展開 「令和８年熊本地震」の影響に関するお知らせ",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010670.html": {
+   "title": "2026.07.21 IR 「FTSE4Good Index Series」、「FTSE Blossom Japan Index」および「FTSE Blossom Japan Sector Relative Index」の構成銘柄に継続選定",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010665.html": {
+   "title": "2026.07.01 事業展開 生産体制再編に伴う連結子会社の合併について",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010658.html": {
+   "title": "2026.06.19 組織・人事・採用 役員体制について",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010657.html": {
+   "title": "2026.06.19 IR 第103回定時株主総会の開催結果について",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010649.html": {
+   "title": "2026.06.11 事業展開 6月22日、コムセンター「ヒストリーゾーン」リニューアルオープン ～「アイシンの挑戦の軌跡」を体感できる展示へ刷新 ～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010629.html": {
+   "title": "2026.05.20 技術情報 アイシン、「人とくるまのテクノロジー展2026」に出展 ～「ユーザーに寄り添う走り・乗り心地」と「安全・安心、快適な移動体験」をテーマに体験型の展示で紹介～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010620.html": {
+   "title": "2026.05.13 事業展開 ダイハツ初の量産軽商用BEVバン「e-ハイゼット カーゴ」「e-アトレー」にeAxle採用 ※株式会社BluE Nexus、株式会社デンソーとの共同リリースです。",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010580.html": {
+   "title": "2026.04.28 IR 2026年3月期 決算発表を行いました",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010578.html": {
+   "title": "2026.04.24 事業展開 Auto China 2026（北京国際自動車展覧会）にて ReFa HYDRAIDをLEXUSの車両に搭載するコンセプトを出展",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010576.html": {
+   "title": "2026.04.23 組織・人事・採用 人事異動について",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010575.html": {
+   "title": "2026.04.22 技術情報 アイシンの「可動式フロントスパッツ」がトヨタ新型「RAV4」（北米仕様）に初採用",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010572.html": {
+   "title": "2026.04.21 事業展開 アイシン、米国でマツダの6速オートマチックトランスミッションを受託生産 ～ グローバルで顧客ニーズに応える現地生産を推進 ～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010567.html": {
+   "title": "2026.04.09 事業展開 アイシンと電脳交通、デマンド交通とタクシーを一体化した配車連携サービスを立ち上げ",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010563.html": {
+   "title": "2026.04.01 組織・人事・採用 アイシングループ、2026年度新入社員が入社 ～全員が挑戦し、人も会社も育つ企業文化を次世代へ～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010556.html": {
+   "title": "2026.03.24 サステナビリティ 国内初、「地域CO2循環型e-メタン供給」の共同実証を開始※東邦ガス株式会社、株式会社デンソーとの共同リリースです。",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010552.html": {
+   "title": "2026.03.16 事業展開 アイシン、「第5回 クルマ・文化・社会・パートナーシップ大賞」でダブル受賞 ～地域の移動を支える「チョイソコ」が大賞を初受賞～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010545.html": {
+   "title": "2026.03.09 組織・人事・採用 人事異動について",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010528.html": {
+   "title": "2026.02.27 IR ハイブリッドローンの任意期限前弁済に関するお知らせ",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010527.html": {
+   "title": "2026.02.26 事業展開 アイシン×MTG 戦略的パートナーシップを締結 ～世界初技術「ハイドレイド」を美容へ応用 「ReFa HYDRAID」共同開発で誕生～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010520.html": {
+   "title": "2026.02.25 組織・人事・採用 第103回定時株主総会⽇付の取締役・監査役の異動および役員体制について",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010519.html": {
+   "title": "2026.02.25 組織・人事・採用 執行役員体制について（2026年4月1日付）",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010516.html": {
+   "title": "2026.02.24 事業展開 米ペガサスとアイシン、CVCファンドを約150億円へ拡大し2036年まで運用継続",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010511.html": {
+   "title": "2026.02.19 IR 2028年中期経営計画を策定 ～「\"移動\"の価値を創造する会社」への変革をめざし、「稼ぐ力」の強化と将来への「仕込み」を両立～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010483.html": {
+   "title": "2026.02.05 事業展開 アイシン、豊田通商、Minth、北米でアルミボデー骨格部品の生産を行う合弁会社を設立 ※豊田通商株式会社、Minth Group Limitedとの共同リリースです。",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010481.html": {
+   "title": "2026.02.04 事業展開 アイシン、インド事業拡大に向け生産体制強化 ～ AT・CVT現地生産へ 工場拡張と新工場設立に320億円を投資 ～",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010478.html": {
+   "title": "2026.02.03 IR 2026年3月期 第3四半期決算発表を行いました",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010470.html": {
+   "title": "2026.01.28 サステナビリティ 2025年度省エネ大賞において省エネルギーセンター会長賞を3つのテーマで受賞",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010467.html": {
+   "title": "2026.01.19 事業展開 愛信(安慶)汽車零部件有限公司の持分譲渡に関するお知らせ",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010466.html": {
+   "title": "2026.01.15 技術情報 ガスヒートポンプエアコンの新モデルHシリーズ「GHP XAIR（エグゼア）Ⅳ」を発売",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010461.html": {
+   "title": "2026.01.13 サステナビリティ アイシン岡崎東工場のビオトープ「悠久のもり」が主務大臣「自然共生サイト」に認定",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  },
+  "https://www.aisin.com/jp/news/2026/010456.html": {
+   "title": "2026.01.06 事業展開 2026年 社長年頭挨拶（要旨）",
+   "date": null,
+   "listed_at": "https://www.aisin.com/jp/news/",
+   "kind": "article"
+  }
+ }
+}

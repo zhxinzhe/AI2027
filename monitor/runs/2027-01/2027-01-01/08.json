@@ -4,27 +4,41 @@
   {
    "section": "首页或主入口",
    "url": "https://www.phpowers.com/",
-   "previous_success": "2027-01-01T17:20:08+08:00",
+   "previous_success": "2027-01-01T17:26:38+08:00",
    "title": "泛氢科技",
-   "changes": [],
+   "changes": [
+    {
+     "url": "https://www.phpowers.com/gongsixinwen/359.html",
+     "title": "泛氢科技与华丰动力举行SOFC行业应用专题研讨会并签署投资合作协议 2026-03-01 11:40:58 692 近日，泛氢科技与华丰动力在上海举行“SOFC行业应用专题研讨会暨投资合作协议签约仪式”，双方围绕固体氧化物燃料电池（SO... MORE",
+     "kind": "retitled",
+     "relevant": true
+    }
+   ],
    "iframe": false,
    "link_count": 11,
-   "status": "same"
+   "status": "changed"
   },
   {
    "section": "公司新闻",
    "url": "https://www.phpowers.com/gongsixinwen.html",
-   "previous_success": "2027-01-01T17:20:08+08:00",
+   "previous_success": "2027-01-01T17:26:38+08:00",
    "title": "公司新闻-泛氢科技",
-   "changes": [],
+   "changes": [
+    {
+     "url": "https://www.phpowers.com/gongsixinwen/359.html",
+     "title": "泛氢科技与华丰动力举行SOFC行业应用专题研讨会并签署投资合作协议 2026-03-01 11:40:58 692 近日，泛氢科技与华丰动力在上海举行“SOFC行业应用专题研讨会暨投资合作协议签约仪式”，双方围绕固体氧化物燃料电池（SO... MORE",
+     "kind": "retitled",
+     "relevant": true
+    }
+   ],
    "iframe": false,
    "link_count": 1,
-   "status": "same"
+   "status": "changed"
   },
   {
    "section": "SOFC发电系统",
    "url": "https://www.phpowers.com/Genset.html",
-   "previous_success": "2027-01-01T17:20:08+08:00",
+   "previous_success": "2027-01-01T17:26:38+08:00",
    "title": "SOFC发电系统-泛氢科技",
    "changes": [],
    "iframe": false,
@@ -34,7 +48,7 @@
   {
    "section": "SOEC电解系统",
    "url": "https://www.phpowers.com/SOECdianjiechi.html",
-   "previous_success": "2027-01-01T17:20:08+08:00",
+   "previous_success": "2027-01-01T17:26:38+08:00",
    "title": "SOEC电解系统-泛氢科技",
    "changes": [],
    "iframe": false,
@@ -44,7 +58,7 @@
   {
    "section": "电堆",
    "url": "https://www.phpowers.com/chanpinxilie2.html",
-   "previous_success": "2027-01-01T17:20:08+08:00",
+   "previous_success": "2027-01-01T17:26:38+08:00",
    "title": "电堆-泛氢科技",
    "changes": [],
    "iframe": false,
@@ -54,7 +68,7 @@
   {
    "section": "单电池",
    "url": "https://www.phpowers.com/chanpinxilie1.html",
-   "previous_success": "2027-01-01T17:20:08+08:00",
+   "previous_success": "2027-01-01T17:26:38+08:00",
    "title": "单电池-泛氢科技",
    "changes": [],
    "iframe": false,
@@ -62,5 +76,28 @@
    "status": "same"
   }
  ],
- "signals": []
+ "signals": [
+  {
+   "url": "https://www.phpowers.com/",
+   "changes": [
+    {
+     "url": "https://www.phpowers.com/gongsixinwen/359.html",
+     "title": "泛氢科技与华丰动力举行SOFC行业应用专题研讨会并签署投资合作协议 2026-03-01 11:40:58 692 近日，泛氢科技与华丰动力在上海举行“SOFC行业应用专题研讨会暨投资合作协议签约仪式”，双方围绕固体氧化物燃料电池（SO... MORE",
+     "kind": "retitled",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "url": "https://www.phpowers.com/gongsixinwen.html",
+   "changes": [
+    {
+     "url": "https://www.phpowers.com/gongsixinwen/359.html",
+     "title": "泛氢科技与华丰动力举行SOFC行业应用专题研讨会并签署投资合作协议 2026-03-01 11:40:58 692 近日，泛氢科技与华丰动力在上海举行“SOFC行业应用专题研讨会暨投资合作协议签约仪式”，双方围绕固体氧化物燃料电池（SO... MORE",
+     "kind": "retitled",
+     "relevant": true
+    }
+   ]
+  }
+ ]
 }

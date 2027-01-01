@@ -1,0 +1,95 @@
+{
+ "id": "22",
+ "name": "Equinix",
+ "scope": "news",
+ "sections": [
+  "https://investor.equinix.com/news-events/press-releases"
+ ],
+ "issues": [],
+ "parsed": 2,
+ "candidates": 6,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "c370500e196d",
+   "url": "https://investor.equinix.com/news-events/press-releases/detail/1133/u-p-d-a-t-e---equinix-inc",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "/U P D A T E - Equinix, Inc./",
+   "date": "2026-12-08",
+   "listed_at": "https://investor.equinix.com/news-events/press-releases",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "/U P D A T E - Equinix, Inc./",
+   "published": "2026-12-08",
+   "body_sha": "396f227b14247a750e9e24893175b29872a23073d2b9463dbaaa261dbbedc887",
+   "chars": 5786,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "55ed6aaced48",
+   "url": "https://investor.equinix.com/news-events/press-releases/detail/1132/media-alert-equinix-to-speak-at-upcoming-investor",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "MEDIA ALERT: Equinix to Speak at Upcoming Investor Conference",
+   "date": "2026-12-02",
+   "listed_at": "https://investor.equinix.com/news-events/press-releases",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "MEDIA ALERT: Equinix to Speak at Upcoming Investor Conference",
+   "published": "2026-12-02",
+   "body_sha": "11346b2d40af4d4aca6dde2052f010b665c296d245cc849658b0645151e38b26",
+   "chars": 1004,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "0c1561a468a4",
+   "url": "https://investor.equinix.com/news-events/press-releases/detail/1131/equinix-issues-2-5-billion-in-green-bonds-to-advance",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Equinix Issues €2.5 Billion in Green Bonds to Advance Sustainability Initiatives",
+   "date": "2026-11-10",
+   "listed_at": "https://investor.equinix.com/news-events/press-releases",
+   "kind": "article"
+  },
+  {
+   "uid": "b5f351154c8a",
+   "url": "https://investor.equinix.com/news-events/press-releases/detail/1130/equinix-opens-sg6-in-singapore-expanding-ai-ready-capacity",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Equinix Opens SG6 in Singapore, Expanding AI-Ready Capacity in One of Asia-Pacific's Most Connected Markets",
+   "date": "2026-11-06",
+   "listed_at": "https://investor.equinix.com/news-events/press-releases",
+   "kind": "article"
+  },
+  {
+   "uid": "e87a3f965aa3",
+   "url": "https://investor.equinix.com/news-events/press-releases/detail/1129/equinix-declares-quarterly-dividend-on-its-common-stock",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Equinix Declares Quarterly Dividend on Its Common Stock",
+   "date": "2026-10-28",
+   "listed_at": "https://investor.equinix.com/news-events/press-releases",
+   "kind": "article"
+  },
+  {
+   "uid": "59232cd446b9",
+   "url": "https://investor.equinix.com/news-events/press-releases/detail/1128/equinix-reports-third-quarter-results-and-raises-2026",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance",
+   "date": "2026-10-28",
+   "listed_at": "https://investor.equinix.com/news-events/press-releases",
+   "kind": "article"
+  }
+ ]
+}

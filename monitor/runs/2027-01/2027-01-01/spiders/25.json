@@ -1,0 +1,173 @@
+{
+ "id": "25",
+ "name": "Dynelectro",
+ "scope": "news",
+ "sections": [
+  "https://dynelectro.com/news"
+ ],
+ "issues": [],
+ "parsed": 2,
+ "candidates": 12,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "521839efe9b8",
+   "url": "https://dynelectro.com/news/soec-efficiency-iceland-independent-review",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "17.11.2026 Independent field review: World-class electrolyser efficiency, no detectable degradation",
+   "date": "2026-11-17",
+   "listed_at": "https://dynelectro.com/news",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "Independent field review: World-class electrolyser efficiency, no detectable degradation",
+   "published": "2026-11-17",
+   "body_sha": "62845e562e7cbd2c993f2a9540bbd23d649108be50b4abd4f5f91f8dfc74710f",
+   "chars": 6616,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "250 kW",
+    "38.60 kWh",
+    "18%",
+    "40%",
+    "86%",
+    "34.90 kWh",
+    "8 kWh",
+    "46.6 kWh",
+    "5 MW",
+    "0.05%",
+    "0.5%",
+    "20 MW"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "9b9ab9a80fbc",
+   "url": "https://dynelectro.com/news/dynelectro-dispatches-250-kw-dynamic-solid-oxide-electrolyser-unit-to-syntholenes-iceland-esaf-project",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "18.06.2026 250 kW Solid Oxide Electrolysis for eSAF production delivered",
+   "date": "2026-06-18",
+   "listed_at": "https://dynelectro.com/news",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "250 kW Solid Oxide Electrolysis for eSAF production delivered",
+   "published": "2026-06-18",
+   "body_sha": "46d1e30f7ab80bafbdb3f656aff9a22aa327eee563ac48a44c75a0ee5db82766",
+   "chars": 4924,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "250 kW",
+    "90%",
+    "100%",
+    "20 MW"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "f2a45002a754",
+   "url": "https://dynelectro.com/news/soec-stack-durability-record-25000-hours",
+   "event": "baseline",
+   "check": "pending",
+   "title": "28.09.2026 DynElectro sets new world record for electrolysis stack durability: 25,000 hours with near-zero degradation",
+   "date": "2026-09-28",
+   "listed_at": "https://dynelectro.com/news",
+   "kind": "article"
+  },
+  {
+   "uid": "48862a66d241",
+   "url": "https://dynelectro.com/news/dynamic-electrolysis-grid-stabilisation",
+   "event": "baseline",
+   "check": "pending",
+   "title": "20.01.2026 AI-Optimised electrolysers and batteries deliver new value for Denmark’s Power-to-X future",
+   "date": "2026-01-20",
+   "listed_at": "https://dynelectro.com/news",
+   "kind": "article"
+  },
+  {
+   "uid": "e3ea741e8d61",
+   "url": "https://dynelectro.com/news/soec-hydrogen-production-iceland",
+   "event": "baseline",
+   "check": "pending",
+   "title": "6.10.2026 Dynelectro’s 250kW SOEC Electrolyser Completes 1,000 Hours of Operation in Iceland",
+   "date": null,
+   "listed_at": "https://dynelectro.com/news",
+   "kind": "article"
+  },
+  {
+   "uid": "2d2b00bd2848",
+   "url": "https://dynelectro.com/news/250-kw-deu-delivery",
+   "event": "baseline",
+   "check": "pending",
+   "title": "7.07.2026 From Dispatch to Production in less than two weeks – turnkey 250 kW SOEC Dynamic Electrolyser Unit installed succesfully",
+   "date": null,
+   "listed_at": "https://dynelectro.com/news",
+   "kind": "article"
+  },
+  {
+   "uid": "b6b8a5dd9786",
+   "url": "https://dynelectro.com/news/new-chairman-of-the-board",
+   "event": "baseline",
+   "check": "pending",
+   "title": "24.08.2026 Thyge Boserup appointed as new Chairman of the Dynelectro Board",
+   "date": "2026-08-24",
+   "listed_at": "https://dynelectro.com/news",
+   "kind": "article"
+  },
+  {
+   "uid": "eb0147f69f0d",
+   "url": "https://dynelectro.com/news/dynelectro-named-ey-entrepreneur-of-the-year-2025-finalist",
+   "event": "baseline",
+   "check": "pending",
+   "title": "12.12.2025 Dynelectro finalist for EY Entrepreneur Of The Year 2025",
+   "date": "2025-12-12",
+   "listed_at": "https://dynelectro.com/news",
+   "kind": "article"
+  },
+  {
+   "uid": "86cc9e0cd3fc",
+   "url": "https://dynelectro.com/news/frank-zimmermann-joins-dynelectro-board-of-directors",
+   "event": "baseline",
+   "check": "pending",
+   "title": "29.09.2025 Frank Zimmermann Joins Dynelectro Board of Directors",
+   "date": "2025-09-29",
+   "listed_at": "https://dynelectro.com/news",
+   "kind": "article"
+  },
+  {
+   "uid": "f05a108c1759",
+   "url": "https://dynelectro.com/news/revolutionising-hydrogen-production",
+   "event": "baseline",
+   "check": "pending",
+   "title": "26.01.2025 H2UB Innovation Pavilion – Revolutionising hydrogen production",
+   "date": "2025-01-26",
+   "listed_at": "https://dynelectro.com/news",
+   "kind": "article"
+  },
+  {
+   "uid": "d39e37406f27",
+   "url": "https://dynelectro.com/news/dynelectro-efcf-2026-best-poster-award",
+   "event": "baseline",
+   "check": "pending",
+   "title": "13.11.2026 Dynelectro wins Best Poster Award at EFCF 2026",
+   "date": "2026-11-13",
+   "listed_at": "https://dynelectro.com/news",
+   "kind": "article"
+  },
+  {
+   "uid": "a83246680f0d",
+   "url": "https://dynelectro.com/news/hysprint-kickoff",
+   "event": "baseline",
+   "check": "pending",
+   "title": "5.02.2026 HySPRINT Project Kickoff",
+   "date": null,
+   "listed_at": "https://dynelectro.com/news",
+   "kind": "article"
+  }
+ ]
+}

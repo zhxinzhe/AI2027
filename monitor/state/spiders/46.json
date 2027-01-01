@@ -1,0 +1,48 @@
+{
+ "seen": {
+  "https://www.enkoa.co.kr/post/25": {
+   "title": "Collaboration Development with DLR(German Aerospace Center)",
+   "date": null,
+   "listed_at": "https://www.enkoa.co.kr/board/news",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "Collaboration Development with DLR(German Aerospace Center) > news - 홈페이지",
+   "published": null,
+   "body_sha": "2c51f4bd85b76b87ac8f2480059984eda1d353d206b3c113c50ec5027b452866",
+   "chars": 1749,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.enkoa.co.kr/post/23": {
+   "title": "E&KOA and TNB Research signed MOU",
+   "date": null,
+   "listed_at": "https://www.enkoa.co.kr/board/news",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "E&KOA and TNB Research signed MOU > news - 홈페이지",
+   "published": null,
+   "body_sha": "e2b45eebbb4eb193ca5e390e1dc7c314903fae7736f348ee343b075e3cf1cb6e",
+   "chars": 796,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.enkoa.co.kr/post/13": {
+   "title": "A Minister of Reginal SMEs and Startups visited E&KOA",
+   "date": null,
+   "listed_at": "https://www.enkoa.co.kr/board/news",
+   "kind": "article"
+  },
+  "https://www.enkoa.co.kr/post/6": {
+   "title": "E&KOA selected by DIPS 1000+",
+   "date": null,
+   "listed_at": "https://www.enkoa.co.kr/board/news",
+   "kind": "article"
+  }
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "id": "52",
+ "name": "京瓷",
+ "scope": "news",
+ "sections": [
+  "https://www.kyocera.co.jp/newsroom/index.html"
+ ],
+ "issues": [],
+ "parsed": 2,
+ "candidates": 14,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "a752702ae3db",
+   "url": "https://www.kyocera.co.jp/newsroom/topics/2026/003094.html",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "トピックス 2026年12月18日 「京都サンガF.C.こども絵画展 presented by KYOCERA」を開催",
+   "date": "2026-12-18",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "「京都サンガF.C.こども絵画展 presented by KYOCERA」を開催",
+   "published": "2026-12-18",
+   "body_sha": "86bbb45422310e3f944e136399a8d659204233676edbce18c540095f8e335c7c",
+   "chars": 1165,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "42bc71f26c19",
+   "url": "https://www.kyocera.co.jp/newsroom/news/2026/003088.html",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "ニュースリリース 2026年12月14日 京セラが実装面積を約53%削減した業界最小クラスの基板対基板コネクタ「5819シリーズ」を製品化",
+   "date": "2026-12-14",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "京セラが実装面積を約53%削減 ※1 した業界最小クラス ※2 の基板対基板コネクタ「5819シリーズ」を製品化",
+   "published": "2026-12-14",
+   "body_sha": "bd83cfa6d291e1607c4f52c621a229c4ae4852ebef6292f8ed9e1461364c0267",
+   "chars": 1867,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "a83139ed60fe",
+   "url": "https://www.kyocera.co.jp/newsroom/news/2026/003087.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "ニュースリリース 2026年12月11日 京セラが「CES 2027」に出展",
+   "date": "2026-12-11",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article"
+  },
+  {
+   "uid": "af7f784f36d3",
+   "url": "https://www.kyocera.co.jp/newsroom/topics/2026/003091.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "トピックス 2026年12月11日 「D&I AWARD 2026」で最高評価「ベストワークプレイス」に 4年連続・通算5回目の認定",
+   "date": "2026-12-11",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article"
+  },
+  {
+   "uid": "a06d8cae115b",
+   "url": "https://www.kyocera.co.jp/newsroom/news/2026/003080.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "ニュースリリース 2026年11月30日 京セラ、防災DXで避難所運営を効率化する「避難所受付システム」を開発",
+   "date": "2026-11-30",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article"
+  },
+  {
+   "uid": "b80dc212985d",
+   "url": "https://www.kyocera.co.jp/newsroom/information/2025/001698.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "京セラを騙ったWEBサイトにご注意ください（2025年7月25日更新）",
+   "date": "2025-07-25",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article"
+  },
+  {
+   "uid": "859813450457",
+   "url": "https://www.kyocera.co.jp/newsroom/information/2025/002812.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "当社委託先における不正アクセス発生および情報漏洩の可能性について",
+   "date": "2025-07-09",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article"
+  },
+  {
+   "uid": "6f5d5903f521",
+   "url": "https://www.kyocera.co.jp/newsroom/information/2025/002714.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "当社を騙る不審な勧誘電話にご注意ください",
+   "date": "2025-04-10",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article"
+  },
+  {
+   "uid": "43ca1fb9bb44",
+   "url": "https://www.kyocera.co.jp/newsroom/information/2025/001740.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "当社公式アカウントになりすました、SNSアカウントにご注意ください（2025年1月16日更新）",
+   "date": "2025-01-16",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article"
+  },
+  {
+   "uid": "231af043ea44",
+   "url": "https://www.kyocera.co.jp/newsroom/topics/2026/003101.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "トピックス 2026年12月25日 京セラ社員 清水 大智が「京都市スポーツ賞」を受賞",
+   "date": "2026-12-25",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article"
+  },
+  {
+   "uid": "bb979e3d6837",
+   "url": "https://www.kyocera.co.jp/newsroom/news/2026/003096.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "ニュースリリース 2026年12月23日 熊本県高森町が、京セラの電子投開票システム「デジ選®」を採用",
+   "date": "2026-12-23",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article"
+  },
+  {
+   "uid": "b158e83df630",
+   "url": "https://www.kyocera.co.jp/newsroom/news/2026/003095.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "ニュースリリース 2026年12月23日 福岡県新宮町が電子投開票システム「デジ選®」を採用",
+   "date": "2026-12-23",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article"
+  },
+  {
+   "uid": "44d4f4220a7f",
+   "url": "https://www.kyocera.co.jp/newsroom/news/2026/003092.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "ニュースリリース 2026年12月21日 京セラの電子投開票システム「デジ選®」が岩手県陸前高田市の市長選挙・市議会議員補欠選挙に採用",
+   "date": "2026-12-21",
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article"
+  },
+  {
+   "uid": "c0fb63d8bb09",
+   "url": "https://www.kyocera.co.jp/newsroom/information/2024/002539.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "住宅向けソーラー発電システム用パワーコンディショナ「エコノライン® 550」の使用中止および回収のお願い",
+   "date": null,
+   "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
+   "kind": "article"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
- "started": "2027-01-01T17:26:38+08:00",
- "finished": "2027-01-01T17:28:32+08:00",
+ "started": "2027-01-01T17:40:08+08:00",
+ "finished": "2027-01-01T17:42:00+08:00",
  "companies": [
   {
    "id": "02",
@@ -68,9 +68,10 @@
    "name": "泛氢科技",
    "direct": true,
    "counts": {
-    "same": 6
+    "changed": 2,
+    "same": 4
    },
-   "signals": 0,
+   "signals": 2,
    "details": "08.json"
   },
   {
@@ -122,7 +123,7 @@
     "same": 7,
     "changed": 1
    },
-   "signals": 1,
+   "signals": 2,
    "details": "13.json"
   },
   {
@@ -227,7 +228,7 @@
     "same": 6,
     "changed": 1
    },
-   "signals": 4,
+   "signals": 5,
    "details": "23.json"
   },
   {
@@ -612,7 +613,7 @@
    "name": "h2e Power",
    "direct": true,
    "counts": {
-    "failed": 1
+    "same": 1
    },
    "signals": 0,
    "details": "61.json"

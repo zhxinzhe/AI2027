@@ -1,0 +1,218 @@
+{
+ "id": "33",
+ "name": "Genvia",
+ "scope": "news",
+ "sections": [
+  "https://www.genvia.com/news-press/",
+  "https://www.genvia.com/publications/"
+ ],
+ "issues": [],
+ "parsed": 2,
+ "candidates": 18,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "526ad4eb5fb7",
+   "url": "https://www.genvia.com/mgh-energy-and-genvia-partner-to-accelerate-soec-electrolyzer-integration-in-e-fuels-plants/",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "News 30-Mar-2026 MGH Energy and Genvia Partner to Accelerate SOEC Electrolyzer Integration in E-Fuels Plants Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "MGH Energy and Genvia Partner to Accelerate SOEC Electrolyzer Integration in E-Fuels Plants - Genvia",
+   "published": "2026-03-30",
+   "body_sha": "5a62bbce9b752dbe0a9d9242e0496a71a4deb0ae3d7e9096161d6498fef57bba",
+   "chars": 2523,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "5dd2d473675a",
+   "url": "https://www.genvia.com/genvia-and-airbus-how-soec-can-power-the-future-of-sustainable-aviation-fuel/",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "News 8-Jul-2025 Genvia and Airbus: How Solid Oxide Electrolysis Can Power the Future of Sustainable Aviation Fuel Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "Genvia and Airbus: How Solid Oxide Electrolysis Can Power the Future of Sustainable Aviation Fuel - Genvia",
+   "published": "2025-07-08",
+   "body_sha": "f0c434c8fe76fecf1fddfc65f027cd5c249893fd79d42b010be16699512c1c09",
+   "chars": 4724,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "100%"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "b1c948aabf01",
+   "url": "https://www.genvia.com/first-hydrogen-production-genvia-accelerates-toward-industrial-scale-clean-hydrogen/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "News 30-Jan-2026 First Hydrogen Production – Genvia Accelerates Toward Industrial-Scale Clean Hydrogen Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "3c2cf240a223",
+   "url": "https://www.genvia.com/genvia-ceo-florence-lambert-urges-continued-collaboration-to-scale-the-hydrogen-value-chain-at-france-hydrogene-journee-des-territoires-lyon/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "News 4-Jul-2025 Genvia CEO Florence Lambert Urges Continued Collaboration to Scale the Hydrogen Value Chain Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "61d6032015d0",
+   "url": "https://www.genvia.com/genvia-and-arcelormittal-announce-the-signing-of-a-demonstrator-contract-to-introduce-green-electrolytic-hydrogen-into-the-production-of-low-carbon-steels/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Press Release 4-Nov-2024 Genvia and ArcelorMittal announce the signing of a demonstrator contract to introduce green electrolytic hydrogen Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "e46a25a9af96",
+   "url": "https://www.genvia.com/pertamina-nre-group-and-genvia-sign-mou-on-advanced-green-hydrogen-production-technology/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Press Release 1-Oct-2024 Pertamina NRE Group and Genvia Sign MoU on Advanced Green Hydrogen Production Technology Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "dcacfb9b367b",
+   "url": "https://www.genvia.com/genvia-and-airbus-partnership-for-esaf/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "News 24-Jan-2024 Genvia and Airbus Partnership for eSAF Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "88d8698e695c",
+   "url": "https://www.genvia.com/genvia-stack-pilot-line-up-and-running/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Press Release 8-Jun-2023 Genvia stack pilot line up and running. Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "f489995bd1d0",
+   "url": "https://www.genvia.com/genvia-hydrogen-technology-funding-confirmed/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Press Release 28-Oct-2022 Genvia hydrogen technology funding confirmed Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "e14ced6700d1",
+   "url": "https://www.genvia.com/eden-communique-de-presse/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Press Release 30-Sep-2022 EDEN, un écosystème à part entière Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "6e5facae401b",
+   "url": "https://www.genvia.com/genvia-is-one-of-the-35-hydrogen-technology-companies-that-form-part-of-the-hy2tech-ipcei/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "News 28-Jul-2022 Genvia is one of the 35 Hydrogen Technology companies that form part of the Hy2Tech IPCEI Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "fcac23c0e948",
+   "url": "https://www.genvia.com/to-read-in-les-echos-the-decarbonisation-challenge/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "News 6-Aug-2021 To read in Les Echos : the decarbonisation challenge Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "69bf02f80402",
+   "url": "https://www.genvia.com/genvia-is-awarded-france-relance-funding/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "News 1-Jun-2021 Genvia is awarded France Relance funding Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "ce4e49239ba4",
+   "url": "https://www.genvia.com/annonce-de-la-nomination-du-president-de-genvia/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Press Release 8-Feb-2021 Annonce de la nomination du président de Genvia Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "1a57317d07e5",
+   "url": "https://www.genvia.com/approval-for-the-formation-of-genvia/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Press Release 11-Jan-2021 Approval for the Formation of Genvia Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "3fda956b0379",
+   "url": "https://www.genvia.com/schlumberger-new-energy-le-cea-et-leurs-partenaires-annoncent-lapprobation-par-la-commission-europeenne-de-la-creation-de-genvia-societe-conjointe-de-technologie-pour-la-production-d/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Press Release 11-Jan-2021 Création de Genvia, pour la production d’hydrogène décarboné Read more >",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "b5271e75f8e7",
+   "url": "https://www.genvia.com/genvia-general-privacy-statement",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Privacy Statement",
+   "date": null,
+   "listed_at": "https://www.genvia.com/news-press/",
+   "kind": "article"
+  },
+  {
+   "uid": "455165653351",
+   "url": "https://www.genvia.com/genvia-general-privacy-statement/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "PRIVACY STATEMENT",
+   "date": null,
+   "listed_at": "https://www.genvia.com/publications/",
+   "kind": "article"
+  }
+ ]
+}

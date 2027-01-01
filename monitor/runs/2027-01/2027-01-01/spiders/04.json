@@ -1,0 +1,60 @@
+{
+ "id": "04",
+ "name": "稀陶能源",
+ "scope": "product",
+ "sections": [
+  "https://www.xtalenergy.com/zh-cn/SOFC_System",
+  "https://www.xtalenergy.com/zh-cn/SOC_Stack",
+  "https://www.xtalenergy.com/zh-cn/SOC_Cell",
+  "https://www.xtalenergy.com/zh-cn/hydrogen_production"
+ ],
+ "issues": [],
+ "parsed": 0,
+ "candidates": 4,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "faff21c84bc8",
+   "url": "https://www.xtalenergy.com/zh-cn/SOFC_System",
+   "event": "baseline",
+   "check": "body_not_located",
+   "title": "SOFC发电系统",
+   "date": null,
+   "listed_at": "https://www.xtalenergy.com/zh-cn/SOFC_System",
+   "kind": "product",
+   "attempt": "2027-01-01"
+  },
+  {
+   "uid": "64ad83e2df0f",
+   "url": "https://www.xtalenergy.com/zh-cn/SOC_Cell",
+   "event": "baseline",
+   "check": "body_not_located",
+   "title": "电池片",
+   "date": null,
+   "listed_at": "https://www.xtalenergy.com/zh-cn/SOFC_System",
+   "kind": "article",
+   "attempt": "2027-01-01"
+  },
+  {
+   "uid": "74177366afc3",
+   "url": "https://www.xtalenergy.com/zh-cn/SOC_Stack",
+   "event": "baseline",
+   "check": "pending",
+   "title": "SOC电堆",
+   "date": null,
+   "listed_at": "https://www.xtalenergy.com/zh-cn/SOFC_System",
+   "kind": "article"
+  },
+  {
+   "uid": "5d07c889afc2",
+   "url": "https://www.xtalenergy.com/zh-cn/hydrogen_production",
+   "event": "baseline",
+   "check": "pending",
+   "title": "电解制氢",
+   "date": null,
+   "listed_at": "https://www.xtalenergy.com/zh-cn/SOFC_System",
+   "kind": "article"
+  }
+ ]
+}

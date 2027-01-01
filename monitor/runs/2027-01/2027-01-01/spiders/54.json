@@ -1,0 +1,196 @@
+{
+ "id": "54",
+ "name": "Panasonic",
+ "scope": "news",
+ "sections": [
+  "https://news.panasonic.com/jp/",
+  "https://news.panasonic.com/jp/articles/search/category/tech-rd/recent",
+  "https://news.panasonic.com/jp/articles/search/category/company/recent"
+ ],
+ "issues": [
+  [
+   "https://news.panasonic.com/jp/articles/search/category/tech-rd/recent",
+   "iframe_or_dynamic"
+  ],
+  [
+   "https://news.panasonic.com/jp/articles/search/category/company/recent",
+   "iframe_or_dynamic"
+  ]
+ ],
+ "parsed": 2,
+ "candidates": 15,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "270ff24ea4d0",
+   "url": "https://news.panasonic.com/jp/stories/19273",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "4 2026年12月24日 技術・研究開発 Stories パナソニックが描くフィジカルAIの未来—— モノづくり×AIで、ひと・現場の力を引き出し社会・産業を変えていく",
+   "date": "2026-12-24",
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "パナソニックが描くフィジカルAIの未来—— モノづくり×AIで、ひと・現場の力を引き出し社会・産業を変えていく",
+   "published": null,
+   "body_sha": "5c8d8ca95d8c36f3c3b15a90936a6c1911742331ccda11edd1ff6b5b96d4a3eb",
+   "chars": 8485,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "34cbd69ab254",
+   "url": "https://news.panasonic.com/jp/stories/19266",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "企業・経営 / Stories 変化を人と組織の力に――パナソニックグループのレジリエンスプログラム 2026年12月17日",
+   "date": "2026-12-17",
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "変化を人と組織の力に――パナソニックグループのレジリエンスプログラム",
+   "published": null,
+   "body_sha": "f2c939fea769d0701526ef031f8445b17802ce7231cec99c0c942df38eb6fac0",
+   "chars": 9669,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "9874a00d7bf9",
+   "url": "https://news.panasonic.com/jp/press/jn261222-1",
+   "event": "baseline",
+   "check": "pending",
+   "title": "5 2026年12月22日 製品・サービス プレスリリース マンション入居者専用の電動アシスト自転車シェアサービスの実証実験を開始",
+   "date": "2026-12-22",
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  },
+  {
+   "uid": "ef758ab59bcd",
+   "url": "https://news.panasonic.com/jp/press/jn261221-1",
+   "event": "baseline",
+   "check": "pending",
+   "title": "6 2026年12月21日 企業・経営 プレスリリース 小城市とパナソニックが連携協定を締結 食洗機を活用し家事シェアと子育て支援の推進に向けた実証実験を実施",
+   "date": "2026-12-21",
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  },
+  {
+   "uid": "79e0e6aa8523",
+   "url": "https://news.panasonic.com/jp/stories/19179",
+   "event": "baseline",
+   "check": "pending",
+   "title": "3 2026年11月24日 製品・サービス Stories 窓や壁がエネルギーを生み出す ガラス型ペロブスカイト太陽電池、本格量産への挑戦",
+   "date": "2026-11-24",
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  },
+  {
+   "uid": "b82c996ec1a9",
+   "url": "https://news.panasonic.com/jp/stories/19087",
+   "event": "baseline",
+   "check": "pending",
+   "title": "4 2026年10月26日 企業・経営 Stories 物流を競争力へ――経営基盤を強化するパナソニックグループの物流改革",
+   "date": "2026-10-26",
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  },
+  {
+   "uid": "cbc976285f26",
+   "url": "https://news.panasonic.com/jp/press/jn261218-1",
+   "event": "baseline",
+   "check": "pending",
+   "title": "1 2026年12月18日 製品・サービス プレスリリース 冷蔵庫の自動製氷用給水ポンプ部品における食品衛生法材質規格の不適合について",
+   "date": "2026-12-18",
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  },
+  {
+   "uid": "f300456d1dd8",
+   "url": "https://news.panasonic.com/jp/press/jn261218-4",
+   "event": "baseline",
+   "check": "pending",
+   "title": "2 2026年12月18日 製品・サービス プレスリリース 冷蔵庫の自動製氷機用給水ポンプ部品における食品衛生法材質規格の不適合について",
+   "date": "2026-12-18",
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  },
+  {
+   "uid": "74b83ae4bc6a",
+   "url": "https://news.panasonic.com/jp/press/jn261215-1",
+   "event": "baseline",
+   "check": "pending",
+   "title": "3 2026年12月15日 製品・サービス プレスリリース 電設資材・照明器具などの各製品群の価格改定について",
+   "date": "2026-12-15",
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  },
+  {
+   "uid": "cea26583e2df",
+   "url": "https://news.panasonic.com/jp/stories/19081",
+   "event": "baseline",
+   "check": "pending",
+   "title": "2 2026年10月14日 企業・経営 Stories デバイスからシステムまで統合提案――パナソニック エナジーが描く成長戦略とAIインフラへの貢献",
+   "date": "2026-10-14",
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  },
+  {
+   "uid": "df66e7882ca7",
+   "url": "https://news.panasonic.com/jp/press/jn261214-1",
+   "event": "baseline",
+   "check": "pending",
+   "title": "5 2026年12月14日 企業・経営 プレスリリース パナソニック ホールディングス株式会社 役員・事業会社社長等の人事について",
+   "date": "2026-12-14",
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  },
+  {
+   "uid": "55326b3e1f31",
+   "url": "https://news.panasonic.com/jp/press/jn261203-3",
+   "event": "baseline",
+   "check": "pending",
+   "title": "6 2026年12月3日 企業・経営 プレスリリース パナソニック株式会社 人事異動のお知らせ",
+   "date": "2026-12-03",
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  },
+  {
+   "uid": "932d2306646b",
+   "url": "https://news.panasonic.com/jp/stories/19174",
+   "event": "baseline",
+   "check": "pending",
+   "title": "「未来構想」で経営と組織を動かす――経営者が語るパナソニック流デザイン経営 企業・経営 / Stories",
+   "date": null,
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  },
+  {
+   "uid": "4e27a1507669",
+   "url": "https://news.panasonic.com/jp/stories/19138",
+   "event": "baseline",
+   "check": "pending",
+   "title": "【ポイント解説】2026年度2Q決算：2Qの過去最高益更新 年間見通しを上方修正、2028年度目標を2年前倒し達成へ 企業・経営 / Stories",
+   "date": null,
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  },
+  {
+   "uid": "c48a86e73f7a",
+   "url": "https://news.panasonic.com/jp/stories/19111",
+   "event": "baseline",
+   "check": "pending",
+   "title": "欧州で挑む、次世代データセンター冷却――液冷システム事業化の舞台裏 企業・経営 / Stories",
+   "date": null,
+   "listed_at": "https://news.panasonic.com/jp/",
+   "kind": "article"
+  }
+ ]
+}

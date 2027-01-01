@@ -1,0 +1,25 @@
+{
+ "id": "38",
+ "name": "Shell",
+ "scope": "news",
+ "sections": [
+  "https://www.shell.com/news-and-insights/newsroom.html",
+  "https://www.shell.com/investors/news-and-filings.html",
+  "https://www.shell.com/news-and-insights/newsroom/news-and-media-releases.html"
+ ],
+ "issues": [
+  [
+   "https://www.shell.com/news-and-insights/newsroom.html",
+   "sparse_or_dynamic"
+  ],
+  [
+   "https://www.shell.com/investors/news-and-filings.html",
+   "sparse_or_dynamic"
+  ]
+ ],
+ "parsed": 0,
+ "candidates": 0,
+ "pdf_links": 0,
+ "changes": [],
+ "items": []
+}

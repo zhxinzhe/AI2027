@@ -1,0 +1,92 @@
+{
+ "id": "61",
+ "name": "h2e Power",
+ "scope": "product",
+ "sections": [
+  "https://www.h2epower.net"
+ ],
+ "issues": [],
+ "parsed": 2,
+ "candidates": 3,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "767eda17c94d",
+   "url": "https://www.h2epower.net/solid-oxide-fuel-cell/",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "H2E POWER",
+   "date": null,
+   "listed_at": "https://www.h2epower.net",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "Solid Oxide Fuel Cell - H2E Power",
+   "published": null,
+   "body_sha": "dab93b133268652a99b9dcbf50a08d2bfeffd6c873c639f93ddb4c87242d9908",
+   "chars": 5099,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "600°C",
+    "1000°C",
+    "10kW",
+    "85%",
+    "820°C",
+    "0.5kW",
+    "15kW",
+    "900°C",
+    "0.3%",
+    "59 %",
+    "85 %",
+    "50.4 %",
+    "94 %",
+    "100 %",
+    "30 %",
+    "40%",
+    "95%",
+    "30°C",
+    "45%",
+    "55%"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "02bc79e6f786",
+   "url": "https://www.h2epower.net/solid-oxide-electrolyser-cell/",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "H2E POWER",
+   "date": null,
+   "listed_at": "https://www.h2epower.net",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "Solid Oxide Electrolyser Cell - H2E Power",
+   "published": null,
+   "body_sha": "c2d6251d6c3816db0809a17f073a8a8a8bf30f249224fa3b62c1ff3d942ed939",
+   "chars": 2107,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "600°C",
+    "1000°C",
+    "3.1 kWh",
+    "5 kWh",
+    "850 °C"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "638563f28f4c",
+   "url": "https://www.h2epower.net/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "首页或主入口",
+   "date": null,
+   "listed_at": "https://www.h2epower.net",
+   "kind": "product"
+  }
+ ]
+}

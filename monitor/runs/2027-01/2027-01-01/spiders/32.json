@@ -1,0 +1,240 @@
+{
+ "id": "32",
+ "name": "Convion",
+ "scope": "news",
+ "sections": [
+  "https://convion.fi/news/"
+ ],
+ "issues": [],
+ "parsed": 2,
+ "candidates": 20,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "019117a231b8",
+   "url": "https://convion.fi/convion-at-h2-fuel-cell-expo-2025/",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "Continue reading “Convion at H2 & Fuel Cell Expo 2025” →",
+   "date": "2025-02-16",
+   "listed_at": "https://convion.fi/news/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "Convion at H2 & Fuel Cell Expo 2025",
+   "published": "2025-02-16",
+   "body_sha": "7621063a3a11a56b42e01a109efad1661dac1cc194c40573f8ded6278d9c59cf",
+   "chars": 1341,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "e8b889df3c7a",
+   "url": "https://convion.fi/solydera-and-convion-to-jointly-address-growth-in-fuel-cell-and-hydrogen-market/",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "SolydEra and Convion to jointly address growth in fuel-cell and hydrogen market",
+   "date": "2023-09-25",
+   "listed_at": "https://convion.fi/news/page/2/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "SolydEra and Convion to jointly address growth in fuel-cell and hydrogen market",
+   "published": "2023-09-25",
+   "body_sha": "04eea85ef5436bad695512d75a8478bc675e5f1e717cfb7c52cfb930abbbcb36",
+   "chars": 3807,
+   "files": [
+    "https://convion.fi/wp-content/uploads/2023/09/Press-release-Convion-SolydEra_250923-final.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "25MW",
+    "75MW"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "d10f48523d2c",
+   "url": "https://convion.fi/convion-successfully-delivers-and-commissions-the-first-soec-system-for-testing/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Convion Successfully Delivers and Commissions the First SOEC System for Testing",
+   "date": "2023-06-16",
+   "listed_at": "https://convion.fi/news/page/2/",
+   "kind": "article"
+  },
+  {
+   "uid": "47ba19e382e4",
+   "url": "https://convion.fi/convion-and-shell-form-partnership-to-commercialise-solid-oxide-electrolysers-soec/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Convion And Shell Form Partnership To Commercialise Solid Oxide Electrolysers (SOEC)” →",
+   "date": "2023-03-08",
+   "listed_at": "https://convion.fi/news/page/2/",
+   "kind": "article"
+  },
+  {
+   "uid": "45a541f72f37",
+   "url": "https://convion.fi/convion-to-deliver-a-biogas-fuel-cell-cogeneration-system-to-biometaan-ou/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Convion to Deliver a Biogas Fuel Cell Cogeneration System to Biometaan OÜ” →",
+   "date": "2022-04-27",
+   "listed_at": "https://convion.fi/news/page/2/",
+   "kind": "article"
+  },
+  {
+   "uid": "524152b801c0",
+   "url": "https://convion.fi/convions-c60-fuel-cell-system-creates-clean-energy-and-excellent-reliability-for-smart-micro-grid-in-lempaala/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Convion’s C60 fuel cell system creates clean energy and excellent reliability for smart micro-grid in Lempäälä” →",
+   "date": "2021-10-06",
+   "listed_at": "https://convion.fi/news/page/2/",
+   "kind": "article"
+  },
+  {
+   "uid": "3e9a8061d3e3",
+   "url": "https://convion.fi/fuel-cells-in-reverse-convion-aims-for-industrial-scale-hydrogen-production-through-high-temperature-electrolysis/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Fuel Cells In Reverse – Convion aims for industrial-scale hydrogen production through high-temperature electrolysis” →",
+   "date": "2021-03-11",
+   "listed_at": "https://convion.fi/news/page/2/",
+   "kind": "article"
+  },
+  {
+   "uid": "91098562c405",
+   "url": "https://convion.fi/convion-efcf-2026-soc-scaling-implementation/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Convion at EFCF 2026: Advancing Innovation Into Implementation” →",
+   "date": "2026-06-30",
+   "listed_at": "https://convion.fi/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "b9288fcbfbd0",
+   "url": "https://convion.fi/meet-us-at-the-world-hydrogen-summit-exhibition-2026/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Meet us at the World Hydrogen Summit & Exhibition 2026” →",
+   "date": "2026-05-19",
+   "listed_at": "https://convion.fi/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "284d10e17d26",
+   "url": "https://convion.fi/convion-welcomes-eero-paunonen-as-chief-commercial-officer-to-accelerate-growth/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Convion Welcomes Eero Paunonen as Chief Commercial Officer to Accelerate Growth” →",
+   "date": "2025-12-19",
+   "listed_at": "https://convion.fi/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "0e559b9f27b5",
+   "url": "https://convion.fi/convion-moves-to-new-larger-premises/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Convion moves to new, larger premises” →",
+   "date": "2025-11-14",
+   "listed_at": "https://convion.fi/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "3d611f574730",
+   "url": "https://convion.fi/join-us-at-the-world-hydrogen-2025-summit-expo/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Join Us at the World Hydrogen 2025 Summit & Expo",
+   "date": "2025-05-18",
+   "listed_at": "https://convion.fi/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "61b56fb07ae2",
+   "url": "https://convion.fi/hd-korea-shipbuilding-offshore-engineering-acquires-majority-in-convion/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “HD Korea Shipbuilding & Offshore Engineering acquires majority in Convion” →",
+   "date": "2024-08-26",
+   "listed_at": "https://convion.fi/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "63d2f489a61c",
+   "url": "https://convion.fi/convion-to-exhibit-at-h2-fc-expo-in-tokyo/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Convion to Exhibit at H2 & FC Expo in Tokyo” →",
+   "date": "2024-02-20",
+   "listed_at": "https://convion.fi/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "ff08b5852237",
+   "url": "https://convion.fi/convion-and-elcogen-celebrate-a-key-development-milestone-in-green-hydrogen-production-technology/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Convion and Elcogen celebrate a key development milestone in green hydrogen production technology” →",
+   "date": "2023-12-21",
+   "listed_at": "https://convion.fi/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "4660dfe8c05c",
+   "url": "https://convion.fi/q-power-and-convion-collaborate-to-transform-biogas-plants-with-high-efficiency-methanation-and-hydrogen-technology-for-doubling-the-output-of-biogas-plants/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Q Power and Convion Collaborate to Transform Biogas Plants with High-Efficiency Methanation and Hydrogen Technology, for Doubling the Output of Biogas plants” →",
+   "date": "2023-10-12",
+   "listed_at": "https://convion.fi/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "cc693e5ccfda",
+   "url": "https://convion.fi/meet-us-at-hydrogen-technology-expo-in-bremen/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Meet us at Hydrogen Technology Expo in Bremen",
+   "date": "2023-09-15",
+   "listed_at": "https://convion.fi/news/page/2/",
+   "kind": "article"
+  },
+  {
+   "uid": "f63c008e9d91",
+   "url": "https://convion.fi/convion-signs-a-financing-agreement-with-nefco/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Convion Signs a Financing Agreement with Nefco” →",
+   "date": "2022-09-22",
+   "listed_at": "https://convion.fi/news/page/2/",
+   "kind": "article"
+  },
+  {
+   "uid": "7f118842d373",
+   "url": "https://convion.fi/convion-partners-up-with-vtt-neste-to-develop-electrofuels/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “Convion Partners up with VTT, Neste to Develop Electrofuels” →",
+   "date": "2021-03-11",
+   "listed_at": "https://convion.fi/news/page/2/",
+   "kind": "article"
+  },
+  {
+   "uid": "446a78c3ed00",
+   "url": "https://convion.fi/efcf-2020-take-part-and-hear-the-latest-developments-by-convion/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Continue reading “EFCF 2020 – take part and hear the latest developments by Convion” →",
+   "date": "2020-10-20",
+   "listed_at": "https://convion.fi/news/page/2/",
+   "kind": "article"
+  }
+ ]
+}

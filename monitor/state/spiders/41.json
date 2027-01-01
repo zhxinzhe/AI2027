@@ -1,0 +1,164 @@
+{
+ "seen": {
+  "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=206": {
+   "title": "두산퓨얼셀 | 기후에너지환경부 수소문 방방곡곡",
+   "date": "2026-12-18",
+   "listed_at": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "두산퓨얼셀 | 기후에너지환경부 수소문 방방곡곡",
+   "published": "2026-12-18",
+   "chars": 0,
+   "files": [],
+   "image_only": true,
+   "topic": false,
+   "body_sha": "30752e676446f294668a9588c51df2921f137f6aa8f4d41b902b079d6a0c4839",
+   "last_success": "2027-01-01"
+  },
+  "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=202": {
+   "title": "두산퓨얼셀, HyAxiom과 PAFC 연료전지 CSA 공급계약 체결",
+   "date": "2026-12-14",
+   "listed_at": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "두산퓨얼셀, HyAxiom과 PAFC 연료전지 CSA 공급계약 체결",
+   "published": "2026-12-14",
+   "body_sha": "f6797e0ad97586037fadae32d9de526c39b5029871060d3d960bcae3c51a108c",
+   "chars": 274,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "9.41%"
+   ],
+   "last_success": "2027-01-01"
+  },
+  "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=199": {
+   "title": "왜 AI 데이터센터는 연료전지(PAFC)를 선택했을까? 두산의 북미 연료전지(PAFC) 공급 확장",
+   "date": "2026-12-04",
+   "listed_at": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "왜 AI 데이터센터는 연료전지(PAFC)를 선택했을까? 두산의 북미 연료전지(PAFC) 공급 확장",
+   "published": "2026-12-04",
+   "chars": 0,
+   "files": [],
+   "image_only": true,
+   "topic": true,
+   "body_sha": "b1a32c329d6e4a56472f2ecd60a1a153239652bf117cce11faddeb14fb774335",
+   "last_success": "2027-01-01"
+  },
+  "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=197": {
+   "title": "두산퓨얼셀, SOFC 스택 ‘CSA/ANSI FC 62282-2-100:26’ 인증 획득…글로벌 시장 진출 기반 확보",
+   "date": "2026-11-30",
+   "listed_at": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "두산퓨얼셀, SOFC 스택 ‘CSA/ANSI FC 62282-2-100:26’ 인증 획득…글로벌 시장 진출 기반 확보",
+   "published": "2026-11-30",
+   "body_sha": "d321ee9901f37b12adcca98d098634fa53f027a68dfeccf1658a515b6a0c7253",
+   "chars": 208,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=200": {
+   "title": "두산퓨얼셀, SOFC 스택 수출로 글로벌 시장 공략",
+   "date": "2026-09-28",
+   "listed_at": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=196": {
+   "title": "두산퓨얼셀, 연료전지 3,222억 원 추가 수주",
+   "date": "2026-09-15",
+   "listed_at": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=194": {
+   "title": "두산퓨얼셀, 美 AI 데이터센터 전력 시장 첫 진출",
+   "date": "2026-09-02",
+   "listed_at": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=192": {
+   "title": "에퀴스 컨소시엄, 국내 최대 HPS 연료전지 발전소 상업운전 개시",
+   "date": "2026-08-31",
+   "listed_at": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=190": {
+   "title": "두산퓨얼셀, SOFC 핵심부품 첫 해외 수출… 글로벌 스택 파운드리 사업 첫 걸음",
+   "date": "2026-08-05",
+   "listed_at": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=188": {
+   "title": "두산 4개사, 지속가능경영 관련 보고서 발간",
+   "date": "2026-07-02",
+   "listed_at": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=464": {
+   "title": "제7기 결산공고",
+   "date": "2026-03-26",
+   "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=463": {
+   "title": "제7기 사업보고서",
+   "date": "2026-03-18",
+   "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=462": {
+   "title": "제7기 감사보고서",
+   "date": "2026-03-13",
+   "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=461": {
+   "title": "제7기 정기주주총회 의결권 대리행사 권유 (참고서류 및 위임장 교부)",
+   "date": "2026-03-11",
+   "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=460": {
+   "title": "제7기 정기주주총회 소집공고",
+   "date": "2026-03-11",
+   "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=459": {
+   "title": "외부감사인 선임 공고",
+   "date": "2025-12-24",
+   "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=457": {
+   "title": "제6기 결산공고",
+   "date": "2025-03-26",
+   "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=456": {
+   "title": "제6기 사업보고서",
+   "date": "2025-03-18",
+   "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=455": {
+   "title": "제6기 감사보고서",
+   "date": "2025-03-14",
+   "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
+   "kind": "article"
+  },
+  "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=454": {
+   "title": "제6기 정기주주총회 의결권 대리행사 권유 (참고서류 및 위임장 교부)",
+   "date": "2025-03-04",
+   "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
+   "kind": "article"
+  }
+ }
+}

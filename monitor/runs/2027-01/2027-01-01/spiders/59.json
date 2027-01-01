@@ -1,0 +1,24 @@
+{
+ "id": "59",
+ "name": "大阪燃气",
+ "scope": "news",
+ "sections": [
+  "https://www.osakagas.co.jp/company/press/",
+  "https://www.osakagas.co.jp/en/whatsnew/list.html"
+ ],
+ "issues": [
+  [
+   "https://www.osakagas.co.jp/company/press/",
+   "robots_HTTP_403"
+  ],
+  [
+   "https://www.osakagas.co.jp/en/whatsnew/list.html",
+   "robots_HTTP_403"
+  ]
+ ],
+ "parsed": 0,
+ "candidates": 0,
+ "pdf_links": 0,
+ "changes": [],
+ "items": []
+}

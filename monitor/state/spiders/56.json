@@ -1,0 +1,54 @@
+{
+ "seen": {
+  "https://jp.toto.com/company/press/2026_12_02_03/": {
+   "title": "2026年12月2日 システムキッチン「THE CRASSO（ザ・クラッソ）」2027年2月1日（月）発売 商品情報 キッチンまわり",
+   "date": "2026-12-02",
+   "listed_at": "https://jp.toto.com/company/press/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "システムキッチン「THE CRASSO（ザ・クラッソ）」2027年2月1日（月）発売",
+   "published": "2026-12-02",
+   "body_sha": "cfa9285915b62b8cf0c351b2af92b65ab02d2884bca29010ecad2b555339716f",
+   "chars": 849,
+   "files": [],
+   "topic": false,
+   "related_match": false,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://jp.toto.com/company/press/2026_12_02_02/": {
+   "title": "2026年12月2日 システムキッチン「ＴＨＥ ＣＲＡＳＳＯ（ザ・クラッソ）」 新テレビコマーシャルを12月9日（水）から全国で順次放映開始 商品情報 キッチンまわり",
+   "date": "2026-12-02",
+   "listed_at": "https://jp.toto.com/company/press/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "システムキッチン「ＴＨＥ ＣＲＡＳＳＯ（ザ・クラッソ）」 新テレビコマーシャルを12月9日（水）から全国で順次放映開始",
+   "published": "2026-12-02",
+   "body_sha": "fc45505f5190d9ddb1968a1d9c82abe7fbe11ff922fb281855776f1b46ff7a78",
+   "chars": 534,
+   "files": [],
+   "topic": false,
+   "related_match": false,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://jp.toto.com/company/press/2026_12_02_01/": {
+   "title": "2026年12月2日 「Well-being & Age-tech 2026 Award」優秀賞を受賞 調査・受賞・その他",
+   "date": "2026-12-02",
+   "listed_at": "https://jp.toto.com/company/press/",
+   "kind": "article"
+  },
+  "https://jp.toto.com/company/press/2026_11_26_01/": {
+   "title": "2026年11月26日 「PRIDE指標2026」の「ゴールド」を連続受賞 調査・受賞・その他",
+   "date": "2026-11-26",
+   "listed_at": "https://jp.toto.com/company/press/",
+   "kind": "article"
+  },
+  "https://jp.toto.com/company/press/2026_11_26_03/": {
+   "title": "2026年11月26日 戸建て向けシステムバスルーム「sazana（サザナ）」／ マンションリモデルバスルーム「WYシリーズ」2027年2月1日（月）発売 商品情報 お風呂まわり",
+   "date": "2026-11-26",
+   "listed_at": "https://jp.toto.com/company/press/",
+   "kind": "article"
+  }
+ }
+}

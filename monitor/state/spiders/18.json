@@ -1,0 +1,82 @@
+{
+ "seen": {
+  "https://www.bakerhughes.com/company/news/baker-hughes-announces-dates-fourthquarter-and-fullyear-2026-earnings-release-and-webcast": {
+   "title": "Press Release December 28, 2026 Baker Hughes Announces Dates for Fourth-quarter and Full-year 2026 Earnings Release…",
+   "date": "2026-12-28",
+   "listed_at": "https://www.bakerhughes.com/company/newsroom",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "News Details",
+   "published": null,
+   "body_sha": "e5313d68a90a2635f42d50c7eff132574ecfe3d1b50d491b7cb002630b2c9c10",
+   "chars": 1381,
+   "files": [
+    "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-Announces-Dates-for-Fourth-quarter-and-Full-year-2026-Earnings-Release-and-Webcast-2026.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.bakerhughes.com/company/news/baker-hughes-secures-significant-longterm-lifecycle-services-agreement-supporting-nextdecades-rio": {
+   "title": "Press Release December 21, 2026 Baker Hughes Secures Significant Long-Term Lifecycle Services Agreement Supporting…",
+   "date": "2026-12-21",
+   "listed_at": "https://www.bakerhughes.com/company/newsroom",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "News Details",
+   "published": null,
+   "body_sha": "6bce93b019204a57fd4fd642f6b2faeae606ee3c98ae8bba8c5298794252c4b4",
+   "chars": 3108,
+   "files": [
+    "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-Secures-Significant-Long-Term-Lifecycle-Services-Agreement-Supporting-NextDecades-Rio-Grande-LNG-Operations-2026.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.bakerhughes.com/company/news/baker-hughes-advances-portfolio-transformation-35-billion-agreement-sell-subsea-surface-pressure": {
+   "title": "Press Release December 13, 2026 Baker Hughes Advances Portfolio Transformation with $3.5 Billion Agreement to Sell…",
+   "date": "2026-12-13",
+   "listed_at": "https://www.bakerhughes.com/company/newsroom",
+   "kind": "article"
+  },
+  "https://www.bakerhughes.com/company/news/baker-hughes-supply-modular-scalable-lng-solution-lng-canada-phase-2-expansion": {
+   "title": "Press Release November 30, 2026 Baker Hughes to Supply Modular, Scalable LNG Solution for LNG Canada Phase 2…",
+   "date": "2026-11-30",
+   "listed_at": "https://www.bakerhughes.com/company/newsroom",
+   "kind": "article"
+  },
+  "https://www.bakerhughes.com/company/news/inpex-awards-mcdermottbaker-hughes-consortium-contract-ichthys-lng-development": {
+   "title": "Press Release November 19, 2026 INPEX Awards McDermott-Baker Hughes Consortium Contract for Ichthys LNG Development",
+   "date": "2026-11-19",
+   "listed_at": "https://www.bakerhughes.com/company/newsroom",
+   "kind": "article"
+  },
+  "https://www.bakerhughes.com/company/news/baker-hughes-and-tpao-explore-industrializing-nextgeneration-geothermal-turkiye": {
+   "title": "Press Release November 12, 2026 Baker Hughes and TPAO Explore Industrializing Next-generation Geothermal in Türkiye…",
+   "date": "2026-11-12",
+   "listed_at": "https://www.bakerhughes.com/company/newsroom",
+   "kind": "article"
+  },
+  "https://www.bakerhughes.com/company/news/baker-hughes-launches-global-mature-assets-solutions-hub-network-help-customers": {
+   "title": "News November 3, 2026 Baker Hughes Launches Global Mature Assets Solutions Hub Network to Help Customers…",
+   "date": "2026-11-03",
+   "listed_at": "https://www.bakerhughes.com/company/newsroom",
+   "kind": "article"
+  },
+  "https://www.bakerhughes.com/company/news/baker-hughes-closes-sale-waygate-technologies-hexagon": {
+   "title": "Press Release November 2, 2026 Baker Hughes Closes Sale of Waygate Technologies to Hexagon",
+   "date": "2026-11-02",
+   "listed_at": "https://www.bakerhughes.com/company/newsroom",
+   "kind": "article"
+  },
+  "https://www.bakerhughes.com/company/news/baker-hughes-wins-significant-subsea-production-systems-and-services-award-enis-cronos": {
+   "title": "Press Release October 28, 2026 Baker Hughes Wins Significant Subsea Production Systems and Services Award for Eni’s…",
+   "date": "2026-10-28",
+   "listed_at": "https://www.bakerhughes.com/company/newsroom",
+   "kind": "article"
+  }
+ }
+}

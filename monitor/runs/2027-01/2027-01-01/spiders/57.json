@@ -1,0 +1,228 @@
+{
+ "id": "57",
+ "name": "东芝",
+ "scope": "news",
+ "sections": [
+  "https://www.global.toshiba/jp/news/corporate.html",
+  "https://www.global.toshiba/jp/news/corporate/other-announcements.html"
+ ],
+ "issues": [],
+ "parsed": 2,
+ "candidates": 19,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "ca2d8a6532c7",
+   "url": "https://www.global.toshiba/jp/news/corporate/2026/12/news-20261218-01.html",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "東芝グループのSSD生産事業の譲渡について",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "東芝グループのSSD生産事業の譲渡について | ニュース | 東芝",
+   "published": null,
+   "body_sha": "fa103ffc7237908d718e90d8fcf0cb4be6dc3748196368dcea63bca07e6c8ea6",
+   "chars": 525,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "b7fbc2bbcd16",
+   "url": "https://www.global.toshiba/jp/news/infrastructure/2026/12/news-20261217-01.html",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "日立と東芝が台湾向け高速鉄道車両12編成の追加契約を約1,240億円で締結",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "ニュースリリース",
+   "published": null,
+   "body_sha": "29c1f6d8c90e3bb401b2d1f308edd0ce2b61b0caeb3d94a729cb8ac6d5dcbd7f",
+   "chars": 2403,
+   "files": [
+    "https://www.global.toshiba/content/dam/toshiba/jp/news/infrastructure/2023/05/pdf/20230518.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "0e19286671e7",
+   "url": "https://www.global.toshiba/jp/news/corporate/2026/12/news-20261217-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "「CES 2027」への出展について",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "75f2c2781668",
+   "url": "https://www.global.toshiba/jp/news/corporate/2026/12/news-20261215-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "国際電気標準会議による2026年「IECトーマス・エジソン賞」を受賞",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "3ad72ac3015a",
+   "url": "https://www.global.toshiba/jp/news/corporate/2026/12/news-20261211-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "当社連結子会社（東芝テック株式会社）が受領した調査報告書及び同社の取り組みについて",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "135ca87f04b6",
+   "url": "https://www.global.toshiba/jp/news/corporate/2026/12/news-20261209-02.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "旧川内発電所跡地におけるソブリンAI対応の次世代AIデータセンター実現に向けた実証事業の検討を開始します",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "90e055517606",
+   "url": "https://www.global.toshiba/jp/news/infrastructure/2026/12/news-20261207-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "IOWN APNとクラウド型PLCにより、工場設備からデータセンターまでエンド・ツー・エンドで高速制御の商用提供可能な品質を確認",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "918c84715307",
+   "url": "https://www.global.toshiba/jp/news/corporate/2026/12/news-20261203-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "CDP2026において、「気候変動」「水セキュリティ」の2分野での最高評価「Aリスト」企業に選定",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "f4b22fe9b0b4",
+   "url": "https://www.global.toshiba/jp/news/digitalsolution/2026/12/news-20261202-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "知的財産管理サービス「IPeakMS®」に、アイデア・発明の創出を支援するAIエージェント「アイデア発掘エージェント」を搭載",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "3fe2b67ac3d1",
+   "url": "https://www.global.toshiba/jp/news/energy/2026/12/news-20261224-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "鹿児島県出水市の既設太陽光発電所向け蓄電池併設プロジェクトのEPCを受注し工事を開始",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "7857ff310177",
+   "url": "https://www.global.toshiba/jp/news/energy/2026/12/news-20261221-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "福島第一原子力発電所における使用済燃料プールからの燃料取り出しに向けた取り組みについて経済産業副大臣感謝状を受領",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "65a9ad6412ed",
+   "url": "https://www.global.toshiba/jp/news/digitalsolution/2026/12/news-20261207-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "人材育成ソリューション「Generalist®/CM」に「AIスキルマップ」機能を追加 ～AIがスキルマップ作成を支援し、スキルベース人材育成の立ち上げを加速～",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "7839cd8f8bfc",
+   "url": "https://www.global.toshiba/jp/news/energy/2026/12/news-20261207-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "エアバスと将来の水素航空機に向けた超電導技術の協力拡大に関する覚書を締結",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "7f1d9c1dd208",
+   "url": "https://www.global.toshiba/jp/news/digitalsolution/2026/12/news-20261204-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "納品伝票のデジタル授受による物流現場の効率化に向け、実証参加企業を募集 ～デジタル帳票の真正性と受け渡しの証跡を記録する仕組みの有効性を検証～",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "f5c7dbcb9f26",
+   "url": "https://www.global.toshiba/jp/news/infrastructure/2026/12/news-20261202-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "「第40回 電波技術協会賞」を受賞",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
+   "kind": "article"
+  },
+  {
+   "uid": "dd7821b73d0f",
+   "url": "https://www.global.toshiba/jp/news/corporate/2026/11/news-20261130-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "「第17回マイクロ・ナノ工学シンポジウム」にて「技術功績賞」を受賞",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate/other-announcements.html",
+   "kind": "article"
+  },
+  {
+   "uid": "b91fb2a9f14d",
+   "url": "https://www.global.toshiba/jp/news/corporate/2026/11/news-20261125-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "SCiB™搭載フォークリフトによる急速充電運用の実証を開始",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate/other-announcements.html",
+   "kind": "article"
+  },
+  {
+   "uid": "3fa338ecbe91",
+   "url": "https://www.global.toshiba/jp/news/digitalsolution/2026/11/news-20261125-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "降雹予測サービスを強化、最大36時間先から直前までの降雹リスク予測に対応 ～長期・中期・短期の予測で、早期の対策検討から直前対応までを支援～",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate/other-announcements.html",
+   "kind": "article"
+  },
+  {
+   "uid": "e9f42186be22",
+   "url": "https://www.global.toshiba/jp/news/digitalsolution/2026/11/news-20261124-01.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "いすゞなど6社、ドライバーの荷待ち・荷役時間の自動記録の実証を開始 ～GATEX × Trace Ledgerにより物流オペレーション時間の可視化を実現～",
+   "date": null,
+   "listed_at": "https://www.global.toshiba/jp/news/corporate/other-announcements.html",
+   "kind": "article"
+  }
+ ]
+}

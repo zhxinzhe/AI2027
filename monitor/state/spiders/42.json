@@ -1,0 +1,202 @@
+{
+ "seen": {
+  "https://www.micopower.com/kr/example/example_view.php?idx=525": {
+   "title": "경기도 남양주시 남양주시 연료전지 발전사업 인근 데이터센터 전력 수요에 대응 9.8MW 설치 예정",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "설치사례 - 고객사례 - 미코파워",
+   "published": null,
+   "body_sha": "d91951cb97e59513f37243b346b31b8e5849260ed097527b7ac275a12ae7d8cf",
+   "chars": 68,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "9.8MW"
+   ],
+   "last_success": "2027-01-01"
+  },
+  "https://www.micopower.com/kr/ir/board.php?bgu=view&idx=537": {
+   "title": "제6기 정기주주총 소집을 위한 기준일 및 주주명부 폐쇄기간 설정 공고",
+   "date": "2026-12-14",
+   "listed_at": "https://www.micopower.com/kr/ir/board.php",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "제6기 정기주주총 소집을 위한 기준일 및 주주명부 폐쇄기간 설정 공고",
+   "published": "2026-12-14",
+   "body_sha": "a93d6d9a95319de7b386e87e72540746908db354f796765f2401b4a25e4888ff",
+   "chars": 498,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.micopower.com/kr/ir/board.php?bgu=view&idx=536": {
+   "title": "임시주주총회 소집을 위한 기준일 및 주주명부 폐쇄기간 설정 공고",
+   "date": "2026-12-14",
+   "listed_at": "https://www.micopower.com/kr/ir/board.php",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "임시주주총회 소집을 위한 기준일 및 주주명부 폐쇄기간 설정 공고",
+   "published": "2026-12-14",
+   "body_sha": "775fd49e3ab1c6cf5fceac5b7c01da4e73de5a6799e972249a5ca7222d57e602",
+   "chars": 511,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.micopower.com/kr/ir/board.php?bgu=view&idx=523": {
+   "title": "2022.10.01~2026.08.23 개인정보처리방침",
+   "date": "2022-10-01",
+   "listed_at": "https://www.micopower.com/kr/ir/board.php",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "2022.10.01~2026.08.23 개인정보처리방침",
+   "published": "2022-10-01",
+   "body_sha": "2a40c056df047cb6894a3bebe792426dcb928f6e6794f2db3ff35663fd969ec9",
+   "chars": 4425,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.micopower.com/kr/ir/board.php?bgu=view&idx=516": {
+   "title": "주식회사 미코파워 제3자배정 유상증자 신주발행 공고",
+   "date": "2026-03-13",
+   "listed_at": "https://www.micopower.com/kr/ir/board.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/ir/board.php?bgu=view&idx=515": {
+   "title": "외부감사인 선임 공고",
+   "date": "2026-02-13",
+   "listed_at": "https://www.micopower.com/kr/ir/board.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/ir/board.php?bgu=view&idx=514": {
+   "title": "주식회사 미코파워 제3자배정 유상증자 신주발행 공고",
+   "date": "2026-02-05",
+   "listed_at": "https://www.micopower.com/kr/ir/board.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/ir/board.php?bgu=view&idx=513": {
+   "title": "대표이사 변경 공고",
+   "date": "2026-01-14",
+   "listed_at": "https://www.micopower.com/kr/ir/board.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/ir/board.php?bgu=view&idx=508": {
+   "title": "주식회사 미코파워 제3자배정 유상증자 신주발행 공고",
+   "date": "2025-11-13",
+   "listed_at": "https://www.micopower.com/kr/ir/board.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/ir/board.php?bgu=view&idx=488": {
+   "title": "고온수전해 시스템 실증을 위한 규제샌드박스 실증 특례 (25.07.28~27.07.27)",
+   "date": "2025-07-18",
+   "listed_at": "https://www.micopower.com/kr/ir/board.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/ir/board.php?bgu=view&idx=484": {
+   "title": "주주명부폐쇄기간 또는 기준일 설정",
+   "date": "2024-12-16",
+   "listed_at": "https://www.micopower.com/kr/ir/board.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=524": {
+   "title": "경기도 양주시 양주시 서부권스포츠센터 발전사업 공공 체육문화시설 연계 발전사업 (수영장 온수 공급) 2.8MW 설치 예정",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=467": {
+   "title": "구로 생각공장 구로 생각공장 (태영건설) 전력공급, 온수사용 54kW 설치 완료 (2kW*2대,8kW*6대)",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=466": {
+   "title": "서울숲 아이파크 리버포레 서울숲 아이파크 리버포레(HDC) 전력공급, 온수사용 52kW 설치 완료(2kW*2대,8kW*6대)",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=465": {
+   "title": "KT 광화문 West사옥 KT 광화문 West사옥(현대건설) 전력공급, 온수사용 40kW 설치예정(8kW*5대)",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=464": {
+   "title": "마곡 마이스 CP3-2 마곡 마이스 CP3-2(신동아건설) 전력공급, 온수사용 26kW 설치예정(2kW*1대,8kW*3대)",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=463": {
+   "title": "마곡 D13블럭 지식산업센터 마곡 D13블럭 지식산업센터(우미건설) 전력공급, 온수사용 26kW 설치예정(2kW*1대,8kW*3대)",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=462": {
+   "title": "청라국제도시 아이파크 청라국제도시 아이파크(HDC) 전력공급, 온수사용 10kW 설치 예정(2kW*4대, 8kW*2대)",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=408": {
+   "title": "평택 수영장 평택 수영장 전력공급, 온수사용 2kW x 5EA 10kW 설치 완료",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=407": {
+   "title": "진주 공공건물 진주 공공건물 전력공급, 온수사용(스마트팜) 2kW x 5EA 10kW 설치 완료",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=406": {
+   "title": "안성 민간건물 안성 민간건물 전력공급, 온수사용 2kW x 18EA, 8kW x 8EA 100kW 설치",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=405": {
+   "title": "강릉 민간건물 강릉 민간건물 전력공급, 난방 2kW x 18EA, 8kW x 8EA 100kW 설치",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=16": {
+   "title": "서울 공공건물 서울 공공건물 전력사용 2kW x 1EA 설치 완료",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=11": {
+   "title": "울산과학기술원 울산과학기술원 전력공급, 바이오가스 활용 연구 2019년 7월 2kW x 1EA 설치 완료",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=10": {
+   "title": "부안 공공건물 부안 공공건물 전력, 열 공급, 족욕장 사용 2019년 7월 2kW x 1EA 설치 완료",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  },
+  "https://www.micopower.com/kr/example/example_view.php?idx=2": {
+   "title": "안성 민간건물 복지관 안성 민간건물 전력, 열 사용, 카페, 주방 에너지 공급 2019년 7월 2kW x 1EA 설치 완료",
+   "date": null,
+   "listed_at": "https://www.micopower.com/kr/index.php",
+   "kind": "article"
+  }
+ }
+}

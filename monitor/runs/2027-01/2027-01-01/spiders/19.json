@@ -1,0 +1,81 @@
+{
+ "id": "19",
+ "name": "AEP",
+ "scope": "news",
+ "sections": [
+  "https://www.aep.com/",
+  "https://www.aep.com/news/stories/?yearPublished=-1&topic=Press_Releases&page=1"
+ ],
+ "issues": [
+  [
+   "https://www.aep.com/news/stories/?yearPublished=-1&topic=Press_Releases&page=1",
+   "iframe_or_dynamic"
+  ]
+ ],
+ "parsed": 2,
+ "candidates": 4,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "8db274c91b0d",
+   "url": "https://www.aep.com/news/stories/view/13423/",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "AEP Announces Finance Leadership Changes to Support Growth Strategy",
+   "date": null,
+   "listed_at": "https://www.aep.com/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "AEP Announces Finance Leadership Changes to Support Growth Strategy",
+   "published": "2026-12-08",
+   "body_sha": "cf0e54fcb47881df4ed5e090db8d9350eef58b739cafcab14038cbfc9997cae0",
+   "chars": 3841,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "feb8bc8d70ba",
+   "url": "https://www.aep.com/news/stories/view/13409/",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "AEP Applauds Passage of the Bipartisan American Affordability and Jobs Act",
+   "date": null,
+   "listed_at": "https://www.aep.com/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "AEP Applauds Passage of the Bipartisan American Affordability and Jobs Act",
+   "published": "2026-12-01",
+   "body_sha": "fc71b4df4592d8398b5b96f1a60f11048ab02338c6654f2254fcf163270afd1a",
+   "chars": 2312,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "24f6449389b1",
+   "url": "https://www.aep.com/news/stories/view/12385/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Kentucky Power Files Plans to Deliver Customer Savings and Advance Kentucky’s Economic Future",
+   "date": null,
+   "listed_at": "https://www.aep.com/",
+   "kind": "article"
+  },
+  {
+   "uid": "55a72c8548e2",
+   "url": "https://www.aep.com/news/stories/view/12361/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "AEP Creates Infrastructure Business Unit to Support Growing Energy Demand",
+   "date": null,
+   "listed_at": "https://www.aep.com/",
+   "kind": "article"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "seen": {
+  "https://www.xtalenergy.com/zh-cn/SOFC_System": {
+   "title": "SOFC发电系统",
+   "date": null,
+   "listed_at": "https://www.xtalenergy.com/zh-cn/SOFC_System",
+   "kind": "product",
+   "attempt": "2027-01-01"
+  },
+  "https://www.xtalenergy.com/zh-cn/SOC_Cell": {
+   "title": "电池片",
+   "date": null,
+   "listed_at": "https://www.xtalenergy.com/zh-cn/SOFC_System",
+   "kind": "article",
+   "attempt": "2027-01-01"
+  },
+  "https://www.xtalenergy.com/zh-cn/SOC_Stack": {
+   "title": "SOC电堆",
+   "date": null,
+   "listed_at": "https://www.xtalenergy.com/zh-cn/SOFC_System",
+   "kind": "article"
+  },
+  "https://www.xtalenergy.com/zh-cn/hydrogen_production": {
+   "title": "电解制氢",
+   "date": null,
+   "listed_at": "https://www.xtalenergy.com/zh-cn/SOFC_System",
+   "kind": "article"
+  }
+ }
+}

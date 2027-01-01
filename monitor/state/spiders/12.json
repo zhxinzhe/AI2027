@@ -1,0 +1,79 @@
+{
+ "seen": {
+  "https://www.h2-bank.com/news_detail/xingyeshoupoqingbangkejixieguoneishoukuanchanyehuajiachunSOFCliangxiangshanghaiguojidonglizhan.html": {
+   "title": "行业首破！氢邦科技携国内首款产业化甲醇SOFC亮相上海国际动力展",
+   "date": "2026-06-03",
+   "listed_at": "https://www.h2-bank.com/gongsixinwen.html",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "行业首破！氢邦科技携国内首款产业化甲醇SOFC亮相上海国际动力展-浙江氢邦科技有限公司",
+   "published": "2026-06-03",
+   "body_sha": "a5b1eb21ef6c4822b17550d2d96ca0edd0cf11b61c386775452427daea150c4a",
+   "chars": 1303,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "3kW",
+    "2.7kWh"
+   ],
+   "last_success": "2027-01-01"
+  },
+  "https://www.h2-bank.com/news_detail/qingbangkejixinpinliangxiangshanghaidonglizhan--jiachunSOFCredianliangongchanpinjijiangfabu.html": {
+   "title": "氢邦科技新品亮相上海动力展 -甲醇SOFC热电联供产品即将发布",
+   "date": "2026-05-25",
+   "listed_at": "https://www.h2-bank.com/gongsixinwen.html",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "氢邦科技新品亮相上海动力展 -甲醇SOFC热电联供产品即将发布-浙江氢邦科技有限公司",
+   "published": "2026-05-25",
+   "body_sha": "45259725f5b4e879a71e9ce24732163cbf164958beb77741678f62cc5cb5f7c8",
+   "chars": 585,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "3kW",
+    "85%",
+    "5kW"
+   ],
+   "last_success": "2027-01-01"
+  },
+  "https://www.h2-bank.com/news_detail/SOFCjishulinghang-gongqihezuoxinjuqingbangkejijiedailiuzhoushikaochatuanzhangxianxingyeyinlingshili.html": {
+   "title": "SOFC技术领航 共启合作新局——氢邦科技接待柳州市考察团，彰显行业引领实力",
+   "date": "2026-05-15",
+   "listed_at": "https://www.h2-bank.com/gongsixinwen.html",
+   "kind": "article"
+  },
+  "https://www.h2-bank.com/news_detail/DTxinnengyuanzhuanfangqingbangkejishouchuangSOFCdianduiwanyoutexingceshishebeijingzhunsuodingdianduigongzuochuangkouyugongzuobianjie.html": {
+   "title": "DT新能源专访「氢邦科技」：首创SOFC电堆“万有特性”测试设备，精准锁定电堆“工作窗口”与“工作边界”",
+   "date": "2026-05-09",
+   "listed_at": "https://www.h2-bank.com/gongsixinwen.html",
+   "kind": "article"
+  },
+  "https://www.h2-bank.com/news_detail/jiachunyujiawanzaiSOFCfadianxitongzhongdeyingyongyanjiu.html": {
+   "title": "甲醇与甲烷在SOFC发电系统中的应用研究",
+   "date": "2026-06-01",
+   "listed_at": "https://www.h2-bank.com/xinwenzixun.html",
+   "kind": "article"
+  },
+  "https://www.h2-bank.com/news_detail/gutiyanghuawuranliaodianchinengyuanlingyudequannengxuanshou.html": {
+   "title": "固体氧化物燃料电池：能源领域的“全能选手",
+   "date": "2026-05-06",
+   "listed_at": "https://www.h2-bank.com/xinwenzixun.html",
+   "kind": "article"
+  },
+  "https://www.h2-bank.com/news_detail/wuzhengranliaosaidaoqingbangkejishendujieduneiranjishiSOCduizujichuanchanyehuachengbendezuihoufangxian.html": {
+   "title": "五征“燃料赛道”，氢邦科技深度解读“内燃机式”SOC堆组：击穿产业化成本的最后防线",
+   "date": "2026-04-30",
+   "listed_at": "https://www.h2-bank.com/gongsixinwen.html",
+   "kind": "article"
+  },
+  "https://www.h2-bank.com/news_detail/dianjiexitongquanmianjiexi.html": {
+   "title": "电解系统全面解析",
+   "date": "2026-05-18",
+   "listed_at": "https://www.h2-bank.com/xinwenzixun.html",
+   "kind": "article"
+  }
+ }
+}

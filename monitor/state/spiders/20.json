@@ -1,0 +1,48 @@
+{
+ "seen": {
+  "https://www.oracle.com/news/announcement/oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoption-2026-12-15/": {
+   "title": "Read the release",
+   "date": null,
+   "listed_at": "https://www.oracle.com/news/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "Oracle Introduces Oracle Cloud Universal Credits to Help Customers Accelerate AI Adoption",
+   "published": null,
+   "body_sha": "3f2a656ece8012c9edcd0f0156a180982d313d13ba0aa414980f594103edeffa",
+   "chars": 2993,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.oracle.com/news/announcement/oracle-celebrates-groundbreaking-on-future-global-headquarters-in-nashville-2026-11-10/": {
+   "title": "Read the release",
+   "date": null,
+   "listed_at": "https://www.oracle.com/news/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "Oracle Celebrates Groundbreaking on Future Global Headquarters in Nashville",
+   "published": null,
+   "body_sha": "1e27f4c3ab41f5d4a94829aea9e44272d23f1a4186af18fdffe1008b4ed1aba8",
+   "chars": 9149,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.oracle.com/news/announcement/ai-world-oracle-reinvents-enterprise-computing-for-the-ai-era-with-openai-2026-10-27/": {
+   "title": "Read the release",
+   "date": null,
+   "listed_at": "https://www.oracle.com/news/",
+   "kind": "article"
+  },
+  "https://www.oracle.com/news/announcement/ai-world-oracle-expands-native-ai-and-data-services-on-oci-with-snowflake-2026-10-27/": {
+   "title": "Read the release",
+   "date": null,
+   "listed_at": "https://www.oracle.com/news/",
+   "kind": "article"
+  }
+ }
+}

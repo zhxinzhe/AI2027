@@ -1,0 +1,116 @@
+{
+ "id": "36",
+ "name": "AVL",
+ "scope": "news",
+ "sections": [
+  "https://www.avl.com/en",
+  "https://www.avl.com/en/press/press-releases"
+ ],
+ "issues": [],
+ "parsed": 2,
+ "candidates": 8,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "de663727db49",
+   "url": "https://www.avl.com/en/press/press-release/avl-shell-and-fraunhofer-ikts-join-forces-develop-solid-oxide-co-electrolysis-based-power-liquids-technology-synthetic-aviation-fuel",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "EN",
+   "date": null,
+   "listed_at": "https://www.avl.com/en",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "AVL, Shell and Fraunhofer IKTS Join Forces to Develop Solid Oxide Co-electrolysis-Based Power-To-Liquids Technology for Synthetic Aviation Fuel",
+   "published": null,
+   "body_sha": "1b94e699094ed72b25980dc6699d8dfb5bfa6157bdcfadde2e6d27199d6144f2",
+   "chars": 3415,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "befd9dc03a85",
+   "url": "https://www.avl.com/en/press/press-release/avl-cld-c50-meets-epa-ps-2-requirements-independent-rata",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "EN",
+   "date": null,
+   "listed_at": "https://www.avl.com/en",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "AVL CLD C50 Meets EPA PS-2 Requirements in Independent RATA",
+   "published": null,
+   "body_sha": "4a2521bb56bbc105c3e443fc3b57280027490a693eb8081db80ecad5b286525f",
+   "chars": 2622,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "78787ac07ab1",
+   "url": "https://www.avl.com/en/press/press-release/avl-list-gmbh-and-ceer-sign-memorandum-understanding-strengthen-strategic-partnership",
+   "event": "baseline",
+   "check": "pending",
+   "title": "EN",
+   "date": null,
+   "listed_at": "https://www.avl.com/en",
+   "kind": "article"
+  },
+  {
+   "uid": "156d8feda1aa",
+   "url": "https://www.avl.com/en/press/press-release/avl-sets-course-future",
+   "event": "baseline",
+   "check": "pending",
+   "title": "EN",
+   "date": null,
+   "listed_at": "https://www.avl.com/en",
+   "kind": "article"
+  },
+  {
+   "uid": "ea81b8bb87d6",
+   "url": "https://www.avl.com/en/press/press-release/after-47-years-helm-avl-list-helmut-list-hands-over-operational-leadership-and-assumes-chairmanship-supervisory-board",
+   "event": "baseline",
+   "check": "pending",
+   "title": "EN",
+   "date": null,
+   "listed_at": "https://www.avl.com/en",
+   "kind": "article"
+  },
+  {
+   "uid": "b2f67ac590f7",
+   "url": "https://www.avl.com/en/press/press-release/avl-once-again-leads-austria-patent-applications",
+   "event": "baseline",
+   "check": "pending",
+   "title": "EN",
+   "date": null,
+   "listed_at": "https://www.avl.com/en",
+   "kind": "article"
+  },
+  {
+   "uid": "2d578138ee8c",
+   "url": "https://www.avl.com/en/press/press-release/avl-racetech-expands-indycar-footprint-technical-partnership-rahal-letterman-lanigan-racing",
+   "event": "baseline",
+   "check": "pending",
+   "title": "EN",
+   "date": null,
+   "listed_at": "https://www.avl.com/en/press/press-releases",
+   "kind": "article"
+  },
+  {
+   "uid": "4b116b123977",
+   "url": "https://www.avl.com/en/press/press-release/lets-make-it-official-avl-racetech-and-ecr-indycar-team-sign-technical-partnership-agreement",
+   "event": "baseline",
+   "check": "pending",
+   "title": "EN",
+   "date": null,
+   "listed_at": "https://www.avl.com/en/press/press-releases",
+   "kind": "article"
+  }
+ ]
+}

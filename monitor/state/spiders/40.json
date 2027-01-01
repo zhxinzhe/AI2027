@@ -1,0 +1,86 @@
+{
+ "seen": {
+  "https://www.inergio.com/post/diesel-generators-vs-fuel-cells-which-is-right-for-your-remote-power-application": {
+   "title": "",
+   "date": null,
+   "listed_at": "https://www.inergio.com/blog",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "Diesel Generators vs Fuel Cells: Which Is Right for Your Remote Power Application?",
+   "published": null,
+   "body_sha": "0ac6fadcac9797c003514974b5970f80120096144f903f2dd681e500d32c994f",
+   "chars": 19437,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "1.8 kW",
+    "3.9 kWh",
+    "40°C",
+    "55°C"
+   ],
+   "last_success": "2027-01-01"
+  },
+  "https://www.inergio.com/post/from-ions-to-the-field-how-solid-oxide-fuel-cells-turn-chemical-energy-into-reliable-off-grid-power": {
+   "title": "",
+   "date": null,
+   "listed_at": "https://www.inergio.com/blog",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "From Ions to the Field: How Solid Oxide Fuel Cells Turn Chemical Energy into Reliable Off-Grid Power",
+   "published": null,
+   "body_sha": "dc7ec1003afc8ec71bd6b1bcfa5e8e8632afdd6fd2664a88039a2761ef8fabd3",
+   "chars": 14167,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "500 °C",
+    "97%"
+   ],
+   "last_success": "2027-01-01"
+  },
+  "https://www.inergio.com/post/off-grid-power-explained-16-essential-concepts-for-remote-energy-systems": {
+   "title": "",
+   "date": null,
+   "listed_at": "https://www.inergio.com/blog",
+   "kind": "article"
+  },
+  "https://www.inergio.com/post/how-big-is-the-off-grid-power-market-a-2026-data-backed-breakdown": {
+   "title": "",
+   "date": null,
+   "listed_at": "https://www.inergio.com/blog",
+   "kind": "article"
+  },
+  "https://www.inergio.com/post/solar-and-off-grid-power-why-hybrid-systems-need-more-than-batteries": {
+   "title": "",
+   "date": null,
+   "listed_at": "https://www.inergio.com/blog",
+   "kind": "article"
+  },
+  "https://www.inergio.com/post/understanding-co2-emissions-in-off-grid-energy-systems": {
+   "title": "",
+   "date": null,
+   "listed_at": "https://www.inergio.com/blog",
+   "kind": "article"
+  },
+  "https://www.inergio.com/post/reliable-decentralized-energy-inergios-technology-at-the-core-of-the-micro-bio-chp-project": {
+   "title": "",
+   "date": null,
+   "listed_at": "https://www.inergio.com/blog",
+   "kind": "article"
+  },
+  "https://www.inergio.com/post/3-reasons-why-propane-is-the-ideal-fuel-for-powering-off-grid-operations": {
+   "title": "",
+   "date": null,
+   "listed_at": "https://www.inergio.com/blog",
+   "kind": "article"
+  },
+  "https://www.inergio.com/post/rethinking-fuell-cells-for-off-grid-power": {
+   "title": "",
+   "date": null,
+   "listed_at": "https://www.inergio.com/blog",
+   "kind": "article"
+  }
+ }
+}

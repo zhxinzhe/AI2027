@@ -1,0 +1,29 @@
+{
+ "id": "48",
+ "name": "Samchully",
+ "scope": "news",
+ "sections": [
+  "https://www.samchully.co.kr/en/invest/pds/result-list.do",
+  "https://www.samchully.co.kr/en/pr/news-center/annual-report.do",
+  "https://www.samchully.co.kr/en/pr/news-center/news-list.do"
+ ],
+ "issues": [
+  [
+   "https://www.samchully.co.kr/en/invest/pds/result-list.do",
+   "robots_redirect"
+  ],
+  [
+   "https://www.samchully.co.kr/en/pr/news-center/annual-report.do",
+   "robots_redirect"
+  ],
+  [
+   "https://www.samchully.co.kr/en/pr/news-center/news-list.do",
+   "robots_redirect"
+  ]
+ ],
+ "parsed": 0,
+ "candidates": 0,
+ "pdf_links": 0,
+ "changes": [],
+ "items": []
+}

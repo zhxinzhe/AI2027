@@ -1,0 +1,188 @@
+{
+ "id": "10",
+ "name": "华清京昆",
+ "scope": "catalog",
+ "sections": [
+  "https://huatsing.cnpowder.com.cn/",
+  "https://huatsing.cnpowder.com.cn/company_news.html"
+ ],
+ "issues": [],
+ "parsed": 2,
+ "candidates": 15,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "cf0c297d14cd",
+   "url": "https://huatsing.cnpowder.com.cn/product_345215.html",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "SOFC单电池 电解质片",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "SOFC单电池 电解质片",
+   "published": null,
+   "body_sha": "0ccf635c411870e01eea623596fc0150ffd5b9fa79e345923c485148da688b9e",
+   "chars": 979,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "efc4ef2755ad",
+   "url": "https://huatsing.cnpowder.com.cn/product_345221.html",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "固体氧化物燃料电池测试系统",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "固体氧化物燃料电池测试系统",
+   "published": null,
+   "body_sha": "68c4ebae30c1ce92b424250f9d558a35de42955850091ae1f4ee2b6cf4bab2d2",
+   "chars": 991,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "5kW"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "aa1f16fd8dc1",
+   "url": "https://huatsing.cnpowder.com.cn/product_345209.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "电解质粉体8YSZ",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  },
+  {
+   "uid": "18864cf5ffce",
+   "url": "https://huatsing.cnpowder.com.cn/product_345210.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "电解质粉体10ScSZ",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  },
+  {
+   "uid": "530643915ce2",
+   "url": "https://huatsing.cnpowder.com.cn/product_345211.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "电解质粉体GDC",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  },
+  {
+   "uid": "bc079a92e55d",
+   "url": "https://huatsing.cnpowder.com.cn/product_345212.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "阴极粉体LSM",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  },
+  {
+   "uid": "45ddf79375ec",
+   "url": "https://huatsing.cnpowder.com.cn/product_345213.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "阴极粉体LSCF",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  },
+  {
+   "uid": "270af195225a",
+   "url": "https://huatsing.cnpowder.com.cn/product_345214.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "阳极粉体NiO",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  },
+  {
+   "uid": "98056f69ed8e",
+   "url": "https://huatsing.cnpowder.com.cn/product_345217.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "阳极支撑单电池",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  },
+  {
+   "uid": "1f2d35291df8",
+   "url": "https://huatsing.cnpowder.com.cn/product_345218.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "HS-101型电堆",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  },
+  {
+   "uid": "46fd884db816",
+   "url": "https://huatsing.cnpowder.com.cn/product_345220.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "HS-103型电堆",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  },
+  {
+   "uid": "5ec5922b0213",
+   "url": "https://huatsing.cnpowder.com.cn/product_345216.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "电解质支撑单电池",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  },
+  {
+   "uid": "e1da40ea9d87",
+   "url": "https://huatsing.cnpowder.com.cn/product_345223.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "HS-203型发电系统",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  },
+  {
+   "uid": "4061f308455a",
+   "url": "https://huatsing.cnpowder.com.cn/product_345219.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "HS-102型电堆",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  },
+  {
+   "uid": "45330b712e17",
+   "url": "https://huatsing.cnpowder.com.cn/product_345222.html",
+   "event": "baseline",
+   "check": "pending",
+   "title": "HS-201",
+   "date": null,
+   "listed_at": "https://huatsing.cnpowder.com.cn/",
+   "kind": "article"
+  }
+ ]
+}

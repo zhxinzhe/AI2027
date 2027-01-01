@@ -33,7 +33,7 @@
    "http://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/userHome/": "CHECK STATUS"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:26:38+08:00"
+  "asof": "2027-01-01T17:40:08+08:00"
  },
  "https://www.bakerhughes.com/company/newsroom": {
   "title": "Company News | Baker Hughes",
@@ -58,7 +58,7 @@
    "https://www.bakerhughes.com/sustainability": "LEARN MORE"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:26:38+08:00"
+  "asof": "2027-01-01T17:40:08+08:00"
  },
  "https://investors.bakerhughes.com/": {
   "title": "Overview | Baker Hughes",
@@ -70,6 +70,6 @@
    "https://investors.bakerhughes.com/financials/quarterly-results/default.aspx": "View All Financial Reports"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:26:38+08:00"
+  "asof": "2027-01-01T17:40:08+08:00"
  }
 }

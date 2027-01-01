@@ -1,0 +1,167 @@
+{
+ "id": "27",
+ "name": "Reverion",
+ "scope": "news",
+ "sections": [
+  "https://reverion.com/news/"
+ ],
+ "issues": [],
+ "parsed": 2,
+ "candidates": 13,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "d4e402123257",
+   "url": "https://reverion.com/reverion-und-doosan-fuel-cell-partnerschaft-fuer-grossvolumige-brennstoffzellenlieferung/",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "Reverion und Doosan Fuel Cell: Partnerschaft für großvolumige Brennstoffzellenlieferung",
+   "date": "2026-08-11",
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "Reverion und Doosan Fuel Cell: Partnerschaft für großvolumige Brennstoffzellenlieferung",
+   "published": "2026-08-11",
+   "body_sha": "097cd213e53dbbc229a98596297ab62b7ca3517dcaf9c9576958a9cf246b3fe7",
+   "chars": 904,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "74 %"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "771fa02cf09c",
+   "url": "https://reverion.com/reverion-schliesst-zweites-closing-der-series-b-ab-aviva-investors-rwe-generation-und-de-hoge-dennen-steigen-ein/",
+   "event": "baseline",
+   "check": "parsed",
+   "title": "Reverion vervollständigt Series B: Aviva Investors, RWE Generation und De Hoge Dennen steigen ein",
+   "date": "2026-12-17",
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article",
+   "attempt": "2027-01-01",
+   "detail_title": "Reverion vervollständigt Series B: Aviva Investors, RWE Generation und De Hoge Dennen steigen ein",
+   "published": "2026-12-17",
+   "body_sha": "2eb193080dc43b38d2a1a481654e34917543207646b418f22702d5d3057fdbda",
+   "chars": 789,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "50038db68f5d",
+   "url": "https://reverion.com/energydecentral-2026/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "EnergyDecentral 2026",
+   "date": "2026-11-04",
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "202e11d76032",
+   "url": "https://reverion.com/reverion-x-munich-climate-week/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Reverion x Munich Climate Week",
+   "date": "2026-10-08",
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "ec62ce60d187",
+   "url": "https://reverion.com/175-millionen-dollar-fuer-reverion-megafactory-soll-produktion-des-effizientesten-kraftwerks-der-welt-verzehnfachen/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "175 Millionen Dollar für Reverion: Megafactory soll Produktion des effizientesten Kraftwerks der Welt verzehnfachen",
+   "date": "2026-09-28",
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "4dbf4803fa5c",
+   "url": "https://reverion.com/reverion-fuer-den-deutschen-zukunftspreis-2026-nominiert/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Reverion für den Deutschen Zukunftspreis 2026 nominiert",
+   "date": "2026-09-16",
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "02ea91518685",
+   "url": "https://reverion.com/red-iii-webinar-thg-quote-rfnbo-in-deutschland-reverion/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Reverion Webinar: Neue THG- und RFNBO-Quote 2026",
+   "date": "2026-06-08",
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "b1c98580a453",
+   "url": "https://reverion.com/hertechnetwork-%c2%b7-courage-in-tech/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "HerTechNetwork · Courage in Tech",
+   "date": "2026-06-03",
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "a3409b0bfb87",
+   "url": "https://reverion.com/vom-weltrekord-zur-serienproduktion-reverion-sucht-raum-fuer-die-energiezukunft/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Vom Weltrekord zur Serienproduktion: Reverion sucht Raum für die Energiezukunft",
+   "date": "2026-05-29",
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "c3350693858c",
+   "url": "https://reverion.com/reverion-ernennt-andreas-aepli-zum-chief-financial-officer/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Reverion ernennt Andreas Aepli zum Chief Financial Officer",
+   "date": "2026-03-05",
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "9d7b1ef614f0",
+   "url": "https://reverion.com/wasserstoff-kraftwerke/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Reverion H",
+   "date": null,
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "a58964b5f05b",
+   "url": "https://reverion.com/datenschutzerklaerung/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Datenschutzerklärung",
+   "date": null,
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article"
+  },
+  {
+   "uid": "f9b8e382764e",
+   "url": "https://reverion.com/reverion-impressum/",
+   "event": "baseline",
+   "check": "pending",
+   "title": "Impressum",
+   "date": null,
+   "listed_at": "https://reverion.com/news/",
+   "kind": "article"
+  }
+ ]
+}
