@@ -16,6 +16,7 @@ MODEL=re.compile(r'MOBIUS|Osprey|QSE[- ]?5\w*|Cobra|Raptor|Eagle Line|PowerCo|So
 VALUES=re.compile(r'(?<![\d.,])\d+(?:[.,]\d+)?\s*(?:m?Ah|[kMGT]?Wh\s*/\s*(?:kg|L)|[kMGT]Wh|m?S/cm|MPa|°C|℃|μm|%|cycles|次循环|吨/年)(?![a-z])',re.I)
 SECT=re.compile(r'news|press|media|investor|financial|sec-filings|report|technology|新闻|公告|资讯|动态|공시|ニュース|お知らせ|보도자료',re.I)
 DETAIL=re.compile(r'/static-files/|news-release-details|news-details|\.pdf$|/(?:news|press|post|article|media|blog|detail|release|info|content)[^ ]*(?:\d{2,}|[a-z]{3,}-[a-z-]{8,}|\.html)|/20\d\d/|[?&]id=\d+',re.I)
+PRIORITY=scan.read(HERE/'priority.json',{})
 def sources():
     rows=[]
     for line in (HERE/'sites.txt').read_text().splitlines():
@@ -33,6 +34,13 @@ def extract(s):
 def one(row):
     name,group,seeds=row
     us=group=='US'
+    special=name in PRIORITY
+    pattern=None
+    if special:
+        *extra,rule=PRIORITY[name]
+        pattern=re.compile(rule,re.I)
+        if name in ('太蓝','LG_Energy_Solution'):seeds=[]
+        seeds=list(dict.fromkeys(['https://'+x for x in extra]+seeds))
     if name=='Factorial_Energy':
         seeds=['https://ir.factorialenergy.com/financials-filings/sec-filings' if u=='https://factorialenergy.com/news/' else u for u in seeds]
     file=HERE/'state'/(name+'.json')
@@ -41,13 +49,14 @@ def one(row):
     allowed={urlsplit(u).netloc for u in seeds}
     allowed.update(h[4:] if h.startswith('www.') else 'www.'+h for h in list(allowed) if not h.startswith('ir.'))
     if name=='Solid_Power':allowed.add('s28.q4cdn.com')
+    if name in ('天齐锂业','天赐材料','当升科技'):allowed.add('static.cninfo.com.cn')
     client=Client(allowed)
     queue=list(seeds)
     candidates={};issues=[];checked=[];done=[];external=[]
     def offer(u,t,where,when=None):
         if not u or u==where or u in seeds or re.search('information-request|email-alert|unsubscribe|privacy|contact-us|request-form',u,re.I):return
         if urlsplit(u).netloc not in allowed:
-            if us and (TOP.search(t) or '.pdf' in u) and len(external)<20:external.append(u)
+            if (us or special) and (TOP.search(t) or '.pdf' in u) and len(external)<20:external.append(u)
             return
         if u not in candidates and len(candidates)<180:candidates[u]=dict(title=t[:210],source=where,date=when)
     if name=='Solid_Power':
@@ -64,16 +73,20 @@ def one(row):
                 link=canonical(u,feed.get('href',''))
                 if link and urlsplit(link).netloc in allowed and link not in queue and len(queue)<len(seeds)+3:queue.append(link)
             links=[(canonical(u,a['href']),text(a)[:250]) for a in soup.select('a[href]') if not a['href'].startswith(('#','javascript:'))]
-            if len(links)<3 or name=='Solid_Power' and 'investor-news' in u or us and not any(DETAIL.search(x) for x,_ in links):
+            if special and 'cninfo.com.cn' in u:
+                if name[:2] not in text(soup):raise ValueError('issuer_not_verified')
+                links=[(x,t) for x,t in links if name[:2] in t and 'static.cninfo.com.cn/finalpage/' in x]
+            if len(links)<3 and 'cninfo.com.cn' not in u or special and 'cninfo.com.cn' not in u and not any(pattern.search(x) for x,_ in links) or name=='Solid_Power' and 'investor-news' in u or us and not any(DETAIL.search(x) for x,_ in links):
                 try:links+=list(v4.render(client,u).items())
                 except Exception as e:issues.append([u,'render_'+reason(e)])
             if not links:raise ValueError('no_links')
             checked.append(u)
             for link,t in links:
                 if not link:continue
-                if DETAIL.search(link) or TOP.search(link+' '+t):
+                if not link.startswith('https://'):continue
+                if special and pattern.search(link) or DETAIL.search(link) or TOP.search(link+' '+t):
                     offer(link,t,u,date(t))
-                elif SECT.search(link+' '+t) and urlsplit(link).netloc in allowed and link not in queue and len(queue)<len(seeds)+(4 if us else 1):
+                elif SECT.search(link+' '+t) and urlsplit(link).netloc in allowed and link not in queue and len(queue)<len(seeds)+(4 if us else 3 if special else 1):
                     queue.append(link)
         except Exception as e:issues.append([u,reason(e)])
     live=len(candidates)
@@ -83,8 +96,8 @@ def one(row):
             offer(u,x['title'],x['source'],x.get('date'))
     def rank(u):
         x=old.get(u,{})
-        return (not bool(TOP.search(u+' '+candidates[u]['title'])),bool(x),x.get('attempt',''),not bool(DETAIL.search(u)))
-    budget=12 if us else 3
+        return (not bool(TOP.search(u+' '+candidates[u]['title'])),not bool(pattern and pattern.search(u)),bool(x),x.get('attempt',''),not bool(DETAIL.search(u)))
+    budget=12 if us else 8 if special else 3
     for u in sorted(candidates,key=rank):
         x=candidates[u];before=old.get(u,{})
         rec=dict(before,**x,first=before.get('first',DAY))
@@ -140,7 +153,7 @@ def one(row):
     gap=0 if ok else prev.get('gap',0)+1 if prev.get('day')==yesterday else max(1,prev.get('gap',0)) if prev.get('day')==DAY else 1
     health=dict(day=DAY,gap=gap,last=DAY if ok else prev.get('last'))
     scan.write(file,dict(health,seen=old))
-    summary=dict(name=name,group=group,sections=len(checked),candidates=live,parsed=counts['parsed'],issues=issues,checks=dict(counts),**health)
+    summary=dict(name=name,group=group,priority='US' if us else 'focus' if special else 'standard',topic_pages=sum(x['check']=='parsed' and bool(x.get('topic')) for x in done),sections=len(checked),candidates=live,parsed=counts['parsed'],issues=issues,checks=dict(counts),**health)
     scan.write(BASE/(name+'.json'),dict(summary,entries=queue,checked=checked,external=external,items=done))
     return summary
 
@@ -150,13 +163,13 @@ def safe(row):
 
 def main():
     collect.scan.KEY=TOP
-    with cf.ThreadPoolExecutor(8) as pool:rows=list(pool.map(safe,sources()))
+    with cf.ThreadPoolExecutor(8) as pool:rows=list(pool.map(safe,sorted(sources(),key=lambda r:0 if r[1]=="US" else 1 if r[0] in PRIORITY else 2)))
     dup=collections.defaultdict(list)
-    lines=['# 全固态电池采集检查 '+DAY,'','候选入口须核对归属。解析条数含历史和无关页面，不能作为新增新闻数。连续缺口从首轮开始累计。','','|主体|可读栏目|候选|已解析|连续缺口天数|栏目异常数|','|---|---:|---:|---:|---:|---:|']
+    lines=['# 全固态电池采集检查 '+DAY,'','候选入口须核对归属。解析条数含历史和无关页面，不能作为新增新闻数。连续缺口从首轮开始累计。','','|主体|优先级|可读栏目|候选|已解析|关键词命中|连续缺口天数|栏目异常数|','|---|---|---:|---:|---:|---:|---:|---:|']
     for r in rows:
         name=r['name']
-        if r.get('error'):lines.append('|'+name+'|运行异常|—|—|—|—|');continue
-        lines.append(f"|[{name}]({name}.json)|{r['sections']}|{r['candidates']}|{r['parsed']}|{r['gap']}|{len(r['issues'])}|")
+        if r.get('error'):lines.append('|'+name+'|运行异常|—|—|—|—|—|—|');continue
+        lines.append(f"|[{name}]({name}.json)|{r['priority']}|{r['sections']}|{r['candidates']}|{r['parsed']}|{r['topic_pages']}|{r['gap']}|{len(r['issues'])}|")
         for x in scan.read(BASE/(name+'.json'),{})['items']:
             if x['check']=='parsed':dup[x['digest']].append([name,x['url']])
     scan.write(BASE/'index.json',dict(day=DAY,sources=rows,duplicates=[v for v in dup.values() if len(v)>1]))
