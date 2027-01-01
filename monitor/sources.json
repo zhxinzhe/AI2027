@@ -1,0 +1,788 @@
+[
+ {
+  "id": 1,
+  "name": "潍柴动力",
+  "region": "中国",
+  "role": "技术及制造跟踪",
+  "priority": "S",
+  "pages": {
+   "https://www.weichai.com/": "首页或主入口",
+   "https://www.weichai.com/group/weichai/cn/media-hub/news2/index.html": "新闻与事件",
+   "https://product.weichai.com/group/product/cn/products/energy-power/sofc/index.html": "固体氧化物燃料电池",
+   "https://www.weichai.com/group/weichai/cn/media-hub/tendering/index.html": "招标采购",
+   "https://www.weichai.com/group/weichai/cn/media-hub/information-disclosure/index.html": "信息公开"
+  }
+ },
+ {
+  "id": 2,
+  "name": "潮州三环",
+  "region": "中国",
+  "role": "技术及制造跟踪",
+  "priority": "S",
+  "pages": {
+   "https://www.cctc.cc/": "首页或主入口",
+   "https://www.cctc.cc/news_en.html": "news_en.html"
+  }
+ },
+ {
+  "id": 3,
+  "name": "壹石通",
+  "region": "中国",
+  "role": "产业链/合作",
+  "priority": "A",
+  "pages": {
+   "https://www.estonegroup.com/": "首页或主入口",
+   "https://www.estonegroup.com/info.php?class_id=103101": "企业新闻",
+   "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688733": "投资者关系"
+  }
+ },
+ {
+  "id": 4,
+  "name": "稀陶能源",
+  "region": "中国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.xtalenergy.com/": "首页或主入口",
+   "https://www.xtalenergy.com/zh-cn/SOFC_System": "SOFC发电系统",
+   "https://www.xtalenergy.com/zh-cn/SOC_Stack": "SOC电堆",
+   "https://www.xtalenergy.com/zh-cn/SOC_Cell": "电池片",
+   "https://www.xtalenergy.com/zh-cn/hydrogen_production": "电解制氢",
+   "https://www.xtalenergy.com/zh-cn/Technical": "稀陶技术"
+  }
+ },
+ {
+  "id": 5,
+  "name": "宁波索福人",
+  "region": "中国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.sofc.com.cn": "首页或主入口",
+   "https://www.sofc.com.cn/fzlc": "fzlc"
+  }
+ },
+ {
+  "id": 6,
+  "name": "陕西氢能超燃动力",
+  "region": "中国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {}
+ },
+ {
+  "id": 7,
+  "name": "浙江臻泰能源",
+  "region": "中国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {}
+ },
+ {
+  "id": 8,
+  "name": "泛氢科技",
+  "region": "中国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.phpowers.com/": "首页或主入口",
+   "https://www.phpowers.com/gongsixinwen.html": "公司新闻",
+   "https://www.phpowers.com/Genset.html": "SOFC发电系统",
+   "https://www.phpowers.com/SOECdianjiechi.html": "SOEC电解系统",
+   "https://www.phpowers.com/chanpinxilie2.html": "电堆",
+   "https://www.phpowers.com/chanpinxilie1.html": "单电池"
+  }
+ },
+ {
+  "id": 9,
+  "name": "武汉华科福赛",
+  "region": "中国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.hkfcchina.com": "首页或主入口",
+   "https://www.hkfcchina.com/xwzx": "xwzx",
+   "https://www.hkfcchina.com/cpzx": "cpzx",
+   "https://www.hkfcchina.com/sofcjs": "sofcjs"
+  }
+ },
+ {
+  "id": 10,
+  "name": "华清京昆",
+  "region": "中国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://huatsing.cnpowder.com.cn/": "行业平台商铺（非官网）"
+  }
+ },
+ {
+  "id": 11,
+  "name": "台达电子",
+  "region": "中国",
+  "role": "技术及制造跟踪",
+  "priority": "S",
+  "pages": {
+   "https://www.deltaww.com/en-US/index": "首页或主入口",
+   "https://www.deltaww.com/en-US/press": "Press",
+   "https://www.deltaww.com/en-US/investors": "Investors",
+   "https://www.deltaww.com/en-US/investors/financials": "Financials",
+   "https://www.deltaww.com/en-US/service-support/download-center": "Download Center"
+  }
+ },
+ {
+  "id": 12,
+  "name": "氢邦科技",
+  "region": "中国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.h2-bank.com": "首页或主入口",
+   "https://www.h2-bank.com/gongsixinwen.html": "gongsixinwen.html",
+   "https://www.h2-bank.com/xinwenzixun.html": "xinwenzixun.html",
+   "https://www.h2-bank.com/Product_detail/pingguanxingdianchi.html": "Product_detail/pingguanxingdianchi.html",
+   "https://www.h2-bank.com/Product_detail/pingbanxingdianchi.html": "Product_detail/pingbanxingdianchi.html",
+   "https://www.h2-bank.com/Product_detail/gutiyanghuawuranliaodianchifadianxitong-SOFC-.html": "Product_detail/gutiyanghuawuranliaodianchifadianxitong-SOFC-.html"
+  }
+ },
+ {
+  "id": 13,
+  "name": "Bloom Energy",
+  "region": "美国",
+  "role": "技术及制造跟踪",
+  "priority": "S",
+  "pages": {
+   "https://www.bloomenergy.com/": "首页或主入口",
+   "https://www.bloomenergy.com/newsroom/": "Newsroom",
+   "https://investor.bloomenergy.com/overview/default.aspx": "Investors",
+   "https://www.bloomenergy.com/technology/": "Technology",
+   "https://www.bloomenergy.com/events/": "Events",
+   "https://www.bloomenergy.com/industries/data-center-power/": "Data Centers",
+   "https://www.bloomenergy.com/resources": "Reports",
+   "https://investor.bloomenergy.com/financials-and-filings/sec-filings/default.aspx": "financials-and-filings/sec-filings/default.aspx"
+  }
+ },
+ {
+  "id": 14,
+  "name": "FuelCell Energy",
+  "region": "美国",
+  "role": "技术及制造跟踪",
+  "priority": "S",
+  "pages": {
+   "https://www.fuelcellenergy.com/": "首页或主入口",
+   "https://www.fuelcellenergy.com/coverage": "Press & Media",
+   "https://www.fuelcellenergy.com/events": "Events",
+   "https://investor.fce.com/Investors/default.aspx": "Investors",
+   "https://investor.fce.com/Financial-Information/default.aspx": "Financial Information",
+   "https://www.fuelcellenergy.com/applications/solid-oxide-electrolysis": "Electrolysis",
+   "https://www.fuelcellenergy.com/industries/data-centers": "Data Centers",
+   "https://investor.fce.com/press-releases/default.aspx": "press-releases/default.aspx",
+   "https://investor.fce.com/Financial-Information/Quarterly-Results/default.aspx": "Financial-Information/Quarterly-Results/default.aspx"
+  }
+ },
+ {
+  "id": 15,
+  "name": "OxEon",
+  "region": "美国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.oxeonenergy.com/": "首页或主入口",
+   "https://www.oxeonenergy.com/projects": "News",
+   "https://www.oxeonenergy.com/technology": "Technology"
+  }
+ },
+ {
+  "id": 16,
+  "name": "Nexceris",
+  "region": "美国",
+  "role": "产业链/合作",
+  "priority": "A",
+  "pages": {
+   "https://nexceris.com/": "首页或主入口",
+   "https://nexceris.com/newsroom/": "Newsroom",
+   "https://nexceris.com/events/": "Events",
+   "https://nexceris.com/industries/fuel-cells-electrolysis/": "Fuel Cells & Electrolysis",
+   "https://nexceris.com/resources/": "Resource Library"
+  }
+ },
+ {
+  "id": 17,
+  "name": "WATT Fuel Cell",
+  "region": "美国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://wattfuelcell.com/": "首页或主入口",
+   "https://wattfuelcell.com/press/": "News",
+   "https://wattfuelcell.com/resources/": "Resources",
+   "https://wattfuelcell.com/technology/": "Technology",
+   "https://wattfuelcell.com/products/": "Products"
+  }
+ },
+ {
+  "id": 18,
+  "name": "Baker Hughes",
+  "region": "美国",
+  "role": "产业链/合作",
+  "priority": "A",
+  "pages": {
+   "https://www.bakerhughes.com/": "首页或主入口",
+   "https://www.bakerhughes.com/company/newsroom": "Newsroom",
+   "https://investors.bakerhughes.com/": "Investors"
+  }
+ },
+ {
+  "id": 19,
+  "name": "AEP",
+  "region": "美国",
+  "role": "项目/客户",
+  "priority": "A",
+  "pages": {
+   "https://www.aep.com/": "首页或主入口",
+   "https://www.aep.com/news/stories/?yearPublished=-1&topic=Press_Releases&page=1": "View More News",
+   "https://www.aep.com/investors/": "Investor Info",
+   "https://www.aep.com/investors/events/": "Events & Presentations",
+   "https://www.aep.com/investors/financial/": "Filings & Reports"
+  }
+ },
+ {
+  "id": 20,
+  "name": "Oracle",
+  "region": "美国",
+  "role": "项目/客户",
+  "priority": "A",
+  "pages": {
+   "https://www.oracle.com/news/": "首页或主入口",
+   "https://search.oracle.com/press": "press",
+   "https://www.oracle.com/corporate/rss/": "corporate/rss/"
+  }
+ },
+ {
+  "id": 21,
+  "name": "First Ammonia",
+  "region": "美国",
+  "role": "项目/客户",
+  "priority": "A",
+  "pages": {
+   "https://firstammonia.com/": "首页或主入口",
+   "https://firstammonia.com/news/": "News & Updates",
+   "https://firstammonia.com/projects/": "Projects"
+  }
+ },
+ {
+  "id": 22,
+  "name": "Equinix",
+  "region": "美国",
+  "role": "项目/客户",
+  "priority": "A",
+  "pages": {
+   "https://www.equinix.com": "首页或主入口",
+   "https://newsroom.equinix.com/": "",
+   "https://investor.equinix.com/news-events/press-releases": "news-events/press-releases",
+   "https://investor.equinix.com/financial-information": "financial-information",
+   "https://investor.equinix.com/sec-filings/annual-reports": "sec-filings/annual-reports"
+  }
+ },
+ {
+  "id": 23,
+  "name": "Ceres Power",
+  "region": "欧洲",
+  "role": "技术及制造跟踪",
+  "priority": "S",
+  "pages": {
+   "https://ceres.tech/": "首页或主入口",
+   "https://ceres.tech/newsroom/": "News and insights",
+   "https://ceres.tech/investors/regulatory-news/": "Regulatory news",
+   "https://ceres.tech/investors/results-reports-and-presentations/": "Results, reports and presentations",
+   "https://ceres.tech/press/": "Press",
+   "https://ceres.tech/newsroom/events/": "Events",
+   "https://ceres.tech/products-and-applications/products/": "Products"
+  }
+ },
+ {
+  "id": 24,
+  "name": "Topsoe",
+  "region": "欧洲",
+  "role": "技术及制造跟踪",
+  "priority": "S",
+  "pages": {
+   "https://www.topsoe.com/": "首页或主入口",
+   "https://www.topsoe.com/news": "News",
+   "https://www.topsoe.com/events": "Events",
+   "https://www.topsoe.com/press-room": "Press room",
+   "https://www.topsoe.com/investors/financial-reports": "Financial reports",
+   "https://www.topsoe.com/investors/financial-releases": "Financial releases",
+   "https://www.topsoe.com/knowledge-and-insights/technical-articles": "Technical articles"
+  }
+ },
+ {
+  "id": 25,
+  "name": "Dynelectro",
+  "region": "欧洲",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://dynelectro.com/": "首页或主入口",
+   "https://dynelectro.com/news": "All news",
+   "https://dynelectro.com/products": "Products",
+   "https://dynelectro.com/technology": "Technology",
+   "https://dynelectro.com/projects": "Projects"
+  }
+ },
+ {
+  "id": 26,
+  "name": "Sunfire",
+  "region": "欧洲",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://sunfire.de/en/": "首页或主入口",
+   "https://sunfire.de/en/newsroom/": "News",
+   "https://sunfire.de/en/newsroom/media-center/": "Media Center",
+   "https://sunfire.de/en/newsroom/events/": "Events",
+   "https://sunfire.de/en/products/sunfire-hylink-soec/": "Sunfire-HyLink SOEC"
+  }
+ },
+ {
+  "id": 27,
+  "name": "Reverion",
+  "region": "欧洲",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://reverion.com/": "首页或主入口",
+   "https://reverion.com/news/": "News",
+   "https://reverion.com/projekte/": "Projekte",
+   "https://reverion.com/technologie/": "Technologie",
+   "https://reverion.com/category/veranstaltungen/": "Alle Veranstaltungen"
+  }
+ },
+ {
+  "id": 28,
+  "name": "Bosch",
+  "region": "欧洲",
+  "role": "历史/关联",
+  "priority": "A",
+  "pages": {
+   "https://www.bosch-presse.de/pressportal/de/en/news/": "首页或主入口",
+   "https://www.bosch-presse.de/pressportal/de/en/overview/pressemeldungen.html": "Press Releases",
+   "https://www.bosch-presse.de/pressportal/de/en/overview/events.html": "Events",
+   "https://www.bosch-presse.de/pressportal/de/en/news/energy-and-building-technology/": "Energy and Building Technology"
+  }
+ },
+ {
+  "id": 29,
+  "name": "thyssenkrupp nucera",
+  "region": "欧洲",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.thyssenkrupp-nucera.com/": "首页或主入口",
+   "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases": "News & Press Releases",
+   "https://www.thyssenkrupp-nucera.com/technologies/future-solutions/soec-test-facility": "SOEC Test Facility",
+   "https://www.thyssenkrupp-nucera.com/newsroom/publications-media": "Publications & Media",
+   "https://www.thyssenkrupp-nucera.com/newsroom/events": "Events",
+   "https://investors.thyssenkrupp-nucera.com/investors/publications": "Publications",
+   "https://investors.thyssenkrupp-nucera.com/investors/financial-news": "Financial news"
+  }
+ },
+ {
+  "id": 30,
+  "name": "SolydEra",
+  "region": "欧洲",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.solydera.com/": "首页或主入口",
+   "https://www.solydera.com/en/the-company/news-events/": "News & Events",
+   "https://www.solydera.com/en/the-company/press-area/": "Media",
+   "https://www.solydera.com/en/business-areas-solutions/": "Business Areas & Solutions"
+  }
+ },
+ {
+  "id": 31,
+  "name": "Elcogen",
+  "region": "欧洲",
+  "role": "技术及制造跟踪",
+  "priority": "S",
+  "pages": {
+   "https://elcogen.com/": "首页或主入口",
+   "https://elcogen.com/newsinsights": "News & Insights",
+   "https://elcogen.com/products-overview": "View products",
+   "https://elcogen.com/technology": "Technology",
+   "https://elcogen.com/reports-updates/": "Reports & Updates"
+  }
+ },
+ {
+  "id": 32,
+  "name": "Convion",
+  "region": "欧洲",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://convion.fi/": "首页或主入口",
+   "https://convion.fi/news/": "News",
+   "https://convion.fi/products/": "Products",
+   "https://convion.fi/technology/": "Technology"
+  }
+ },
+ {
+  "id": 33,
+  "name": "Genvia",
+  "region": "欧洲",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.genvia.com/": "首页或主入口",
+   "https://www.genvia.com/news-press/": "News",
+   "https://www.genvia.com/publications/": "Publications",
+   "https://www.genvia.com/eu-collaborations/": "EU Collaborations"
+  }
+ },
+ {
+  "id": 34,
+  "name": "Adelan",
+  "region": "欧洲",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://adelan.co.uk/": "首页或主入口",
+   "https://adelan.co.uk/media": "Archived Media",
+   "https://adelan.co.uk/newgensofc/": "NewGenSOFC New Generation Solid Oxide Fuel Cells (NewGenSOFC) was a "
+  }
+ },
+ {
+  "id": 35,
+  "name": "Fiaxell",
+  "region": "欧洲",
+  "role": "产业链/合作",
+  "priority": "A",
+  "pages": {
+   "https://fiaxell.com/": "首页或主入口",
+   "https://fiaxell.com/news": "News",
+   "https://fiaxell.com/products/auxiliaries/sofc-soec-button-fuel-cell-test-fixture-rig-bench-10x10-stack-system-water-h2o-hydrogen-h2-co2-co-electrolysis-electrolyser-electrolyzer-steam-steamer-sealing-glass-mica-protective-layer-comno4-ceramic-interconnect-crofer-chromium-poisoning-tubular-gold-au-platinum-pt-mesh-gauze-grid-fabric-eis-fra-impedance-spectroscopy-bode-nyquist-plot-h2-generator-inks-paste-slurry-lscf-ysz-nio-gdc-tape-caster": "All SOFC / SOEC Fiaxell Brochures & data sheet",
+   "https://fiaxell.com/products/test-set-up-short-stack-and-other-kits/short-stack-setup-cell-test-bench-rig-stand-fixture-station-equipment-manufacturer-interconnect-crofer-protective-coating-sealing-glass-mica-solid-oxide-fuel-button-single-large-cell-testing-sofc-soec-electrolysis-steamer-hydrogen-methane-ammonia-h2-ch4-nh3-h2o-co2-alcohol-steam-reforming-pox-gas-processing-iv-curve-eis-analysis-impedance-fuelcell-material-store-greenlight-fuelcon-probostat": "Short stack kit"
+  }
+ },
+ {
+  "id": 36,
+  "name": "AVL",
+  "region": "欧洲",
+  "role": "产业链/合作",
+  "priority": "A",
+  "pages": {
+   "https://www.avl.com/en": "首页或主入口",
+   "https://www.avl.com/en/press/press-releases": "en/press/press-releases"
+  }
+ },
+ {
+  "id": 37,
+  "name": "Centrica",
+  "region": "欧洲",
+  "role": "项目/客户",
+  "priority": "A",
+  "pages": {
+   "https://www.centrica.com": "首页或主入口",
+   "https://www.centrica.com/media-centre/news": "media-centre/news",
+   "https://www.centrica.com/investors": "investors"
+  }
+ },
+ {
+  "id": 38,
+  "name": "Shell",
+  "region": "欧洲",
+  "role": "项目/客户",
+  "priority": "A",
+  "pages": {
+   "https://www.shell.com/": "首页或主入口",
+   "https://www.shell.com/news-and-insights/newsroom.html": "news-and-insights/newsroom.html",
+   "https://www.shell.com/investors/news-and-filings.html": "investors/news-and-filings.html",
+   "https://www.shell.com/investors/results-and-reporting/annual-report": "investors/results-and-reporting/annual-report"
+  }
+ },
+ {
+  "id": 39,
+  "name": "Plansee",
+  "region": "欧洲",
+  "role": "产业链/合作",
+  "priority": "A",
+  "pages": {
+   "https://www.plansee.com/en/": "首页或主入口"
+  }
+ },
+ {
+  "id": 40,
+  "name": "Inergio",
+  "region": "欧洲",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.inergio.com/": "首页或主入口",
+   "https://www.inergio.com/blog": "Blog",
+   "https://www.inergio.com/product": "Product"
+  }
+ },
+ {
+  "id": 41,
+  "name": "Doosan Fuel Cell",
+  "region": "韩国",
+  "role": "技术及制造跟踪",
+  "priority": "S",
+  "pages": {
+   "https://www.doosanfuelcell.com/kr/": "首页或主入口",
+   "https://www.doosanfuelcell.com/kr/media-center/medi-0101/": "뉴스",
+   "https://www.doosanfuelcell.com/kr/ir/inve-0101/": "IR자료",
+   "https://www.doosanfuelcell.com/kr/ir/inve-0401/": "공시",
+   "https://www.doosanfuelcell.com/kr/ir/inve-0501/": "전자공고",
+   "https://www.doosanfuelcell.com/kr/prod/prod-0201/": "SOFC",
+   "https://www.doosanfuelcell.com/kr/prod/prod-0101/": "PAFC",
+   "https://www.doosanfuelcell.com/kr/media-center/medi-0201/": "카탈로그 & 영상",
+   "https://www.doosanfuelcell.com/kr/prod/prod-0202/": "SOFC Stack"
+  }
+ },
+ {
+  "id": 42,
+  "name": "MiCo Power",
+  "region": "韩国",
+  "role": "技术及制造跟踪",
+  "priority": "S",
+  "pages": {
+   "https://www.micopower.com/kr/index.php": "首页或主入口",
+   "https://www.micopower.com/kr/notice/board.php": "보도자료",
+   "https://www.micopower.com/kr/ir/board.php": "공지사항",
+   "https://www.micopower.com/kr/sofc/tucy.php": "연료전지 TUCY"
+  }
+ },
+ {
+  "id": 43,
+  "name": "HnPower",
+  "region": "韩国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.hnpower.co.kr": "首页或主入口"
+  }
+ },
+ {
+  "id": 44,
+  "name": "HD Hydrogen",
+  "region": "韩国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://hdhydrogen.com/": "首页或主入口",
+   "https://hdhydrogen.com/kr/news-room/list": "kr/news-room/list",
+   "https://hdhydrogen.com/en/news-room/list": "en/news-room/list"
+  }
+ },
+ {
+  "id": 45,
+  "name": "STX Energy Solution",
+  "region": "韩国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {}
+ },
+ {
+  "id": 46,
+  "name": "이엔코아",
+  "region": "韩国",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.enkoa.co.kr/": "首页或主入口",
+   "https://www.enkoa.co.kr/board/news": "NEWS",
+   "https://www.enkoa.co.kr/page/product": "PRODUCT"
+  }
+ },
+ {
+  "id": 47,
+  "name": "Samchully ES",
+  "region": "韩国",
+  "role": "项目/客户",
+  "priority": "S",
+  "pages": {
+   "https://www.samchullyes.co.kr/": "首页或主入口",
+   "https://www.samchullyes.co.kr/news/news_iframe": "뉴스센터",
+   "https://www.samchullyes.co.kr/business/generatingCeil": "栏目",
+   "https://www.samchullyes.co.kr/introduce/history": "주요연혁",
+   "https://www.samchullyes.co.kr/board/finance_notice": "홍보자료",
+   "https://www.samchullyes.co.kr/board/brochure/list": "브로슈어",
+   "https://www.samchullyes.co.kr/board/common_notice/list": "电子公告"
+  }
+ },
+ {
+  "id": 48,
+  "name": "Samchully",
+  "region": "韩国",
+  "role": "项目/客户",
+  "priority": "A",
+  "pages": {
+   "https://www.samchully.co.kr/en/": "首页或主入口",
+   "https://www.samchully.co.kr/en/invest/pds/result-list.do": "IR자료실",
+   "https://www.samchully.co.kr/en/pr/news-center/annual-report.do": "뉴스센터",
+   "https://www.samchully.co.kr/en/company/rnd/overview.do": "R&D"
+  }
+ },
+ {
+  "id": 49,
+  "name": "Youngkwang",
+  "region": "韩国",
+  "role": "产业链/合作",
+  "priority": "A",
+  "pages": {
+   "https://ykmc.com/": "首页或主入口"
+  }
+ },
+ {
+  "id": 50,
+  "name": "HD KSOE",
+  "region": "韩国",
+  "role": "项目/客户",
+  "priority": "A",
+  "pages": {
+   "https://www.hd-ksoe.com/": "首页或主入口",
+   "https://www.hd-ksoe.com/kr/media/newsroom/list": "뉴스룸",
+   "https://www.hd-ksoe.com/kr/investors/ir-dataroom/monthly-ir/list": "월간 IR뉴스"
+  }
+ },
+ {
+  "id": 51,
+  "name": "Mitsubishi Power",
+  "region": "日本",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://power.mhi.com/": "首页或主入口",
+   "https://power.mhi.com/news": "Latest News",
+   "https://power.mhi.com/products/sofc": "Fuel Cells",
+   "https://power.mhi.com/products/gasturbines/technology": "Technical Information"
+  }
+ },
+ {
+  "id": 52,
+  "name": "京瓷",
+  "region": "日本",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.kyocera.co.jp/": "首页或主入口",
+   "https://www.kyocera.co.jp/newsroom/index.html": "一覧を見る",
+   "https://www.kyocera.co.jp/ir/index.html": "株主・投資家の 皆様へ",
+   "https://www.kyocera.co.jp/ir/announcement.html": "電子公告"
+  }
+ },
+ {
+  "id": 53,
+  "name": "爱信",
+  "region": "日本",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.aisin.com/jp/": "首页或主入口",
+   "https://www.aisin.com/jp/news/": "一覧を見る",
+   "https://www.aisin.com/jp/investors/settlement/": "IR資料（決算・有価証券報告書）",
+   "https://www.aisin.com/jp/investors/business-briefing/": "IRイベント（事業説明会等）",
+   "https://www.aisin.com/jp/investors/publicnotice/": "公告"
+  }
+ },
+ {
+  "id": 54,
+  "name": "Panasonic",
+  "region": "日本",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://news.panasonic.com/jp/": "首页或主入口",
+   "https://holdings.panasonic/jp/corporate/investors/relevant.html": "IR関連リリース",
+   "https://holdings.panasonic/jp/corporate/investors/library.html": "IR資料室",
+   "https://news.panasonic.com/jp/articles/search/category/tech-rd/recent": "技術・研究開発",
+   "https://news.panasonic.com/jp/articles/search/category/company/recent": "企業・経営"
+  }
+ },
+ {
+  "id": 55,
+  "name": "Niterra",
+  "region": "日本",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.niterragroup.com/": "首页或主入口",
+   "https://www.niterragroup.com/news/": "ニュース",
+   "https://www.niterragroup.com/ir/news/": "IRニュース",
+   "https://www.niterragroup.com/ir/library/integration_report.html": "Integrated Report 統合 報告書 統合報告書",
+   "https://www.niterragroup.com/ir/public_notice/": "電子公告"
+  }
+ },
+ {
+  "id": 56,
+  "name": "森村SOFC",
+  "region": "日本",
+  "role": "历史/关联",
+  "priority": "A",
+  "pages": {
+   "https://jp.toto.com/company/press/": "股东TOTO新闻（非独立官网）"
+  }
+ },
+ {
+  "id": 57,
+  "name": "东芝",
+  "region": "日本",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.global.toshiba/jp/news/corporate.html": "首页或主入口",
+   "https://www.global.toshiba/jp/news/corporate/other-announcements.html": "トピックス・お知らせ一覧 トピックス・お知らせ一覧",
+   "https://www.global.toshiba/jp/technology/corporate.html": "研究開発・技術"
+  }
+ },
+ {
+  "id": 58,
+  "name": "DENSO",
+  "region": "日本",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.denso.com/jp/ja/": "首页或主入口",
+   "https://www.denso.com/jp/ja/newsroom/news/": "jp/ja/newsroom/news/",
+   "https://www.denso.com/global/en/investors/": "global/en/investors/",
+   "https://www.denso.com/global/en/investors/ir-news/": "global/en/investors/ir-news/"
+  }
+ },
+ {
+  "id": 59,
+  "name": "大阪燃气",
+  "region": "日本",
+  "role": "项目/客户",
+  "priority": "A",
+  "pages": {
+   "https://www.osakagas.co.jp": "首页或主入口",
+   "https://www.osakagas.co.jp/company/press/": "company/press/",
+   "https://www.osakagas.co.jp/en/whatsnew/list.html": "en/whatsnew/list.html"
+  }
+ },
+ {
+  "id": 60,
+  "name": "Thermax",
+  "region": "印度",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.thermaxglobal.com": "首页或主入口",
+   "https://www.thermaxglobal.com/press-releases": "press-releases",
+   "https://www.thermaxglobal.com/in-the-news": "in-the-news",
+   "https://www.thermaxglobal.com/investors/stock-exchange-intimations": "investors/stock-exchange-intimations"
+  }
+ },
+ {
+  "id": 61,
+  "name": "h2e Power",
+  "region": "印度",
+  "role": "技术及制造跟踪",
+  "priority": "A",
+  "pages": {
+   "https://www.h2epower.net": "首页或主入口"
+  }
+ }
+]
