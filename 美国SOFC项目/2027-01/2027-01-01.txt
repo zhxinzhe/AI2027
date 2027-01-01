@@ -1,0 +1,84 @@
+# 新闻：SpaceX得州Starmind项目拟配置约4.3GW燃料电池，实际开工时间待确认
+
+（新闻日期：2026年12月31日为申报计划开工日；来源：SpaceX空气许可申请、得州环境质量委员会项目登记及Texas Data Center Watch）
+
+SpaceX在得州Starbase规划的Starmind项目已到申请文件列出的开工日期。根据2026年11月13日的申请函，项目拟采用Bloom Energy的Energy Server 6.5燃料电池系统，单机额定功率325kW，申报总容量4299.75MW。
+
+项目空气许可登记号为186012，得州环境质量委员会（TCEQ）项目编号为417654。申请文件将2026年12月31日和2027年1月31日分别列为计划开工和启动运行日期。
+
+第三方平台Texas Data Center Watch在12月31日的记录中仍将该申请列为待审批。截至北京时间2027年1月1日08:30，尚未取得监管部门正式批复、现场开工证明或设备采购合同。申请文件列出的机型反映了项目拟采用的技术方案。
+
+信息来源及原文链接
+
+SpaceX原始申请文件PDF
+https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rH57J6twEXVQ/v0#page=1
+
+TCEQ官方项目417654查询入口
+https://www2.tceq.texas.gov/airperm/index.cfm?fuseaction=airpermits.project_report&proj_id=417654
+
+Texas Data Center Watch最新项目记录
+https://txdatacenterwatch.com/county/cameron/
+申请文件检索词：Starmind、Energy Server、325 kW、186012。
+
+
+# 新闻：宾州Shippingport天然气支线投运，日输气能力达20.5万Dth
+
+（新闻日期：2026年11月1日投运，2026财年年报披露；来源：National Fuel、宾夕法尼亚州环保部门）
+
+美国National Fuel在2026财年10-K年报中披露，位于宾夕法尼亚州比弗县的Shippingport天然气支线已于11月1日投入运行。此前项目网站仅列出秋季投运计划，年报进一步确认了实际投运日期。
+
+该支线由National Fuel Gas Supply Corporation运营，日输气能力为205,000 Dth。根据年报，管线为当地天然气发电设施输气，支持同址在建数据中心的电力需求。
+
+同一地区的Aligned.AI PA Owner拟在Project Phoenix部署约1.2GW固体氧化物燃料电池。宾州空气许可PA-04-00953A最近可核实的阶段为拟批公示。年报未说明支线全部输气能力专供该燃料电池项目，电站设备采购和投运情况仍待单独确认。
+
+信息来源及原文链接
+
+National Fuel 2026年度10-K报告，SEC原文
+https://www.sec.gov/Archives/edgar/data/70145/000007014526000042/nfg-20260930.htm
+
+National Fuel天然气支线项目官网
+https://www.nationalfuel.com/pipeline-storage/shippingport-lateral-project/
+
+宾州环保部门1.2GW许可公示原文
+https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-51/1860a.html
+年报检索词：Shippingport Lateral Project、205,000 Dth、November 1, 2026。宾州公报检索词：PA-04-00953A。
+
+
+# 新闻：甲骨文Project Jupiter拟部署最高2.45GW燃料电池，新墨西哥州排定许可进度会议
+
+（新闻日期：2026年12月11日发布会议通知；来源：新墨西哥州环境部门、Oracle）
+
+新墨西哥州环境部门发布通知，计划于当地时间2027年1月5日8时30分召开Project Jupiter项目空气许可案件进度会议。项目位于多尼亚安娜县，申请人为Yucca Growth Infrastructure，许可编号为NSR 10883，行政案件编号为AQB 26-57(P)。
+
+甲骨文与BorderPlex Digital Assets于2026年4月宣布，项目拟采用Bloom Energy燃料电池为数据中心供电，规划部署规模最高为2.45GW。与仅在许可申请材料中列出设备品牌的项目相比，该项目已有业主方公开确认供应商。
+
+此次会议将讨论许可案件进度。最终审批结论、实际采购规模及分期投运安排仍需分别核实。
+
+信息来源及原文链接
+
+Oracle官方公告，2026年4月27日
+https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/
+
+新墨西哥州环保部门项目档案
+https://www.env.nm.gov/public-notices/yucca-growth-infrastructure-llc-ygi-microgrid/
+
+2026年12月11日会议通知PDF
+https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-12-11-AQB-26-57-Ntc-of-3rd-Status-Conf-filed.pdf
+
+FERC天然气管道批准文件PDF
+https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf
+会议通知见第1页。FERC文件检索编号：CP26-80-000，仅涉及管道审批。
+
+
+# 新闻：美国Vineland数据中心规划规模为300MW，燃料电池装机容量待披露
+
+（新闻日期：截至2027年1月1日，原报道发布日期未核实；来源：WHYY）
+
+据美国公共媒体WHYY报道，DataOne在新泽西州Vineland推进数据中心项目。公开规划涉及的300MW指数据中心规模，现有资料尚不能确认其中有多少负荷将由现场燃料电池承担。
+
+截至本次整理，尚未取得明确列出SOFC设备数量、单机功率及交付批次的文件。该项目的300MW暂不计入燃料电池装机或供应商订单。
+
+信息来源及原文链接
+
+Vineland项目规划报道
+https://whyy.org/articles/vineland-planning-board-approves-data-center-plan/
