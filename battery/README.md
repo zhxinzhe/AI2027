@@ -12,7 +12,14 @@
 |Factorial Energy|[新闻](https://ir.factorialenergy.com/news-events/news-releases) · [披露](https://ir.factorialenergy.com/financials-filings/sec-filings)|区分 FEST 与 Solstice，分开确认开发协议、交样和装车|
 |QuantumScape|[投资者关系](https://ir.quantumscape.com/) · [SEC](https://www.sec.gov/edgar/browse/?CIK=1811414)|区分 Osprey 和 QSE-5，核实正极、电解质、堆压与循环条件|
 
-三家每次最多尝试 12 条详情，其余企业每家最多 3 条。程序按栏目和主题抽样，首页、产品页和历史PDF可能被计入已解析。新闻真实性与时效性另行核实。Solid Power 的两条历史公告用于监测基线，Factorial 已在程序中将失效的 /news/ 入口替换为披露页。
+## 其他每日重点企业
+
+[逐站补充入口与匹配规则](priority.json)中，每家最后一项是链接正则。其余为补充入口，与 sites.txt 合并。太蓝和 LG 新能源使用新域名替换原失效入口。
+
+- 车企与电池企业包括丰田、比亚迪、宝马、LG 新能源、广汽、奇瑞、卫蓝、太蓝、Maxell、松下能源、TDK、Stellantis。
+- 材料企业包括出光兴产、天赐材料、天齐锂业、当升科技。巨潮资讯的企业页面需要确认发行人且逐条检查公告，空页面需补查。
+
+美国三家每次最多尝试 12 条详情，新增的 16 家重点各 8 条，其余 61 家各 3 条。health.md 按 US、focus、standard 排列。关键词命中包括公司名、产品名和电池技术术语，须回查原文。程序按栏目和主题抽样，首页、产品页和历史PDF可能被计入已解析。新闻真实性与时效性另行核实。Solid Power 的两条历史公告用于监测基线，Factorial 已在程序中将失效的 /news/ 入口替换为披露页。
 
 ## 阅读每日结果
 
