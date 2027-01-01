@@ -16,10 +16,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - run: python -m pip install 'requests>=2.32.4,<3' 'beautifulsoup4>=4.13,<5'
@@ -36,6 +38,10 @@ jobs:
           if test -d monitor/state; then git add monitor/state; fi
           git commit -m "SOFC public scan $(TZ=Asia/Shanghai date +%F)"
           gh auth setup-git
-          git fetch origin main
-          git rebase origin/main
-          git push origin HEAD:main
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase --onto origin/main HEAD^ HEAD
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 4
+          done
+          exit 1
