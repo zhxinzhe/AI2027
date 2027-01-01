@@ -1,0 +1,2259 @@
+{
+ "date": "2027-01-01",
+ "mode": "本地初检及补查，静态解析结果，不含动态附件核实",
+ "companies": [
+  {
+   "id": "01",
+   "name": "潍柴动力",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 5
+   },
+   "pages": [
+    {
+     "url": "https://www.weichai.com/",
+     "title": "潍柴集团官方网站-潍柴集团官方网站",
+     "iframe": false,
+     "link_count": 108,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.weichai.com/group/weichai/cn/media-hub/news2/index.html",
+     "title": "新闻与事件-潍柴集团官方网站",
+     "iframe": false,
+     "link_count": 102,
+     "status": "baseline"
+    },
+    {
+     "url": "https://product.weichai.com/group/product/cn/products/energy-power/sofc/index.html",
+     "title": "固体氧化物燃料电池-潍柴产品站",
+     "iframe": false,
+     "link_count": 116,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.weichai.com/group/weichai/cn/media-hub/tendering/index.html",
+     "title": "招标采购-潍柴集团官方网站",
+     "iframe": false,
+     "link_count": 107,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.weichai.com/group/weichai/cn/media-hub/information-disclosure/index.html",
+     "title": "信息公开-潍柴集团官方网站",
+     "iframe": false,
+     "link_count": 105,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "name": "潮州三环",
+   "type": "企业入口",
+   "counts": {
+    "failed": 2
+   },
+   "pages": [
+    {
+     "url": "https://www.cctc.cc/",
+     "reason": "blocked_or_maintenance",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.cctc.cc/news_en.html",
+     "reason": "HTTP_404",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "name": "壹石通",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 3
+   },
+   "pages": [
+    {
+     "url": "https://www.estonegroup.com/",
+     "title": "安徽壹石通材料科技股份有限公司",
+     "iframe": false,
+     "link_count": 49,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.estonegroup.com/info.php?class_id=103101",
+     "title": "企业新闻 - 资讯 - 安徽壹石通材料科技股份有限公司",
+     "iframe": false,
+     "link_count": 45,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688733",
+     "title": "公司公告  | 上海证券交易所",
+     "iframe": true,
+     "link_count": 88,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "name": "稀陶能源",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 6
+   },
+   "pages": [
+    {
+     "url": "https://www.xtalenergy.com/",
+     "title": "稀陶能源 -  SOFC 固体氧化物燃料电池 SOEC 固体氧化物电解池 全产业链零碳能源解决方案",
+     "iframe": false,
+     "link_count": 25,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.xtalenergy.com/zh-cn/SOFC_System",
+     "title": "稀陶能源 - SOFC发电系统 - 稀陶能源产品中心",
+     "iframe": false,
+     "link_count": 24,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.xtalenergy.com/zh-cn/SOC_Stack",
+     "title": "稀陶能源 - SOC电堆 - 稀陶能源产品中心",
+     "iframe": false,
+     "link_count": 23,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.xtalenergy.com/zh-cn/SOC_Cell",
+     "title": "稀陶能源 - 电池片- 稀陶能源产品中心",
+     "iframe": false,
+     "link_count": 23,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.xtalenergy.com/zh-cn/hydrogen_production",
+     "title": "稀陶能源 - 电解制氢 - 稀陶能源 -   全产业链零碳能源解决方案",
+     "iframe": false,
+     "link_count": 23,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.xtalenergy.com/zh-cn/Technical",
+     "title": "稀陶能源 - 稀陶技术 - SOC技术平台 - SOFC/SOEC高性能核心材料、电池、电堆及系统研发SOC技术平台- SOFC/SOEC高性能核心材料、电池、电堆及系统研发",
+     "iframe": false,
+     "link_count": 25,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "name": "宁波索福人",
+   "type": "企业入口",
+   "counts": {
+    "failed": 2
+   },
+   "pages": [
+    {
+     "url": "https://www.sofc.com.cn",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.sofc.com.cn/fzlc",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "name": "陕西氢能超燃动力",
+   "type": "关联来源",
+   "counts": {
+    "failed": 1
+   },
+   "pages": [
+    {
+     "url": "https://www.sxqn.cn/",
+     "status": "failed",
+     "reason": "robots_HTTP_503"
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "name": "浙江臻泰能源",
+   "type": "关联来源",
+   "counts": {
+    "baseline": 2
+   },
+   "pages": [
+    {
+     "url": "https://www.xizice.com/",
+     "status": "baseline",
+     "title": "西子洁能—成为全球领先的清洁能源装备及解决方案供应商",
+     "iframe": false,
+     "link_count": 81
+    },
+    {
+     "url": "https://www.xizice.com/news1/",
+     "status": "baseline",
+     "title": "新闻中心_西子洁能—成为全球领先的清洁能源装备及解决方案供应商",
+     "iframe": false,
+     "link_count": 93
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "name": "泛氢科技",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 6
+   },
+   "pages": [
+    {
+     "url": "https://www.phpowers.com/",
+     "title": "泛氢科技",
+     "iframe": false,
+     "link_count": 11,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.phpowers.com/gongsixinwen.html",
+     "title": "公司新闻-泛氢科技",
+     "iframe": false,
+     "link_count": 1,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.phpowers.com/Genset.html",
+     "title": "SOFC发电系统-泛氢科技",
+     "iframe": false,
+     "link_count": 1,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.phpowers.com/SOECdianjiechi.html",
+     "title": "SOEC电解系统-泛氢科技",
+     "iframe": false,
+     "link_count": 1,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.phpowers.com/chanpinxilie2.html",
+     "title": "电堆-泛氢科技",
+     "iframe": false,
+     "link_count": 1,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.phpowers.com/chanpinxilie1.html",
+     "title": "单电池-泛氢科技",
+     "iframe": false,
+     "link_count": 1,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "name": "武汉华科福赛",
+   "type": "企业入口",
+   "counts": {
+    "failed": 4
+   },
+   "pages": [
+    {
+     "url": "https://www.hkfcchina.com",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.hkfcchina.com/xwzx",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.hkfcchina.com/cpzx",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.hkfcchina.com/sofcjs",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "name": "华清京昆",
+   "type": "关联来源",
+   "counts": {
+    "baseline": 1
+   },
+   "pages": [
+    {
+     "url": "https://huatsing.cnpowder.com.cn/",
+     "title": "苏州华清京昆新能源科技有限公司",
+     "iframe": false,
+     "link_count": 44,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "name": "台达电子",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 2,
+    "failed": 3
+   },
+   "pages": [
+    {
+     "url": "https://www.deltaww.com/en-US/index",
+     "title": "Delta Electronics Global | Intelligent, Sustainable, Connecting",
+     "iframe": false,
+     "link_count": 12,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.deltaww.com/en-US/press",
+     "title": "Press Center - Delta",
+     "iframe": false,
+     "link_count": 3,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.deltaww.com/en-US/investors",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.deltaww.com/en-US/investors/financials",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.deltaww.com/en-US/service-support/download-center",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "name": "氢邦科技",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 6
+   },
+   "pages": [
+    {
+     "url": "https://www.h2-bank.com",
+     "title": "浙江氢邦科技有限公司-一家具有自主电堆的系统供应商",
+     "iframe": false,
+     "link_count": 45,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.h2-bank.com/gongsixinwen.html",
+     "title": "公司新闻_浙江氢邦科技有限公司",
+     "iframe": false,
+     "link_count": 17,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.h2-bank.com/xinwenzixun.html",
+     "title": "新闻资讯_浙江氢邦科技有限公司",
+     "iframe": false,
+     "link_count": 20,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.h2-bank.com/Product_detail/pingguanxingdianchi.html",
+     "title": "浙江氢邦科技有限公司",
+     "iframe": false,
+     "link_count": 15,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.h2-bank.com/Product_detail/pingbanxingdianchi.html",
+     "title": "浙江氢邦科技有限公司",
+     "iframe": false,
+     "link_count": 15,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.h2-bank.com/Product_detail/gutiyanghuawuranliaodianchifadianxitong-SOFC-.html",
+     "title": "浙江氢邦科技有限公司",
+     "iframe": false,
+     "link_count": 14,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "name": "Bloom Energy",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 8
+   },
+   "pages": [
+    {
+     "url": "https://www.bloomenergy.com/",
+     "title": "Bloom Energy | Fast, Reliable, Scalable Onsite Power",
+     "iframe": true,
+     "link_count": 15,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.bloomenergy.com/newsroom/",
+     "title": "Newsroom | Press Releases, Articles, and Events - Bloom Energy",
+     "iframe": true,
+     "link_count": 28,
+     "status": "baseline"
+    },
+    {
+     "url": "https://investor.bloomenergy.com/overview/default.aspx",
+     "title": "Bloom Energy - Investors",
+     "iframe": true,
+     "link_count": 8,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.bloomenergy.com/technology/",
+     "title": "Technology - Bloom Energy",
+     "iframe": true,
+     "link_count": 4,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.bloomenergy.com/events/",
+     "title": "Events - Bloom Energy",
+     "iframe": true,
+     "link_count": 30,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.bloomenergy.com/industries/data-center-power/",
+     "title": "Reliable Data Center Power Solutions - Bloom Energy",
+     "iframe": true,
+     "link_count": 5,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.bloomenergy.com/resources",
+     "title": "Bloom Energy Server Resources - Bloom Energy",
+     "iframe": true,
+     "link_count": 84,
+     "status": "baseline"
+    },
+    {
+     "url": "https://investor.bloomenergy.com/financials-and-filings/sec-filings/default.aspx",
+     "title": "Bloom Energy - Financials & Filings - SEC Filings",
+     "iframe": true,
+     "link_count": 7,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "name": "FuelCell Energy",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 8,
+    "failed": 1
+   },
+   "pages": [
+    {
+     "url": "https://www.fuelcellenergy.com/",
+     "title": "An Energy Platform Based on Fuel Cell Technology | FuelCell Energy",
+     "iframe": true,
+     "link_count": 18,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.fuelcellenergy.com/coverage",
+     "title": "Coverage | Press and Media | FuelCell Energy",
+     "iframe": true,
+     "link_count": 17,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.fuelcellenergy.com/events",
+     "title": "Events | FuelCell Energy",
+     "iframe": true,
+     "link_count": 22,
+     "status": "baseline"
+    },
+    {
+     "url": "https://investor.fce.com/Investors/default.aspx",
+     "title": "FuelCell Energy, Inc. - Investors",
+     "iframe": true,
+     "link_count": 9,
+     "status": "baseline"
+    },
+    {
+     "url": "https://investor.fce.com/Financial-Information/default.aspx",
+     "title": "FuelCell Energy, Inc. - Financial Information",
+     "iframe": true,
+     "link_count": 1,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.fuelcellenergy.com/applications/solid-oxide-electrolysis",
+     "title": "Solid Oxide Electrolysis | FuelCell Energy",
+     "iframe": true,
+     "link_count": 4,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.fuelcellenergy.com/industries/data-centers",
+     "title": "Fuel cells for data centers | FuelCell Energy",
+     "iframe": true,
+     "link_count": 12,
+     "status": "baseline"
+    },
+    {
+     "url": "https://investor.fce.com/press-releases/default.aspx",
+     "reason": "iframe_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://investor.fce.com/Financial-Information/Quarterly-Results/default.aspx",
+     "title": "FuelCell Energy, Inc. - Financial Information - Quarterly Results",
+     "iframe": true,
+     "link_count": 2,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "name": "OxEon",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 3
+   },
+   "pages": [
+    {
+     "url": "https://www.oxeonenergy.com/",
+     "title": "OxEon Energy | Industrial Clean Fuel Production Systems",
+     "iframe": false,
+     "link_count": 2,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.oxeonenergy.com/projects",
+     "title": "OxEon Energy | Projects",
+     "iframe": false,
+     "link_count": 12,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.oxeonenergy.com/technology",
+     "title": "OxEon Energy | Solid Oxide Technology",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "name": "Nexceris",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 5
+   },
+   "pages": [
+    {
+     "url": "https://nexceris.com/",
+     "title": "Nexceris | Catalyst & Electrochemical Development from Lab to Launch",
+     "iframe": true,
+     "link_count": 29,
+     "status": "baseline"
+    },
+    {
+     "url": "https://nexceris.com/newsroom/",
+     "title": "News, Press & Updates | Nexceris",
+     "iframe": true,
+     "link_count": 13,
+     "status": "baseline"
+    },
+    {
+     "url": "https://nexceris.com/events/",
+     "title": "Events | Nexceris",
+     "iframe": true,
+     "link_count": 8,
+     "status": "baseline"
+    },
+    {
+     "url": "https://nexceris.com/industries/fuel-cells-electrolysis/",
+     "title": "SOFC, SOEC & PCFC Materials | Fuel Cell Scale-Up | Nexceris",
+     "iframe": true,
+     "link_count": 9,
+     "status": "baseline"
+    },
+    {
+     "url": "https://nexceris.com/resources/",
+     "title": "Resource Library | Technical Insights & Data | Nexceris",
+     "iframe": true,
+     "link_count": 10,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "name": "WATT Fuel Cell",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 5
+   },
+   "pages": [
+    {
+     "url": "https://wattfuelcell.com/",
+     "title": "Solid Oxide Fuel Cell Systems | WATT Fuel Cell",
+     "iframe": false,
+     "link_count": 8,
+     "status": "baseline"
+    },
+    {
+     "url": "https://wattfuelcell.com/press/",
+     "title": "WATT Fuel Cell in the News | WATT Fuel Cell",
+     "iframe": false,
+     "link_count": 38,
+     "status": "baseline"
+    },
+    {
+     "url": "https://wattfuelcell.com/resources/",
+     "title": "Resources | WATT Fuel Cell",
+     "iframe": false,
+     "link_count": 4,
+     "status": "baseline"
+    },
+    {
+     "url": "https://wattfuelcell.com/technology/",
+     "title": "Innovative Fuel Cell Technology | WATT Fuel Cell",
+     "iframe": false,
+     "link_count": 6,
+     "status": "baseline"
+    },
+    {
+     "url": "https://wattfuelcell.com/products/",
+     "title": "WATT Fuel Cell Products | WATT Fuel Cell",
+     "iframe": false,
+     "link_count": 1,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "name": "Baker Hughes",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 3
+   },
+   "pages": [
+    {
+     "url": "https://www.bakerhughes.com/",
+     "title": "Baker Hughes | Rewriting The Energy Equation™",
+     "iframe": true,
+     "link_count": 28,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.bakerhughes.com/company/newsroom",
+     "title": "Company News | Baker Hughes",
+     "iframe": true,
+     "link_count": 17,
+     "status": "baseline"
+    },
+    {
+     "url": "https://investors.bakerhughes.com/",
+     "title": "Overview | Baker Hughes",
+     "iframe": true,
+     "link_count": 4,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "name": "AEP",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 3,
+    "failed": 2
+   },
+   "pages": [
+    {
+     "url": "https://www.aep.com/",
+     "title": "AEP.com",
+     "iframe": true,
+     "link_count": 22,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.aep.com/news/stories/?yearPublished=-1&topic=Press_Releases&page=1",
+     "reason": "iframe_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.aep.com/investors/",
+     "title": "Investors",
+     "iframe": true,
+     "link_count": 8,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.aep.com/investors/events/",
+     "reason": "iframe_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.aep.com/investors/financial/",
+     "title": "AEP Filings & Reports",
+     "iframe": true,
+     "link_count": 116,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "name": "Oracle",
+   "type": "企业入口",
+   "counts": {
+    "failed": 3
+   },
+   "pages": [
+    {
+     "url": "https://www.oracle.com/news/",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    },
+    {
+     "url": "https://search.oracle.com/press",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.oracle.com/corporate/rss/",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "name": "First Ammonia",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 3
+   },
+   "pages": [
+    {
+     "url": "https://firstammonia.com/",
+     "title": "Home - First Ammonia",
+     "iframe": false,
+     "link_count": 7,
+     "status": "baseline"
+    },
+    {
+     "url": "https://firstammonia.com/news/",
+     "title": "News - First Ammonia",
+     "iframe": false,
+     "link_count": 26,
+     "status": "baseline"
+    },
+    {
+     "url": "https://firstammonia.com/projects/",
+     "title": "Victoria Project - First Ammonia",
+     "iframe": true,
+     "link_count": 1,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "name": "Equinix",
+   "type": "企业入口",
+   "counts": {
+    "failed": 2,
+    "baseline": 3
+   },
+   "pages": [
+    {
+     "url": "https://www.equinix.com",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    },
+    {
+     "url": "https://newsroom.equinix.com/",
+     "reason": "robots_redirect",
+     "status": "failed"
+    },
+    {
+     "url": "https://investor.equinix.com/news-events/press-releases",
+     "title": "Press Releases :: Equinix, Inc. (EQIX)",
+     "iframe": false,
+     "link_count": 14,
+     "status": "baseline"
+    },
+    {
+     "url": "https://investor.equinix.com/financial-information",
+     "title": "Financial Information :: Equinix, Inc. (EQIX)",
+     "iframe": false,
+     "link_count": 12,
+     "status": "baseline"
+    },
+    {
+     "url": "https://investor.equinix.com/sec-filings/annual-reports",
+     "title": "Annual Reports :: Equinix, Inc. (EQIX)",
+     "iframe": false,
+     "link_count": 49,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "name": "Ceres Power",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 7
+   },
+   "pages": [
+    {
+     "url": "https://ceres.tech/",
+     "title": "Home - Ceres Power Holdings plc",
+     "iframe": false,
+     "link_count": 17,
+     "status": "baseline"
+    },
+    {
+     "url": "https://ceres.tech/newsroom/",
+     "title": "Newsroom - Ceres Power Holdings plc",
+     "iframe": false,
+     "link_count": 19,
+     "status": "baseline"
+    },
+    {
+     "url": "https://ceres.tech/investors/regulatory-news/",
+     "title": "Regulatory news - Ceres Power Holdings plc",
+     "iframe": true,
+     "link_count": 7,
+     "status": "baseline"
+    },
+    {
+     "url": "https://ceres.tech/investors/results-reports-and-presentations/",
+     "title": "Results, reports and presentations - Ceres Power Holdings plc",
+     "iframe": false,
+     "link_count": 139,
+     "status": "baseline"
+    },
+    {
+     "url": "https://ceres.tech/press/",
+     "title": "Press - Ceres Power Holdings plc",
+     "iframe": false,
+     "link_count": 7,
+     "status": "baseline"
+    },
+    {
+     "url": "https://ceres.tech/newsroom/events/",
+     "title": "Events - Ceres Power Holdings plc",
+     "iframe": false,
+     "link_count": 113,
+     "status": "baseline"
+    },
+    {
+     "url": "https://ceres.tech/products-and-applications/products/",
+     "title": "Products - Ceres Power Holdings plc",
+     "iframe": false,
+     "link_count": 16,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "name": "Topsoe",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 7
+   },
+   "pages": [
+    {
+     "url": "https://www.topsoe.com/",
+     "title": "TOPSOE l Advanced technology and solutions for the energy transition",
+     "iframe": false,
+     "link_count": 40,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.topsoe.com/news",
+     "title": "All press & financial releases",
+     "iframe": false,
+     "link_count": 14,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.topsoe.com/events",
+     "title": "Events | Topsoe",
+     "iframe": true,
+     "link_count": 12,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.topsoe.com/press-room",
+     "title": "Press room | Topsoe",
+     "iframe": false,
+     "link_count": 15,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.topsoe.com/investors/financial-reports",
+     "title": "Financial reports | Topsoe",
+     "iframe": true,
+     "link_count": 8,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.topsoe.com/investors/financial-releases",
+     "title": "Financial Releases | Topsoe",
+     "iframe": false,
+     "link_count": 44,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.topsoe.com/knowledge-and-insights/technical-articles",
+     "title": "Published technical articles | Topsoe",
+     "iframe": true,
+     "link_count": 56,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "name": "Dynelectro",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 5
+   },
+   "pages": [
+    {
+     "url": "https://dynelectro.com/",
+     "title": "Reversible SOEC electrolyser OEM - Industrial Hydrogen Production - Dynelectro",
+     "iframe": false,
+     "link_count": 14,
+     "status": "baseline"
+    },
+    {
+     "url": "https://dynelectro.com/news",
+     "title": "News - Dynelectro",
+     "iframe": false,
+     "link_count": 15,
+     "status": "baseline"
+    },
+    {
+     "url": "https://dynelectro.com/products",
+     "title": "Reversible SOEC Systems | Industrial Hydrogen | Dynelectro",
+     "iframe": false,
+     "link_count": 5,
+     "status": "baseline"
+    },
+    {
+     "url": "https://dynelectro.com/technology",
+     "title": "Technology - Dynelectro SOEC | SOE+ & AC:DC Architecture",
+     "iframe": false,
+     "link_count": 19,
+     "status": "baseline"
+    },
+    {
+     "url": "https://dynelectro.com/projects",
+     "title": "Innovation Through Collaboration - Dynelectro",
+     "iframe": false,
+     "link_count": 16,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "name": "Sunfire",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 5
+   },
+   "pages": [
+    {
+     "url": "https://sunfire.de/en/",
+     "title": "Sunfire ▶ Green Hydrogen Solutions & Electrolyzers",
+     "iframe": false,
+     "link_count": 10,
+     "status": "baseline"
+    },
+    {
+     "url": "https://sunfire.de/en/newsroom/",
+     "title": "Sunfire Newsroom ▶ Latest Updates on Green Hydrogen",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    },
+    {
+     "url": "https://sunfire.de/en/newsroom/media-center/",
+     "title": "Sunfire Media Center ▶ Green Hydrogen Resources",
+     "iframe": false,
+     "link_count": 5,
+     "status": "baseline"
+    },
+    {
+     "url": "https://sunfire.de/en/newsroom/events/",
+     "title": "Sunfire Events ▶ Latest Green Hydrogen Events & Updates",
+     "iframe": false,
+     "link_count": 1,
+     "status": "baseline"
+    },
+    {
+     "url": "https://sunfire.de/en/products/sunfire-hylink-soec/",
+     "title": "Sunfire HyLink SOEC ▶ High-Temperature Electrolyzer",
+     "iframe": false,
+     "link_count": 6,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "27",
+   "name": "Reverion",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 5
+   },
+   "pages": [
+    {
+     "url": "https://reverion.com/",
+     "title": "Reversible Kraftwerke von Reverion | Bis zu 80 % Effizienz",
+     "iframe": false,
+     "link_count": 18,
+     "status": "baseline"
+    },
+    {
+     "url": "https://reverion.com/news/",
+     "title": "Reverion News | Aktuelles rund um Reverion",
+     "iframe": false,
+     "link_count": 16,
+     "status": "baseline"
+    },
+    {
+     "url": "https://reverion.com/projekte/",
+     "title": "Projekte Archiv - Reverion",
+     "iframe": false,
+     "link_count": 6,
+     "status": "baseline"
+    },
+    {
+     "url": "https://reverion.com/technologie/",
+     "title": "Reverion-Technologie | reversibel, CO₂-negativ & effizient",
+     "iframe": false,
+     "link_count": 2,
+     "status": "baseline"
+    },
+    {
+     "url": "https://reverion.com/category/veranstaltungen/",
+     "title": "Veranstaltungen - Reverion",
+     "iframe": false,
+     "link_count": 16,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "name": "Bosch",
+   "type": "企业入口",
+   "counts": {
+    "failed": 4
+   },
+   "pages": [
+    {
+     "url": "https://www.bosch-presse.de/pressportal/de/en/news/",
+     "reason": "robots_redirect",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.bosch-presse.de/pressportal/de/en/overview/pressemeldungen.html",
+     "reason": "robots_redirect",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.bosch-presse.de/pressportal/de/en/overview/events.html",
+     "reason": "robots_redirect",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.bosch-presse.de/pressportal/de/en/news/energy-and-building-technology/",
+     "reason": "robots_redirect",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "29",
+   "name": "thyssenkrupp nucera",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 5,
+    "failed": 2
+   },
+   "pages": [
+    {
+     "url": "https://www.thyssenkrupp-nucera.com/",
+     "title": "thyssenkrupp nucera: thyssenkrupp nucera",
+     "iframe": true,
+     "link_count": 16,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases",
+     "title": "thyssenkrupp nucera: News & Press Releases",
+     "iframe": true,
+     "link_count": 163,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.thyssenkrupp-nucera.com/technologies/future-solutions/soec-test-facility",
+     "title": "thyssenkrupp nucera: SOEC Test Facility",
+     "iframe": true,
+     "link_count": 3,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.thyssenkrupp-nucera.com/newsroom/publications-media",
+     "title": "thyssenkrupp nucera: Publications & Media",
+     "iframe": true,
+     "link_count": 11,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.thyssenkrupp-nucera.com/newsroom/events",
+     "title": "thyssenkrupp nucera: Events",
+     "iframe": true,
+     "link_count": 8,
+     "status": "baseline"
+    },
+    {
+     "url": "https://investors.thyssenkrupp-nucera.com/investors/publications",
+     "reason": "iframe_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://investors.thyssenkrupp-nucera.com/investors/financial-news",
+     "reason": "iframe_or_dynamic",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "name": "SolydEra",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 4
+   },
+   "pages": [
+    {
+     "url": "https://www.solydera.com/",
+     "title": "SolydEra enables energy transition",
+     "iframe": true,
+     "link_count": 12,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.solydera.com/en/the-company/news-events/",
+     "title": "SolydEra | News and Events",
+     "iframe": true,
+     "link_count": 15,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.solydera.com/en/the-company/press-area/",
+     "title": "SolydEra | Media centre",
+     "iframe": true,
+     "link_count": 18,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.solydera.com/en/business-areas-solutions/",
+     "title": "SolydEra | Business Areas and Solutions",
+     "iframe": true,
+     "link_count": 6,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "31",
+   "name": "Elcogen",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 5
+   },
+   "pages": [
+    {
+     "url": "https://elcogen.com/",
+     "title": "Elcogen | Solid Oxide Fuel Cells & Electrolysers (SOFC/SOEC)",
+     "iframe": true,
+     "link_count": 18,
+     "status": "baseline"
+    },
+    {
+     "url": "https://elcogen.com/newsinsights",
+     "title": "News&Insights - Elcogen",
+     "iframe": true,
+     "link_count": 14,
+     "status": "baseline"
+    },
+    {
+     "url": "https://elcogen.com/products-overview",
+     "title": "Products overview - Elcogen",
+     "iframe": true,
+     "link_count": 3,
+     "status": "baseline"
+    },
+    {
+     "url": "https://elcogen.com/technology",
+     "title": "Technology - Solid Oxide Fuel Cell Technology | SOFC & SOEC | Elcogen - Elcogen",
+     "iframe": true,
+     "link_count": 3,
+     "status": "baseline"
+    },
+    {
+     "url": "https://elcogen.com/reports-updates/",
+     "title": "Reports & Updates - Elcogen",
+     "iframe": true,
+     "link_count": 1,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "32",
+   "name": "Convion",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 4
+   },
+   "pages": [
+    {
+     "url": "https://convion.fi/",
+     "title": "Fuel cell systems and electrolysers for decarbonising energy - Convion",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    },
+    {
+     "url": "https://convion.fi/news/",
+     "title": "News - Convion",
+     "iframe": false,
+     "link_count": 14,
+     "status": "baseline"
+    },
+    {
+     "url": "https://convion.fi/products/",
+     "title": "Products - Convion",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    },
+    {
+     "url": "https://convion.fi/technology/",
+     "title": "Technology - Convion",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "33",
+   "name": "Genvia",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 4
+   },
+   "pages": [
+    {
+     "url": "https://www.genvia.com/",
+     "title": "Genvia - Unlock cost efficient clean hydrogen",
+     "iframe": true,
+     "link_count": 13,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.genvia.com/news-press/",
+     "title": "In the news - Genvia",
+     "iframe": true,
+     "link_count": 26,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.genvia.com/publications/",
+     "title": "Our published work on SOEC, stacks, cells, modules and systems",
+     "iframe": true,
+     "link_count": 11,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.genvia.com/eu-collaborations/",
+     "title": "Our Clean Hydrogen Partnership projects",
+     "iframe": true,
+     "link_count": 15,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "34",
+   "name": "Adelan",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 3
+   },
+   "pages": [
+    {
+     "url": "https://adelan.co.uk/",
+     "title": "Adelan | UK Hydrogen Technology",
+     "iframe": false,
+     "link_count": 6,
+     "status": "baseline"
+    },
+    {
+     "url": "https://adelan.co.uk/media",
+     "title": "Adelan |   Media",
+     "iframe": false,
+     "link_count": 2,
+     "status": "baseline"
+    },
+    {
+     "url": "https://adelan.co.uk/newgensofc/",
+     "title": "Adelan |   NewGenSOFC",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "35",
+   "name": "Fiaxell",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 4
+   },
+   "pages": [
+    {
+     "url": "https://fiaxell.com/",
+     "title": "Fiaxell SOFC Technologies - Home",
+     "iframe": false,
+     "link_count": 28,
+     "status": "baseline"
+    },
+    {
+     "url": "https://fiaxell.com/news",
+     "title": "Fiaxell SOFC Technologies - News page",
+     "iframe": false,
+     "link_count": 8,
+     "status": "baseline"
+    },
+    {
+     "url": "https://fiaxell.com/products/auxiliaries/sofc-soec-button-fuel-cell-test-fixture-rig-bench-10x10-stack-system-water-h2o-hydrogen-h2-co2-co-electrolysis-electrolyser-electrolyzer-steam-steamer-sealing-glass-mica-protective-layer-comno4-ceramic-interconnect-crofer-chromium-poisoning-tubular-gold-au-platinum-pt-mesh-gauze-grid-fabric-eis-fra-impedance-spectroscopy-bode-nyquist-plot-h2-generator-inks-paste-slurry-lscf-ysz-nio-gdc-tape-caster",
+     "title": "Fiaxell SOFC Technologies -  Fiaxell brochures",
+     "iframe": false,
+     "link_count": 20,
+     "status": "baseline"
+    },
+    {
+     "url": "https://fiaxell.com/products/test-set-up-short-stack-and-other-kits/short-stack-setup-cell-test-bench-rig-stand-fixture-station-equipment-manufacturer-interconnect-crofer-protective-coating-sealing-glass-mica-solid-oxide-fuel-button-single-large-cell-testing-sofc-soec-electrolysis-steamer-hydrogen-methane-ammonia-h2-ch4-nh3-h2o-co2-alcohol-steam-reforming-pox-gas-processing-iv-curve-eis-analysis-impedance-fuelcell-material-store-greenlight-fuelcon-probostat",
+     "title": "Fiaxell SOFC Technologies - Short stack kit",
+     "iframe": false,
+     "link_count": 6,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "36",
+   "name": "AVL",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 2
+   },
+   "pages": [
+    {
+     "url": "https://www.avl.com/en",
+     "title": "AVL Home | AVL",
+     "iframe": false,
+     "link_count": 61,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.avl.com/en/press/press-releases",
+     "title": "Press Releases | AVL",
+     "iframe": false,
+     "link_count": 31,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "37",
+   "name": "Centrica",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 3
+   },
+   "pages": [
+    {
+     "url": "https://www.centrica.com",
+     "title": "Centrica | Home",
+     "iframe": true,
+     "link_count": 24,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.centrica.com/media-centre/news",
+     "title": "News",
+     "iframe": true,
+     "link_count": 7,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.centrica.com/investors",
+     "title": "Investors",
+     "iframe": true,
+     "link_count": 13,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "38",
+   "name": "Shell",
+   "type": "企业入口",
+   "counts": {
+    "failed": 4
+   },
+   "pages": [
+    {
+     "url": "https://www.shell.com/",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.shell.com/news-and-insights/newsroom.html",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.shell.com/investors/news-and-filings.html",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.shell.com/investors/results-and-reporting/annual-report",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "39",
+   "name": "Plansee",
+   "type": "企业入口",
+   "counts": {
+    "failed": 1
+   },
+   "pages": [
+    {
+     "url": "https://www.plansee.com/en/",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "40",
+   "name": "Inergio",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 3
+   },
+   "pages": [
+    {
+     "url": "https://www.inergio.com/",
+     "title": "Reliable Off-grid Power for Remote Operations | INERGIO",
+     "iframe": true,
+     "link_count": 7,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.inergio.com/blog",
+     "title": "Off-grid Power Insights and Industry Knowledge | INERGIO",
+     "iframe": true,
+     "link_count": 10,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.inergio.com/product",
+     "title": "Propane Fuel Cell Generators 140W - 2.5kW | INERGIO",
+     "iframe": true,
+     "link_count": 16,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "41",
+   "name": "Doosan Fuel Cell",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 9
+   },
+   "pages": [
+    {
+     "url": "https://www.doosanfuelcell.com/kr/",
+     "title": "두산퓨얼셀(주)",
+     "iframe": false,
+     "link_count": 165,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
+     "title": "미디어센터 - 뉴스",
+     "iframe": false,
+     "link_count": 85,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.doosanfuelcell.com/kr/ir/inve-0101/",
+     "title": "투자정보 - IR자료",
+     "iframe": false,
+     "link_count": 77,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.doosanfuelcell.com/kr/ir/inve-0401/",
+     "title": "투자정보 - 공시",
+     "iframe": true,
+     "link_count": 64,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
+     "title": "투자정보 - 전자공고",
+     "iframe": false,
+     "link_count": 77,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.doosanfuelcell.com/kr/prod/prod-0201/",
+     "title": "기술·제품 - PureCellⓇ Model 400 - M400 NG",
+     "iframe": false,
+     "link_count": 64,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.doosanfuelcell.com/kr/prod/prod-0101/",
+     "title": "기술·제품 - PureCellⓇ Model 400 - M400 NG",
+     "iframe": false,
+     "link_count": 65,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.doosanfuelcell.com/kr/media-center/medi-0201/",
+     "title": "미디어센터 - 카탈로그 & 영상",
+     "iframe": false,
+     "link_count": 68,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.doosanfuelcell.com/kr/prod/prod-0202/",
+     "title": "기술·제품 - PureCellⓇ Model 400 - M400 NG",
+     "iframe": false,
+     "link_count": 64,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "42",
+   "name": "MiCo Power",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 4
+   },
+   "pages": [
+    {
+     "url": "https://www.micopower.com/kr/index.php",
+     "title": "수소전문기업 미코파워",
+     "iframe": false,
+     "link_count": 23,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.micopower.com/kr/notice/board.php",
+     "title": "보도자료 - 홍보센터 - 미코파워",
+     "iframe": false,
+     "link_count": 23,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.micopower.com/kr/ir/board.php",
+     "title": "공지사항 - 투자정보 - 미코파워",
+     "iframe": false,
+     "link_count": 18,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.micopower.com/kr/sofc/tucy.php",
+     "title": "연료전지 TUCY - SOFC솔루션 - 미코파워",
+     "iframe": false,
+     "link_count": 11,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "43",
+   "name": "HnPower",
+   "type": "企业入口",
+   "counts": {
+    "failed": 1
+   },
+   "pages": [
+    {
+     "url": "https://www.hnpower.co.kr",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "44",
+   "name": "HD Hydrogen",
+   "type": "企业入口",
+   "counts": {
+    "failed": 1,
+    "baseline": 2
+   },
+   "pages": [
+    {
+     "url": "https://hdhydrogen.com/",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://hdhydrogen.com/kr/news-room/list",
+     "title": "뉴스룸 | HD하이드로젠",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    },
+    {
+     "url": "https://hdhydrogen.com/en/news-room/list",
+     "title": "Newsroom | HDHYDROGEN",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "45",
+   "name": "STX Energy Solution",
+   "type": "关联来源",
+   "counts": {
+    "baseline": 2
+   },
+   "pages": [
+    {
+     "url": "https://www.hd-marineengine.com/page.do?MENU_ID=M05-01-00",
+     "status": "baseline",
+     "title": "HD현대마린엔진\r\n    \r\n    \r\n    \t뉴스룸",
+     "iframe": false,
+     "link_count": 42
+    },
+    {
+     "url": "https://www.hd-marineengine.com/page.do?MENU_ID=M03-09-00",
+     "status": "baseline",
+     "title": "HD현대마린엔진\r\n    \r\n    \r\n    \tIR 자료실",
+     "iframe": false,
+     "link_count": 45
+    }
+   ]
+  },
+  {
+   "id": "46",
+   "name": "이엔코아",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 3
+   },
+   "pages": [
+    {
+     "url": "https://www.enkoa.co.kr/",
+     "title": "홈페이지",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.enkoa.co.kr/board/news",
+     "title": "news - 홈페이지",
+     "iframe": false,
+     "link_count": 4,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.enkoa.co.kr/page/product",
+     "title": "홈페이지",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "47",
+   "name": "Samchully ES",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 5,
+    "failed": 2
+   },
+   "pages": [
+    {
+     "url": "https://www.samchullyes.co.kr/",
+     "title": "삼천리ES",
+     "iframe": false,
+     "link_count": 10,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.samchullyes.co.kr/news/news_iframe",
+     "reason": "iframe_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.samchullyes.co.kr/business/generatingCeil",
+     "title": "삼천리ES",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.samchullyes.co.kr/introduce/history",
+     "title": "삼천리ES",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.samchullyes.co.kr/board/finance_notice",
+     "reason": "sparse_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.samchullyes.co.kr/board/brochure/list",
+     "title": "삼천리ES",
+     "iframe": false,
+     "link_count": 11,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.samchullyes.co.kr/board/common_notice/list",
+     "title": "삼천리ES",
+     "iframe": false,
+     "link_count": 12,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "48",
+   "name": "Samchully",
+   "type": "企业入口",
+   "counts": {
+    "failed": 4
+   },
+   "pages": [
+    {
+     "url": "https://www.samchully.co.kr/en/",
+     "reason": "robots_redirect",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.samchully.co.kr/en/invest/pds/result-list.do",
+     "reason": "robots_redirect",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.samchully.co.kr/en/pr/news-center/annual-report.do",
+     "reason": "robots_redirect",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.samchully.co.kr/en/company/rnd/overview.do",
+     "reason": "robots_redirect",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "49",
+   "name": "Youngkwang",
+   "type": "企业入口",
+   "counts": {
+    "failed": 1
+   },
+   "pages": [
+    {
+     "url": "https://ykmc.com/",
+     "reason": "robots_redirect",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "50",
+   "name": "HD KSOE",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 3
+   },
+   "pages": [
+    {
+     "url": "https://www.hd-ksoe.com/",
+     "title": "사이트맵 | HD한국조선해양",
+     "iframe": false,
+     "link_count": 0,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.hd-ksoe.com/kr/media/newsroom/list",
+     "title": "뉴스룸 | HD한국조선해양",
+     "iframe": true,
+     "link_count": 0,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.hd-ksoe.com/kr/investors/ir-dataroom/monthly-ir/list",
+     "title": "월간 IR뉴스 | HD한국조선해양",
+     "iframe": false,
+     "link_count": 3,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "51",
+   "name": "Mitsubishi Power",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 4
+   },
+   "pages": [
+    {
+     "url": "https://power.mhi.com/",
+     "title": "Mitsubishi Power",
+     "iframe": true,
+     "link_count": 25,
+     "status": "baseline"
+    },
+    {
+     "url": "https://power.mhi.com/news",
+     "title": "NEWS | Mitsubishi Power",
+     "iframe": true,
+     "link_count": 25,
+     "status": "baseline"
+    },
+    {
+     "url": "https://power.mhi.com/products/sofc",
+     "title": "Fuel Cells | Mitsubishi Power",
+     "iframe": true,
+     "link_count": 87,
+     "status": "baseline"
+    },
+    {
+     "url": "https://power.mhi.com/products/gasturbines/technology",
+     "title": "Technical Information | Mitsubishi Power",
+     "iframe": true,
+     "link_count": 87,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "52",
+   "name": "京瓷",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 4
+   },
+   "pages": [
+    {
+     "url": "https://www.kyocera.co.jp/",
+     "title": "京セラ株式会社",
+     "iframe": false,
+     "link_count": 28,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.kyocera.co.jp/newsroom/index.html",
+     "title": "ニュースルーム | 京セラ",
+     "iframe": false,
+     "link_count": 52,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.kyocera.co.jp/ir/index.html",
+     "title": "株主・投資家の皆様へ | 京セラ",
+     "iframe": true,
+     "link_count": 68,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.kyocera.co.jp/ir/announcement.html",
+     "title": "電子公告 | 株主・投資家の皆様へ | 京セラ",
+     "iframe": false,
+     "link_count": 60,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "53",
+   "name": "爱信",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 5
+   },
+   "pages": [
+    {
+     "url": "https://www.aisin.com/jp/",
+     "title": "株式会社アイシン- AISIN CORPORATION",
+     "iframe": true,
+     "link_count": 31,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.aisin.com/jp/news/",
+     "title": "2026年  | 株式会社アイシン　公式企業サイト",
+     "iframe": true,
+     "link_count": 87,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.aisin.com/jp/investors/settlement/",
+     "title": "決算短信・決算説明会 | 株式会社アイシン　公式企業サイト",
+     "iframe": true,
+     "link_count": 269,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.aisin.com/jp/investors/business-briefing/",
+     "title": "事業説明会 | 株式会社アイシン　公式企業サイト",
+     "iframe": true,
+     "link_count": 20,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.aisin.com/jp/investors/publicnotice/",
+     "title": "公告 | 株式会社アイシン　公式企業サイト",
+     "iframe": true,
+     "link_count": 3,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "54",
+   "name": "Panasonic",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 1,
+    "failed": 4
+   },
+   "pages": [
+    {
+     "url": "https://news.panasonic.com/jp/",
+     "title": "Panasonic Newsroom Japan : パナソニック ニュースルーム ジャパン",
+     "iframe": true,
+     "link_count": 18,
+     "status": "baseline"
+    },
+    {
+     "url": "https://holdings.panasonic/jp/corporate/investors/relevant.html",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    },
+    {
+     "url": "https://holdings.panasonic/jp/corporate/investors/library.html",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    },
+    {
+     "url": "https://news.panasonic.com/jp/articles/search/category/tech-rd/recent",
+     "reason": "iframe_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://news.panasonic.com/jp/articles/search/category/company/recent",
+     "reason": "iframe_or_dynamic",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "55",
+   "name": "Niterra",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 4,
+    "failed": 1
+   },
+   "pages": [
+    {
+     "url": "https://www.niterragroup.com/",
+     "title": "日本特殊陶業株式会社 - IGNITE YOUR SPIRIT",
+     "iframe": true,
+     "link_count": 12,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.niterragroup.com/news/",
+     "title": "ニュース | 日本特殊陶業株式会社",
+     "iframe": true,
+     "link_count": 32,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.niterragroup.com/ir/news/",
+     "reason": "iframe_or_dynamic",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.niterragroup.com/ir/library/integration_report.html",
+     "title": "統合報告書 | IRライブラリ | 株主・投資家情報 | 日本特殊陶業株式会社",
+     "iframe": true,
+     "link_count": 51,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.niterragroup.com/ir/public_notice/",
+     "title": "電子公告 | 株主・投資家情報 | 日本特殊陶業株式会社",
+     "iframe": true,
+     "link_count": 0,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "56",
+   "name": "森村SOFC",
+   "type": "关联来源",
+   "counts": {
+    "baseline": 1
+   },
+   "pages": [
+    {
+     "url": "https://jp.toto.com/company/press/",
+     "title": "ニュースリリース | 会社情報 | TOTO株式会社",
+     "iframe": false,
+     "link_count": 21,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "57",
+   "name": "东芝",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 3
+   },
+   "pages": [
+    {
+     "url": "https://www.global.toshiba/jp/news/corporate.html",
+     "title": "ニュース | 東芝",
+     "iframe": true,
+     "link_count": 34,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.global.toshiba/jp/news/corporate/other-announcements.html",
+     "title": "トピックス・お知らせ | ニュース | 東芝",
+     "iframe": true,
+     "link_count": 23,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.global.toshiba/jp/technology/corporate.html",
+     "title": "研究開発・技術 | 東芝",
+     "iframe": true,
+     "link_count": 23,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "58",
+   "name": "DENSO",
+   "type": "企业入口",
+   "counts": {
+    "failed": 4
+   },
+   "pages": [
+    {
+     "url": "https://www.denso.com/jp/ja/",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.denso.com/jp/ja/newsroom/news/",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.denso.com/global/en/investors/",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.denso.com/global/en/investors/ir-news/",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "59",
+   "name": "大阪燃气",
+   "type": "企业入口",
+   "counts": {
+    "failed": 3
+   },
+   "pages": [
+    {
+     "url": "https://www.osakagas.co.jp",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.osakagas.co.jp/company/press/",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    },
+    {
+     "url": "https://www.osakagas.co.jp/en/whatsnew/list.html",
+     "reason": "robots_HTTP_403",
+     "status": "failed"
+    }
+   ]
+  },
+  {
+   "id": "60",
+   "name": "Thermax",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 4
+   },
+   "pages": [
+    {
+     "url": "https://www.thermaxglobal.com",
+     "title": "Thermax | Trusted Partner in Energy Transition",
+     "iframe": true,
+     "link_count": 35,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.thermaxglobal.com/press-releases",
+     "title": "Press Releases & Announcements | Thermax",
+     "iframe": true,
+     "link_count": 19,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.thermaxglobal.com/in-the-news",
+     "title": "Thermax in the News | Thermax",
+     "iframe": true,
+     "link_count": 15,
+     "status": "baseline"
+    },
+    {
+     "url": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
+     "title": "Stock Exchange Intimations | Thermax",
+     "iframe": true,
+     "link_count": 12,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "61",
+   "name": "h2e Power",
+   "type": "企业入口",
+   "counts": {
+    "baseline": 1
+   },
+   "pages": [
+    {
+     "url": "https://www.h2epower.net",
+     "title": "Home - H2E Power",
+     "iframe": false,
+     "link_count": 10,
+     "status": "baseline"
+    }
+   ]
+  },
+  {
+   "id": "62",
+   "name": "三浦工業 Miura",
+   "type": "企业入口",
+   "counts": {
+    "failed": 1,
+    "baseline": 1
+   },
+   "pages": [
+    {
+     "url": "https://www.miuraz.co.jp/product/thermoelectric/sofc.html",
+     "status": "failed",
+     "reason": "soft_404"
+    },
+    {
+     "url": "https://www.miuraz.co.jp/news/newsrelease/index.php",
+     "status": "baseline",
+     "title": "ニュースリリース｜新着情報｜三浦工業",
+     "iframe": true,
+     "link_count": 30
+    }
+   ]
+  }
+ ]
+}
