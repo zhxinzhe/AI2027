@@ -74,8 +74,8 @@
    "source": "https://group.mercedes-benz.com/innovation/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Ergebnisse und Geschäftsbericht 2025.",
    "published": "2026-02-12",
@@ -105,7 +105,7 @@
    "source": "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2025/",
    "date": null,
    "first": "2027-01-01",
-   "check": "oversize",
+   "check": "pending",
    "event": "known",
    "attempt": "2027-01-01"
   },
@@ -114,7 +114,7 @@
    "source": "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2025/",
    "date": null,
    "first": "2027-01-01",
-   "check": "oversize",
+   "check": "pending",
    "event": "known",
    "attempt": "2027-01-01"
   },
@@ -123,24 +123,72 @@
    "source": "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2025/",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "known"
+   "check": "oversize",
+   "event": "known",
+   "attempt": "2027-01-01"
   },
   "https://group.mercedes-benz.com/dokumente/investoren/berichte/geschaeftsberichte/mercedes-benz/mercedes-benz-factsheet-q4-2025.pdf": {
    "title": "Mercedes-Benz Group Fact Sheet for Q4 and FY 2025 PDF (1.50 MB)",
    "source": "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2025/",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "known"
+   "check": "parsed",
+   "event": "backfill",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "34fd59d73a09f8a99f07ebaf75127e2bd42836b0aea619c8ba0610ec9f8f673d",
+    "pages": 27,
+    "hashes": [
+     "dbe5b1c4d05bf688cbabd760e20376d389edf9ee3e613c0c124839bdc037700f",
+     "5b51270c1f0780b28e61cf8bf38624dca7593278845c1062ef6b298367f3e32f",
+     "f0eb57a8b401e608dd614785e66dee555565b03de6bec55c905f144e3fb6db5d",
+     "9838dec9c0ce5f67aec0ffaf8b1b309aabcc3c72af5562ca404a32da1354b2fa",
+     "3600b55928ffe92d05e52e346db24657aeec017e4811da23b7a38eb9b8a872f4",
+     "efd4850e991019560d13f0d68aae583dd0b60054f75a6b387f9f73fb340a1de5",
+     "5f4d559da9b651392a5f4fd820b2e16703f5b371b7f0cc20ecb0dd60cc87ecb3",
+     "9c13c0d447fd45b8c3bdee48e711715b47c1bffc521475a78439d208071a5143",
+     "b32513075b412a4159208f85e70c07c14913af42887030ff121d684f19007ce7",
+     "bd6c1c6369128c5b0cf872aeb3673d67e3d72fbab6835a9b93b773e70e178178",
+     "dac87b0ceb4ca0d93ee1729e61504d6d715ffa4d3b44df8d3fcd3d2b64eeff96",
+     "ecb10f08791553fbc98347d0a89d6f6ce4c860bf161e84274f9c65d98fe3b3f5",
+     "def741a9bcf51ee6a8f8c5c026d7bbd92172ddcbe060356b142cfc9d6a6145b8",
+     "fc099a41cee379fc228a8bd303c885238b7963b78caaaf5f223b5add63c41a22",
+     "8d91920c70b45d766400d1ecf4b740fefcb2b3741f79ee41dbc5c11fa86948be",
+     "fe1c98dd9a23f51524f2b27e034679ef4c3be48466a2494d278c3d0449079699",
+     "183ba891d4fddc43fed3c0c82670fcda687df2b455808ac2faa931d7459d4293",
+     "665bc763dbc2083c2a3d2f28781990df2ac5e87250f8c386a459411d2bdfb61c",
+     "6c304bf717550877179722bec77385936a029b57e8809d758b066f3374b4a11f",
+     "b2ff0daf2256ff53eba7464e84b87890940064057c53e446f80587939c49bef3",
+     "409bf9e5f9450b0504bdadd2a9c8bb9663542e5bd2fa24e4446d2f3b61c3ae6c",
+     "cc759e94c4992c27c2b41489f52563bfa18a5d14667ea144a1baadaa3c39826a",
+     "f11a64df7d65490930297c8eaa84eeb02def72d32f2dec859745a1899942e186",
+     "28015533eb6e68e57ea722a9b0b7c74e4c1866e9823f35debacb43775285c0f8",
+     "f267fe4c68dd45c539f004915becbf23b9424e9dff54fb022cd231898946c231",
+     "c56a2b06eea12b1398e8bce2e24deacd450e3f19194dc37d626ce27e3b5b7e15",
+     "77cd9d9a2184573aeb1a6ad9b19a16ddd178e371aec0fe41d58e6f4716ae2825"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "19.3 kWh"
+   ],
+   "topic": false,
+   "digest": "f578889ebd30ed9a702f64eff7f06486a8f7475445326608b4d3601ab92dca29",
+   "last_success": "2027-01-01"
   },
   "https://group.mercedes-benz.com/dokumente/investoren/praesentationen/mercedes-benz-ir-equityroadshowpresentation-fy-2025.pdf": {
    "title": "Mercedes-Benz Group Roadshow Presentation FY 2025 PDF (14.00 MB)",
    "source": "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2025/",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "known"
+   "check": "oversize",
+   "event": "known",
+   "attempt": "2027-01-01"
   },
   "https://group.mercedes-benz.com/dokumente/investoren/praesentationen/mercedes-benz-ir-fixedincomepresentation-fy-2025.pdf": {
    "title": "Mercedes-Benz Group Fixed Income Presentation FY 2025 PDF (18.91 MB)",

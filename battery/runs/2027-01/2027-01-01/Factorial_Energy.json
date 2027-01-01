@@ -1,6 +1,8 @@
 {
  "name": "Factorial_Energy",
  "group": "US",
+ "priority": "US",
+ "topic_pages": 3,
  "sections": 2,
  "candidates": 3,
  "parsed": 3,
@@ -67,16 +69,6 @@
    "topic": true,
    "digest": "8da5798103f276a2107ac6f5bd5ad3e52164ab3b0626284c55e5754aa32ae099",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://ir.factorialenergy.com/static-files/e513a5d1-dd98-47ed-a4a2-69e4f9134c96",
-   "title": "Shareholder Letter - June 30",
-   "source": "https://ir.factorialenergy.com/news-events/presentations",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "host_deferred",
-   "attempt": "2027-01-01"
   },
   {
    "url": "https://factorialenergy.com/press-releases/factorial-launches-faerotm-debuting-with-anode-free-design-for-high-energy-and-high-power-aerospace-missions/",
@@ -158,6 +150,16 @@
   {
    "url": "https://ir.factorialenergy.com/static-files/846ff08d-e586-415f-8643-ddc0ef226c61",
    "title": "Investor Presentation",
+   "source": "https://ir.factorialenergy.com/news-events/presentations",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "host_deferred",
+   "attempt": "2027-01-01"
+  },
+  {
+   "url": "https://ir.factorialenergy.com/static-files/e513a5d1-dd98-47ed-a4a2-69e4f9134c96",
+   "title": "Shareholder Letter - June 30",
    "source": "https://ir.factorialenergy.com/news-events/presentations",
    "date": null,
    "first": "2027-01-01",

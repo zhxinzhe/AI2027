@@ -1,6 +1,8 @@
 {
  "name": "鹏辉能源",
  "group": "国内电池",
+ "priority": "standard",
+ "topic_pages": 0,
  "sections": 2,
  "candidates": 19,
  "parsed": 3,
@@ -23,67 +25,31 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.greatpower.net/en/news/product-certification/储能系统-1",
-   "title": "Energy Storage Systems",
-   "source": "https://www.greatpower.net/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "Energy Storage Systems",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "c8fe8aea64b09ccc83912d083b99ab48b3e5af7963cf65e5c72755d3e736eb3d",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.greatpower.net/en/news/product-certification/消费电池",
-   "title": "Consumer Batteries",
-   "source": "https://www.greatpower.net/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "Consumer Batteries",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "fd21e8a5462fcc6f14a139fada8a1b280ac85412d31743b4afb6e4e9fdbc6f99",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.greatpower.net/en/news/product-certification/document",
-   "title": "EU DOC For DELL",
-   "source": "https://www.greatpower.net/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "EU DOC For DELL",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "f15a38578ae56b7132e9da4765ea41dcafe50f8a1716d78b14007c755504a536",
-   "last_success": "2027-01-01"
-  },
-  {
    "url": "https://www.greatpower.net/en/news/product-certification/lithium",
    "title": "Lithium-manganese EU standard",
    "source": "https://www.greatpower.net/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Lithium-manganese EU standard",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1400mAh",
+    "3000mAh",
+    "2800mAh",
+    "2500mAh",
+    "1600mAh",
+    "850mAh",
+    "1700mAh",
+    "1500mAh"
+   ],
+   "topic": false,
+   "digest": "25cb2afe8832db5d6adf5a1cc8b23159a999f54f1b29d1c14126340abae60656",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.greatpower.net/en/news/product-certification/lithiumiron",
@@ -91,8 +57,25 @@
    "source": "https://www.greatpower.net/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Lithium iron European and American standards",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1300mAh",
+    "1200mAh",
+    "1100mAh",
+    "3500mAh",
+    "3400mAh",
+    "3000mAh",
+    "2900mAh"
+   ],
+   "topic": false,
+   "digest": "2e6c16d5884bdcb2e9a4f0c7cde22a98bb68f6a8e37fc30065b261ef92fd5d4d",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.greatpower.net/en/news/product-certification/portable-battery",
@@ -100,8 +83,20 @@
    "source": "https://www.greatpower.net/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Rechargeable portable battery",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "650mAh",
+    "2000mAh"
+   ],
+   "topic": false,
+   "digest": "2eb8a5807ef377ffee04a4affd2344bb1ae41359f14cefbfb7501509183170f4",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.greatpower.net/en/news/product-certification/nickel-metal",
@@ -230,6 +225,15 @@
    "event": "known"
   },
   {
+   "url": "https://www.greatpower.net/vancheerfile/files/2026/3/20260304175210048.pdf",
+   "title": "",
+   "source": "https://www.greatpower.net/en/news/product-certification/document",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "known"
+  },
+  {
    "url": "https://www.greatpower.net/en/news/product-certification",
    "title": "Product Certifications",
    "source": "https://www.greatpower.net/",
@@ -291,13 +295,58 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://www.greatpower.net/vancheerfile/files/2026/3/20260304175210048.pdf",
-   "title": "",
-   "source": "https://www.greatpower.net/en/news/product-certification/document",
+   "url": "https://www.greatpower.net/en/news/product-certification/储能系统-1",
+   "title": "Energy Storage Systems",
+   "source": "https://www.greatpower.net/",
    "date": null,
    "first": "2027-01-01",
+   "event": "known",
    "check": "pending",
-   "event": "attachment"
+   "attempt": "2027-01-01",
+   "heading": "Energy Storage Systems",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c8fe8aea64b09ccc83912d083b99ab48b3e5af7963cf65e5c72755d3e736eb3d",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.greatpower.net/en/news/product-certification/消费电池",
+   "title": "Consumer Batteries",
+   "source": "https://www.greatpower.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "Consumer Batteries",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "fd21e8a5462fcc6f14a139fada8a1b280ac85412d31743b4afb6e4e9fdbc6f99",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.greatpower.net/en/news/product-certification/document",
+   "title": "EU DOC For DELL",
+   "source": "https://www.greatpower.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "EU DOC For DELL",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f15a38578ae56b7132e9da4765ea41dcafe50f8a1716d78b14007c755504a536",
+   "last_success": "2027-01-01"
   }
  ]
 }

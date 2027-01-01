@@ -1,6 +1,8 @@
 {
  "name": "Hyundai",
  "group": "整车",
+ "priority": "standard",
+ "topic_pages": 2,
  "sections": 2,
  "candidates": 38,
  "parsed": 3,

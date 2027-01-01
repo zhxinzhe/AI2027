@@ -1,13 +1,14 @@
 {
  "name": "孚能科技",
  "group": "国内电池",
+ "priority": "standard",
+ "topic_pages": 0,
  "sections": 2,
  "candidates": 21,
- "parsed": 1,
+ "parsed": 3,
  "issues": [],
  "checks": {
-  "parsed": 1,
-  "oversize": 2,
+  "parsed": 3,
   "pending": 18
  },
  "day": "2027-01-01",
@@ -24,58 +25,52 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.farasis.com/content/details_32_1624.html",
-   "title": "锚定双碳目标 孚能科技Wind ESG评级连续两年AA级 近日，国内权威金融数据平台万得（Wind）更新上市公司ESG评级，孚能科技连续两年获评AA级，ESG综合得分升至8.12分（10分制），在424家电气部件与设备行业的同行企业中排名第22位，跻身行业前6.37%，ESG综合管理水平持续稳定处于行业前列。 查看更多",
-   "source": "https://www.farasis.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "锚定双碳目标 孚能科技Wind ESG评级连续两年AA级 - 公司新闻 - 孚能科技 Farasis Energy",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "6.37%",
-    "41%",
-    "64%",
-    "8.4%",
-    "20%",
-    "100%"
-   ],
-   "topic": true,
-   "digest": "fb17944c3f0961c837a3b13bfddffcfed39ef6feb7111d576562bdf3501b8fcd",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.farasis.com/upload/files/20260506/2025 ESG Report.pdf",
-   "title": "2025 ESG Report",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "oversize",
-   "attempt": "2027-01-01"
-  },
-  {
-   "url": "https://www.farasis.com/upload/files/20260506/2025年ESG报告.pdf",
-   "title": "2025年ESG报告",
-   "source": "https://www.farasis.com/index/investor/index.html",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "oversize",
-   "attempt": "2027-01-01"
-  },
-  {
    "url": "https://www.farasis.com/upload/newsfile/202012/16073972080dqgki3o.pdf",
    "title": "信息披露管理办法",
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "2081c7cd01151ca789f479c9801ef86b3bc801dd5a7b4be360feea759afb9e0d",
+    "pages": 20,
+    "hashes": [
+     "64acd7ca55d0fd83ae58211e08626df5929df742e46f4acb2a97ac87ef94dd27",
+     "4778da6086dea05718658a3f10d9a88085030f1667656367ddf59458256fabae",
+     "ab482714947fd6a644ee4beb5b80c9c41b7dbb8e7435f34e4f9d83b51f338c7f",
+     "ba3e257d46b5d1c772b16eede1bdbde8dbd1630cbcde38d4c6fd5bbcf6e4243c",
+     "faa91c6626fccd2b60893c5b799e224966c69dd3a7c6b24eaee498667d0188e6",
+     "fdcd505aa3958603b82a28d15674847f32a29472b7fa7157dd7859024368f737",
+     "5900b82f3320cb52da191cdb7e3c54a678945d2eb81336fd3338dfa723be0f44",
+     "19f2f5a77095ec3148229753516666a7c2bf4cf2b56c392f0ea41d83738efdea",
+     "3e738562350d837ad344dd07ca65dcbc3979f6d34636c0e9fe42fd330bb62854",
+     "945e154b825e270ce9a774ff49bd6056fc0f18b14b075795a5d60170c762be5a",
+     "ba2e7a7a10054aace05157c24f0001a740c69a55c54a6d9a428b57f116afc3f1",
+     "fcafc7207b73d3ed7db592e66162266904ca2bd73b012b1e7b7e90f1642bee05",
+     "49e0698a1337e7454443e5aaadefcfbb3d0fb1561d15fdf916788984f5352b38",
+     "4ad51df02afa3fc157d1fd491b8e0dd886ed67f543c988771298f50f1c0474c8",
+     "4d9d3aaba3e6288e51f880f6a6a8b898fe84e824f107fdb12886bc3f6cf13064",
+     "af855509c3f5ffdbf07e0f5cdd2091e2713b98efd19ab5ba93d4f1b6d69dcdfd",
+     "b2a8a900867ba7ae5bea2df89d283efe9bef4d4491a75ad1e4d4116c8b92b11c",
+     "e2788dcf0ab0e53d9a0491d3e7bb80e0bfe2d7935d7e045b9d9fe785016d9e40",
+     "844a549050e132b0d650f3a0c88f7584cb54d42c6f404819aa8057530caf30b9",
+     "3c045622aef8f233fc311a295777722ba5c2558c0a4ab47a317c9fece4e5e194"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "5%"
+   ],
+   "topic": false,
+   "digest": "e493e66f200c427a6e45f8463dad8b394c2aff2b5154240df43350efb571e13a",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.farasis.com/upload/files/20251211/人权与多元化政策.pdf",
@@ -83,8 +78,29 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "9990e94c85a1570303278ca4511df8424ba6164283bd786caba900b40858a493",
+    "pages": 4,
+    "hashes": [
+     "3a51d9d46ffaf9ff18f10a0c3164d3967ea0b1c2a12303694c9e0ae4413f611b",
+     "42d3d17ee5bf45612b2a015eb0cd33ef8c28fa3fba272994a40a5bcae86ef304",
+     "0182b9e714ae94d95695dc0ee2000d7ea979f065baffb0c4397254b41cc9c513",
+     "e7a8c89e9d8903976111babb51856092da270fad3ec269d16620f968f7809a8b"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c823a87923cabdbedff7b14e7af48f87ff98ae78dfda7df15710cb0db683ee98",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.farasis.com/upload/files/20251210/董事会多元化政策.pdf",
@@ -92,8 +108,27 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "d2a62d2b21d5a7ee856cdd6970bba7d5c380b7400b053904989b95d34f8bece2",
+    "pages": 2,
+    "hashes": [
+     "1fcc2b5c58b6df8d5242d169b3d76e5c838a7988db99c70430d7acebe57eb2f7",
+     "e835f03d8acc48520ddeaf48b2eb0c37920c3f86cf96edc838dd3d2e9b1b7fb5"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ba2f163c5cd086ee5a86a6cc104384bd9ee4117b30f488a42a3d6c7b7b0af035",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.farasis.com/upload/files/20250430/2024 ESG Report.pdf",
@@ -256,6 +291,51 @@
    "topic": true,
    "digest": "2b013d24e1e8b418c9f0937c67110ca71dce7643aaa8fa94c7d3d3e248cd0dbd",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.farasis.com/content/details_32_1624.html",
+   "title": "锚定双碳目标 孚能科技Wind ESG评级连续两年AA级 近日，国内权威金融数据平台万得（Wind）更新上市公司ESG评级，孚能科技连续两年获评AA级，ESG综合得分升至8.12分（10分制），在424家电气部件与设备行业的同行企业中排名第22位，跻身行业前6.37%，ESG综合管理水平持续稳定处于行业前列。 查看更多",
+   "source": "https://www.farasis.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "锚定双碳目标 孚能科技Wind ESG评级连续两年AA级 - 公司新闻 - 孚能科技 Farasis Energy",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "6.37%",
+    "41%",
+    "64%",
+    "8.4%",
+    "20%",
+    "100%"
+   ],
+   "topic": true,
+   "digest": "fb17944c3f0961c837a3b13bfddffcfed39ef6feb7111d576562bdf3501b8fcd",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.farasis.com/upload/files/20260506/2025 ESG Report.pdf",
+   "title": "2025 ESG Report",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01"
+  },
+  {
+   "url": "https://www.farasis.com/upload/files/20260506/2025年ESG报告.pdf",
+   "title": "2025年ESG报告",
+   "source": "https://www.farasis.com/index/investor/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01"
   }
  ]
 }

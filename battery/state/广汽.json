@@ -1,6 +1,273 @@
 {
  "day": "2027-01-01",
- "gap": 1,
- "last": null,
- "seen": {}
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.gacgroup.com/en/news/article/it-s-ur-time--boundless-versatility--the-ideal-ride-for-the-slash-lifestyle-394": {
+   "title": "Thailand My Slash-Life Ideal Ride, AION UT Brings Infinite Possibilities",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "It’s Ur Time, Boundless Versatility: The Ideal Ride for the Slash Lifestyle | GAC Global",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "9a0822de1aefa20ccc93788a7ff0f1c1488541803de421c6d100c9e4b9cc91bf",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gac.com.cn/en/news/article/it-s-ur-time--boundless-versatility--the-ideal-ride-for-the-slash-lifestyle-394": {
+   "title": "Thailand My Slash-Life Ideal Ride, AION UT Brings Infinite Possibilities",
+   "source": "https://www.gac.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "It’s Ur Time, Boundless Versatility: The Ideal Ride for the Slash Lifestyle | GAC Global",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "9a0822de1aefa20ccc93788a7ff0f1c1488541803de421c6d100c9e4b9cc91bf",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gacgroup.com/en/news/1?id=11": {
+   "title": "Learn More",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "GAC Official Website | GAC Global",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "16518b8624560484ff5dc4f7bf2ce5c05ea4238774f0af10c02c9623cbbee6c6",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gacgroup.com/en/news/1?id=14": {
+   "title": "Learn More",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "GAC Official Website | GAC Global",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "100%"
+   ],
+   "topic": false,
+   "digest": "a5173fc8c5a1cad4be2a765c2b8c27f33715a9edab2042c0087124ce02d5a955",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gacgroup.com/en/news/article/sometimes--the-best-reason-to-choose-something-again-is-knowing-it-already-fits-your-life--❤️-392": {
+   "title": "Nicaragua Why I Chose GAC Again: It's Already an Integral Part of My Life",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Sometimes, the best reason to choose something again is knowing it already fits your life. ❤️ | GAC Global",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6e6ac8149038737148f43fc85e136b5a8bd8d5690fd8e55e4fc99706043923f9",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gacgroup.com/en/news/article/gac-international-owner-story--why-hyptec-ht-captivated-colombian-football-star-andrés-llinás-heart-at-first-sight-391": {
+   "title": "Colombia The HYPTEC HT Won Andrés Llinás's Heart at First Sight",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "GAC International Owner Story: Why HYPTEC HT Captivated Colombian Football Star Andrés Llinás’Heart at First Sight | GAC Global",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "053e855fc365d177a54f5d74948a5110bd4b9a5f0321e0d56a35abc05277f334",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gacgroup.com/en/news/article/quality-as-proof--a-reassuring-choice-for-local-families-393": {
+   "title": "United Kingdom AION V Quality as Proof: My Family's Reassuring Choice",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Quality as Proof: A Reassuring Choice for Local Families | GAC Global",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "65730d179931e6685933600af7087e0f64a7777abb3317ac5233187f14025677",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gacgroup.com/en/news/article/it-s-ur-time--solitary-bliss-with-a-furry-friend--a-journey-full-of-comfort-389": {
+   "title": "Thailand Precious Moments with My Furry Pets—The AION UT Makes Every Mile Comfortable",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "It’s Ur Time: Solitary Bliss with a Furry Friend, a Journey Full of Comfort | GAC Global",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "80466d6aab1fc177b0d79080e462ae2684da184d8be44acd617e4563b166d45b",
+   "last_success": "2027-01-01"
+  },
+  "https://www.gacgroup.com/en/news/article/gac-international-owner-stories---from-chinese-word-of-mouth-to-local-trust-362": {
+   "title": "China/UK From Word-of-Mouth in China to Trust in the UK: I'm One of the First AION V Users",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gacgroup.com/en/news/article/gac-aion-i60-makes-its-overseas-debut--officially-enters-the-indonesian-market-408": {
+   "title": "Learn More",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gacgroup.com/en/news/article/legendary-football-star-claude-makélélé-makes-a-guest-appearance--gac-and-chelsea-fc-unveil-global-partnership-at-paris-motor-show-404": {
+   "title": "Learn More",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gacgroup.com/en/news/article/gac-x-villarreal-cf--collaboration-announcement-386": {
+   "title": "Learn More",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gacgroup.com/en/news/article/centenary-classics-meet-gac-technology---1000-miglia-experience-china-2026-comes-to-a-successful-close-420": {
+   "title": "Learn More",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gacgroup.com/en/news/article/aion-ut-cross-makes-its-global-debut-as-gac-brings-its-all-star-lineup-to-the-2026-paris-motor-show-402": {
+   "title": "Learn More",
+   "source": "https://www.gacgroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gac.com.cn/en/news/article/sometimes--the-best-reason-to-choose-something-again-is-knowing-it-already-fits-your-life--❤️-392": {
+   "title": "Nicaragua Why I Chose GAC Again: It's Already an Integral Part of My Life",
+   "source": "https://www.gac.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gac.com.cn/en/news/article/gac-international-owner-story--why-hyptec-ht-captivated-colombian-football-star-andrés-llinás-heart-at-first-sight-391": {
+   "title": "Colombia The HYPTEC HT Won Andrés Llinás's Heart at First Sight",
+   "source": "https://www.gac.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gac.com.cn/en/news/article/quality-as-proof--a-reassuring-choice-for-local-families-393": {
+   "title": "United Kingdom AION V Quality as Proof: My Family's Reassuring Choice",
+   "source": "https://www.gac.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gac.com.cn/en/news/article/it-s-ur-time--solitary-bliss-with-a-furry-friend--a-journey-full-of-comfort-389": {
+   "title": "Thailand Precious Moments with My Furry Pets—The AION UT Makes Every Mile Comfortable",
+   "source": "https://www.gac.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gac.com.cn/en/news/article/gac-international-owner-stories---from-chinese-word-of-mouth-to-local-trust-362": {
+   "title": "China/UK From Word-of-Mouth in China to Trust in the UK: I'm One of the First AION V Users",
+   "source": "https://www.gac.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gac.com.cn/en/news/article/gac-aion-i60-makes-its-overseas-debut--officially-enters-the-indonesian-market-408": {
+   "title": "Learn More",
+   "source": "https://www.gac.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gac.com.cn/en/news/article/legendary-football-star-claude-makélélé-makes-a-guest-appearance--gac-and-chelsea-fc-unveil-global-partnership-at-paris-motor-show-404": {
+   "title": "Learn More",
+   "source": "https://www.gac.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gac.com.cn/en/news/article/gac-x-villarreal-cf--collaboration-announcement-386": {
+   "title": "Learn More",
+   "source": "https://www.gac.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gac.com.cn/en/news/article/centenary-classics-meet-gac-technology---1000-miglia-experience-china-2026-comes-to-a-successful-close-420": {
+   "title": "Learn More",
+   "source": "https://www.gac.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  "https://www.gac.com.cn/en/news/article/aion-ut-cross-makes-its-global-debut-as-gac-brings-its-all-star-lineup-to-the-2026-paris-motor-show-402": {
+   "title": "Learn More",
+   "source": "https://www.gac.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  }
+ }
 }

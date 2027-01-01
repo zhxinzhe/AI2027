@@ -8,8 +8,8 @@
    "source": "https://www.hymson.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "元旦快乐 | 叮，您有一份专属的“星空浪漫”，请查收！",
    "published": null,
@@ -25,8 +25,8 @@
    "source": "https://www.hymson.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "国内首台！海目星Micro-LED晶圆无接触EL巨量检测设备正式发布",
    "published": null,
@@ -50,8 +50,8 @@
    "source": "https://www.hymson.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "精工淬炼，匠心闪耀｜2026年深海第三届“工会杯”职工技能竞赛圆满落幕",
    "published": null,
@@ -67,31 +67,74 @@
    "source": "https://www.hymson.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "从工业激光到精准医疗：海目星以中红外飞秒激光创新拓展生命科技新边界",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "13.7%",
+    "63%",
+    "27.7%",
+    "0.8%",
+    "99%",
+    "18.94%",
+    "32.42%",
+    "7.12%"
+   ],
+   "topic": true,
+   "digest": "118193172c2617d5ca2f4df4a30a0f6b92ade8b6b6b3dd21d72d6da5c6a0fb0d",
+   "last_success": "2027-01-01"
   },
   "https://www.hymson.com/news/corporate-news/792": {
    "title": "12月15日，2026深圳智造大会暨2027迎春晚会在深圳国际会展中心盛大启幕。本届大会以“智造向新 聚力共赢”为主题，吸引近八百家产业链企业及权威机构嘉宾齐聚一堂。在同期举行的第十二届“红帆奖”颁奖盛典上，海目星再度荣膺“年度制造百强企业”",
    "source": "https://www.hymson.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "载誉再出发！海目星荣膺第十二届红帆奖“年度制造百强企业”",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "14ee12b1af12ece8b5fba83d67008074e8a054ebb56276d2cc9abf87167cc8e2",
+   "last_success": "2027-01-01"
   },
   "https://www.hymson.com/news/marketing-event/791": {
    "title": "近日，由海目星总冠名的广东省电池行业协会2026年度会员大会于深圳隆重举办。大会以“聚力同心 共创未来”为主题，汇聚电池行业头部企业、技术专家与产业嘉宾，共同研判锂电周期新态势，探寻产业链协同升级路径。",
    "source": "https://www.hymson.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "以装备创新回应周期之变海目星总冠名广东省电池行业协会 2026 年度会员大会",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "99.5%",
+    "3%",
+    "20%",
+    "25%",
+    "2μm",
+    "5μm"
+   ],
+   "topic": true,
+   "digest": "30c8d9f8b03b693142c6b650d3080b6ea0b94fa1ee6ee88381ee704655120767",
+   "last_success": "2027-01-01"
   },
   "https://www.hymson.com/news/corporate-news/803": {
    "title": "精工淬炼，匠心闪耀｜2026年深海第三届“工会杯”职工技能竞赛圆满落幕 2026-12-31 企业新闻 了解更多",
    "source": "https://www.hymson.com/",
    "date": "2026-12-31",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/corporate-news/790": {
@@ -99,7 +142,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-12-21",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/corporate-news/785": {
@@ -107,7 +150,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-12-16",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/marketing-event/782": {
@@ -115,7 +158,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-12-03",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/marketing-event/766": {
@@ -123,7 +166,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-11-10",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/marketing-event/755": {
@@ -131,7 +174,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-10-23",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/marketing-event/739": {
@@ -139,7 +182,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-09-23",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/marketing-event/735": {
@@ -147,7 +190,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-09-18",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/technical-news/655": {
@@ -155,7 +198,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-03-24",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/technical-news/490": {
@@ -163,7 +206,7 @@
    "source": "https://www.hymson.com/",
    "date": "2025-05-12",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/technical-news/304": {
@@ -171,7 +214,7 @@
    "source": "https://www.hymson.com/",
    "date": "2024-06-21",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/technical-news/290": {
@@ -179,7 +222,7 @@
    "source": "https://www.hymson.com/",
    "date": "2024-05-21",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/technical-news/273": {
@@ -187,7 +230,7 @@
    "source": "https://www.hymson.com/",
    "date": "2024-03-28",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/technical-news/235": {
@@ -195,7 +238,7 @@
    "source": "https://www.hymson.com/",
    "date": "2023-07-27",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/product-news/802": {
@@ -203,7 +246,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-12-30",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/product-news/801": {
@@ -211,7 +254,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-12-30",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/product-news/796": {
@@ -219,7 +262,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-12-23",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/product-news/795": {
@@ -227,7 +270,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-12-23",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/product-news/788": {
@@ -235,7 +278,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-12-18",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/product-news/787": {
@@ -243,7 +286,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-12-18",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/recruitment-news/806": {
@@ -251,7 +294,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-12-31",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/recruitment-news/749": {
@@ -259,7 +302,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-10-09",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/recruitment-news/726": {
@@ -267,7 +310,7 @@
    "source": "https://www.hymson.com/",
    "date": "2026-08-25",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/recruitment-news/534": {
@@ -275,7 +318,7 @@
    "source": "https://www.hymson.com/",
    "date": "2025-07-17",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/recruitment-news/502": {
@@ -283,7 +326,7 @@
    "source": "https://www.hymson.com/",
    "date": "2025-05-29",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.hymson.com/news/recruitment-news/463": {
@@ -291,7 +334,7 @@
    "source": "https://www.hymson.com/",
    "date": "2025-03-13",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   }
  }

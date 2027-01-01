@@ -79,8 +79,8 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "ニュース | 三井金属株式会社",
    "published": null,
@@ -96,8 +96,8 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "ニュース | 三井金属株式会社",
    "published": null,
@@ -113,8 +113,8 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "ニュース | 三井金属株式会社",
    "published": null,
@@ -130,24 +130,145 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": "2026-12-17",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "9c208d7537019f333fe76afcbddf0333a14dc3145f01affc6d050c8441425bc0",
+    "pages": 2,
+    "hashes": [
+     "32d7276bb31468cf67143251b103f936a9995d31f84c251fc6a22aed09dbd2d9",
+     "a89fca943131855b5e455cc59835123ee84baf96d5092d3145ad2cabf30f45e3"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": [
+     1
+    ]
+   },
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "cc340063d42f2a8346bedf70403651193d53fc67a3a16c63e5c9e89ac7175d80",
+   "last_success": "2027-01-01"
   },
   "https://www.mitsui-kinzoku.com/Portals/0/IR%20News/2026/OL4uswolgS6KtNWkXh0DPp4CNsUPyfjE/261217setsumei.pdf": {
    "title": "事業創造本部説明会資料",
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "f5d170345ff7dcbad66ca5d488c2c3eedb91dc1693dcccd5574653d660962abb",
+    "pages": 29,
+    "hashes": [
+     "65f9126cb2278cf9c2e95f070820d3c8b450def8a647d7510df985bd73425bd3",
+     "c009416af9f3bffd404daebfba1851e0c499923e46914fcb63f41744d33fd629",
+     "2603cae03ed1312c320e101eaa90a530e5fd30fde5e3a03e10b968ed943abb3f",
+     "b1b2c6625e4318d28c9f3b64a22fb083efda3a9bcdf214289604976c4411c109",
+     "a012f643475b5c1ec89004fdb1771db262fa9fce4bda18f0504b3840f1bcd192",
+     "5e40ddee50523fe478b941d09967d269f8b3b615bb06e83c1f9dd2cafee022fd",
+     "84bc67fb9713cad819255fec2b5400875ffb707970161bcfb758d679423bcac6",
+     "eb599fdf882bdab89aa9826bc4ede3c75728b395a856d71a64ced63471595229",
+     "15de7c5b3db0295c296a38afd199db7637256444ad3b45186fa1453d4fb8cc7a",
+     "83766313e61558417e9c3aacde2336da15005468982c675b50c94817f58391a9",
+     "b8a4ad2f9899bd7293afd4eef9aa1b274e01bdb9f31d3a201bdb9e5e39cf784a",
+     "7b3aa190415f868065590aad4bfc5aac6ae3c81ae0c860687736821258c28dc6",
+     "e5e8c1666e4e1ffac4dc7fb6b590738b45ad33dd2735353802daaa08d0eb7fee",
+     "e06e15fd029d081e7f0aeb95fdd8fb0d05286e0410e25d1cf959559ccb696f5a",
+     "6a3fe529ff1724bb41cde63872a506e77440e5c35b1041d2a3b273dca1c68779",
+     "d7a1a59d61852e1f23b6f7fffda25bb9761662f3cfe75f6a0ceca31ae01634b6",
+     "ea85625224a91dfb24b3af10b156b5f2f8798f4a91e1c2720a7618dc03fb9a61",
+     "a73d01e7a237a1ff5190f49a966d412a87418ac971d0cecea05eaf137f82fae6",
+     "b684bf83a31027efdeb9e30d131c4de201af9cdd3df50479287612114a64c34d",
+     "325a8918ffc84aa6e47b7f1729fab707eaf619e596dd826aa6729ed5a2d780f7",
+     "f69d438c89ee83106761b433722eb661b36acfc34e52f478a499ec4e2c0d6446",
+     "b4c5648e1c0ef472674da30d4a68203252c12d5283c37d1b29d8a24d60995a6c",
+     "ec6333e53001ea177f006c7fa5ab45c86118598daef711d062e1aa63499bf66c",
+     "42372731da95aac0ae3d41e4eb58f0942f214d8a4ba7158406c905873cec50f9",
+     "4af4ae1147d64d08c81c43fbeadb284a4d21ad8e721e13643b24d91373e5efd6",
+     "183d46e85f69d1e4339bf59cb1d7b54f2b17c1f1a605f02cb4c0dd6ca6434411",
+     "db57a05005d0da40e0cbd8e3ff39ffab08806e1517bcd1d1a58eaa1805b20036",
+     "947aadc108881b6d8810d03fee12e47c515ffc27aa53236c51ed40eca13afa55",
+     "b17c1b77a6a83d41044b8740b09473af539d42870270d1bcbcc01f14095f3760"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": [
+     2,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     22
+    ]
+   },
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "30%",
+    "1μm"
+   ],
+   "topic": true,
+   "digest": "5e5ee66e4ab865f8ab6e7260af867799e7954a4143b91c1ce8324d0a0c4175b7",
+   "last_success": "2027-01-01"
   },
   "https://www.mitsui-kinzoku.com/Portals/0/images/toushi/lib/business_report/102th/102th_houkoku261215.pdf": {
    "title": "第102期中間報告書",
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "56b60fe8528170595fbf7a708f8207147d58d0842daeddd3acf39e5c36949ddd",
+    "pages": 5,
+    "hashes": [
+     "fbeec840df851cd0355379368773cca975882bf95ff3f0c5038c87962aa5f7f2",
+     "0384b03535fe6ec1aa4c2de31763535a85c0f97f7d3d7250ac8cb257f5967892",
+     "fd61eabc0acb9b6890aab027768d12170fb7053eea6833a35333d1bab4f3ebad",
+     "659397abc9003b76475f31496254a0ba7916a9ad3c08c982d1ed2571e120b522",
+     "cc5e9aea7c6596e4a5306c189131464dd9900e84cc52b717a7131ae99734a462"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": [
+     2
+    ]
+   },
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "42.1%",
+    "15.9%",
+    "42.0%",
+    "40.7%",
+    "70.6%",
+    "31.2%",
+    "2.2%",
+    "28.5%",
+    "5µm",
+    "27.08%",
+    "45.45%",
+    "17.91%",
+    "6.17%",
+    "0.35%",
+    "3.04%"
+   ],
+   "topic": true,
+   "digest": "d16b89192466642d98412886e533c43d526fc3b776faa60005493748385eae74",
+   "last_success": "2027-01-01"
   }
  }
 }

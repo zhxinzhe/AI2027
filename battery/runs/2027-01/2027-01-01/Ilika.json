@@ -1,6 +1,8 @@
 {
  "name": "Ilika",
  "group": "海外及其他电池",
+ "priority": "standard",
+ "topic_pages": 0,
  "sections": 0,
  "candidates": 0,
  "parsed": 0,

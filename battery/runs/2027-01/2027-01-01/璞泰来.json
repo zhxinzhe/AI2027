@@ -1,6 +1,8 @@
 {
  "name": "璞泰来",
  "group": "设备",
+ "priority": "standard",
+ "topic_pages": 2,
  "sections": 2,
  "candidates": 47,
  "parsed": 3,
@@ -37,7 +39,7 @@
    "models": [],
    "values": [],
    "topic": true,
-   "digest": "f7745cec6e937af3988dac65a1cdcf34f27a576c637eb64a4561676fbcf546e4",
+   "digest": "c1da928baf4d83c302b14f989eb7e3d5a354d0d0a44db6078139731c2aeb9304",
    "last_success": "2027-01-01"
   },
   {
@@ -55,12 +57,12 @@
    "models": [],
    "values": [],
    "topic": true,
-   "digest": "f6a9305609735d4c62d63b3a350226ef0c8b85a338e565c5cc5b511d86e026db",
+   "digest": "6556f2ea725823121f5ed59b88e2ac2f15fd228bb99d634865db9471f33e250c",
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://www.putailai.com/news/data_83.html",
-   "title": "2023-11-06 璞泰来湖北五峰县“珍珠班”暖心之旅 2023年10月26日，浙江省新华爱心教育基金会代表昌苗苗、王宇坤陪同上海璞泰来新能源科技股份有限公司代表胡阳、向阳、周涵前往湖北省五峰土家族自治县高级中学探望2023级“璞泰来珍珠班”的同学们。越过重岩叠嶂，峰峦连绵，漫漫跋涉的爱心之旅早已启程。 了解更多",
+   "url": "https://www.putailai.com/news/data_82.html",
+   "title": "2023-11-06 璞泰来获中诚信绿金ESG评级A级 近日公司收到来自中诚信绿金的ESG等级证书，就公司环境（E）、社会（S）、公司治理（G）的表现进行综合分析。经中诚信绿金评审委员会审定，公司主体ESG等级为A级。 了解更多",
    "source": "https://www.putailai.com/",
    "date": "2023-11-06",
    "first": "2027-01-01",
@@ -72,18 +74,9 @@
    "route": "unconfirmed",
    "models": [],
    "values": [],
-   "topic": true,
-   "digest": "d2ba8b8ae50c8b8910937c0e8472658f5e6268e8f3f4d220e5c4aaf3ee1fe5dc",
+   "topic": false,
+   "digest": "f018df98df1a914ae6ea5949c28600fe71cfc90732d06192d606c169e2940d4d",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.putailai.com/news/data_82.html",
-   "title": "2023-11-06 璞泰来获中诚信绿金ESG评级A级 近日公司收到来自中诚信绿金的ESG等级证书，就公司环境（E）、社会（S）、公司治理（G）的表现进行综合分析。经中诚信绿金评审委员会审定，公司主体ESG等级为A级。 了解更多",
-   "source": "https://www.putailai.com/",
-   "date": "2023-11-06",
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
   },
   {
    "url": "https://www.putailai.com/news/data_81.html",
@@ -479,6 +472,24 @@
    "values": [],
    "topic": false,
    "digest": "bf40a7c9a51452d98e1e9625f0c2f5882a742ee734644d8b7bd9134af8e4e9a8",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.putailai.com/news/data_83.html",
+   "title": "2023-11-06 璞泰来湖北五峰县“珍珠班”暖心之旅 2023年10月26日，浙江省新华爱心教育基金会代表昌苗苗、王宇坤陪同上海璞泰来新能源科技股份有限公司代表胡阳、向阳、周涵前往湖北省五峰土家族自治县高级中学探望2023级“璞泰来珍珠班”的同学们。越过重岩叠嶂，峰峦连绵，漫漫跋涉的爱心之旅早已启程。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-11-06",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "新闻动态",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "d2ba8b8ae50c8b8910937c0e8472658f5e6268e8f3f4d220e5c4aaf3ee1fe5dc",
    "last_success": "2027-01-01"
   }
  ]

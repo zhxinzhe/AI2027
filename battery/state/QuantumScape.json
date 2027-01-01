@@ -555,7 +555,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending"
+   "check": "host_deferred",
+   "attempt": "2027-01-01"
   },
   "https://ir.quantumscape.com/news-releases/news-release-details/quantumscape-reports-second-quarter-2026-business-and-financial": {
    "title": "QuantumScape Reports Second Quarter 2026 Business and Financial Results",
@@ -563,7 +564,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending"
+   "check": "host_deferred",
+   "attempt": "2027-01-01"
   },
   "https://ir.quantumscape.com/news-releases/news-release-details/quantumscape-announces-timing-second-quarter-2026-business": {
    "title": "QuantumScape Announces Timing of Second Quarter 2026 Business Results and Webcast",
@@ -602,8 +604,8 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Osprey: The Open Solid-State Platform",
    "published": null,
@@ -632,8 +634,8 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "QuantumScape Announces QS PowerBlock for In-Rack Energy Storage in AI Data Centers",
    "published": null,
@@ -652,8 +654,8 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "QuantumScape Expands Commercial Roadmap with Osprey, the Open All-Solid-State Platform for Battery Development",
    "published": null,
@@ -676,8 +678,8 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "QuantumScape Announces Plans for 100 MWh Solid-State Battery Production Line for AI Data Centers, Aerospace and Defense",
    "published": null,
@@ -698,8 +700,8 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "QuantumScape Announces Agreement with Honda on Solid-State Battery Technology",
    "published": null,
@@ -715,8 +717,8 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "JB Straubel Joins QuantumScape Strategic Advisory Board",
    "published": null,
@@ -732,8 +734,8 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Former U.S. Air Force Chief Scientist Dr. Mark Maybury Joins QuantumScape Strategic Advisory Board",
    "published": null,
@@ -749,8 +751,8 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "QuantumScape Appoints Defense Executive Ross Niebergall to Board of Directors",
    "published": null,
@@ -766,8 +768,8 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "QuantumScape Inaugurates Eagle Line for Solid-State Battery Pilot Production",
    "published": null,
@@ -786,8 +788,8 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "800-volt architecture for data centers: why AI is raising the voltage",
    "published": null,
@@ -810,8 +812,8 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Boosting Intelligence Density of AI Factories",
    "published": null,
@@ -834,8 +836,8 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Powering the AI Factory",
    "published": null,
@@ -853,56 +855,153 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "QS Blueprint for the Future of Energy Storage",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [
+    "Eagle Line",
+    "Cobra"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "c748f3be0ae389fe6afd0e5fc9eee60bec193485cd8538c15111f8c1533aead7",
+   "last_success": "2027-01-01"
   },
   "https://www.quantumscape.com/blog/amplifying-innovation-the-qs-approach-to-technology-development": {
    "title": "Read more",
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Amplifying Innovation: The QS approach to technology development",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [
+    "Cobra",
+    "QSE-5"
+   ],
+   "values": [
+    "5 Ah"
+   ],
+   "topic": true,
+   "digest": "9aad560e5ab11479c2f4beec9f1b3b02594ae04c6dc12184c5a451cdbb07609f",
+   "last_success": "2027-01-01"
   },
   "https://www.quantumscape.com/blog/our-strategic-blueprint": {
    "title": "March 17, 2025 · 6 min read Our Strategic Blueprint I took on the CEO role last year because I see QuantumScape as the global leader in solid state battery technologies with an ability to revolutionize energy s",
    "source": "https://www.quantumscape.com/blog/",
    "date": "2025-03-17",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Our Strategic Blueprint",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [
+    "QSE-5",
+    "B Sample"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "fda8f64e62d9f033e2a8eb9be6081774e3d21f2a0eb2fc3ab33696c0c21a3b56",
+   "last_success": "2027-01-01"
   },
   "https://www.quantumscape.com/blog/a-first-look-at-the-qse-5-b-sample": {
    "title": "October 23, 2024 · 12 min read A First Look at the QSE-5 B Sample QuantumScape’s planned first commercial product, QSE-5, is a ~5 amp-hour cell designed to meet the requirements of automotive applications. Here",
    "source": "https://www.quantumscape.com/blog/",
    "date": "2024-10-23",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "A First Look at the QSE-5 B Sample",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [
+    "QSE-5",
+    "B Sample",
+    "B-sample",
+    "B sample"
+   ],
+   "values": [
+    "25 °C",
+    "844 Wh/L",
+    "301 Wh/kg",
+    "0%",
+    "100%",
+    "30%",
+    "60 °C",
+    "9%"
+   ],
+   "topic": true,
+   "digest": "36dc6e9de93b17845fd17d2a361a05a474b3847a89a6decea73b1ca6dc14384d",
+   "last_success": "2027-01-01"
   },
   "https://www.quantumscape.com/blog/understanding-battery-safety": {
    "title": "June 17, 2024 · 5 min read Understanding Battery Safety As lithium-ion batteries have become ubiquitous, their safety risks have increasingly been a focus of public concern.",
    "source": "https://www.quantumscape.com/blog/",
    "date": "2024-06-17",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Understanding Battery Safety",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "200 °C"
+   ],
+   "topic": true,
+   "digest": "62b7b1324f31632ac004b95aeb1c925987bc3792219b9fee19b0411b10db8b47",
+   "last_success": "2027-01-01"
   },
   "https://www.quantumscape.com/blog/interpreting-quantumscapes-safety-test-results": {
    "title": "June 17, 2024 · 8 min read Interpreting QuantumScape’s Safety Test Results In this blog article, we’ll look at battery safety testing and do a deep dive into a couple of key test results from energy-dense 24-la",
    "source": "https://www.quantumscape.com/blog/",
    "date": "2024-06-17",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Interpreting QuantumScape’s Safety Test Results",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [
+    "QSE-5"
+   ],
+   "values": [
+    "184 °C",
+    "300 °C"
+   ],
+   "topic": true,
+   "digest": "28b433346385ab48a576f72db34362a2524c43e8898c363e63db0ec14a1b8a7c",
+   "last_success": "2027-01-01"
   },
   "https://www.quantumscape.com/blog/?820f5513_page=2": {
    "title": "Read more",
    "source": "https://www.quantumscape.com/blog/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "QS Blog",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [
+    "Osprey"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "53b094baf6d75ac404db672a0c63bfb3d9e181f1b1ed85f5f03c78091e9067c4",
+   "last_success": "2027-01-01"
   },
   "https://ir.quantumscape.com/investor-relations": {
    "title": "Overview",
@@ -1053,8 +1152,21 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "About QS",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [
+    "Osprey"
+   ],
+   "values": [
+    "100 MWh"
+   ],
+   "topic": true,
+   "digest": "a7aa753c25bacba90403cca4a2e2583427b062d66c015e454dac25b2fe1c2244",
+   "last_success": "2027-01-01"
   },
   "https://ir.quantumscape.com/events/event-details/barclays-2026-global-technology-conference": {
    "title": "Barclays 2026 Global Technology Conference",
@@ -1085,16 +1197,34 @@
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Delivering on the promise of solid-state technology",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "b8464e947138e1c3c63fa06d00efabd91366bad44fe6c1a7f3893d297b0a7acd",
+   "last_success": "2027-01-01"
   },
   "https://www.quantumscape.com/applications": {
    "title": "Applications",
    "source": "https://www.quantumscape.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Powering Next-Generation Technology",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "806a55c5ad0ca65e73443bf9817f2ceaaa3e58a518cdbdd83786733f8e399168",
+   "last_success": "2027-01-01"
   },
   "https://www.quantumscape.com/ecosystem": {
    "title": "QS Ecosystem",

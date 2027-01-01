@@ -1,6 +1,8 @@
 {
  "name": "清陶",
  "group": "国内电池",
+ "priority": "standard",
+ "topic_pages": 3,
  "sections": 2,
  "candidates": 7,
  "parsed": 3,

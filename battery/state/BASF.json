@@ -1,7 +1,7 @@
 {
  "day": "2027-01-01",
- "gap": 1,
- "last": null,
+ "gap": 0,
+ "last": "2027-01-01",
  "seen": {
   "https://www.basf.com/global/en/media/news-releases/2026/11/p-26-200": {
    "title": "Read more",
@@ -42,7 +42,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BASF starts up new plant for Cavipor clay foam at its Ludwigshafen site",
    "published": null
@@ -53,7 +53,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Cellasto ® boosts production capacity in India amid growing market demand",
    "published": null
@@ -64,7 +64,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BASF once again achieves Leadership status in CDP reporting",
    "published": null
@@ -74,16 +74,34 @@
    "source": "https://www.basf.com/global/en/media",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Top News",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ad58275cd9d64e9347da43ffabc05c67f5573eacfdf814ee2c27133ebdb3c068",
+   "last_success": "2027-01-01"
   },
   "https://www.basf.com/global/en/media/events/2026/third-quarter-results": {
    "title": "Find out more",
    "source": "https://www.basf.com/global/en/media",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Quarterly Statement Q3 2026",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ac49e12344322d50bf6a82fcdb1b251918484d623f0f6ae2b55211bcd6dca105",
+   "last_success": "2027-01-01"
   },
   "https://www.basf.com/global/en/media/events/2026/full-year-2025-results": {
    "title": "Annual Press Conference",
@@ -91,7 +109,10 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "Annual Press Conference 2025",
+   "published": null
   }
  }
 }

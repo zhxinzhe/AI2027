@@ -1,6 +1,8 @@
 {
  "name": "华友钴业",
  "group": "材料",
+ "priority": "standard",
+ "topic_pages": 0,
  "sections": 2,
  "candidates": 16,
  "parsed": 3,
@@ -23,71 +25,24 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.huayou.com/news/corporate-news/795",
-   "title": "极致制造是设计出来的系统工程 ——华友三年极致制造实践的认知与思考 2025年9月集团极致制造推动会上，一句话写进会议共识：极致制造是设计出来的系统工程。  制造业的“极致”，通常被理解为现场改善、指标攀高，怎么会是“设计出来的”？ 2026-12-17",
-   "source": "https://www.huayou.com/",
-   "date": "2026-12-17",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "极致制造是设计出来的系统工程 ——华友三年极致制造实践的认知与思考-企业新闻-浙江华友钴业股份有限公司",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "1%"
-   ],
-   "topic": false,
-   "digest": "e89b2c9af376ca2767c660717ba0b181edd31cce1f8558b346f92fd6c67a537d",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.huayou.com/news/industry-dynamics/793",
-   "title": "16个！2026年国家先进制造业集群名单公布 工业和信息化部近日公布《2026年国家先进制造业集群名单》，共计16个集群上榜。 2026-12-11",
-   "source": "https://www.huayou.com/",
-   "date": "2026-12-11",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "16个！2026年国家先进制造业集群名单公布-行业动态-浙江华友钴业股份有限公司",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "3556f4e2a0f5040e4f3073d21402cf26eb4a48f0edd47ea74b3e296bd9228cc8",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.huayou.com/news/corporate-news/794",
-   "title": "极致制造“友”行动（第一期）：小小巧思，攒出百万效益！ 在推进极致制造的过程中， 不少同事扎根岗位 ，瞄准痛点、深挖细节 ，一个个接地气的金点子 ，让小小巧思转化为实实在在的效益 ，下面，我们一起看看这些精益创效的小故事。 2026-12-11",
-   "source": "https://www.huayou.com/",
-   "date": "2026-12-11",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "极致制造“友”行动（第一期）：小小巧思，攒出百万效益！-企业新闻-浙江华友钴业股份有限公司",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "22.8%"
-   ],
-   "topic": false,
-   "digest": "343199555444566833222863e5830bfaa255dad8548914bfda6ae002b8f56a6c",
-   "last_success": "2027-01-01"
-  },
-  {
    "url": "https://www.huayou.com/news/industry-dynamics/790",
    "title": "国家铁路局、工信部、国家能源局、中国铁路联合印发关于加快提升锂电池铁路运输服务保障能力的意见 为深入贯彻落实党中央、国务院决策部署，充分发挥铁路运输大运量、低成本、低能耗、高稳定性的优势，加快提升动力型锂电池和储能型锂电池铁路运输服务保障能力，保障新能源汽车及锂电池产业链供应链安全稳定，更好服务构建新发展格局，现提出以下意见。 2026-12-08",
    "source": "https://www.huayou.com/",
    "date": "2026-12-08",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "国家铁路局、工信部、国家能源局、中国铁路联合印发关于加快提升锂电池铁路运输服务保障能力的意见-行业动态-浙江华友钴业股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "30%"
+   ],
+   "topic": false,
+   "digest": "83a14f33735d65fd4720895e58e36ebf2406930eadb0647052272e17298991dc",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.huayou.com/news/press-release/788",
@@ -95,8 +50,20 @@
    "source": "https://www.huayou.com/",
    "date": "2026-12-08",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "卖豆芽起家，到总资产突破1900亿，桐乡企业太燃了！-媒体报道-浙江华友钴业股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "49.39%",
+    "29.38%"
+   ],
+   "topic": false,
+   "digest": "ee6090bcc8a6b86e62ca21af94d09f80a5479d1f35854396011dbc5ad92bc389",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.huayou.com/news/corporate-news/792",
@@ -104,8 +71,17 @@
    "source": "https://www.huayou.com/",
    "date": "2026-12-07",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "华友钴业荣获中国上市公司协会4项年度奖项-企业新闻-浙江华友钴业股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c2479b053514607000e19e4f14f888187ddb2ad6e2f814136329ac231821799a",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.huayou.com/news/corporate-news/787",
@@ -225,6 +201,64 @@
    "values": [],
    "topic": false,
    "digest": "c230d780863d719c6057787cf081968e89e2b639e50e850a593bbe642c5453fa",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.huayou.com/news/corporate-news/795",
+   "title": "极致制造是设计出来的系统工程 ——华友三年极致制造实践的认知与思考 2025年9月集团极致制造推动会上，一句话写进会议共识：极致制造是设计出来的系统工程。  制造业的“极致”，通常被理解为现场改善、指标攀高，怎么会是“设计出来的”？ 2026-12-17",
+   "source": "https://www.huayou.com/",
+   "date": "2026-12-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "极致制造是设计出来的系统工程 ——华友三年极致制造实践的认知与思考-企业新闻-浙江华友钴业股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1%"
+   ],
+   "topic": false,
+   "digest": "e89b2c9af376ca2767c660717ba0b181edd31cce1f8558b346f92fd6c67a537d",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.huayou.com/news/industry-dynamics/793",
+   "title": "16个！2026年国家先进制造业集群名单公布 工业和信息化部近日公布《2026年国家先进制造业集群名单》，共计16个集群上榜。 2026-12-11",
+   "source": "https://www.huayou.com/",
+   "date": "2026-12-11",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "16个！2026年国家先进制造业集群名单公布-行业动态-浙江华友钴业股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "3556f4e2a0f5040e4f3073d21402cf26eb4a48f0edd47ea74b3e296bd9228cc8",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.huayou.com/news/corporate-news/794",
+   "title": "极致制造“友”行动（第一期）：小小巧思，攒出百万效益！ 在推进极致制造的过程中， 不少同事扎根岗位 ，瞄准痛点、深挖细节 ，一个个接地气的金点子 ，让小小巧思转化为实实在在的效益 ，下面，我们一起看看这些精益创效的小故事。 2026-12-11",
+   "source": "https://www.huayou.com/",
+   "date": "2026-12-11",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "极致制造“友”行动（第一期）：小小巧思，攒出百万效益！-企业新闻-浙江华友钴业股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "22.8%"
+   ],
+   "topic": false,
+   "digest": "343199555444566833222863e5830bfaa255dad8548914bfda6ae002b8f56a6c",
    "last_success": "2027-01-01"
   }
  ]

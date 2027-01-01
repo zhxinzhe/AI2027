@@ -1,6 +1,8 @@
 {
  "name": "PNT",
  "group": "设备",
+ "priority": "standard",
+ "topic_pages": 0,
  "sections": 2,
  "candidates": 0,
  "parsed": 0,

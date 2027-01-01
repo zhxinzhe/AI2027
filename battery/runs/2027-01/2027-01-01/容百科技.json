@@ -1,6 +1,8 @@
 {
  "name": "容百科技",
  "group": "材料",
+ "priority": "standard",
+ "topic_pages": 3,
  "sections": 2,
  "candidates": 180,
  "parsed": 3,
@@ -23,77 +25,25 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.ronbaymat.com/index.php/News/index/id/69/cid/1/",
-   "title": "30/04/2024 重磅|容百科技连续两届亮相CIBF大会 高能量密度全固态电池材料技术成展会焦点",
-   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
-   "date": "2024-04-30",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
-   "published": null,
-   "route": "explicit_wording_review",
-   "models": [],
-   "values": [
-    "20%",
-    "12.5%",
-    "700GWh",
-    "38.6%"
-   ],
-   "topic": true,
-   "digest": "2a5521e42ab196352287be105722dbe7cb44c764752c5a432d51a0351e6c0f68",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/154/cid/1",
-   "title": "21/10/2025 容百科技：高镍及超高镍全固态正极材料已实现10吨级出货",
-   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
-   "date": "2025-10-21",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
-   "published": null,
-   "route": "explicit_wording_review",
-   "models": [],
-   "values": [
-    "6000吨/年"
-   ],
-   "topic": true,
-   "digest": "3952d50e24fde65c547577497591ffca0c7b26a19841b735d8d6e2db81a0cdf1",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/150/cid/1",
-   "title": "15/08/2025 容百科技固态电池领域正极材料专利获授权，全球知识产权护城河再添新盾",
-   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
-   "date": "2025-08-15",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
-   "published": null,
-   "route": "mixed_or_liquid_review",
-   "models": [],
-   "values": [
-    "248%",
-    "95%"
-   ],
-   "topic": true,
-   "digest": "548e81bc3b73ee56e14fc748bcedc12e3951ca101222ceca83726b3ff3e5e09f",
-   "last_success": "2027-01-01"
-  },
-  {
    "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/146/cid/1",
    "title": "11/07/2025 容百科技全固态电池高镍正极材料“吨级”出货 目标2030年规模化装车",
    "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "225mAh",
+    "230mAh"
+   ],
+   "topic": true,
+   "digest": "889b138a45548bdcd2b9079830a76b48d1e9195143e7cfbc42795054527bd22d",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.ronbaymat.com/index.php/News/index/id/154/cid/1/",
@@ -102,7 +52,7 @@
    "date": "2025-10-21",
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
+   "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
    "published": null,
@@ -122,7 +72,7 @@
    "date": "2025-08-15",
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
+   "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
    "published": null,
@@ -155,6 +105,70 @@
    ],
    "topic": true,
    "digest": "ddab1fa0230f19d30f7f8135f985a4dbc93b3f2e80a92d9645760ea0c8b4263d",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/69/cid/1/",
+   "title": "30/04/2024 重磅|容百科技连续两届亮相CIBF大会 高能量密度全固态电池材料技术成展会焦点",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2024-04-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "20%",
+    "12.5%",
+    "700GWh",
+    "38.6%"
+   ],
+   "topic": true,
+   "digest": "2a5521e42ab196352287be105722dbe7cb44c764752c5a432d51a0351e6c0f68",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/154/cid/1",
+   "title": "21/10/2025 容百科技：高镍及超高镍全固态正极材料已实现10吨级出货",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-10-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "6000吨/年"
+   ],
+   "topic": true,
+   "digest": "3952d50e24fde65c547577497591ffca0c7b26a19841b735d8d6e2db81a0cdf1",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/150/cid/1",
+   "title": "15/08/2025 容百科技固态电池领域正极材料专利获授权，全球知识产权护城河再添新盾",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-08-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "248%",
+    "95%"
+   ],
+   "topic": true,
+   "digest": "548e81bc3b73ee56e14fc748bcedc12e3951ca101222ceca83726b3ff3e5e09f",
    "last_success": "2027-01-01"
   },
   {

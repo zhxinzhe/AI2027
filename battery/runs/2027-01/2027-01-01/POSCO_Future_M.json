@@ -1,6 +1,8 @@
 {
  "name": "POSCO_Future_M",
  "group": "材料",
+ "priority": "standard",
+ "topic_pages": 0,
  "sections": 2,
  "candidates": 1,
  "parsed": 0,

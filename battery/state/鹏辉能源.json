@@ -66,8 +66,8 @@
    "source": "https://www.greatpower.net/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Energy Storage Systems",
    "published": null,
@@ -83,8 +83,8 @@
    "source": "https://www.greatpower.net/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Consumer Batteries",
    "published": null,
@@ -100,8 +100,8 @@
    "source": "https://www.greatpower.net/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "EU DOC For DELL",
    "published": null,
@@ -117,24 +117,71 @@
    "source": "https://www.greatpower.net/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Lithium-manganese EU standard",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1400mAh",
+    "3000mAh",
+    "2800mAh",
+    "2500mAh",
+    "1600mAh",
+    "850mAh",
+    "1700mAh",
+    "1500mAh"
+   ],
+   "topic": false,
+   "digest": "25cb2afe8832db5d6adf5a1cc8b23159a999f54f1b29d1c14126340abae60656",
+   "last_success": "2027-01-01"
   },
   "https://www.greatpower.net/en/news/product-certification/lithiumiron": {
    "title": "Lithium iron European and American standards",
    "source": "https://www.greatpower.net/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Lithium iron European and American standards",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1300mAh",
+    "1200mAh",
+    "1100mAh",
+    "3500mAh",
+    "3400mAh",
+    "3000mAh",
+    "2900mAh"
+   ],
+   "topic": false,
+   "digest": "2e6c16d5884bdcb2e9a4f0c7cde22a98bb68f6a8e37fc30065b261ef92fd5d4d",
+   "last_success": "2027-01-01"
   },
   "https://www.greatpower.net/en/news/product-certification/portable-battery": {
    "title": "Rechargeable portable battery",
    "source": "https://www.greatpower.net/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Rechargeable portable battery",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "650mAh",
+    "2000mAh"
+   ],
+   "topic": false,
+   "digest": "2eb8a5807ef377ffee04a4affd2344bb1ae41359f14cefbfb7501509183170f4",
+   "last_success": "2027-01-01"
   },
   "https://www.greatpower.net/en/news/product-certification/nickel-metal": {
    "title": "Nickel-metal hydride battery",
@@ -254,7 +301,7 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known"
   }
  }
 }

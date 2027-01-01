@@ -1,6 +1,8 @@
 {
  "name": "SK_On",
  "group": "海外及其他电池",
+ "priority": "standard",
+ "topic_pages": 1,
  "sections": 2,
  "candidates": 18,
  "parsed": 3,
@@ -50,52 +52,25 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://eng.sk.com/news/sk-on-expands-u-s-ess-push-at-acp-cleanpower-2026",
-   "title": "SK On Expands U.S. ESS Push at ACP CLEANPOWER 2026",
-   "source": "https://eng.sk.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "SK On Expands U.S. ESS Push at ACP CLEANPOWER 2026",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "c811b4694895a00d8840d0e97ce6e08d740a2b4b7115dbf43ead2ed7af7f12da",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://eng.sk.com/news/sk-on-demonstrates-ess-fire-safety-in-large-scale-fire-test",
-   "title": "News SK On Demonstrates ESS Fire Safety in Large-Scale Fire Test October 28, 2026",
-   "source": "https://eng.sk.com/",
-   "date": "2026-10-28",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "SK On Demonstrates ESS Fire Safety in Large-Scale Fire Test",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "3 GWh",
-    "7 GWh"
-   ],
-   "topic": false,
-   "digest": "26f9978ee650c5ce03713076129873075f74ac4a6ac90eada28ed22f65e94d2b",
-   "last_success": "2027-01-01"
-  },
-  {
    "url": "https://eng.sk.com/news/sk-on-adds-large-scale-battery-cell-agreement-as-u-s-ess-business-accelerates",
    "title": "News SK On Adds Large-Scale Battery Cell Agreement as U.S. ESS Business Accelerates September 24, 2026",
    "source": "https://eng.sk.com/",
    "date": "2026-09-24",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "SK On Adds Large-Scale Battery Cell Agreement as U.S. ESS Business Accelerates",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "9 GWh",
+    "9GWh"
+   ],
+   "topic": false,
+   "digest": "30ccf8d28d465d4ced04a4eaf7a5dc1c59853ad5dbab93136787e4c95785bfa3",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://eng.sk.com/news/sk-accelerates-ai-transformation-in-manufacturing-with-ai-factory-powered-by-nvidia",
@@ -103,8 +78,17 @@
    "source": "https://eng.sk.com/perspectives",
    "date": "2025-10-31",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "SK Accelerates AI Transformation in Manufacturing with AI Factory Powered By NVIDIA",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "31d7c72c424427ea453272239c532e35663b6b550303202b9360eec7963bd6e2",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://eng.sk.com/news/sk-group-and-terrapower-strengthen-strategic-partnership-to-commercialize-advanced-nuclear-energy-technology",
@@ -239,6 +223,45 @@
    "values": [],
    "topic": false,
    "digest": "c3126f32c0d81b4c5b90dae8014833d3c19d44130ad1e1984cf894d5e97bd0da",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-on-expands-u-s-ess-push-at-acp-cleanpower-2026",
+   "title": "SK On Expands U.S. ESS Push at ACP CLEANPOWER 2026",
+   "source": "https://eng.sk.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "SK On Expands U.S. ESS Push at ACP CLEANPOWER 2026",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c811b4694895a00d8840d0e97ce6e08d740a2b4b7115dbf43ead2ed7af7f12da",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-on-demonstrates-ess-fire-safety-in-large-scale-fire-test",
+   "title": "News SK On Demonstrates ESS Fire Safety in Large-Scale Fire Test October 28, 2026",
+   "source": "https://eng.sk.com/",
+   "date": "2026-10-28",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "SK On Demonstrates ESS Fire Safety in Large-Scale Fire Test",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "3 GWh",
+    "7 GWh"
+   ],
+   "topic": false,
+   "digest": "26f9978ee650c5ce03713076129873075f74ac4a6ac90eada28ed22f65e94d2b",
    "last_success": "2027-01-01"
   }
  ]

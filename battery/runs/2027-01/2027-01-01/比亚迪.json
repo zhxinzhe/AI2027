@@ -1,24 +1,302 @@
 {
  "name": "比亚迪",
  "group": "国内电池",
- "sections": 3,
- "candidates": 0,
- "parsed": 0,
- "issues": [],
- "checks": {},
+ "priority": "focus",
+ "topic_pages": 1,
+ "sections": 6,
+ "candidates": 19,
+ "parsed": 8,
+ "issues": [
+  [
+   "https://www.bydglobal.com/",
+   "render_Error"
+  ],
+  [
+   "https://www.byd.com/",
+   "render_Error"
+  ],
+  [
+   "https://en.byd.com/comments/feed/",
+   "no_feed_items"
+  ]
+ ],
+ "checks": {
+  "parsed": 8,
+  "pending": 11
+ },
  "day": "2027-01-01",
- "gap": 1,
- "last": null,
+ "gap": 0,
+ "last": "2027-01-01",
  "entries": [
+  "https://en.byd.com/newsroom/",
+  "https://media.byd.com/",
   "https://www.bydglobal.com/",
   "https://www.byd.com/",
-  "https://www.bydglobal.com/cn/investor-relations"
+  "https://en.byd.com/feed/",
+  "https://en.byd.com/comments/feed/",
+  "https://en.byd.com/energy/newsroom/"
  ],
  "checked": [
+  "https://en.byd.com/newsroom/",
+  "https://media.byd.com/",
   "https://www.bydglobal.com/",
   "https://www.byd.com/",
-  "https://www.bydglobal.com/cn/investor-relations"
+  "https://en.byd.com/feed/",
+  "https://en.byd.com/energy/newsroom/"
  ],
  "external": [],
- "items": []
+ "items": [
+  {
+   "url": "https://en.byd.com/news/ranked-no-1-in-california-byd-energy-storage-offers-high-reliability-to-central-california-energy-storage-project/",
+   "title": "Ranked No. 1 in California, BYD Energy Storage Offers High Reliability to  Central California Energy Storage Project",
+   "source": "https://en.byd.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Ranked No. 1 in California, BYD Energy Storage Offers High Reliability to  Central California Energy Storage Project - Technological Innovations for a Better Life | BYD USA",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "400 MWh"
+   ],
+   "topic": false,
+   "digest": "6b477cc27ecf30ac08a4eb3bd32d6fd329371295ad7af593ad1da9b5b48d1660",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://en.byd.com/news/statement-from-byd/",
+   "title": "Statement From BYD",
+   "source": "https://en.byd.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Statement From BYD - Technological Innovations for a Better Life | BYD USA",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "435b82194e017fdb3321a43f65f326ce961ad39a26ad9368985a9c5f242dfda8",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://en.byd.com/news/byd-becomes-official-partner-and-official-e-mobility-partner-of-uefa-euro-2024/",
+   "title": "BYD Becomes Official Partner and Official E-Mobility Partner  of UEFA EURO 2024™",
+   "source": "https://en.byd.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BYD Becomes Official Partner and Official E-Mobility Partner  of UEFA EURO 2024™",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1°C"
+   ],
+   "topic": false,
+   "digest": "9f595b4dd4f22a0af248c7d3cfbc7343d7a006ee498a81cb67e7061893cc6d6f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://en.byd.com/news/byd-showcased-the-intelligence-advancement-at-dream-day-2024/",
+   "title": "BYD Showcased the Intelligence Advancement at Dream Day 2024",
+   "source": "https://en.byd.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BYD Showcased the Intelligence Advancement at Dream Day 2024",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ff24bef9ae8b4bab3c49eeced6058fa64d2b1b2bd1b7dd49fd023644fa4c6a4b",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://media.byd.com/denza-z-sets-new-electric-production-car-lap-record-at-the-nurburgring-nordschleife/?lang=eng",
+   "title": "Discover more",
+   "source": "https://media.byd.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "DENZA Z sets new electric production car lap record at the Nürburgring Nordschleife",
+   "published": "2026-12-17",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "50%",
+    "32%"
+   ],
+   "topic": true,
+   "digest": "68ace7ac11ea3f9be87b2e957530a1f796336430bdb6109c442c85840d98f6d6",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://media.byd.com/byd-partners-with-fia-to-drive-sustainable-mobility/?lang=eng",
+   "title": "Discover more",
+   "source": "https://media.byd.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BYD partners with FIA to drive sustainable mobility",
+   "published": "2026-12-04",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1°C"
+   ],
+   "topic": false,
+   "digest": "23c4bcfeccbcf2721b879f6fc3d7f8a599856d32a681ec8734df3f545328e8b5",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://media.byd.com/a-shared-vision-of-innovation-byd-founder-and-chairman-wang-chuanfu-meets-hungarian-prime-minister-peter-magyar/?lang=eng",
+   "title": "Discover more",
+   "source": "https://media.byd.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "A shared vision of innovation: BYD Founder and Chairman Wang Chuanfu meets Hungarian Prime Minister Péter Magyar",
+   "published": "2026-12-02",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6c0374e458589dcd3e0180cc8570bda0f7d6761d77ead7acfd69295abd97c719",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://media.byd.com/yangwang-altior-makes-its-global-debut-in-abu-dhabi-a-higher-expression-of-power/?lang=eng",
+   "title": "Discover more",
+   "source": "https://media.byd.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "YANGWANG ALTIOR makes its global debut in Abu Dhabi: a higher expression of power",
+   "published": "2026-11-07",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c2f6dc1b64fe3f606f60d2a2af9c38efd32007f1b4aac9d66b4da5b3e929f765",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://media.byd.com/cookies-management?lang=eng",
+   "title": "Cookies policy",
+   "source": "https://media.byd.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://en.byd.com/news/hes-solar-deploys-a-byd-energy-storage-system-with-energy-toolbases-acumen-ems-controls-software-for-fortune-100-client/",
+   "title": "HES Solar Deploys a BYD Energy Storage System with Energy Toolbase’s Acumen EMS™ Controls Software for Fortune 100 Client",
+   "source": "https://en.byd.com/energy/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://en.byd.com/news/chinas-byd-wins-chile-lithium-extraction-contract/",
+   "title": "China’s BYD Wins Chile Lithium Extraction Contract",
+   "source": "https://en.byd.com/energy/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://en.byd.com/news/byd-offers-information-assistance-with-raise-grants/",
+   "title": "BYD Offers Information Assistance with RAISE Grants",
+   "source": "https://en.byd.com/energy/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://en.byd.com/wp-content/uploads/2021/08/bus-media-kit.zip",
+   "title": "Download Media Kit",
+   "source": "https://en.byd.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://en.byd.com/wp-content/uploads/2021/08/BYD-Bus-Fact-Sheet.docx",
+   "title": "Download Media Fact Sheet",
+   "source": "https://en.byd.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://media.byd.com/section/flash-charging?lang=eng",
+   "title": "Flash Charging",
+   "source": "https://media.byd.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://media.byd.com/section/super-hybrid-dm-technology?lang=eng",
+   "title": "Super hybrid with DM technology",
+   "source": "https://media.byd.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://media.byd.com/section/hr-and-organization?lang=eng",
+   "title": "HR and Organization",
+   "source": "https://media.byd.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://media.byd.com/forgot-password?lang=eng",
+   "title": "Forgot password?",
+   "source": "https://media.byd.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://en.byd.com/hello-world/",
+   "title": "Hello world!",
+   "source": "https://en.byd.com/feed/",
+   "date": "Mon, 29 Jun 2020 06:43:12 +0000",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  }
+ ]
 }

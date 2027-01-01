@@ -1,12 +1,30 @@
 {
  "name": "出光兴产",
  "group": "材料",
- "sections": 1,
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 6,
  "candidates": 0,
  "parsed": 0,
  "issues": [
   [
+   "https://www.idemitsu.com/en/news/",
+   "render_Error"
+  ],
+  [
    "https://www.idemitsu.com/jp/news/",
+   "render_Error"
+  ],
+  [
+   "https://www.idemitsu.com/en/company/rd/laboratory/",
+   "render_Error"
+  ],
+  [
+   "https://www.idemitsu.com/en/company/rd/engineering/",
+   "render_Error"
+  ],
+  [
+   "https://www.idemitsu.com/en/company/rd/asphalt/",
    "render_Error"
   ]
  ],
@@ -15,10 +33,20 @@
  "gap": 1,
  "last": null,
  "entries": [
-  "https://www.idemitsu.com/jp/news/"
+  "https://www.idemitsu.com/en/news/",
+  "https://www.idemitsu.com/en/company/rd/lithium/index.html",
+  "https://www.idemitsu.com/jp/news/",
+  "https://www.idemitsu.com/en/company/rd/laboratory/",
+  "https://www.idemitsu.com/en/company/rd/engineering/",
+  "https://www.idemitsu.com/en/company/rd/asphalt/"
  ],
  "checked": [
-  "https://www.idemitsu.com/jp/news/"
+  "https://www.idemitsu.com/en/news/",
+  "https://www.idemitsu.com/en/company/rd/lithium/index.html",
+  "https://www.idemitsu.com/jp/news/",
+  "https://www.idemitsu.com/en/company/rd/laboratory/",
+  "https://www.idemitsu.com/en/company/rd/engineering/",
+  "https://www.idemitsu.com/en/company/rd/asphalt/"
  ],
  "external": [],
  "items": []

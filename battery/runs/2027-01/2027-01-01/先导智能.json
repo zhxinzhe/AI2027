@@ -1,6 +1,8 @@
 {
  "name": "先导智能",
  "group": "设备",
+ "priority": "standard",
+ "topic_pages": 3,
  "sections": 2,
  "candidates": 18,
  "parsed": 3,
@@ -22,34 +24,6 @@
  ],
  "external": [],
  "items": [
-  {
-   "url": "https://www.leadintelligent.com/product-list1",
-   "title": "固态电池智能制造 解决方案",
-   "source": "https://www.leadintelligent.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "产品和解决方案 - 先导智能",
-   "published": null,
-   "route": "explicit_wording_review",
-   "models": [],
-   "values": [
-    "587Ah",
-    "100%",
-    "60%",
-    "30%",
-    "20%",
-    "26.5%",
-    "95%",
-    "50%",
-    "99%"
-   ],
-   "topic": true,
-   "digest": "254637b7d404fff596bdd52584240f8cc80157dab04996ad7ffb831c01e4e880",
-   "last_success": "2027-01-01"
-  },
   {
    "url": "https://www.leadintelligent.com/news-detail/583",
    "title": "先导智能温等静压设备成功交付",
@@ -103,7 +77,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
+   "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "先导智能-致力于成为全球智能装备领军企业",
    "published": null,
@@ -122,6 +96,34 @@
    ],
    "topic": true,
    "digest": "1d3bdf1d3bc8e6d2b47724b4b6249ed852a6c1e19d851cfe15ed3feea6965c19",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.leadintelligent.com/product-list1",
+   "title": "固态电池智能制造 解决方案",
+   "source": "https://www.leadintelligent.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "产品和解决方案 - 先导智能",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "587Ah",
+    "100%",
+    "60%",
+    "30%",
+    "20%",
+    "26.5%",
+    "95%",
+    "50%",
+    "99%"
+   ],
+   "topic": true,
+   "digest": "254637b7d404fff596bdd52584240f8cc80157dab04996ad7ffb831c01e4e880",
    "last_success": "2027-01-01"
   },
   {

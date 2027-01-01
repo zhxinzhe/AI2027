@@ -1,6 +1,8 @@
 {
  "name": "贝特瑞",
  "group": "材料",
+ "priority": "standard",
+ "topic_pages": 0,
  "sections": 2,
  "candidates": 22,
  "parsed": 0,
@@ -23,49 +25,16 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1373",
-   "title": "2026.04.29 贝特瑞董事长贺雪琴获评“2025福布斯中国ESG影响力企业人物” 贝特瑞董事长贺雪琴获评“2025福布斯中国ESG影响力企业人物”",
-   "source": "https://www.btrchina.com/",
-   "date": "2026-04-29",
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "short_body",
-   "attempt": "2027-01-01",
-   "heading": "",
-   "published": null
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=844",
-   "title": "查看详细",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "short_body",
-   "attempt": "2027-01-01",
-   "heading": "",
-   "published": null
-  },
-  {
-   "url": "https://www.btrchina.com/News/info.aspx?itemid=1364",
-   "title": "查看详细",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "short_body",
-   "attempt": "2027-01-01",
-   "heading": "",
-   "published": null
-  },
-  {
    "url": "https://www.btrchina.com/News/info.aspx?itemid=1362",
    "title": "查看详细",
    "source": "https://www.btrchina.com/News/index.aspx",
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
   },
   {
    "url": "https://www.btrchina.com/News/info.aspx?itemid=1342",
@@ -74,7 +43,10 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
   },
   {
    "url": "https://www.btrchina.com/News/info.aspx?itemid=1267",
@@ -83,7 +55,10 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
   },
   {
    "url": "https://www.btrchina.com/News/info.aspx?itemid=1266",
@@ -243,6 +218,42 @@
    "title": "2026.09.14 贝特瑞黄友元出席首届《财富》领军者论坛：以绿色实践助力亚洲能源转型 贝特瑞黄友元出席首届《财富》领军者论坛：以绿色实践助力亚洲能源转型",
    "source": "https://www.btrchina.com/",
    "date": "2026-09-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1373",
+   "title": "2026.04.29 贝特瑞董事长贺雪琴获评“2025福布斯中国ESG影响力企业人物” 贝特瑞董事长贺雪琴获评“2025福布斯中国ESG影响力企业人物”",
+   "source": "https://www.btrchina.com/",
+   "date": "2026-04-29",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=844",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
+  },
+  {
+   "url": "https://www.btrchina.com/News/info.aspx?itemid=1364",
+   "title": "查看详细",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
    "first": "2027-01-01",
    "event": "known",
    "check": "pending",

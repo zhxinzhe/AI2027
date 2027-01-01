@@ -1,6 +1,8 @@
 {
  "name": "瑞浦兰钧",
  "group": "国内电池",
+ "priority": "standard",
+ "topic_pages": 0,
  "sections": 2,
  "candidates": 13,
  "parsed": 3,
@@ -23,87 +25,22 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.reptbattero.com/news/rept-battero-signs-1-1-gwh-cell-sales-agreement-with-indias-spml-infra-limited/",
-   "title": "",
-   "source": "https://www.reptbattero.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "REPT BATTERO Signs 1.1 GWh Cell Sales Agreement with India’s SPML Infra Limited",
-   "published": "2026-12-24",
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "1.1 GWh",
-    "314Ah",
-    "2.5 GWh",
-    "5 GWh",
-    "1,000MWh",
-    "104.4 kWh",
-    "236 GWh",
-    "33.44 MWh",
-    "1 GWh"
-   ],
-   "topic": false,
-   "digest": "11474a68491a4575019fcca6aae040bd207e7858e26a167b520fa7cd14f04eab",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.reptbattero.com/news/rept-battero-and-hanwa-sign-1-gwh-energy-storage-product-sales-agreement/",
-   "title": "",
-   "source": "https://www.reptbattero.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "REPT BATTERO and Hanwa Sign 1 GWh Energy Storage Product Sales Agreement",
-   "published": "2026-12-21",
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "1 GWh",
-    "33.44 MWh",
-    "1.1 GWh"
-   ],
-   "topic": false,
-   "digest": "f759c3e3d2ebf73518b8b817c61be10c3587ee7920f0857e5defe691fca65a80",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.reptbattero.com/news/rept-battero-officially-unveils-greenhut-harnessing-green-energy-to-protect-biodiversity-in-shennongjia/",
-   "title": "",
-   "source": "https://www.reptbattero.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "REPT BATTERO Officially Unveils GreenHut: Harnessing Green Energy to Protect Biodiversity in Shennongjia",
-   "published": "2026-12-12",
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "43 kWh",
-    "314Ah",
-    "5,000 kWh",
-    "33.44 MWh",
-    "1.1 GWh"
-   ],
-   "topic": false,
-   "digest": "89b0b8a29f68fbe5c0e0d6f30c248aeb66f1174308177ff51e7e98d1033f4748",
-   "last_success": "2027-01-01"
-  },
-  {
    "url": "https://www.reptbattero.com/news/page/10/",
    "title": "10",
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "News",
+   "published": "2025-07-22",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "87a6131f29903ec257fcae9dd362f4ccaca3bbf6eee77b16c28e07e4ccbae9f0",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.reptbattero.com/news/page/11/",
@@ -111,8 +48,19 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "News",
+   "published": "2025-05-29",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "300MWh"
+   ],
+   "topic": false,
+   "digest": "006be8f727dad28b1fd04303d0463289002fd7327beb212dcd031efc239058b1",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.reptbattero.com/news/page/12/",
@@ -120,8 +68,19 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "News",
+   "published": "2025-04-11",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "392Ah"
+   ],
+   "topic": false,
+   "digest": "7f87623b5508483900250747dada05496b83f5f601b8364898448214d75fa585",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.reptbattero.com/news/page/13/",
@@ -229,6 +188,80 @@
    ],
    "topic": false,
    "digest": "bca4d0ecd989ea34a054292c29143768eb9d42be50289c543b37b24e829f1394",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.reptbattero.com/news/rept-battero-signs-1-1-gwh-cell-sales-agreement-with-indias-spml-infra-limited/",
+   "title": "",
+   "source": "https://www.reptbattero.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "REPT BATTERO Signs 1.1 GWh Cell Sales Agreement with India’s SPML Infra Limited",
+   "published": "2026-12-24",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1.1 GWh",
+    "314Ah",
+    "2.5 GWh",
+    "5 GWh",
+    "1,000MWh",
+    "104.4 kWh",
+    "236 GWh",
+    "33.44 MWh",
+    "1 GWh"
+   ],
+   "topic": false,
+   "digest": "11474a68491a4575019fcca6aae040bd207e7858e26a167b520fa7cd14f04eab",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.reptbattero.com/news/rept-battero-and-hanwa-sign-1-gwh-energy-storage-product-sales-agreement/",
+   "title": "",
+   "source": "https://www.reptbattero.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "REPT BATTERO and Hanwa Sign 1 GWh Energy Storage Product Sales Agreement",
+   "published": "2026-12-21",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1 GWh",
+    "33.44 MWh",
+    "1.1 GWh"
+   ],
+   "topic": false,
+   "digest": "f759c3e3d2ebf73518b8b817c61be10c3587ee7920f0857e5defe691fca65a80",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.reptbattero.com/news/rept-battero-officially-unveils-greenhut-harnessing-green-energy-to-protect-biodiversity-in-shennongjia/",
+   "title": "",
+   "source": "https://www.reptbattero.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "REPT BATTERO Officially Unveils GreenHut: Harnessing Green Energy to Protect Biodiversity in Shennongjia",
+   "published": "2026-12-12",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "43 kWh",
+    "314Ah",
+    "5,000 kWh",
+    "33.44 MWh",
+    "1.1 GWh"
+   ],
+   "topic": false,
+   "digest": "89b0b8a29f68fbe5c0e0d6f30c248aeb66f1174308177ff51e7e98d1033f4748",
    "last_success": "2027-01-01"
   }
  ]

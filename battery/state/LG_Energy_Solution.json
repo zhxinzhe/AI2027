@@ -2,5 +2,15 @@
  "day": "2027-01-01",
  "gap": 1,
  "last": null,
- "seen": {}
+ "seen": {
+  "https://www.lgensol.com/upload/file/download/LG_Energy_Solution_2025_ESG_Report_EN[5].pdf": {
+   "title": "ENG download",
+   "source": "https://www.lgensol.com/en/esg/report-performance",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "oversize",
+   "attempt": "2027-01-01"
+  }
+ }
 }

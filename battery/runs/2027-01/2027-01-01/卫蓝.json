@@ -1,10 +1,20 @@
 {
  "name": "卫蓝",
  "group": "国内电池",
- "sections": 0,
- "candidates": 0,
- "parsed": 0,
+ "priority": "focus",
+ "topic_pages": 2,
+ "sections": 2,
+ "candidates": 4,
+ "parsed": 2,
  "issues": [
+  [
+   "https://www.welion.tech/zh/news/",
+   "render_sparse_or_dynamic"
+  ],
+  [
+   "https://www.welion.tech/en/news/",
+   "render_sparse_or_dynamic"
+  ],
   [
    "https://www.solidstatelion.com/",
    "render_sparse_or_dynamic"
@@ -14,14 +24,83 @@
    "no_links"
   ]
  ],
- "checks": {},
+ "checks": {
+  "parsed": 2,
+  "short_body": 2
+ },
  "day": "2027-01-01",
- "gap": 1,
- "last": null,
+ "gap": 0,
+ "last": "2027-01-01",
  "entries": [
+  "https://www.welion.tech/zh/news/",
+  "https://www.welion.tech/en/news/",
   "https://www.solidstatelion.com/"
  ],
- "checked": [],
+ "checked": [
+  "https://www.welion.tech/zh/news/",
+  "https://www.welion.tech/en/news/"
+ ],
  "external": [],
- "items": []
+ "items": [
+  {
+   "url": "https://www.welion.tech/zh/research/",
+   "title": "固态电池产业化",
+   "source": "https://www.welion.tech/zh/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "bf6be900a2672fa2c02ab0d0ac564bbb423fcfd31ba82ef50870e254ba80a8f8",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.welion.tech/zh/manufacture/",
+   "title": "固态电池制造",
+   "source": "https://www.welion.tech/zh/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
+  },
+  {
+   "url": "https://www.welion.tech/en/research/",
+   "title": "Industrialization of solid-state battery",
+   "source": "https://www.welion.tech/en/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "af8771b62081292ebdd6eaf9f86e682c8db8a6378b92dfb8bb4330f104bb561a",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.welion.tech/en/manufacture/",
+   "title": "Solid-state battery manufacturing",
+   "source": "https://www.welion.tech/en/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
+  }
+ ]
 }

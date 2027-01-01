@@ -1,23 +1,47 @@
 {
  "name": "LG_Energy_Solution",
  "group": "海外及其他电池",
- "sections": 0,
- "candidates": 0,
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 4,
+ "candidates": 1,
  "parsed": 0,
  "issues": [
   [
-   "https://newsroom.lgensol.com/en/",
-   "ConnectionError"
+   "https://news.lgensol.com/",
+   "HTTP_403"
   ]
  ],
- "checks": {},
+ "checks": {
+  "oversize": 1
+ },
  "day": "2027-01-01",
  "gap": 1,
  "last": null,
  "entries": [
-  "https://newsroom.lgensol.com/en/"
+  "https://news.lgensol.com/",
+  "https://www.lgensol.com/en/company/rnd-status",
+  "https://www.lgensol.com/en/company/newsroom",
+  "https://www.lgensol.com/en/esg/report-performance",
+  "https://www.lgensol.com/en/investors/ir-financial"
  ],
- "checked": [],
+ "checked": [
+  "https://www.lgensol.com/en/company/rnd-status",
+  "https://www.lgensol.com/en/company/newsroom",
+  "https://www.lgensol.com/en/esg/report-performance",
+  "https://www.lgensol.com/en/investors/ir-financial"
+ ],
  "external": [],
- "items": []
+ "items": [
+  {
+   "url": "https://www.lgensol.com/upload/file/download/LG_Energy_Solution_2025_ESG_Report_EN[5].pdf",
+   "title": "ENG download",
+   "source": "https://www.lgensol.com/en/esg/report-performance",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "oversize",
+   "attempt": "2027-01-01"
+  }
+ ]
 }

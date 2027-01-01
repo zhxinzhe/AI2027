@@ -1,6 +1,8 @@
 {
  "name": "Ford",
  "group": "整车",
+ "priority": "standard",
+ "topic_pages": 0,
  "sections": 0,
  "candidates": 0,
  "parsed": 0,

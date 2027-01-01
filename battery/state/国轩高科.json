@@ -63,8 +63,8 @@
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "国轩高科",
    "published": null,
@@ -82,8 +82,8 @@
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "国轩高科",
    "published": null,
@@ -101,16 +101,38 @@
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
   },
   "https://www.gotion.com.cn/sustainable?id=7": {
    "title": "荣誉与认可",
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
   },
   "https://www.gotion.com.cn/newsInfo/1018": {
    "title": "国轩高科向零跑汽车交付第一亿支电芯，再签三年战略合作 2026-12-31 2026-12-31",

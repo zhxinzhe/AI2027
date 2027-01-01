@@ -1,13 +1,15 @@
 {
  "name": "住友金属矿山",
  "group": "材料",
+ "priority": "standard",
+ "topic_pages": 0,
  "sections": 2,
  "candidates": 16,
  "parsed": 3,
  "issues": [],
  "checks": {
   "parsed": 3,
-  "pending": 15
+  "pending": 16
  },
  "day": "2027-01-01",
  "gap": 0,
@@ -23,69 +25,22 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.smm.co.jp/news/release/2026/12/002234.html",
-   "title": "2026.12.9 サステナビリティ CDP2026「水セキュリティ」分野で、最高評価の「A」に初めて選定",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-12-09",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "CDP2026「水セキュリティ」分野で、最高評価の「A」に初めて選定",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "3a32b3c104da7235db1be36cc97713a205275dc2c8cb8f1833a8e4f09ab742c5",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/12/002228.html",
-   "title": "2026.12.1 事業・製品 貼り合わせSiC基板「SiCkrest」を使用したパワー半導体で最大11％の電力損失低減を確認",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-12-01",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "貼り合わせSiC基板「SiCkrest」を使用したパワー半導体で最大11％の電力損失低減を確認",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "175℃"
-   ],
-   "topic": false,
-   "digest": "3fa0482f0f6045d1c5cc02397026d88c49c7e7cb847260dfb7577e3eb362455e",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.smm.co.jp/news/release/2026/11/002226.html",
-   "title": "2026.11.30 サステナビリティ タガニートHPALニッケル社とコーラルベイニッケル社、フィリピン政府から計4つの賞を受賞",
-   "source": "https://www.smm.co.jp/news/",
-   "date": "2026-11-30",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "タガニートHPALニッケル社とコーラルベイニッケル社、フィリピン政府から計4つの賞を受賞",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "bcfe2fad3b717584843ae568963ec8f390a960be22cd62fc6656fbe9f3a5ecbe",
-   "last_success": "2027-01-01"
-  },
-  {
    "url": "https://www.smm.co.jp/news/release/2026/11/002224.html",
    "title": "2026.11.26 サステナビリティ 「PRIDE指標」最高位のゴールドに3年連続認定",
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-26",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "「PRIDE指標」最高位のゴールドに3年連続認定",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "57ca752ebf2ff1d50ce3e8691db8d27812054610d6aff119f308d70d6c46c1a6",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.smm.co.jp/news/release/2026/11/002223.html",
@@ -93,8 +48,22 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-24",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "豪州カルグーリー・ニッケル・プロジェクト グーンガリー・ハブの開発計画が進展",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%",
+    "45%",
+    "75%",
+    "80%"
+   ],
+   "topic": false,
+   "digest": "79a78f16b7dd6e083a965d09592286f4b3762b649d9d33ea7f746db523986652",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.smm.co.jp/news/release/2026/11/002220.html",
@@ -102,8 +71,17 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-24",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "自己株式の取得状況および取得終了に関するお知らせ",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "aacee5ef37f155ba1437d25853838d3f262945bfbbb1c2644493229910019300",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.smm.co.jp/news/release/2026/11/002212.html",
@@ -243,6 +221,71 @@
    "topic": false,
    "digest": "b5629d02433614509b11b3921bdc5508bfe0e462a95a1912dc9c71927089f0f3",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/12/002234.html",
+   "title": "2026.12.9 サステナビリティ CDP2026「水セキュリティ」分野で、最高評価の「A」に初めて選定",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-12-09",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "CDP2026「水セキュリティ」分野で、最高評価の「A」に初めて選定",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "3a32b3c104da7235db1be36cc97713a205275dc2c8cb8f1833a8e4f09ab742c5",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/12/002228.html",
+   "title": "2026.12.1 事業・製品 貼り合わせSiC基板「SiCkrest」を使用したパワー半導体で最大11％の電力損失低減を確認",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-12-01",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "貼り合わせSiC基板「SiCkrest」を使用したパワー半導体で最大11％の電力損失低減を確認",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "175℃"
+   ],
+   "topic": false,
+   "digest": "3fa0482f0f6045d1c5cc02397026d88c49c7e7cb847260dfb7577e3eb362455e",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/2026/11/002226.html",
+   "title": "2026.11.30 サステナビリティ タガニートHPALニッケル社とコーラルベイニッケル社、フィリピン政府から計4つの賞を受賞",
+   "source": "https://www.smm.co.jp/news/",
+   "date": "2026-11-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "タガニートHPALニッケル社とコーラルベイニッケル社、フィリピン政府から計4つの賞を受賞",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "bcfe2fad3b717584843ae568963ec8f390a960be22cd62fc6656fbe9f3a5ecbe",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.smm.co.jp/news/release/uploaded_files/20261124_PressRelease_2_JP.pdf",
+   "title": "自己株式の取得状況および取得終了に関するお知らせ",
+   "source": "https://www.smm.co.jp/news/release/2026/11/002220.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
   }
  ]
 }

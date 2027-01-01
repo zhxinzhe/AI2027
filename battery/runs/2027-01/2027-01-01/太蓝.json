@@ -1,13 +1,15 @@
 {
  "name": "太蓝",
  "group": "国内电池",
+ "priority": "focus",
+ "topic_pages": 0,
  "sections": 0,
  "candidates": 0,
  "parsed": 0,
  "issues": [
   [
-   "https://www.tailanbattery.com/",
-   "ConnectionError"
+   "https://www.ctlne.com/",
+   "SSLError"
   ]
  ],
  "checks": {},
@@ -15,7 +17,7 @@
  "gap": 1,
  "last": null,
  "entries": [
-  "https://www.tailanbattery.com/"
+  "https://www.ctlne.com/"
  ],
  "checked": [],
  "external": [],

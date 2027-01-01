@@ -20,7 +20,7 @@
    "date": "2026-07-09",
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
+   "check": "short_body",
    "attempt": "2027-01-01",
    "heading": "欣旺达全球新总部正式启用",
    "published": "2026-07-09"
@@ -31,7 +31,7 @@
    "date": "2026-10-22",
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
+   "check": "short_body",
    "attempt": "2027-01-01",
    "heading": "携手共进 向绿而行｜连云港港口集团与欣旺达签署合作框架协议",
    "published": "2026-10-22"
@@ -42,7 +42,7 @@
    "date": "2026-10-18",
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "可持续商业届“奥斯卡”！欣旺达入围2026年edie能源与技术大奖",
    "published": "2026-10-18"
@@ -53,7 +53,7 @@
    "date": "2026-10-17",
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "持证启航！欣旺达高倍率船用电池获得中国船级社型式认可",
    "published": "2026-10-17"

@@ -1,6 +1,8 @@
 {
  "name": "赣锋锂业",
  "group": "材料",
+ "priority": "standard",
+ "topic_pages": 1,
  "sections": 2,
  "candidates": 2,
  "parsed": 2,

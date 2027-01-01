@@ -1,6 +1,8 @@
 {
  "name": "杭可科技",
  "group": "设备",
+ "priority": "standard",
+ "topic_pages": 0,
  "sections": 2,
  "candidates": 1,
  "parsed": 0,

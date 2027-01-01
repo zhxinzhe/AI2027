@@ -1,6 +1,8 @@
 {
  "name": "Nissan",
  "group": "整车",
+ "priority": "standard",
+ "topic_pages": 2,
  "sections": 2,
  "candidates": 26,
  "parsed": 3,
@@ -61,7 +63,7 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://global.nissannews.com/en/releases/261203-01-e",
+   "url": "https://global.nissannews.com/en/releases/nissan-invests-one-point-four-billion-in-us-manufacturing-to-power-next-generation-suvs-trucks-and-hybrids",
    "title": "",
    "source": "https://global.nissannews.com/en/",
    "date": null,
@@ -69,23 +71,14 @@
    "event": "backfill",
    "check": "parsed",
    "attempt": "2027-01-01",
-   "heading": "All-new Nissan Elgrand named 2026-2027 Japan Car of the Year",
-   "published": "2026-12-03",
+   "heading": "Nissan invests $1.4 billion in U.S. manufacturing to power next-generation SUVs, trucks and hybrids",
+   "published": "2026-12-11",
    "route": "unconfirmed",
    "models": [],
    "values": [],
    "topic": false,
-   "digest": "91c858e09851a79158bd8e39e61bf8f297ce767a93d79cfb79dc9a8ce2107d61",
+   "digest": "ed35ae59cb6516c302417c5021e9ddda451a022fe2dc3b7c0f2bbd7044c22a3a",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/nissan-invests-one-point-four-billion-in-us-manufacturing-to-power-next-generation-suvs-trucks-and-hybrids",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
   },
   {
    "url": "https://global.nissannews.com/en/releases/nissan-expands-electrified-lineup-in-latin-america-with-two-new-models",
@@ -292,6 +285,24 @@
    "values": [],
    "topic": false,
    "digest": "6506d9081032665cecf5b0072ab8768aa952fc0f99d83638be21cacb3f1b94e7",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/261203-01-e",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "All-new Nissan Elgrand named 2026-2027 Japan Car of the Year",
+   "published": "2026-12-03",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "91c858e09851a79158bd8e39e61bf8f297ce767a93d79cfb79dc9a8ce2107d61",
    "last_success": "2027-01-01"
   }
  ]

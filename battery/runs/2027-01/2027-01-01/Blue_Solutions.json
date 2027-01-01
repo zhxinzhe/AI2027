@@ -1,6 +1,8 @@
 {
  "name": "Blue_Solutions",
  "group": "海外及其他电池",
+ "priority": "standard",
+ "topic_pages": 3,
  "sections": 2,
  "candidates": 23,
  "parsed": 3,
@@ -23,13 +25,153 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.blue-solutions.com/wp-content/uploads/2025/02/pr-2023-37-bluesolutions-and-foxconn-collaborate-on-tomorrows-solid-state-battery.pdf",
+   "title": "DOWNLOAD",
+   "source": "https://www.blue-solutions.com/all-news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "c3369b4c5edb5c89d64a9af4c2ae9e44bbe0c7053b78c0305853a3247b513334",
+    "pages": 2,
+    "hashes": [
+     "331bcd178f5e669a39e87f5f3df890f08bc1caa52bf18f5db76c0a175cacfd00",
+     "ca5446464832eac53a58f7b4bfe2b7cd6e27cf528da8aa26d0f697f36a8259e5"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": [
+     1,
+     2
+    ]
+   },
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "8.7%",
+    "40%"
+   ],
+   "topic": true,
+   "digest": "e4ddb8fb8cac8c0283ca917484680351e362cec6a22868c384530024c6418998",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.blue-solutions.com/products/specifications/",
+   "title": "Discover Solid-State Batteries",
+   "source": "https://www.blue-solutions.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "GEN4 SOLID-STATE Specifications Targeted Properties with Differentiating Characterictics",
+   "published": "2025-01-16",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "10Ah",
+    "70%",
+    "40°C"
+   ],
+   "topic": true,
+   "digest": "4cc40aeaa95778f6e1744f575cf7e0cc5f5542a7007f2e07d1f3fca6e67e0c1f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.blue-solutions.com/blue-solutions-the-french-champion-of-solid-state-batteries/",
+   "title": "Blue Solutions: The French Champion of Solid-State Batteries",
+   "source": "https://www.blue-solutions.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Blue Solutions: The French Champion of Solid-State Batteries",
+   "published": "2026-02-23",
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "50%",
+    "70%"
+   ],
+   "topic": true,
+   "digest": "eea7ea3219a27aebd413e610106294625b7221c6983e8e46b7441f4b644da6ee",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.blue-solutions.com/scaling-solid-state-batteries-blue-solutions-ceo-on-china-collaboration-and-the-next-battery-breakthrough/",
+   "title": "Scaling solid-state batteries : Blue Solutions’ CEO on China collaboration and the next battery breakthrough",
+   "source": "https://www.blue-solutions.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.blue-solutions.com/blue-solutions-and-avl-launch-complete-joint-safety-program-to-prepare-next-generation-solid-state-cell-technology-scale-up/",
+   "title": "Blue Solutions and AVL Launch Complete Joint Safety Program to Prepare Next Generation Solid-State Cell Technology Scale Up",
+   "source": "https://www.blue-solutions.com/all-news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.blue-solutions.com/strategic-partnership-moving-forward-on-next-generation-solid-state-batteries-manufacturing-between-putailai-and-blue-solutions/",
+   "title": "Strategic partnership: moving forward on next-generation solid-state batteries manufacturing between Putailai and Blue Solutions.",
+   "source": "https://www.blue-solutions.com/all-news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.blue-solutions.com/blue-solutions-joins-forces-with-the-cnrs-the-college-de-france-and-sorbonne-university-to-develop-the-next-generation-of-solid-state-batteries/",
+   "title": "Blue Solutions joins forces with the CNRS, the Collège de France and Sorbonne University to develop the next generation of solid-state batteries",
+   "source": "https://www.blue-solutions.com/all-news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.blue-solutions.com/blue-solutions-will-produce-the-solid-state-batteries-of-the-future-in-france/",
+   "title": "Blue Solutions will produce the solid-state batteries of the future in France",
+   "source": "https://www.blue-solutions.com/all-news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.blue-solutions.com/blue-solutions-and-foxconn-collaborate-on-tomorrows-solid-state-battery/",
+   "title": "Blue Solutions and Foxconn collaborate on tomorrow’s solid-state battery",
+   "source": "https://www.blue-solutions.com/all-news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.blue-solutions.com/switzerland-blue-solutions-signs-a-collaboration-agreement-with-bfh-on-solid-state-lithium-battery-data/",
+   "title": "Switzerland: Blue Solutions signs a collaboration agreement with BFH on solid-state lithium battery data",
+   "source": "https://www.blue-solutions.com/all-news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.blue-solutions.com/wp-content/uploads/2026/05/pr-2026-04-blue-solutions-and-avl-launch-complete-joint-safety-program-to-prepare-next-generation-solid-state-cell-technology-scale-up.pdf",
    "title": "DOWNLOAD",
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "e19739c62bf404c1a4174ba675a0284ce601472ebf820947fa09a815985f42a4",
@@ -63,8 +205,8 @@
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "e534d14f9ccc8e69dbc9d8b72462127a3b5ad77c718f88389902cc8adcbf265b",
@@ -94,8 +236,8 @@
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "55c28302c648fa3dd276215fdcc048aba5756757f3adaaec105a54a5212e2fff",
@@ -124,102 +266,12 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://www.blue-solutions.com/wp-content/uploads/2025/02/pr-2023-37-bluesolutions-and-foxconn-collaborate-on-tomorrows-solid-state-battery.pdf",
-   "title": "DOWNLOAD",
-   "source": "https://www.blue-solutions.com/all-news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.blue-solutions.com/products/specifications/",
-   "title": "Discover Solid-State Batteries",
-   "source": "https://www.blue-solutions.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.blue-solutions.com/blue-solutions-the-french-champion-of-solid-state-batteries/",
-   "title": "Blue Solutions: The French Champion of Solid-State Batteries",
-   "source": "https://www.blue-solutions.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.blue-solutions.com/scaling-solid-state-batteries-blue-solutions-ceo-on-china-collaboration-and-the-next-battery-breakthrough/",
-   "title": "Scaling solid-state batteries : Blue Solutions’ CEO on China collaboration and the next battery breakthrough",
-   "source": "https://www.blue-solutions.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.blue-solutions.com/blue-solutions-and-avl-launch-complete-joint-safety-program-to-prepare-next-generation-solid-state-cell-technology-scale-up/",
-   "title": "Blue Solutions and AVL Launch Complete Joint Safety Program to Prepare Next Generation Solid-State Cell Technology Scale Up",
-   "source": "https://www.blue-solutions.com/all-news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.blue-solutions.com/strategic-partnership-moving-forward-on-next-generation-solid-state-batteries-manufacturing-between-putailai-and-blue-solutions/",
-   "title": "Strategic partnership: moving forward on next-generation solid-state batteries manufacturing between Putailai and Blue Solutions.",
-   "source": "https://www.blue-solutions.com/all-news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.blue-solutions.com/blue-solutions-joins-forces-with-the-cnrs-the-college-de-france-and-sorbonne-university-to-develop-the-next-generation-of-solid-state-batteries/",
-   "title": "Blue Solutions joins forces with the CNRS, the Collège de France and Sorbonne University to develop the next generation of solid-state batteries",
-   "source": "https://www.blue-solutions.com/all-news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.blue-solutions.com/blue-solutions-will-produce-the-solid-state-batteries-of-the-future-in-france/",
-   "title": "Blue Solutions will produce the solid-state batteries of the future in France",
-   "source": "https://www.blue-solutions.com/all-news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.blue-solutions.com/blue-solutions-and-foxconn-collaborate-on-tomorrows-solid-state-battery/",
-   "title": "Blue Solutions and Foxconn collaborate on tomorrow’s solid-state battery",
-   "source": "https://www.blue-solutions.com/all-news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.blue-solutions.com/switzerland-blue-solutions-signs-a-collaboration-agreement-with-bfh-on-solid-state-lithium-battery-data/",
-   "title": "Switzerland: Blue Solutions signs a collaboration agreement with BFH on solid-state lithium battery data",
-   "source": "https://www.blue-solutions.com/all-news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
-  },
-  {
    "url": "https://www.blue-solutions.com/wp-content/uploads/2026/10/blue-solutions-one-pager-gen4-13.pdf",
    "title": "DOWNLOAD",
    "source": "https://www.blue-solutions.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -228,7 +280,7 @@
    "source": "https://www.blue-solutions.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -237,7 +289,7 @@
    "source": "https://www.blue-solutions.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -246,7 +298,7 @@
    "source": "https://www.blue-solutions.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -255,7 +307,7 @@
    "source": "https://www.blue-solutions.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -264,7 +316,7 @@
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -273,7 +325,7 @@
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -282,7 +334,7 @@
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -291,7 +343,7 @@
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -300,7 +352,7 @@
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   }
  ]

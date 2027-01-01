@@ -63,8 +63,8 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-12-09",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "CDP2026「水セキュリティ」分野で、最高評価の「A」に初めて選定",
    "published": null,
@@ -80,8 +80,8 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-12-01",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "貼り合わせSiC基板「SiCkrest」を使用したパワー半導体で最大11％の電力損失低減を確認",
    "published": null,
@@ -99,8 +99,8 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-30",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "タガニートHPALニッケル社とコーラルベイニッケル社、フィリピン政府から計4つの賞を受賞",
    "published": null,
@@ -116,24 +116,56 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-26",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "「PRIDE指標」最高位のゴールドに3年連続認定",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "57ca752ebf2ff1d50ce3e8691db8d27812054610d6aff119f308d70d6c46c1a6",
+   "last_success": "2027-01-01"
   },
   "https://www.smm.co.jp/news/release/2026/11/002223.html": {
    "title": "2026.11.24 事業・製品 豪州カルグーリー・ニッケル・プロジェクト グーンガリー・ハブの開発計画が進展",
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-24",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "豪州カルグーリー・ニッケル・プロジェクト グーンガリー・ハブの開発計画が進展",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%",
+    "45%",
+    "75%",
+    "80%"
+   ],
+   "topic": false,
+   "digest": "79a78f16b7dd6e083a965d09592286f4b3762b649d9d33ea7f746db523986652",
+   "last_success": "2027-01-01"
   },
   "https://www.smm.co.jp/news/release/2026/11/002220.html": {
    "title": "2026.11.24 株主・投資家 自己株式の取得状況および取得終了に関するお知らせ",
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-24",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "自己株式の取得状況および取得終了に関するお知らせ",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "aacee5ef37f155ba1437d25853838d3f262945bfbbb1c2644493229910019300",
+   "last_success": "2027-01-01"
   },
   "https://www.smm.co.jp/news/release/2026/11/002212.html": {
    "title": "2026.11.10 株主・投資家 2026年度（2027年3月期）第2四半期決算短信",
@@ -206,6 +238,14 @@
    "first": "2027-01-01",
    "check": "pending",
    "event": "known"
+  },
+  "https://www.smm.co.jp/news/release/uploaded_files/20261124_PressRelease_2_JP.pdf": {
+   "title": "自己株式の取得状況および取得終了に関するお知らせ",
+   "source": "https://www.smm.co.jp/news/release/2026/11/002220.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
   }
  }
 }

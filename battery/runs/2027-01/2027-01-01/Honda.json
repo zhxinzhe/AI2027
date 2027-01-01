@@ -1,13 +1,15 @@
 {
  "name": "Honda",
  "group": "整车",
+ "priority": "standard",
+ "topic_pages": 0,
  "sections": 2,
  "candidates": 23,
  "parsed": 3,
  "issues": [],
  "checks": {
   "parsed": 3,
-  "pending": 20
+  "pending": 177
  },
  "day": "2027-01-01",
  "gap": 0,
@@ -23,67 +25,39 @@
  "external": [],
  "items": [
   {
-   "url": "https://global.honda/en/newsroom/news/2026/c261210beng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "Honda Motor Co., Ltd. Announces New President",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "b824a66359cc6c8adbf22691637f8ac777d0371f8754526be417d091a087b04b",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/c261210aeng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "Notice Concerning Changes in Representative Executive Officers and Related Changes in Directors",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "498200eeeeba76d1cdd8e6600975d4fcd4344eee77adac005e71f4a473072cf3",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://global.honda/en/topics/2026/c_2026-12-05eng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "Honda to Hold Official e-Motorsports Event “Honda Racing eMS 2026 Online Time Trial”",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "d0015bc9f0654e617da9c4377abd65640b92b70add358d5d27ab032c8373a9cb",
-   "last_success": "2027-01-01"
-  },
-  {
    "url": "https://global.honda/en/newsroom/news/2026/c261127eng.html",
    "title": "",
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Production, Sales and Export Results for October 2026",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "94.5%",
+    "99.8%",
+    "98.7%",
+    "118.8%",
+    "118.5%",
+    "72.4%",
+    "63.4%",
+    "104.9%",
+    "110.3%",
+    "97.2%",
+    "152.4%",
+    "198.7%",
+    "239.8%",
+    "116.4%",
+    "176.3%",
+    "127.8%"
+   ],
+   "topic": false,
+   "digest": "04185df11d081142ace4c500b9c21e8c0cd2b868297ff32a50bbbb65725fe1dc",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://global.honda/en/newsroom/news/2026/4261120eng.html",
@@ -91,8 +65,17 @@
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Honda Presents World Premiere of All-new Avancier SUV",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "9508a91d8a44d8382ae284e061a853b27369d67c779b2bede5f405d39decb891",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
@@ -100,8 +83,17 @@
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Financial Results",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "96ac67698d98189a9ba41f2cb50528b7d085a2f3f2773d644d9b72838d9df069",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://global.honda/en/newsroom/news/2026/c261110ceng.html",
@@ -299,6 +291,1473 @@
    "topic": true,
    "digest": "45ed9a9f7195f99d1cbf1468d6841cb50a644b24b486ff37d168d94b99293002",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261210beng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "Honda Motor Co., Ltd. Announces New President",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b824a66359cc6c8adbf22691637f8ac777d0371f8754526be417d091a087b04b",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261210aeng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "Notice Concerning Changes in Representative Executive Officers and Related Changes in Directors",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "498200eeeeba76d1cdd8e6600975d4fcd4344eee77adac005e71f4a473072cf3",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.honda/en/topics/2026/c_2026-12-05eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "Honda to Hold Official e-Motorsports Event “Honda Racing eMS 2026 Online Time Trial”",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d0015bc9f0654e617da9c4377abd65640b92b70add358d5d27ab032c8373a9cb",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/016/linkList/0/link/FYE202703_2Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/016/linkList/00/link/FYE202703_2Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/016/linkList/03/link/FYE202703_2Q_financial_presentation_script_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/016/linkList/01/link/FYE202703_2Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/016/linkList/05/link/FYE202703_2Q_financial_minutes_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/015/linkList/0/link/FYE202703_1Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/015/linkList/00/link/FYE202703_1Q_financial_presentation_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/015/linkList/03/link/FYE202703_1Q_financial_presentation_script_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/015/linkList/01/link/FYE202703_1Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/015/linkList/04/link/FYE202703_1Q_financial_minutes_en_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/018/linkList/01/link/FYE202603_4Q_financial_result_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/018/linkList/03/link/FYE202603_4Q_financial_presentation_e_3.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/018/linkList/04/link/FYE202603_4Q_financial_presentation_script_e_3.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/018/linkList/05/link/FYE202603_4Q_financial_reference_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/018/linkList/0/link/0312_Media%20Briefing%20_Presentation_je.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/018/linkList/00/link/20260312_minutes_en.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/017/linkList/0/link/FYE202603_3Q_financial_result_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/017/linkList/00/link/FYE202603_3Q_financial_presentation_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/017/linkList/03/link/FYE202603_3Q_financial_presentation_script_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/017/linkList/01/link/FYE202603_3Q_financial_reference_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/017/linkList/04/link/FYE202603_3Q_financial_minutes_en_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/016/linkList/0/link/FYE202603_2Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/016/linkList/00/link/FYE202603_2Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/016/linkList/03/link/FYE202603_2Q_financial_presentation_script_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/016/linkList/01/link/FYE202603_2Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/016/linkList/04/link/FYE202603_2Q_financial_minutes_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/015/linkList/0/link/FYE202603_1Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/015/linkList/00/link/FYE202603_1Q_financial_presentation_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/015/linkList/03/link/FYE202603_1Q_financial_presentation_script_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/015/linkList/01/link/FYE202603_1Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/08/teaserItems3/015/linkList/04/link/FYE202603_1Q_financial_minutes_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/011/linkList/0/link/FYE202503_4Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/011/linkList/00/link/FYE202503_4Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/011/linkList/03/link/FYE202503_4Q_financial_presentation_script_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/011/linkList/01/link/FYE202503_4Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/011/linkList/04/link/FYE202503_4Q_financial_minutes_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/010/linkList/0/link/FYE202503_3Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/010/linkList/00/link/FYE202503_3Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/010/linkList/03/link/FYE202503_3Q_financial_presentation_script_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/010/linkList/01/link/FYE202503_3Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/010/linkList/04/link/FYE202503_3Q_financial_minutes_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/04/linkList/0/link/FYE202503_2Q_financial_result_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/04/linkList/00/link/FYE202503_2Q_financial_presentation_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/04/linkList/03/link/FYE202503_2Q_financial_presentation_script_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/04/linkList/01/link/FYE202503_2Q_financial_reference_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/04/linkList/04/link/FYE202503_2Q_financial_minutes_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/02/linkList/0/link/FYE202503_1Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/02/linkList/00/link/FYE202503_1Q_financial_presentation_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/02/linkList/03/link/FYE202503_1Q_financial_presentation_script_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/02/linkList/01/link/FYE202503_1Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/07/teaserItems3/02/linkList/04/link/FYE202503_1Q_financial_minutes_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/06/linkList/0/link/FY202403_4Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/06/linkList/00/link/FY202403_4Q_financial_presentation_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/06/linkList/01/link/FY202403_4Q_financial_presentation_script_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/06/linkList/02/link/FY202403_4Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/06/linkList/03/link/FY202403_4Q_financial_minutes_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/04/linkList/0/link/FY202403_3Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/04/linkList/00/link/FY202403_3Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/04/linkList/01/link/FY202403_3Q_financial_presentation_script_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/04/linkList/02/link/FY202403_3Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/04/linkList/03/link/FY202403_3Q_financial_minutes_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/00/linkList/0/link/FY202403_2Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/00/linkList/00/link/FY202403_2Q_financial_presentation_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/00/linkList/01/link/FY202403_2Q_financial_presentation_script_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/00/linkList/02/link/FY202403_2Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/00/linkList/03/link/FY202403_2Q_financial_minutes_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/02/linkList/0/link/FY202403_1Q_financial_result_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/02/linkList/00/link/FY202403_1Q_financial_presentation_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/02/linkList/01/link/FY202403_1Q_financial_reference_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/0/teaserItems3/02/linkList/02/link/FY202403_1Q_financial_minutes_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/00/linkList/0/link/FY202303_4Q_financial_result_e_4.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/00/linkList/01/link/FY202303_4Q_financial_presentation_e_5.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/00/linkList/03/link/FY202303_4Q_financial_reference_e_3.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/02/linkList/0/link/FY202303_3Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/02/linkList/00/link/FY202303_3Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/02/linkList/01/link/FY202303_3Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/02/linkList/02/link/FY202303_3Q_financial_release_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/04/linkList/0/link/FY202303_2Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/04/linkList/00/link/FY202303_2Q_financial_presentation_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/04/linkList/01/link/FY202303_2Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/04/linkList/02/link/FY202303_2Q_financial_release_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/06/linkList/0/link/FY202303_1Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/06/linkList/00/link/FY202303_1Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/06/linkList/01/link/FY202303_1Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/00/teaserItems3/06/linkList/02/link/FY202303_1Q_financial_release_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/00/linkList/0/link/FY202203_4Q_financial_result_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/00/linkList/00/link/FY202203_4Q_financial_presentation_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/00/linkList/01/link/FY202303_4Q_financial_release_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/00/linkList/02/link/FY202203_4Q_financial_release_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/02/linkList/0/link/FY202203_3Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/02/linkList/00/link/FY202203_3Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/02/linkList/01/link/FY202203_3Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/02/linkList/02/link/FY202203_3Q_financial_release_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/04/linkList/0/link/FY202203_2Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/04/linkList/00/link/FY202203_2Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/04/linkList/01/link/FY202203_2Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/04/linkList/02/link/FY202203_2Q_financial_release_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/06/linkList/0/link/FY202203_1Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/06/linkList/00/link/FY202203_1Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/06/linkList/01/link/FY202203_1Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/01/teaserItems3/06/linkList/02/link/FY202203_1Q_financial_release_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/00/linkList/0/link/FY202103_4Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/00/linkList/00/link/FY202103_4Q_financial_presentation_e_3.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/00/linkList/01/link/FY202103_4Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/00/linkList/02/link/FY202103_4Q_financial_release_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/02/linkList/0/link/FY202103_3Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/02/linkList/00/link/FY202103_3Q_financial_presentation_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/02/linkList/01/link/FY202103_3Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/02/linkList/02/link/FY202103_3Q_financial_release_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/04/linkList/0/link/FY202103_2Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/04/linkList/00/link/FY202103_2Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/04/linkList/01/link/FY202103_2Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/04/linkList/02/link/FY202103_2Q_financial_release_3_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/06/linkList/0/link/FY202103_1Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/06/linkList/00/link/FY202103_1Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/06/linkList/01/link/FY202103_1Q_financial_reference_2_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/02/teaserItems3/06/linkList/02/link/FY202103_1Q_financial_release_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/03/teaserItems3/00/linkList/0/link/FY202003_4Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/03/teaserItems3/00/linkList/00/link/FY202003_4Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/03/teaserItems3/00/linkList/01/link/FY202003_4Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/03/teaserItems3/02/linkList/0/link/FY202003_3Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/03/teaserItems3/02/linkList/00/link/FY202003_3Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/03/teaserItems3/02/linkList/01/link/FY202003_3Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/03/teaserItems3/04/linkList/0/link/FY202003_2Q_financial_result_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/03/teaserItems3/04/linkList/00/link/FY202003_2Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/03/teaserItems3/04/linkList/01/link/FY202003_2Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/03/teaserItems3/06/linkList/0/link/FY202003_1Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/03/teaserItems3/06/linkList/00/link/FY202003_1Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/03/teaserItems3/06/linkList/01/link/FY202003_1Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/00/linkList/0/link/FY201903_4Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/00/linkList/00/link/FY201903_4Q_financial_presentation_e_3.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/00/linkList/01/link/FY201903_4Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/02/linkList/0/link/FY201903_3Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/02/linkList/00/link/FY201903_3Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/02/linkList/01/link/FY201903_3Q_financial_reference_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/04/linkList/0/link/FY201903_2Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/04/linkList/00/link/FY201903_2Q_financial_presentation_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/04/linkList/01/link/FY201903_2Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/06/linkList/0/link/FY201903_1Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/06/linkList/00/link/FY201903_1Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/06/linkList/01/link/FY201903_1Q_financial_presentation_e_1.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/04/teaserItems3/06/linkList/02/link/FY201903_1Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/05/teaserItems3/00/linkList/0/link/FY201803_4Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/05/teaserItems3/00/linkList/00/link/FY201803_4Q_financial_presentation_e_7.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/05/teaserItems3/00/linkList/01/link/FY201803_4Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/05/teaserItems3/02/linkList/0/link/FY201803_3Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/05/teaserItems3/02/linkList/00/link/FY201803_3Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/05/teaserItems3/02/linkList/01/link/FY201803_3Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/05/teaserItems3/04/linkList/0/link/FY201803_2Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/05/teaserItems3/04/linkList/00/link/FY201803_2Q_financial_presentation_e_2.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/05/teaserItems3/04/linkList/01/link/FY201803_2Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/05/teaserItems3/06/linkList/0/link/FY201803_1Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/05/teaserItems3/06/linkList/00/link/FY201803_1Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/main/05/teaserItems3/06/linkList/01/link/FY201803_1Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/archive1/main/0110/teaserItems3/00/linkList/00/link/FY201703_4Q_financial_result_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/archive1/main/0110/teaserItems3/00/linkList/01/link/FY201703_4Q_financial_presentation_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://global.honda/en/investors/library/financialresult/archive1/main/0110/teaserItems3/00/linkList/02/link/FY201703_4Q_financial_reference_e.pdf",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
   }
  ]
 }

@@ -17,7 +17,7 @@
    "models": [],
    "values": [],
    "topic": true,
-   "digest": "f7745cec6e937af3988dac65a1cdcf34f27a576c637eb64a4561676fbcf546e4",
+   "digest": "c1da928baf4d83c302b14f989eb7e3d5a354d0d0a44db6078139731c2aeb9304",
    "last_success": "2027-01-01"
   },
   "https://www.putailai.com/news/data_86.html": {
@@ -34,7 +34,7 @@
    "models": [],
    "values": [],
    "topic": true,
-   "digest": "f6a9305609735d4c62d63b3a350226ef0c8b85a338e565c5cc5b511d86e026db",
+   "digest": "6556f2ea725823121f5ed59b88e2ac2f15fd228bb99d634865db9471f33e250c",
    "last_success": "2027-01-01"
   },
   "https://www.putailai.com/news/data_95.html": {
@@ -59,8 +59,8 @@
    "source": "https://www.putailai.com/",
    "date": "2023-11-06",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻动态",
    "published": null,
@@ -76,8 +76,17 @@
    "source": "https://www.putailai.com/",
    "date": "2023-11-06",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻动态",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f018df98df1a914ae6ea5949c28600fe71cfc90732d06192d606c169e2940d4d",
+   "last_success": "2027-01-01"
   },
   "https://www.putailai.com/news/data_81.html": {
    "title": "2023-10-25 璞泰来与宁德时代签订战略合作协议 为充分发挥业务的协同效应，实现资源共享、优势互补，就复合铜箔集流体 在新能源锂离子电池领域的应用，公司于 2023 年 10 月 9 日与宁德时代签订《战 略合作协议》，双方同意就复合铜箔集流体业务建立长期合作机制，共同开拓新能源海内外市场。 了解更多",

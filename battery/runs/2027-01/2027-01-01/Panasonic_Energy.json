@@ -1,23 +1,422 @@
 {
  "name": "Panasonic_Energy",
  "group": "海外及其他电池",
- "sections": 0,
- "candidates": 0,
- "parsed": 0,
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 5,
+ "candidates": 34,
+ "parsed": 8,
  "issues": [
+  [
+   "https://news.panasonic.com/global/press/",
+   "render_Error"
+  ],
   [
    "https://www.panasonic.com/global/energy/",
    "HTTP_403"
   ]
  ],
- "checks": {},
+ "checks": {
+  "parsed": 8,
+  "pending": 26
+ },
  "day": "2027-01-01",
- "gap": 1,
- "last": null,
+ "gap": 0,
+ "last": "2027-01-01",
  "entries": [
-  "https://www.panasonic.com/global/energy/"
+  "https://news.panasonic.com/global/",
+  "https://news.panasonic.com/global/press/",
+  "https://www.panasonic.com/global/energy/",
+  "https://news.panasonic.com/global/articles/search/category/all/recent",
+  "https://news.panasonic.com/global/articles/search/category/company/recent",
+  "https://news.panasonic.com/global/articles/search/category/people/recent"
  ],
- "checked": [],
+ "checked": [
+  "https://news.panasonic.com/global/",
+  "https://news.panasonic.com/global/press/",
+  "https://news.panasonic.com/global/articles/search/category/all/recent",
+  "https://news.panasonic.com/global/articles/search/category/company/recent",
+  "https://news.panasonic.com/global/articles/search/category/people/recent"
+ ],
  "external": [],
- "items": []
+ "items": [
+  {
+   "url": "https://news.panasonic.com/global/stories/19241",
+   "title": "Company Panasonic Group’s Logistics Reforms to Strengthen Its Management Foundation Dec 11, 2026",
+   "source": "https://news.panasonic.com/global/",
+   "date": "2026-12-11",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Panasonic Group’s Logistics Reforms to Strengthen Its Management Foundation",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ff7d038ae4167a6aceef355e8dea1c83bada25e1e8b43c7970fb961874eefd77",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/19208",
+   "title": "Products & Solutions Next-Generation Data Center Cooling in Europe: Behind the Scenes of Commercializing Liquid Cooling Systems Dec 04, 2026",
+   "source": "https://news.panasonic.com/global/",
+   "date": "2026-12-04",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Next-Generation Data Center Cooling in Europe: Behind the Scenes of Commercializing Liquid Cooling Systems",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "776c1e48578d038f2e6f45ed329ed3c07bfd17da61735f0ed3177ec0bb94defd",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261225-1",
+   "title": "Company Panasonic invests in Next-Generation Entertainment IP creator Yoyogi Animation Group through the Panasonic Kurashi Visionary Fund Dec 25, 2026",
+   "source": "https://news.panasonic.com/global/",
+   "date": "2026-12-25",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Panasonic invests in Next-Generation Entertainment IP creator Yoyogi Animation Group through the Panasonic Kurashi Visionary Fund",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "8c7fe8822f350c4ba719d4994ae07cc16713c03f1226130741cadc6798b03c9b",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261218-3",
+   "title": "Company Personnel Changes of Directors and Executive Officers of Panasonic Energy Dec 18, 2026",
+   "source": "https://news.panasonic.com/global/",
+   "date": "2026-12-18",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Personnel Changes of Directors and Executive Officers of Panasonic Energy",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "9c0184ab6356eab0da6323111ae8760adda391661b51846549b218537d29dbda",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/19166",
+   "title": "Panasonic Energy’s Growth Strategy and Contribution to AI Infrastructure Company",
+   "source": "https://news.panasonic.com/global/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Panasonic Energy’s Growth Strategy and Contribution to AI Infrastructure",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "728b4b2c1f224bd5f7b809115f180bd55184933a5a558fd2a3d1fc1c5a11eaa9",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/19173",
+   "title": "Q2 FY2027 Financial Results Key Points: Record-High 2Q Profit, Upward Revision to Full-Year Forecast, and FY2029 Target to Be Achieved Two Years Ahead of Schedule Company",
+   "source": "https://news.panasonic.com/global/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Q2 FY2027 Financial Results Key Points: Record-High 2Q Profit, Upward Revision to Full-Year Forecast, and FY2029 Target to Be Achieved Two Years Ahead of Schedule",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "3b016a68163b68eed29eec31a81501ac939f593d2b9d152f67b5179af1225148",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/19027",
+   "title": "Konosuke Matsushita “Make Collective Wisdom the Power to Grow”—Stories Behind Panasonic History Episode 10 Company",
+   "source": "https://news.panasonic.com/global/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Konosuke Matsushita “Make Collective Wisdom the Power to Grow”—Stories Behind Panasonic History Episode 10",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "aa0fa7618b53907a74d256d911549da3284e1bec59328451b09fa565b1cb4a47",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/19026",
+   "title": "Dialog Between Outside Directors: The Board of Directors That Formulated the Group Growth Strategy—Shinobu Matsui x Junko Seto Company",
+   "source": "https://news.panasonic.com/global/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Dialog Between Outside Directors: The Board of Directors That Formulated the Group Growth Strategy—Shinobu Matsui x Junko Seto",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2b4fedef72e71a885e5c8d2d8f54075273ac23d548e518ac0c85e65bbd170862",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261214-2",
+   "title": "1 Dec 14, 2026 Company Press Releases Panasonic Holdings Announces Personnel Changes Related to Executive Officers, Operating Company Presidents, and Others",
+   "source": "https://news.panasonic.com/global/",
+   "date": "2026-12-01",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261030-4",
+   "title": "2 Oct 30, 2026 Company Press Releases Panasonic Industry to Invest Approx. 92 Billion Yen in AI-related Business to Accelerate Growth",
+   "source": "https://news.panasonic.com/global/",
+   "date": "2026-10-02",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261015-1",
+   "title": "6 Oct 15, 2026 Sustainability Press Releases Panasonic launches pilot projects to collect and recycle used home appliances in Vietnam and the Philippines",
+   "source": "https://news.panasonic.com/global/",
+   "date": "2026-10-06",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261214-4",
+   "title": "4 Dec 14, 2026 Company Press Releases Panasonic Holdings Announces Withdrawal of Plan to List its Supply Chain Management Business",
+   "source": "https://news.panasonic.com/global/",
+   "date": "2026-12-04",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261201-3",
+   "title": "4 Dec 01, 2026 Company Press Releases Panasonic HD Announces Personnel Changes",
+   "source": "https://news.panasonic.com/global/",
+   "date": "2026-12-04",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261203-4",
+   "title": "5 Dec 03, 2026 Company Press Releases Panasonic Corporation Announces Personnel Changes",
+   "source": "https://news.panasonic.com/global/",
+   "date": "2026-12-05",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261215-3",
+   "title": "12/15/2026 Company Press Releases Kitakyushu City and Panasonic HD sign comprehensive partnership agreement to launch joint demonstration of Co-caring OS T",
+   "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
+   "date": "2026-12-15",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261214-6",
+   "title": "12/14/2026 Company Press Releases Growth Strategy of the Business & Social Operations Sector (Outline)",
+   "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
+   "date": "2026-12-14",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261214-8",
+   "title": "12/14/2026 Company Press Releases Notice Concerning Change of Representative Director (Additional Appointment)",
+   "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
+   "date": "2026-12-14",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261209-2",
+   "title": "12/9/2026 Company Press Releases Panasonic invests in US-based humanoid robot developer Noble Machines through the Panasonic Kurashi Visionary Fund Investm",
+   "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261207-2",
+   "title": "12/7/2026 Company Press Releases Panasonic Automotive Systems obtains third-party certification for ISO/SAE 21434, an international automotive cybersecurit",
+   "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261203-2",
+   "title": "12/3/2026 Company Press Releases Panasonic HD announces two papers accepted at NeurIPS 2026 Technology AI & Robotics R&D",
+   "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261202-3",
+   "title": "12/2/2026 Sustainability Press Releases Panasonic HD named to CDP2026 “A” List for both Climate Change and Water Security Panasonic GREEN IMPACT ESG Manage",
+   "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en261201-7",
+   "title": "12/1/2026 Company Press Releases Panasonic HVAC & CC Announces Personnel Change of Audit & Supervisory Board Member Solutions Area Air Conditioning Cold Ch",
+   "source": "https://news.panasonic.com/global/articles/search/category/company/recent",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/18842",
+   "title": "7/17/2026 Company Stories Group CHRO Tatsuo Kinoshita Shares Panasonic’s Approach to Human Capital Management: “Turning Human Potential into Business Stren",
+   "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
+   "date": "2026-07-17",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/18773",
+   "title": "7/3/2026 Company Stories Stories Behind Panasonic History Konosuke Matsushita “Take Ownership of Every Job”—Stories Behind Panasonic History Episode 09 Exe",
+   "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/18660",
+   "title": "5/11/2026 Company Stories Outside Director/UTokyo Professor × Group CTO: Panasonic’s New Value Creation Through Physical AI Executive Message Technology AI",
+   "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/18597",
+   "title": "5/7/2026 Company Stories Stories Behind Panasonic History Konosuke Matsushita “With a True Mission, We Can Sustain Our Journey”—Stories Behind Panasonic Hi",
+   "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/18461",
+   "title": "3/13/2026 Company Stories Stories Behind Panasonic History Konosuke Matsushita “Believe in Yourself and Others”—Stories Behind Panasonic History Episode 07",
+   "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
+   "date": "2026-03-13",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/press/en260220-2",
+   "title": "2/20/2026 People Press Releases Panasonic Industry Announces Personnel Changes of Directors and Executive Officers",
+   "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
+   "date": "2026-02-20",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/18369",
+   "title": "2/13/2026 Company Stories Stories Behind Panasonic History Konosuke Matsushita “With a Heart Willing to Learn, the World Becomes Your Teacher”—Stories Behi",
+   "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
+   "date": "2026-02-13",
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/17953",
+   "title": "1/9/2026 Company Stories Konosuke Matsushita “Starting Anew as a Humble Merchant”—Stories Behind Panasonic History Episode 05 Executive Message Konosuke Ma",
+   "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/stories/18259",
+   "title": "1/5/2026 Company Stories Group CEO New Year Message to Employees: 2026 as the “Year to Achieve a Turnaround to Our Growth Phase” Group CEO Executive Messag",
+   "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/articles/search/category/event-sponsorship/recent",
+   "title": "Sponsorship & Events",
+   "source": "https://news.panasonic.com/global/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/articles/search/category/products-solutions/recent",
+   "title": "Products & Solutions",
+   "source": "https://news.panasonic.com/global/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://news.panasonic.com/global/topics/19217",
+   "title": "12/4/2026 Company Topics Global Topic: Panasonic National Dealer Gathering 2026 reinforces commitment to lifelong partnerships Asia and Oceania Global Topi",
+   "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "candidate",
+   "check": "pending"
+  }
+ ]
 }

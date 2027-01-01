@@ -1,6 +1,8 @@
 {
  "name": "上汽",
  "group": "整车",
+ "priority": "standard",
+ "topic_pages": 2,
  "sections": 2,
  "candidates": 19,
  "parsed": 3,
@@ -23,8 +25,8 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.saicmotor.com/chinese/xwzx/xwk/2026/65866.shtml",
-   "title": "",
+   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66047.shtml",
+   "title": "上汽弄潮：瀚海扬帆，链通四海",
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
@@ -36,47 +38,18 @@
    "route": "mixed_or_liquid_review",
    "models": [],
    "values": [
-    "67.3%",
-    "54%",
-    "24.7%",
-    "177%",
-    "44%",
-    "127%",
-    "61.5%",
-    "58.3%",
-    "45.6%",
-    "33.2%",
-    "50%"
+    "52.6%",
+    "41.3%",
+    "23.9%",
+    "110%"
    ],
    "topic": true,
-   "digest": "64715f6586d971bfbd0dc89190a30f24dc0c9c3ef9567b98ddcbb825dbc31c89",
+   "digest": "9cfb173b550a8a3d0e77652ede9410441ca08eb3bb9b171c8b28d0dc1cff2080",
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66057.shtml",
-   "title": "",
-   "source": "https://www.saicmotor.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "上汽集团",
-   "published": null,
-   "route": "mixed_or_liquid_review",
-   "models": [],
-   "values": [
-    "36℃",
-    "40.2%",
-    "52.6%"
-   ],
-   "topic": true,
-   "digest": "fa6444628c63bb6d2e032f9d7e557315f13b7078dbc0b102325c9ce4998bea1c",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66052.shtml",
-   "title": "上汽大通TF7交付破百辆，携大众交通共塑申城品质出行新标杆",
+   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66042.shtml",
+   "title": "布局向深、动能向新，上汽全球化步入深耕期",
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
@@ -88,29 +61,22 @@
    "route": "unconfirmed",
    "models": [],
    "values": [
-    "33%"
+    "52.6%",
+    "23.6%",
+    "36.8%",
+    "23.9%",
+    "26.6%",
+    "83%",
+    "96%",
+    "48.1%",
+    "60%",
+    "61.5%",
+    "110%",
+    "90%"
    ],
    "topic": false,
-   "digest": "6277c81f52ab64eb9fb665864b25cc33d075b64be2ccb11a7cf9b17c0827862c",
+   "digest": "88b2a4d29e26e7bb6544a51111b499aad71849ba5b8a01a323519427a0961715",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66047.shtml",
-   "title": "上汽弄潮：瀚海扬帆，链通四海",
-   "source": "https://www.saicmotor.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66042.shtml",
-   "title": "布局向深、动能向新，上汽全球化步入深耕期",
-   "source": "https://www.saicmotor.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
   },
   {
    "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66040.shtml",
@@ -118,8 +84,28 @@
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "上汽集团",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "28.4%",
+    "52.6%",
+    "74.3%",
+    "5%",
+    "8%",
+    "2%",
+    "3%",
+    "36℃",
+    "23.9%",
+    "110%"
+   ],
+   "topic": true,
+   "digest": "3a703465e5415c6fa946f4c48ee8edc84ecb80f5fb6f04fdaae3f15beee6c518",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/12/1/FF0C6BDECF4C496BB5DBD89AF88D3355.pdf",
@@ -289,6 +275,78 @@
    ],
    "topic": false,
    "digest": "a15c9affe445974a4dbbbe923a914ecc6f1a99432798ba7147d913a121fa62c9",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/xwk/2026/65866.shtml",
+   "title": "",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "上汽集团",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "67.3%",
+    "54%",
+    "24.7%",
+    "177%",
+    "44%",
+    "127%",
+    "61.5%",
+    "58.3%",
+    "45.6%",
+    "33.2%",
+    "50%"
+   ],
+   "topic": true,
+   "digest": "64715f6586d971bfbd0dc89190a30f24dc0c9c3ef9567b98ddcbb825dbc31c89",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66057.shtml",
+   "title": "",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "上汽集团",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "36℃",
+    "40.2%",
+    "52.6%"
+   ],
+   "topic": true,
+   "digest": "fa6444628c63bb6d2e032f9d7e557315f13b7078dbc0b102325c9ce4998bea1c",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66052.shtml",
+   "title": "上汽大通TF7交付破百辆，携大众交通共塑申城品质出行新标杆",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "上汽集团",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "33%"
+   ],
+   "topic": false,
+   "digest": "6277c81f52ab64eb9fb665864b25cc33d075b64be2ccb11a7cf9b17c0827862c",
    "last_success": "2027-01-01"
   }
  ]

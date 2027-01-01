@@ -1,6 +1,6 @@
 {
  "day": "2027-01-01",
- "gap": 1,
+ "gap": 0,
  "last": "2027-01-01",
  "seen": {
   "https://www.dfmc.com.cn/dfmc/kjcx/xjdl/gtdc/index.html": {
@@ -8,7 +8,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -固态电池",
@@ -32,8 +32,8 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-22",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -中共中央政治局常务委员会召开会议",
    "published": null,
@@ -49,8 +49,8 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-18",
    "first": "2027-01-01",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -中央农村工作会议在京召开",
    "published": null,
@@ -67,7 +67,7 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "event": "known",
-   "check": "host_deferred",
+   "check": "pending",
    "attempt": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312181310157.html": {
@@ -76,7 +76,7 @@
    "date": "2026-12-15",
    "first": "2027-01-01",
    "event": "known",
-   "check": "host_deferred",
+   "check": "pending",
    "attempt": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312071382482.html": {
@@ -85,7 +85,7 @@
    "date": "2026-12-22",
    "first": "2027-01-01",
    "event": "known",
-   "check": "host_deferred",
+   "check": "pending",
    "attempt": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312034198217.html": {
@@ -93,23 +93,41 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-14",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -国务院国资委党委传达学习贯彻习近平总书记重要指示研究部署12.14会宁地震抗震救灾工作",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "6e20160df9f8c2a020c308870acbfe6e26c5773ad0bd317ebc00d1481848b1d0",
+   "last_success": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122311585969658.html": {
    "title": "国务院国资委党委传达学习中央经济工作会议精神 2026.12.12 12月11日，国务院国资委党委召开扩大会议，传达学习习近平总书记在中央经济工作会议上的重要讲话精神，...",
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-12",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -国务院国资委党委传达学习中央经济工作会议精神",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "225d7fb312b9099476de6eb33c12b153fd327f24eaee087082be5b06b8b631d5",
+   "last_success": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910190550886.html": {
    "title": "国务院国资委党委举办理论学习中心组集体学习暨厅局级干部研修班 12月4日至5日，国务院国资委党委举办理论学习中心组集体学习暨厅局级干部研修班，进一步深入学习贯彻党... 2026.12.06",
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-06",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910171239823.html": {
@@ -117,7 +135,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-03",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/30/article_2026123009210890095.html": {
@@ -125,7 +143,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-30",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/29/article_2026122910095869875.html": {
@@ -133,7 +151,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-29",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/29/article_2026122910095618538.html": {
@@ -141,7 +159,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-29",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/28/article_2026122809300250054.html": {
@@ -149,7 +167,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-28",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/28/article_2026122809270856030.html": {
@@ -157,7 +175,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-28",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/15/article_2026121510361927543.html": {
@@ -165,7 +183,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-15",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/14/article_2026121409123160562.html": {
@@ -173,7 +191,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-14",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/08/article_2026120809361173669.html": {
@@ -181,7 +199,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-08",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/04/article_2026120409434682529.html": {
@@ -189,7 +207,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-04",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/04/article_2026120410014041184.html": {
@@ -197,7 +215,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-01",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-10/08/article_2026100814080636036.html": {
@@ -205,7 +223,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-08-21",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-06/23/article_2026062321061943547.html": {
@@ -213,7 +231,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-06-09",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-06/23/article_2026062321043351489.html": {
@@ -221,7 +239,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-05-13",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-03/19/article_2026031912100999437.html": {
@@ -229,7 +247,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-03-05",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-03/29/article_0ceb8a166bc04f9fb917facf51c0f9ca.html": {
@@ -237,7 +255,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-02-02",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-03/29/article_f44d276aba5148758f59d960bf3d3d59.html": {
@@ -245,7 +263,7 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2025-05-30",
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312143775473.html": {
@@ -253,7 +271,7 @@
    "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312110543567.html": {
@@ -261,7 +279,7 @@
    "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910302415585.html": {
@@ -269,7 +287,7 @@
    "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910283696294.html": {
@@ -277,7 +295,7 @@
    "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

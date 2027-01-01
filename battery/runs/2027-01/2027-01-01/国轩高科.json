@@ -1,6 +1,8 @@
 {
  "name": "国轩高科",
  "group": "国内电池",
+ "priority": "standard",
+ "topic_pages": 1,
  "sections": 2,
  "candidates": 14,
  "parsed": 3,
@@ -41,53 +43,24 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://www.gotion.com.cn/sustainable?id=4",
-   "title": "可持续发展行动",
-   "source": "https://www.gotion.com.cn/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "国轩高科",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "35%"
-   ],
-   "topic": false,
-   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.gotion.com.cn/sustainable?id=5",
-   "title": "可持续发展动态",
-   "source": "https://www.gotion.com.cn/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-01",
-   "heading": "国轩高科",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "35%"
-   ],
-   "topic": false,
-   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
-   "last_success": "2027-01-01"
-  },
-  {
    "url": "https://www.gotion.com.cn/sustainable?id=6",
    "title": "报告与政策",
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.gotion.com.cn/sustainable?id=7",
@@ -95,8 +68,19 @@
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.gotion.com.cn/newsInfo/1018",
@@ -184,6 +168,46 @@
   {
    "url": "https://www.gotion.com.cn/sustainable?id=3",
    "title": "可持续发展治理",
+   "source": "https://www.gotion.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.gotion.com.cn/sustainable?id=4",
+   "title": "可持续发展行动",
+   "source": "https://www.gotion.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.gotion.com.cn/sustainable?id=5",
+   "title": "可持续发展动态",
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
