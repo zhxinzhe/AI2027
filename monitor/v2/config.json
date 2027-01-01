@@ -1,0 +1,23 @@
+{
+ "rss": {
+   "13":"https://www.bloomenergy.com/feed/",
+   "16":"https://nexceris.com/feed/",
+   "17":"https://wattfuelcell.com/feed/",
+   "21":"https://firstammonia.com/feed/",
+   "24":"https://www.topsoe.com/news/rss.xml",
+   "27":"https://reverion.com/feed/",
+   "31":"https://elcogen.com/feed/",
+   "32":"https://convion.fi/feed/"
+ },
+ "render": {
+   "11":"https://www.deltaww.com/en-US/investors",
+   "41":"https://www.doosanfuelcell.com/kr/ir/inve-0401/",
+   "44":"https://hdhydrogen.com/kr/news-room/list",
+   "47":"https://www.samchullyes.co.kr/news/news_iframe"
+ },
+ "pdf": {
+   "13":["https://www.bloomenergy.com/wp-content/uploads/bloom-energy-natural-gas-specification.pdf"],
+   "17":["https://wattfuelcell.com/wp-content/uploads/WATT-HOME-specifications-sheet.pdf"],
+   "23":["https://ceres.tech/media/rsrbfjhx/ceres-endura-fuel-cell-data-sheet-december-2026.pdf"]
+ }
+}
