@@ -240,7 +240,7 @@ def run_one(source):
     for u,old in reversed(list(seen.items())):
         if backlog>=3:break
         if urlsplit(u).netloc not in allowed:continue
-        if u in entries or old.get('last_success') or old.get('kind')=='pdf':continue
+        if u in entries or (old.get('last_success') and not old.get('image_only')) or old.get('kind')=='pdf':continue
         if old.get('attempt') and old['attempt']<(dt.date.fromisoformat(DAY)-dt.timedelta(days=14)).isoformat():continue
         offer(u,old['title'],old.get('date'),old['listed_at'],old['kind'])
         if u in entries:entries[u]['backfill']=True;backlog+=1
@@ -292,12 +292,13 @@ def run_one(source):
                 for field in ('image_only','ocr','ocr_error','image_url','values','published','related_match','detail_title','pdf','chars'):
                     now.pop(field,None)
                 if old.get('body_sha') and old['body_sha']!=body['body_sha']:event='body_changed'
-                now.update(body,last_success=DAY)
+                now.update(body)
+                if not body.get('image_only'):now['last_success']=DAY
                 check='image_only' if body.get('image_only') else 'parsed'
             except Exception as e:check=reason(e)
         if i in RELATED and not now.get('related_match') and not re.search(RELATED[i],x['title'],re.I):
             event='unmatched_affiliate'
-        if old and (not old.get('body_sha') or now['backfill']) and check=='parsed' and event=='known':event='detail_backfill'
+        if old and check=='parsed' and (now['backfill'] or old.get('image_only') or (not old.get('body_sha') and event=='known')):event='detail_backfill'
         if event in ('detail_backfill','new_candidate','retitled','body_changed') and u not in changes:changes.append(u)
         seen[u]=now
         results.append(dict(uid=scan.marker(k,u),url=u,event=event,check=check,**now))
