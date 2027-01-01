@@ -7,16 +7,133 @@
   "https://firstammonia.com/news/"
  ],
  "issues": [],
- "parsed": 2,
+ "parsed": 4,
  "candidates": 8,
+ "backlog": 0,
  "pdf_links": 0,
- "changes": [],
+ "changes": [
+  "https://firstammonia.com/topsoe-to-provide-ammonia-technology-for-first-ammonias-green-ammonia-project-in-texas/",
+  "https://firstammonia.com/first-ammonia-is-proud-to-partner-with-cox-group-usa/",
+  "https://firstammonia.com/first-ammonia-to-select-new-supplier-for-hydrogen-equipment/",
+  "https://firstammonia.com/worley-to-support-first-ammonia-in-delivering-electric-ammonia-project/"
+ ],
  "items": [
+  {
+   "uid": "cb8c3a30b6b1",
+   "url": "https://firstammonia.com/topsoe-to-provide-ammonia-technology-for-first-ammonias-green-ammonia-project-in-texas/",
+   "event": "detail_backfill",
+   "check": "parsed",
+   "title": "Topsoe to provide ammonia technology for First Ammonia’s green ammonia project in Texas",
+   "date": "2026-08-11",
+   "listed_at": "https://firstammonia.com/news/",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Topsoe to provide ammonia technology for First Ammonia’s green ammonia project in Texas",
+   "published": "2026-08-11",
+   "body_sha": "a372427142befc4f722d831db24416a68a088a8576f44c8b8e92e65149e2164d",
+   "chars": 3382,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "7e273fde56e8",
+   "url": "https://firstammonia.com/first-ammonia-is-proud-to-partner-with-cox-group-usa/",
+   "event": "detail_backfill",
+   "check": "parsed",
+   "title": "First Ammonia is proud to partner with Cox Group USA",
+   "date": "2026-05-12",
+   "listed_at": "https://firstammonia.com/",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "First Ammonia is proud to partner with Cox Group USA",
+   "published": "2026-05-12",
+   "body_sha": "ff445d294e43273fc674147293b731ef588f80c38b2244fc9bf1ce5327dd9da8",
+   "chars": 1075,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "e277a3a91923",
+   "url": "https://firstammonia.com/first-ammonia-to-select-new-supplier-for-hydrogen-equipment/",
+   "event": "detail_backfill",
+   "check": "parsed",
+   "title": "First Ammonia to select new supplier for hydrogen equipment",
+   "date": "2026-03-26",
+   "listed_at": "https://firstammonia.com/",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "First Ammonia to select new supplier for hydrogen equipment",
+   "published": "2026-03-26",
+   "body_sha": "5e7715d6766425cb90d9935b04810ca7edb7c262ca5b235507973f5899ce58e9",
+   "chars": 1164,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "200 MW"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "ea0605caf977",
+   "url": "https://firstammonia.com/worley-to-support-first-ammonia-in-delivering-electric-ammonia-project/",
+   "event": "detail_backfill",
+   "check": "parsed",
+   "title": "Worley to support First Ammonia in delivering electric ammonia project",
+   "date": "2025-01-27",
+   "listed_at": "https://firstammonia.com/",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Worley to support First Ammonia in delivering electric ammonia project",
+   "published": "2025-01-27",
+   "body_sha": "544a87e46cb47ccbdb494c7dc4c2034c00abdfd48c59159c3822579284e8779c",
+   "chars": 3470,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "30%",
+    "5 GW"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "8f842d9ba19f",
+   "url": "https://firstammonia.com/first-ammonia-series-b-advances-its-flagship-facility-in-victoria-texas-and-establishes-ties-to-asia/",
+   "event": "known",
+   "check": "pending",
+   "title": "First Ammonia Series B advances its flagship facility in Victoria, Texas and establishes ties to Asia",
+   "date": "2024-09-09",
+   "listed_at": "https://firstammonia.com/news/",
+   "kind": "article",
+   "backfill": false
+  },
+  {
+   "uid": "69d44bc68dc4",
+   "url": "https://firstammonia.com/first-ammonia-and-uniper-announced-cooperation-on-green-ammonia-project-in-texas/",
+   "event": "known",
+   "check": "pending",
+   "title": "First Ammonia and Uniper announced cooperation on green ammonia project in Texas",
+   "date": "2023-10-31",
+   "listed_at": "https://firstammonia.com/news/",
+   "kind": "article",
+   "backfill": false
+  },
   {
    "uid": "72680f475789",
    "url": "https://firstammonia.com/first-ammonias-texas-plant-reaches-another-milestone-with-the-launch-of-the-fabrication-of-the-first-100-mw-of-topsoe-solid-oxide-electrolyzers/",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "title": "First Ammonia’s Texas plant reaches another milestone with the launch of the fabrication of the first 100 MW of Topsoe solid oxide electrolyzers",
    "date": "2024-10-30",
    "listed_at": "https://firstammonia.com/news/",
@@ -34,13 +151,14 @@
     "500 MW",
     "5GW"
    ],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   {
    "uid": "c0ac8ca5169f",
    "url": "https://firstammonia.com/haldor-topsoe-and-aquamarine-enter-into-a-memorandum-of-understanding-with-the-purpose-of-building-a-green-ammonia-facility-based-on-soec-electrolysis/",
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "title": "Haldor Topsoe and Aquamarine enter into a Memorandum of Understanding with the purpose of building a green ammonia facility based on SOEC electrolysis",
    "date": "2021-03-18",
    "listed_at": "https://firstammonia.com/news/",
@@ -54,67 +172,8 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
-  },
-  {
-   "uid": "7e273fde56e8",
-   "url": "https://firstammonia.com/first-ammonia-is-proud-to-partner-with-cox-group-usa/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "First Ammonia is proud to partner with Cox Group USA",
-   "date": "2026-05-12",
-   "listed_at": "https://firstammonia.com/",
-   "kind": "article"
-  },
-  {
-   "uid": "e277a3a91923",
-   "url": "https://firstammonia.com/first-ammonia-to-select-new-supplier-for-hydrogen-equipment/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "First Ammonia to select new supplier for hydrogen equipment",
-   "date": "2026-03-26",
-   "listed_at": "https://firstammonia.com/",
-   "kind": "article"
-  },
-  {
-   "uid": "ea0605caf977",
-   "url": "https://firstammonia.com/worley-to-support-first-ammonia-in-delivering-electric-ammonia-project/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "Worley to support First Ammonia in delivering electric ammonia project",
-   "date": "2025-01-27",
-   "listed_at": "https://firstammonia.com/",
-   "kind": "article"
-  },
-  {
-   "uid": "cb8c3a30b6b1",
-   "url": "https://firstammonia.com/topsoe-to-provide-ammonia-technology-for-first-ammonias-green-ammonia-project-in-texas/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "Topsoe to provide ammonia technology for First Ammonia’s green ammonia project in Texas",
-   "date": "2026-08-11",
-   "listed_at": "https://firstammonia.com/news/",
-   "kind": "article"
-  },
-  {
-   "uid": "8f842d9ba19f",
-   "url": "https://firstammonia.com/first-ammonia-series-b-advances-its-flagship-facility-in-victoria-texas-and-establishes-ties-to-asia/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "First Ammonia Series B advances its flagship facility in Victoria, Texas and establishes ties to Asia",
-   "date": "2024-09-09",
-   "listed_at": "https://firstammonia.com/news/",
-   "kind": "article"
-  },
-  {
-   "uid": "69d44bc68dc4",
-   "url": "https://firstammonia.com/first-ammonia-and-uniper-announced-cooperation-on-green-ammonia-project-in-texas/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "First Ammonia and Uniper announced cooperation on green ammonia project in Texas",
-   "date": "2023-10-31",
-   "listed_at": "https://firstammonia.com/news/",
-   "kind": "article"
+   "last_success": "2027-01-01",
+   "backfill": false
   }
  ]
 }

@@ -14,7 +14,8 @@
    "topic": false,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://investor.equinix.com/news-events/press-releases/detail/1132/media-alert-equinix-to-speak-at-upcoming-investor": {
    "title": "MEDIA ALERT: Equinix to Speak at Upcoming Investor Conference",
@@ -30,31 +31,76 @@
    "topic": false,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://investor.equinix.com/news-events/press-releases/detail/1131/equinix-issues-2-5-billion-in-green-bonds-to-advance": {
    "title": "Equinix Issues €2.5 Billion in Green Bonds to Advance Sustainability Initiatives",
    "date": "2026-11-10",
    "listed_at": "https://investor.equinix.com/news-events/press-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Equinix Issues €2.5 Billion in Green Bonds to Advance Sustainability Initiatives",
+   "published": "2026-11-10",
+   "body_sha": "720c6a7615de4724234a1636019ebd0c5b45df1d2f7b1f64ac3a8c56dd108f63",
+   "chars": 4364,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://investor.equinix.com/news-events/press-releases/detail/1130/equinix-opens-sg6-in-singapore-expanding-ai-ready-capacity": {
    "title": "Equinix Opens SG6 in Singapore, Expanding AI-Ready Capacity in One of Asia-Pacific's Most Connected Markets",
    "date": "2026-11-06",
    "listed_at": "https://investor.equinix.com/news-events/press-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Equinix Opens SG6 in Singapore, Expanding AI-Ready Capacity in One of Asia-Pacific's Most Connected Markets",
+   "published": "2026-11-06",
+   "body_sha": "ad8559ab49da26aefa0f756fc00a1a7b37465712fb807c0bda126c262e8e7e53",
+   "chars": 7222,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://investor.equinix.com/news-events/press-releases/detail/1129/equinix-declares-quarterly-dividend-on-its-common-stock": {
    "title": "Equinix Declares Quarterly Dividend on Its Common Stock",
    "date": "2026-10-28",
    "listed_at": "https://investor.equinix.com/news-events/press-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Equinix Declares Quarterly Dividend on Its Common Stock",
+   "published": "2026-10-28",
+   "body_sha": "4c883350342e930843f02ec9d2c883d08936a42468b87fb30d4392e80555c3a5",
+   "chars": 1681,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://investor.equinix.com/news-events/press-releases/detail/1128/equinix-reports-third-quarter-results-and-raises-2026": {
    "title": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance",
    "date": "2026-10-28",
    "listed_at": "https://investor.equinix.com/news-events/press-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance",
+   "published": "2026-10-28",
+   "body_sha": "ad767ac82d8df0cfc5d12b057c72c4d23d25bc3bd43b44c0ea1c08cfdfb33e3e",
+   "chars": 35876,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   }
  }
 }

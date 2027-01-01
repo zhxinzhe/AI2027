@@ -6,15 +6,16 @@
    "listed_at": "https://adelan.co.uk/newgensofc/",
    "kind": "product",
    "attempt": "2027-01-01",
-   "detail_title": "Adelan |   NewGenSOFC",
-   "published": null,
    "body_sha": "6eab9ad5ce141b0dbdf9ce4e27a5478f1cc692c0ebfb6e54aec359a6bb86ed25",
-   "chars": 890,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "backfill": false,
+   "detail_title": "Adelan |   NewGenSOFC",
+   "published": null,
+   "chars": 890,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://adelan.co.uk/app/uploads/2024/11/ADELAN-MEDIA-Archive-2018-2024.pdf": {
    "title": "ADELAN MEDIA Archive 2018-2024 (PDF download)",
@@ -23,6 +24,12 @@
    "kind": "pdf",
    "attempt": "2027-01-01",
    "body_sha": "c05f9fc0285d0fea78f5bc169b6153a92fb11a1bd54dccc5223a93284c3e0acb",
+   "topic": true,
+   "files": [
+    "https://adelan.co.uk/app/uploads/2024/11/ADELAN-MEDIA-Archive-2018-2024.pdf"
+   ],
+   "last_success": "2027-01-01",
+   "backfill": false,
    "pdf": {
     "file_sha": "c05f9fc0285d0fea78f5bc169b6153a92fb11a1bd54dccc5223a93284c3e0acb",
     "pages": 94,
@@ -112,12 +119,7 @@
      39,
      40
     ]
-   },
-   "topic": true,
-   "files": [
-    "https://adelan.co.uk/app/uploads/2024/11/ADELAN-MEDIA-Archive-2018-2024.pdf"
-   ],
-   "last_success": "2027-01-01"
+   }
   }
  }
 }

@@ -14,44 +14,91 @@
    "topic": false,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://power.mhi.com/regions/emea/news/261104": {
    "title": "2026-11-04 【Mitsubishi Power EMEA】 Mitsubishi Power to deploy upgraded combustion technology for M701F gas turbines in major upgrade at Saltend Power Station",
    "date": "2026-11-04",
    "listed_at": "https://power.mhi.com/news",
    "kind": "article",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-01",
+   "backfill": false
   },
   "https://power.mhi.com/regions/amer/news/261022": {
    "title": "2026-10-23 【Mitsubishi Power Americas】 Mitsubishi Power Announces $490 Million Investment in Savannah Facility to Support Rising Power Generation Needs",
    "date": "2026-10-23",
    "listed_at": "https://power.mhi.com/news",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Mitsubishi Power Announces $490 Million Investment in Savannah Facility to Support Rising Power Generation Needs | Mitsubishi Power Americas, Inc.",
+   "published": "2026-10-23",
+   "body_sha": "086638cc0045b905e85b2efcc29f3e796c95895c51bd83461f66bb6f8c4564da",
+   "chars": 6216,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://power.mhi.com/news/261020.html": {
    "title": "2026-10-20 Mitsubishi Power Completes Retrofit of Darajat Geothermal Power Plant in Indonesia -- Power Output Increased by 8 MW, Commercial Operation Commenced --",
    "date": "2026-10-20",
    "listed_at": "https://power.mhi.com/news",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Mitsubishi Power Completes Retrofit of Darajat Geothermal Power Plant in Indonesia-- Power Output Increased by 8 MW, Commercial Operation Commenced -- | Mitsubishi Power",
+   "published": "2026-10-20",
+   "body_sha": "facb24c90c101862c67023a26b070ded3b3ae0733418fb0cd37a9135a9f8825d",
+   "chars": 508,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://power.mhi.com/news/260715.html": {
    "title": "2026-07-15 [ Press Release ] Entergy and MHI Group Outline Collaborative Partnership Designed to Accelerate Commercialization and Affordability Around CCS Solutions",
    "date": "2026-07-15",
    "listed_at": "https://power.mhi.com/news",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Entergy and MHI Group Outline Collaborative Partnership Designed to Accelerate Commercialization and Affordability Around CCS Solutions | Mitsubishi Power",
+   "published": "2026-07-15",
+   "body_sha": "facb24c90c101862c67023a26b070ded3b3ae0733418fb0cd37a9135a9f8825d",
+   "chars": 508,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://power.mhi.com/news/260713.html": {
    "title": "2026-07-13 [ Press Release ] Mitsubishi Power Receives Contract to Supply Boilers for Fuel Conversion Work at Existing Thermal Power Plants in Saudi Arabia -- Playing a Central Role in the Heavy Oil to Natural ",
    "date": "2026-07-13",
    "listed_at": "https://power.mhi.com/news",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Mitsubishi Power Receives Contract to Supply Boilers for Fuel Conversion Work at Existing Thermal Power Plants in Saudi Arabia-- Playing a Central Role in the Heavy Oil to Natural Gas Fuel Conversion Project -- | Mitsubi",
+   "published": "2026-07-13",
+   "body_sha": "facb24c90c101862c67023a26b070ded3b3ae0733418fb0cd37a9135a9f8825d",
+   "chars": 508,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://power.mhi.com/regions/amer/news/260515": {
    "title": "2026-05-15 [ Press Release ] 【Mitsubishi Power Americas】 Tallgrass and Mitsubishi Power Americas Announce Turbine Allocation for Cheyenne Power Hub",
    "date": "2026-05-15",
    "listed_at": "https://power.mhi.com/news",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   }
  }
 }

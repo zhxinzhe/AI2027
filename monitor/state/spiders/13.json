@@ -26,7 +26,8 @@
     "10 GW",
     "40 GW"
    ],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/bloom-energy-joins-nashville-firefighters-to-support-local-students-and-families-ahead-of-tennessee-vanderbilt-matchup/": {
    "title": "Bloom Energy Joins Nashville Firefighters to Support Local Students and Families Ahead of Tennessee-Vanderbilt Matchup",
@@ -42,7 +43,8 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/bloom-energy-supports-lincoln-fire-rescue-ahead-of-ohio-state-nebraska-matchup/": {
    "title": "Bloom Energy Supports Lincoln Fire & Rescue Ahead of Ohio State-Nebraska Matchup",
@@ -58,7 +60,8 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/time-names-bloom-energy-among-americas-top-manufacturers-of-2027/": {
    "title": "TIME Names Bloom Energy Among America’s Top Manufacturers of 2027",
@@ -74,187 +77,262 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/bloom-energy-supports-louisiana-disaster-relief-ahead-of-texas-lsu-matchup/": {
    "title": "Bloom Energy Supports Louisiana Disaster Relief Ahead of Texas-LSU Matchup",
    "date": "2026-11-13",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Bloom Energy Supports Louisiana Disaster Relief Ahead of Texas-LSU Matchup",
+   "published": "2026-11-13",
+   "body_sha": "b6eb6199c149e515d29425af8d5a1b12ad4b283280abb3cd3c59a3c8ac53f20b",
+   "chars": 5134,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bloomenergy.com/news/bloom-energy-supports-oxford-firefighters-and-local-families-ahead-of-georgia-ole-miss-matchup/": {
    "title": "Bloom Energy Supports Oxford Firefighters and Local Families Ahead of Georgia-Ole Miss Matchup",
    "date": "2026-11-06",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Bloom Energy Supports Oxford Firefighters and Local Families Ahead of Georgia-Ole Miss Matchup",
+   "published": "2026-11-06",
+   "body_sha": "4afa8f1d31c8910aaf41a481fdbd465d93c3478686171c1856468c34785c0053",
+   "chars": 5033,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bloomenergy.com/news/ntt-data-announces-agreement-with-bloom-energy-for-900-mw-of-onsite-power-generation-across-multiple-data-center-projects/": {
    "title": "NTT DATA Announces Agreement with Bloom Energy for 900 MW of Onsite Power Generation Across Multiple Data Center Projects",
    "date": "2026-11-05",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "NTT DATA Announces Agreement with Bloom Energy for 900 MW of Onsite Power Generation Across Multiple Data Center Projects",
+   "published": "2026-11-05",
+   "body_sha": "aca2572eaedf9b33760a1f684ebf9bea881c0c9b3be72d8481e4336b4c4ccbff",
+   "chars": 6457,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "75%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.bloomenergy.com/news/bloom-energy-supports-central-texas-first-responders-ahead-of-florida-texas-matchup/": {
    "title": "Bloom Energy Supports Central Texas First Responders Ahead of Florida-Texas Matchup",
    "date": "2026-10-16",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Bloom Energy Supports Central Texas First Responders Ahead of Florida-Texas Matchup",
+   "published": "2026-10-16",
+   "body_sha": "1fbfdf4a871edaaac585a102cb82475a7b482ba359e5715b091ff01ff660a445",
+   "chars": 4913,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bloomenergy.com/news/bloom-energy-honors-gainesville-firefighters-who-prepare-for-the-moments-that-matter/": {
    "title": "Bloom Energy Honors Gainesville Firefighters Who Prepare for the Moments That Matter",
    "date": "2026-10-09",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/philadelphia-76ers-and-bloom-energy-announce-multi-year-partnership-and-patch-deal/": {
    "title": "Philadelphia 76ers and Bloom Energy Announce Multi-Year Partnership and Patch Deal",
    "date": "2026-09-28",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/powering-community-resilience-bloom-energy-supports-first-responders-in-state-college-during-espn-college-campus-tour/": {
    "title": "Powering Community Resilience, Bloom Energy Supports First Responders in State College during ESPN College Campus Tour",
    "date": "2026-09-25",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/bloom-energy-honors-louisville-first-responders-during-espn-college-football-campus-tour/": {
    "title": "Bloom Energy Honors Louisville First Responders During ESPN College Football Campus Tour",
    "date": "2026-09-18",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/the-new-rules-of-ai-power-report/": {
    "title": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers",
    "date": "2026-09-16",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/bloom-energy-hits-the-road-with-espn-college-football-campus-tour-to-bring-the-power-conversation-to-communities-nationwide/": {
    "title": "Bloom Energy Hits the Road with ESPN College Football Campus Tour to Bring the Power Conversation to Communities Nationwide",
    "date": "2026-09-11",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/newsweek-names-bloom-energy-to-worlds-most-trustworthy-companies-list-in-2026/": {
    "title": "Newsweek Names Bloom Energy to World’s Most Trustworthy Companies List in 2026",
    "date": "2026-09-10",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/oracle-and-bloom-energy-announce-400000-in-support-for-roadrunner-food-bank-to-expand-food-access-in-santa-teresa-and-sunland-park/": {
    "title": "Oracle and Bloom Energy Announce $400,000 in Support for Roadrunner Food Bank to Expand Food Access in Santa Teresa and Sunland Park",
    "date": "2026-09-03",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/bloom-energy-introduces-power-connect/": {
    "title": "Bloom Energy Introduces Power Connect, Cutting Onsite Power Installation Time by Over 40%",
    "date": "2026-08-19",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/bloom-energy-continues-to-set-the-standard-for-ai-onsite-power-with-expanded-mitac-partnership/": {
    "title": "Bloom Energy Continues to Set the Standard for AI Onsite Power with Expanded MiTAC Partnership",
    "date": "2026-08-06",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-expand-ai-infrastructure-partnership/": {
    "title": "Brookfield and Bloom Energy Expand AI Infrastructure Partnership to $25 Billion; Fivefold Increase to Build and Finance Rapid Power for AI Infrastructure",
    "date": "2026-06-30",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/ai-data-center-growth-hinges-on-solving-both-power-constraints-and-community-concerns-bloom-energy-report-finds/": {
    "title": "AI Data Center Growth Hinges on Solving Both Power Constraints and Community Concerns, Bloom Energy Report Finds",
    "date": "2026-06-15",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/blog/communities-have-spoken-theres-a-better-way-to-power-growth/": {
    "title": "Communities Have Spoken. There’s a Better Way to Power Growth",
    "date": "2026-11-30",
    "listed_at": "https://www.bloomenergy.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   "https://www.bloomenergy.com/blog/why-time-to-power-is-the-new-silver-bullet-for-economic-development/": {
    "title": "Why Time to Power is the New ‘Silver Bullet’ for Economic Development",
    "date": "2026-11-02",
    "listed_at": "https://www.bloomenergy.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   "https://www.bloomenergy.com/blog/data-centers-new-800-vdc-power-architecture-demands-new-power-generation-solutions/": {
    "title": "Data Centers’ New 800V DC Power Architecture Demands New Power Generation Solutions",
    "date": "2026-09-24",
    "listed_at": "https://www.bloomenergy.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false
   },
   "https://www.bloomenergy.com/blog/why-power-now-leads-the-manufacturing-growth-plan/": {
    "title": "Why Power Now Leads the Manufacturing Growth Plan",
    "date": "2026-09-01",
    "listed_at": "https://www.bloomenergy.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false
   },
   "https://www.bloomenergy.com/blog/grid-prices-are-rising-and-reliability-is-falling-for-power-intensive-industries-theres-a-better-way/": {
    "title": "Grid Prices Are Rising and Reliability Is Falling. For Power-Intensive Industries, There’s a Better Way",
    "date": "2026-08-27",
    "listed_at": "https://www.bloomenergy.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false
   },
   "https://www.bloomenergy.com/blog/why-data-centers-are-turning-to-onsite-power/": {
    "title": "Why data centers are turning to onsite power",
    "date": "2026-08-10",
    "listed_at": "https://www.bloomenergy.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false
   },
   "https://www.bloomenergy.com/blog/communities-are-right-to-ask-about-the-water-use-of-ai-infrastructure/": {
    "title": "Communities Are Right to Ask About the Water Use of AI Infrastructure",
    "date": "2026-08-03",
    "listed_at": "https://www.bloomenergy.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false
   },
   "https://www.bloomenergy.com/blog/the-ratepayer-protection-pledge/": {
    "title": "The Ratepayer Protection Pledge Is a Turning Point—But Onsite Power Will Determine Whether It Succeeds",
    "date": "2026-07-29",
    "listed_at": "https://www.bloomenergy.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false
   },
   "https://www.bloomenergy.com/blog/the-bring-your-own-power-byop-solution-for-industrial-power-uncertainty/": {
    "title": "The Bring Your Own Power (BYOP) Solution for Industrial Power Uncertainty",
    "date": "2026-07-27",
    "listed_at": "https://www.bloomenergy.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false
   },
   "https://www.bloomenergy.com/blog/building-ai-infrastructure-takes-a-village/": {
    "title": "Building AI Infrastructure Takes a Village",
    "date": "2026-07-20",
    "listed_at": "https://www.bloomenergy.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/bloom-energy-reports-record-third-quarter-2026-financial-results-and-raises-full-year-2026-guidance/": {
    "title": "Bloom Energy Reports Record Third Quarter 2026 Financial Results and Raises Full Year 2026 Guidance",
    "date": null,
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/bloom-energy-to-announce-third-quarter-2026-financial-results-on-october-22-2026/": {
    "title": "Bloom Energy to Announce Third Quarter 2026 Financial Results on October 22, 2026",
    "date": null,
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/bloom-energy-to-announce-second-quarter-2026-financial-results-on-july-28-2026/": {
    "title": "Bloom Energy to Announce Second Quarter 2026 Financial Results on July 28, 2026",
    "date": null,
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bloomenergy.com/news/bloom-energy-reports-record-first-quarter-2026-results-and-raises-full-year-2026-guidance/": {
    "title": "Bloom Energy Reports Record First Quarter 2026 Results and Raises Full Year 2026 Guidance",
    "date": null,
    "listed_at": "https://www.bloomenergy.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   }
  }
 }

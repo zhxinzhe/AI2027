@@ -4,12 +4,21 @@
  "scope": "news",
  "sections": [
   "https://www.hkfcchina.com",
-  "https://www.hkfcchina.com/xwzx"
+  "https://www.hkfcchina.com/xwzx",
+  "https://www.hkfcchina.com/sofcjs"
  ],
  "issues": [
   [
    "https://www.hkfcchina.com",
-   "sparse_or_dynamic"
+   "ConnectTimeout"
+  ],
+  [
+   "https://www.hkfcchina.com/xwzx",
+   "ConnectTimeout"
+  ],
+  [
+   "https://www.hkfcchina.com/sofcjs",
+   "ConnectTimeout"
   ],
   [
    "https://www.hkfcchina.com/xwzx",
@@ -18,6 +27,7 @@
  ],
  "parsed": 0,
  "candidates": 0,
+ "backlog": 0,
  "pdf_links": 0,
  "changes": [],
  "items": []

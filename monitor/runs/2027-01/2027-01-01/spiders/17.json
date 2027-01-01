@@ -5,411 +5,53 @@
  "sections": [
   "https://wattfuelcell.com/press/"
  ],
- "issues": [],
- "parsed": 2,
- "candidates": 38,
+ "issues": [
+  [
+   "https://wattfuelcell.com/press/",
+   "sparse_or_dynamic"
+  ]
+ ],
+ "parsed": 0,
+ "candidates": 0,
+ "backlog": 3,
  "pdf_links": 0,
  "changes": [],
  "items": [
   {
-   "uid": "d3c438b54c7d",
-   "url": "https://wattfuelcell.com/news/watt-home-backup-power-now-available-to-pittsburgh-area-homeowners-through-1-tom-plumber/",
-   "event": "baseline",
-   "check": "parsed",
-   "title": "WATT HOME™ Backup Power Now Available to Pittsburgh-Area Homeowners Through 1-Tom-Plumber",
-   "date": "2026-12-16",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "WATT HOME™ Backup Power Now Available to Pittsburgh-Area Homeowners Through 1-Tom-Plumber",
-   "published": "2026-12-16",
-   "body_sha": "4b69e48cb8a4b97424e16516f96938ec95806b9dad6b1f5ba887161967877fec",
-   "chars": 3935,
-   "files": [],
-   "topic": true,
-   "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
-  },
-  {
-   "uid": "5c42a65bf418",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-assessed-awardable-for-department-of-war-work-in-the-cdaos-tradewinds-solutions-marketplace/",
-   "event": "baseline",
-   "check": "parsed",
-   "title": "WATT Fuel Cell Assessed Awardable for Department of War Work in the CDAO’s Tradewinds Solutions Marketplace",
-   "date": "2026-08-27",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "WATT Fuel Cell Assessed Awardable for Department of War Work in the CDAO’s Tradewinds Solutions Marketplace",
-   "published": "2026-08-27",
-   "body_sha": "236935bbd2731616b503a096ad50807d8884249b9ec2f9d3b8432daa9fe400a2",
-   "chars": 2109,
-   "files": [],
-   "topic": true,
-   "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
-  },
-  {
-   "uid": "5a032c3f76e9",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-closes-equity-financing-to-accelerate-commercial-growth/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Closes Equity Financing to Accelerate Commercial Growth",
-   "date": "2026-07-23",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "2d24b2844f4f",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-advances-commercial-rollout-with-first-2-kw-watt-home-installation-in-clarksburg-and-initial-shipments-to-hope-gas-ahead-of-2026-residential-launch/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Advances Commercial Rollout with First 2 kW WATT HOME™ Installation in Clarksburg and Initial Shipments to Hope Gas Ahead of 2026 Residential Launch",
-   "date": "2025-12-17",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "5062bf1b0c98",
-   "url": "https://wattfuelcell.com/news/hawaii-pacific-alliance-for-worldwide-advancement-and-watt-fuel-cell-partner-to-deliver-clean-energy-residential-microgrids-for-hawaii/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "Hawaii Pacific Alliance for Worldwide Advancement and WATT Fuel Cell Partner to Deliver Clean Energy Residential Microgrids for Hawaii",
-   "date": "2025-11-05",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "cbef09d37d69",
-   "url": "https://wattfuelcell.com/news/hope-gas-and-watt-fuel-cell-launch-innovative-watt-home-solid-oxide-fuel-cell-backup-power-leasing-program-to-strengthen-grid-resiliency-across-west-virginia/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "Hope Gas and WATT Fuel Cell Launch Innovative WATT HOME™ Solid Oxide Fuel Cell Backup Power Leasing Program to Strengthen Grid Resiliency Across West Virginia",
-   "date": "2025-06-24",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "f631e6b480c8",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-completes-installation-of-its-latest-generation-fuel-cell-system-watt-home-within-peoples-natural-gas-service-territory/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Completes Installation of its Latest Generation Fuel Cell System, WATT HOME™, within Peoples Natural Gas Service Territory",
-   "date": "2025-05-27",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "660b9727511e",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-and-redhawk-energy-systems-forge-agreement-to-expand-innovative-remote-power-solutions-increasing-watt-remote-system-availability/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell and RedHawk Energy Systems Forge Agreement to Expand Innovative Remote Power Solutions Increasing WATT REMOTE System Availability",
-   "date": "2025-02-06",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "10a660090e77",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-completes-first-integration-of-its-watt-remote-system-into-clearview-asset-protections-smarttower-technology/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Completes First Integration of its WATT REMOTE System into ClearView Asset Protection’s SmartTower Technology",
-   "date": "2024-12-04",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "85e2894a11f0",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-earns-frost-sullivans-2024-north-america-technology-innovation-leadership-award/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Earns Frost & Sullivan’s 2024 North America Technology Innovation Leadership Award",
-   "date": "2024-11-06",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "b7f7c35789ee",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-ships-first-watt-remote-unit-to-ace-instruments-ltd-and-forms-partnership-for-remote-power-needs-in-canada/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Ships First WATT REMOTE unit to Ace Instruments Ltd. and Forms Partnership for Remote Power Needs in Canada",
-   "date": "2024-10-06",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "9b36d18e2bed",
-   "url": "https://wattfuelcell.com/news/senator-ward-tours-the-countrys-most-advanced-tubular-solid-oxide-fuel-cell-manufacturing-facilities-watt-fuel-cell-in-mt-pleasant-pa/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "Senator Ward Tours the Country’s Most Advanced Tubular Solid Oxide Fuel Cell Manufacturing Facilities – WATT Fuel Cell in Mt. Pleasant, PA.",
-   "date": "2024-08-14",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "140eb8fcce37",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cells-advanced-manufacturing-plant-expands-capacity-and-capabilities-as-the-company-prepares-for-commercial-growth/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell’s Advanced Manufacturing Plant Expands Capacity and Capabilities as the Company Prepares for Commercial Growth",
-   "date": "2024-05-16",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "e32c3e8802f6",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-appoints-danielle-ramaley-as-vp-sales-and-marketing-to-lead-commercial-operations-and-growth-strategy/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Appoints Danielle Ramaley as VP, Sales and Marketing to Lead Commercial Operations and Growth Strategy",
-   "date": "2024-01-16",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "2fac5bc13231",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-signs-seven-year-lease-extension-for-its-headquarters-at-mount-pleasant-glass-centre/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell signs seven-year lease extension for its headquarters at Mount Pleasant Glass Centre",
-   "date": "2023-12-12",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "33f72b5f9d1e",
-   "url": "https://wattfuelcell.com/news/eqt-confirms-what-its-planning-for-its-arch2-hydrogen-hub-project/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "EQT Confirms What it’s Planning for its ARCH2 Hydrogen Hub Project",
-   "date": "2023-10-19",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "ad394ecc1ebc",
-   "url": "https://wattfuelcell.com/news/innovative-natural-gas-powered-fuel-cells-to-provide-clean-reliable-power-for-500-wv-homes/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "Innovative Natural-Gas Powered Fuel Cells to Provide Clean, Reliable Power for 500 WV Homes",
-   "date": "2023-07-20",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "f93aa8215e0c",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-continues-business-momentum-growth-with-generac-investment/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Continues Business Momentum Growth with Generac Investment",
-   "date": "2022-12-07",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "e4d0fedc4a87",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-achieves-etl-certification/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Achieves ETL Certification",
-   "date": "2022-06-09",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "8e2b52ca17d8",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-achieves-cell-technology-milestone-major-efficiency-gain-and-carbon-dioxide-reduction/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Achieves Cell Technology Milestone – Major Efficiency Gain and Carbon Dioxide Reduction",
-   "date": "2022-05-19",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "7824ba21c222",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-closes-financing-round-led-by-eqt/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Closes Financing Round Led by EQT",
-   "date": "2022-02-23",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "0c77e0c480f4",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-and-peoples-gas-announce-milestone-in-residential-fuel-cell-program/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell and Peoples Gas Announce Milestone in Residential Fuel Cell Program",
-   "date": "2020-12-22",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "6ce226768845",
-   "url": "https://wattfuelcell.com/news/pittsburgh-technology-council-honors-watt-fuel-cell-with-a-tech-50-award-for-innovation/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "Pittsburgh Technology Council Honors WATT Fuel Cell with a Tech 50 Award for Innovation",
-   "date": "2018-10-29",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "a80f59709e6f",
-   "url": "https://wattfuelcell.com/news/peoples-gas-completes-installation-of-the-first-watt-residential-fuel-cell-in-western-pennsylvania/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "Peoples Gas Completes Installation of the First WATT Residential Fuel Cell in Western Pennsylvania",
-   "date": "2018-10-03",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "fdcacaedb4b5",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-fulfills-first-purchase-order-for-imperiumtm-with-shipments-to-erwin-hymer-group-north-america-inc/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Fulfills First Purchase Order for Imperium TM with Shipments to Erwin Hymer Group North America Inc.",
-   "date": "2018-09-27",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "fa465ad34f6d",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-completes-round-of-financing-welcomes-peoples-gas-ceo-to-board-of-directors/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Completes Round of Financing, Welcomes Peoples Gas CEO to Board of Directors",
-   "date": "2018-08-21",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "bf8d5e7c7afd",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-passes-etl-certification-takes-aggressive-steps-toward-commercialization/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Passes ETL Certification, Takes Aggressive Steps Toward Commercialization",
-   "date": "2018-05-17",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "865ddd7babf5",
-   "url": "https://wattfuelcell.com/news/watt-ceo-caine-finnerty-wins-coveted-carnegie-science-award-for-innovation-in-energy/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT CEO, Caine Finnerty, Wins Coveted Carnegie Science Award for Innovation in Energy",
-   "date": "2018-04-06",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "7987d44d1b11",
-   "url": "https://wattfuelcell.com/news/erwin-hymer-group-of-north-america-and-watt-fuel-cell-sign-supply-and-engineering-cooperation-agreement/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "Erwin Hymer Group of North America and WATT Fuel Cell Sign Supply and Engineering Cooperation Agreement.",
-   "date": "2018-03-05",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "2912191816b1",
-   "url": "https://wattfuelcell.com/news/caine-finnerty-techvibe-radio-interview-watt-as-part-of-the-solution-to-decentralizing-the-power-grid/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "Caine Finnerty, TechVibe Radio Interview – WATT as Part of the Solution to Decentralizing the Power Grid",
-   "date": "2018-02-26",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "91ae23cb22ae",
-   "url": "https://wattfuelcell.com/news/watt-announces-first-recreational-vehicle-test-for-imperiumtm-solid-oxide-fuel-cell-system/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "Watt Announces First Recreational Vehicle Test For Imperium Solid Oxide Fuel Cell System",
-   "date": "2017-11-30",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "080b70f01441",
-   "url": "https://wattfuelcell.com/news/watt-expands-leadership-team-with-two-fuel-cell-business-development-veterans/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Expands Leadership Team with Two Fuel Cell Business Development Veterans",
-   "date": "2017-10-18",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "be1ad7b85d9d",
-   "url": "https://wattfuelcell.com/news/watt-raises-additional-funding-from-existing-investors-and-appoints-new-chairman-of-the-board/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Raises Additional Funding from Existing Investors and Appoints New Chairman of the Board",
-   "date": "2017-02-15",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "c764b5ba6dbe",
-   "url": "https://wattfuelcell.com/news/watt-reveals-new-portable-hybrid-power-manager/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Reveals New Portable Hybrid Power Manager",
-   "date": "2016-02-08",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
-   "uid": "0ad47ba72ec4",
-   "url": "https://wattfuelcell.com/news/watt-fuel-cell-corporation-powers-the-impossible-dream/",
-   "event": "baseline",
-   "check": "pending",
-   "title": "WATT Fuel Cell Corporation Powers “The Impossible Dream”",
-   "date": "2015-10-07",
-   "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
-  },
-  {
    "uid": "c793034f2daf",
    "url": "https://wattfuelcell.com/news/watt-fuel-cell-corp-holds-official-grand-opening-event-at-new-facility-in-mt-pleasant-penn/",
-   "event": "baseline",
-   "check": "pending",
+   "event": "known",
+   "check": "body_not_located",
    "title": "WATT Fuel Cell Corp. Holds Official Grand Opening Event At New Facility in Mt. Pleasant, Penn.",
    "date": "2014-10-29",
    "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": true,
+   "attempt": "2027-01-01"
   },
   {
    "uid": "d0392ac4118a",
    "url": "https://wattfuelcell.com/news/watt-fuel-cell-corp-awarded-cerdec-contract/",
-   "event": "baseline",
-   "check": "pending",
+   "event": "known",
+   "check": "body_not_located",
    "title": "WATT Fuel Cell Corp. Awarded CERDEC Contract",
    "date": "2014-09-04",
    "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": true,
+   "attempt": "2027-01-01"
   },
   {
    "uid": "f8fb3db97c2d",
    "url": "https://wattfuelcell.com/news/watt-fuel-cell-corp-acquires-pittsburgh-electric-engines-inc/",
-   "event": "baseline",
-   "check": "pending",
+   "event": "known",
+   "check": "body_not_located",
    "title": "WATT Fuel Cell Corp. Acquires Pittsburgh Electric Engines, Inc.",
    "date": "2014-04-24",
    "listed_at": "https://wattfuelcell.com/press/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": true,
+   "attempt": "2027-01-01"
   }
  ]
 }

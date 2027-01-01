@@ -1,0 +1,1017 @@
+{
+ "date": "2027-01-01",
+ "health": [
+  {
+   "id": "02",
+   "name": "潮州三环",
+   "status": "no_details",
+   "checks": {},
+   "issues": [
+    [
+     "https://www.cctc.cc/news_en.html",
+     "HTTP_404"
+    ],
+    [
+     "https://www.cctc.cc/",
+     "blocked_or_maintenance"
+    ],
+    [
+     "https://www.cctc.cc/news_en.html",
+     "HTTP_404"
+    ],
+    [
+     "https://www.cctc.cc/",
+     "blocked_or_maintenance"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "03",
+   "name": "壹石通",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 15
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "04",
+   "name": "稀陶能源",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "05",
+   "name": "宁波索福人",
+   "status": "no_details",
+   "checks": {},
+   "issues": [
+    [
+     "https://www.sofc.com.cn",
+     "sparse_or_dynamic"
+    ],
+    [
+     "https://www.sofc.com.cn/fzlc",
+     "sparse_or_dynamic"
+    ],
+    [
+     "https://www.sofc.com.cn/fzlc",
+     "sparse_or_dynamic"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "06",
+   "name": "陕西氢能超燃动力",
+   "status": "no_details",
+   "checks": {},
+   "issues": [
+    [
+     "https://www.sxqn.cn/",
+     "ConnectTimeout"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "07",
+   "name": "浙江臻泰能源",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 5
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "08",
+   "name": "泛氢科技",
+   "status": "sampled",
+   "checks": {
+    "parsed": 1
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "09",
+   "name": "武汉华科福赛",
+   "status": "no_details",
+   "checks": {},
+   "issues": [
+    [
+     "https://www.hkfcchina.com",
+     "ConnectTimeout"
+    ],
+    [
+     "https://www.hkfcchina.com/xwzx",
+     "ConnectTimeout"
+    ],
+    [
+     "https://www.hkfcchina.com/sofcjs",
+     "ConnectTimeout"
+    ],
+    [
+     "https://www.hkfcchina.com/xwzx",
+     "sparse_or_dynamic"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "10",
+   "name": "华清京昆",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 11
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "11",
+   "name": "台达电子",
+   "status": "sampled",
+   "checks": {
+    "parsed": 6
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "12",
+   "name": "氢邦科技",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 4
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "13",
+   "name": "Bloom Energy",
+   "status": "partial",
+   "checks": {
+    "short_body": 2,
+    "parsed": 4,
+    "pending": 28
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "14",
+   "name": "FuelCell Energy",
+   "status": "partial",
+   "checks": {
+    "parsed": 6,
+    "pending": 5
+   },
+   "issues": [
+    [
+     "https://investor.fce.com/press-releases/default.aspx",
+     "iframe_or_dynamic"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "15",
+   "name": "OxEon",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 16
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "16",
+   "name": "Nexceris",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 20
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "17",
+   "name": "WATT Fuel Cell",
+   "status": "no_details",
+   "checks": {
+    "body_not_located": 3
+   },
+   "issues": [
+    [
+     "https://wattfuelcell.com/press/",
+     "sparse_or_dynamic"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "18",
+   "name": "Baker Hughes",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 5
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "19",
+   "name": "AEP",
+   "status": "partial",
+   "checks": {
+    "parsed": 4
+   },
+   "issues": [
+    [
+     "https://www.aep.com/news/stories/?yearPublished=-1&topic=Press_Releases&page=1",
+     "iframe_or_dynamic"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "20",
+   "name": "Oracle",
+   "status": "partial",
+   "checks": {
+    "parsed": 4
+   },
+   "issues": [
+    [
+     "https://search.oracle.com/press",
+     "sparse_or_dynamic"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "21",
+   "name": "First Ammonia",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 4
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "22",
+   "name": "Equinix",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 2
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "23",
+   "name": "Ceres Power",
+   "status": "sampled",
+   "checks": {
+    "pdf_link": 29,
+    "parsed": 6,
+    "pending": 164
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "24",
+   "name": "Topsoe",
+   "status": "sampled",
+   "checks": {
+    "parsed": 6,
+    "pending": 43
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "25",
+   "name": "Dynelectro",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 8
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "26",
+   "name": "Sunfire",
+   "status": "partial",
+   "checks": {
+    "HTTP_404": 2,
+    "parsed": 2,
+    "pending": 1
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "27",
+   "name": "Reverion",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 9
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "28",
+   "name": "Bosch",
+   "status": "no_details",
+   "checks": {},
+   "issues": [
+    [
+     "https://www.bosch-presse.de/pressportal/de/en/news/",
+     "robots_redirect"
+    ],
+    [
+     "https://www.bosch-presse.de/pressportal/de/en/overview/pressemeldungen.html",
+     "robots_redirect"
+    ],
+    [
+     "https://www.bosch-presse.de/pressportal/de/en/news/energy-and-building-technology/",
+     "robots_redirect"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "29",
+   "name": "thyssenkrupp nucera",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 155
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "30",
+   "name": "SolydEra",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 12
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "31",
+   "name": "Elcogen",
+   "status": "sampled",
+   "checks": {
+    "parsed": 6,
+    "pending": 4
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "32",
+   "name": "Convion",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 16
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "33",
+   "name": "Genvia",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 14
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "34",
+   "name": "Adelan",
+   "status": "sampled",
+   "checks": {
+    "parsed": 2
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "35",
+   "name": "Fiaxell",
+   "status": "no_details",
+   "checks": {},
+   "issues": [
+    [
+     "https://fiaxell.com/news",
+     "ConnectionError"
+    ],
+    [
+     "https://fiaxell.com/products/auxiliaries/sofc-soec-button-fuel-cell-test-fixture-rig-bench-10x10-stack-system-water-h2o-hydrogen-h2-co2-co-electrolysis-electrolyser-electrolyzer-steam-steamer-sealing-glass-mica-protective-layer-comno4-ceramic-interconnect-crofer-chromium-poisoning-tubular-gold-au-platinum-pt-mesh-gauze-grid-fabric-eis-fra-impedance-spectroscopy-bode-nyquist-plot-h2-generator-inks-paste-slurry-lscf-ysz-nio-gdc-tape-caster",
+     "ConnectionError"
+    ],
+    [
+     "https://fiaxell.com/products/test-set-up-short-stack-and-other-kits/short-stack-setup-cell-test-bench-rig-stand-fixture-station-equipment-manufacturer-interconnect-crofer-protective-coating-sealing-glass-mica-solid-oxide-fuel-button-single-large-cell-testing-sofc-soec-electrolysis-steamer-hydrogen-methane-ammonia-h2-ch4-nh3-h2o-co2-alcohol-steam-reforming-pox-gas-processing-iv-curve-eis-analysis-impedance-fuelcell-material-store-greenlight-fuelcon-probostat",
+     "ConnectionError"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "36",
+   "name": "AVL",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 4
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "37",
+   "name": "Centrica",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 12
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "38",
+   "name": "Shell",
+   "status": "no_details",
+   "checks": {},
+   "issues": [
+    [
+     "https://www.shell.com/news-and-insights/newsroom.html",
+     "sparse_or_dynamic"
+    ],
+    [
+     "https://www.shell.com/investors/news-and-filings.html",
+     "sparse_or_dynamic"
+    ],
+    [
+     "https://www.shell.com/news-and-insights/newsroom.html",
+     "sparse_or_dynamic"
+    ],
+    [
+     "https://www.shell.com/investors/news-and-filings.html",
+     "Error"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "39",
+   "name": "Plansee",
+   "status": "no_details",
+   "checks": {},
+   "issues": [
+    [
+     "https://www.plansee.com/en/",
+     "robots_HTTP_403"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "40",
+   "name": "Inergio",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 5
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "41",
+   "name": "Doosan Fuel Cell",
+   "status": "partial",
+   "checks": {
+    "image_only": 1,
+    "parsed": 5,
+    "pending": 14
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "42",
+   "name": "MiCo Power",
+   "status": "partial",
+   "checks": {
+    "parsed": 4,
+    "short_body": 1,
+    "image_only": 1,
+    "pending": 20
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "43",
+   "name": "HnPower",
+   "status": "no_details",
+   "checks": {
+    "body_not_located": 1
+   },
+   "issues": [
+    [
+     "https://www.hnpower.co.kr",
+     "sparse_or_dynamic"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "44",
+   "name": "HD Hydrogen",
+   "status": "no_details",
+   "checks": {},
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "45",
+   "name": "STX Energy Solution",
+   "status": "no_details",
+   "checks": {},
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "46",
+   "name": "이엔코아",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "47",
+   "name": "Samchully ES",
+   "status": "no_details",
+   "checks": {
+    "HTTP_500": 6,
+    "pending": 16
+   },
+   "issues": [
+    [
+     "https://www.samchullyes.co.kr/board/finance_notice",
+     "sparse_or_dynamic"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "48",
+   "name": "Samchully",
+   "status": "no_details",
+   "checks": {},
+   "issues": [
+    [
+     "https://www.samchully.co.kr/en/invest/pds/result-list.do",
+     "robots_redirect"
+    ],
+    [
+     "https://www.samchully.co.kr/en/pr/news-center/annual-report.do",
+     "robots_redirect"
+    ],
+    [
+     "https://www.samchully.co.kr/en/pr/news-center/news-list.do",
+     "robots_redirect"
+    ],
+    [
+     "https://www.samchully.co.kr/en/invest/pds/result-list.do",
+     "host_deferred"
+    ],
+    [
+     "https://www.samchully.co.kr/en/pr/news-center/annual-report.do",
+     "host_deferred"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "49",
+   "name": "Youngkwang",
+   "status": "no_details",
+   "checks": {},
+   "issues": [
+    [
+     "https://ykmc.com/",
+     "robots_redirect"
+    ],
+    [
+     "https://ykmc.com/",
+     "robots_redirect"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "50",
+   "name": "HD KSOE",
+   "status": "no_details",
+   "checks": {},
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "51",
+   "name": "Mitsubishi Power",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 3
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "52",
+   "name": "京瓷",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 10
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "53",
+   "name": "爱信",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 49
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "54",
+   "name": "Panasonic",
+   "status": "partial",
+   "checks": {
+    "parsed": 4,
+    "pending": 11
+   },
+   "issues": [
+    [
+     "https://news.panasonic.com/jp/articles/search/category/tech-rd/recent",
+     "iframe_or_dynamic"
+    ],
+    [
+     "https://news.panasonic.com/jp/articles/search/category/company/recent",
+     "iframe_or_dynamic"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "55",
+   "name": "Niterra",
+   "status": "partial",
+   "checks": {
+    "parsed": 3
+   },
+   "issues": [
+    [
+     "https://www.niterragroup.com/ir/news/",
+     "iframe_or_dynamic"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "56",
+   "name": "森村SOFC",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 1
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "57",
+   "name": "东芝",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 15
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "58",
+   "name": "DENSO",
+   "status": "no_details",
+   "checks": {},
+   "issues": [
+    [
+     "https://www.denso.com/jp/ja/newsroom/news/",
+     "robots_HTTP_403"
+    ],
+    [
+     "https://www.denso.com/global/en/investors/ir-news/",
+     "robots_HTTP_403"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "59",
+   "name": "大阪燃气",
+   "status": "no_details",
+   "checks": {},
+   "issues": [
+    [
+     "https://www.osakagas.co.jp/company/press/",
+     "robots_HTTP_403"
+    ],
+    [
+     "https://www.osakagas.co.jp/en/whatsnew/list.html",
+     "robots_HTTP_403"
+    ]
+   ],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": null,
+   "streak": 1
+  },
+  {
+   "id": "60",
+   "name": "Thermax",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pdf_link": 21
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "61",
+   "name": "h2e Power",
+   "status": "sampled",
+   "checks": {
+    "parsed": 3
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  },
+  {
+   "id": "62",
+   "name": "三浦工業 Miura",
+   "status": "sampled",
+   "checks": {
+    "parsed": 4,
+    "pending": 12
+   },
+   "issues": [],
+   "error": null,
+   "date": "2027-01-01",
+   "last_success": "2027-01-01",
+   "streak": 0
+  }
+ ],
+ "parameter_review": [],
+ "sec": [
+  {
+   "name": "Bloom Energy",
+   "source": "https://data.sec.gov/submissions/CIK0001664703.json",
+   "items": [],
+   "error": "HTTP_403"
+  },
+  {
+   "name": "FuelCell Energy",
+   "source": "https://data.sec.gov/submissions/CIK0000886128.json",
+   "items": [],
+   "error": "host_deferred"
+  }
+ ],
+ "duplicate_groups": []
+}

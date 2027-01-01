@@ -15,10 +15,19 @@
   [
    "https://www.shell.com/investors/news-and-filings.html",
    "sparse_or_dynamic"
+  ],
+  [
+   "https://www.shell.com/news-and-insights/newsroom.html",
+   "sparse_or_dynamic"
+  ],
+  [
+   "https://www.shell.com/investors/news-and-filings.html",
+   "Error"
   ]
  ],
  "parsed": 0,
  "candidates": 0,
+ "backlog": 0,
  "pdf_links": 0,
  "changes": [],
  "items": []

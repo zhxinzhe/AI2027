@@ -17,7 +17,8 @@
     "250 kW",
     "20 MW"
    ],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.solydera.com/en/solydera-contributes-to-record-breaking-soec-durability-research-published-in-nature-communications/": {
    "title": "Research Highlight SolydEra contributes to record-breaking SOEC durability research published in Nature Communications Read more",
@@ -35,91 +36,148 @@
    "values": [
     "0.05%"
    ],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.solydera.com/en/solydera-and-tecnicas-reunidas-advance-reversible-solid-oxide-demonstration-at-ciuden/": {
    "title": "Press Release SolydEra and Técnicas Reunidas advance reversible solid oxide demonstration at CIUDEN Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "SolydEra and Técnicas Reunidas advance reversible solid oxide demonstration at CIUDEN",
+   "published": null,
+   "body_sha": "ae8e4b417f53243a1a0185332a6b32fb3376eb709812d9e41b6381e7db0a95bb",
+   "chars": 4587,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.solydera.com/en/accelerating-electrolyzer-industrialization-solydera-bosal-and-vdl-forge-partnership/": {
    "title": "Press Release Accelerating Electrolyzer Industrialization: SolydEra, Bosal, and VDL Forge Partnership Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Accelerating Electrolyzer Industrialization: SolydEra, Bosal, and VDL Forge Partnership",
+   "published": null,
+   "body_sha": "b8202fd75e32dd62c2d87c516f2562ebfd6a2a911f2c0eccf53d92fb1f98cfd5",
+   "chars": 5037,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "125kW"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.solydera.com/en/business-areas-solutions/": {
    "title": "Business Areas & Solutions",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "We stack it.",
+   "published": null,
+   "body_sha": "5cb7d3cee84eeb2d772ebe868539b37c528598118b502c3e3a2baf7851c34c8b",
+   "chars": 1132,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.solydera.com/en/solydera-featured-in-habitech-s-scenari-d-impresa/": {
    "title": "News SolydEra featured in Habitech’s “Scenari d’Impresa” Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "SolydEra featured in Habitech’s “Scenari d’Impresa”",
+   "published": null,
+   "body_sha": "034d7e5587372d66df00b72d29cc44032aaf65dcd8e8d8bfe403398b983b201f",
+   "chars": 1090,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.solydera.com/en/powering-the-future-of-data-centers-solydera-joins-the-sustainability-debate-at-dcd-connect-mena-2026/": {
    "title": "News Powering the future of Data Centers: SolydEra joins the Sustainability Debate at DCD Connect MENA 2026 Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.solydera.com/en/solydera-invest-in-young-talent-to-drive-innovation-in-the-energy-sector/": {
    "title": "Press Release SolydEra featured in Il T: Investing in young people to build the energy of the future Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.solydera.com/en/hydrogen-europe-features-solydera-ceo-dr-alexander-liberov-and-names-the-company-sme-of-the-month/": {
    "title": "Press Release Hydrogen Europe features SolydEra CEO Dr. Alexander Liberov and names the company SME of the Month Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.solydera.com/en/solydera-featured-in-confindustria-trento-technologies-driving-the-energy-transition/": {
    "title": "Press Release SolydEra Featured in Confindustria: Technologies Driving the Energy Transition Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.solydera.com/en/solydera-and-hnpower-celebrating-five-years-of-successful-cooperation-press/": {
    "title": "Press release SolydEra and HnPower: Celebrating five years of successful cooperation Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.solydera.com/en/nautilus-and-solydera-achieve-milestone/": {
    "title": "Press Release NAUTILUS and Solydera achieve Milestone Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.solydera.com/en/acdc-rocking-the-world-of-green-tech/": {
    "title": "Press Release AC:DC rocks durability and performance of SEO green tech Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.solydera.com/en/solydera-joins-the-swiss-green-energy-hub/": {
    "title": "Press Release From Waste to Value - SolydEra joins the Swiss \"Green Energy Hub\" Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.solydera.com/en/energy-globe-award-2023/": {
    "title": "Press Release The European SWITCH project, in which SolydEra is a Major partner, wins the Energy Globe Award 2023 for Italy Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.solydera.com/en/solydera-cooperation-with-kbr-press/": {
    "title": "Press Release SolydEra boosts Global Energy Transition with Green Ammonia production cooperation with KBR Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   }
  }
 }

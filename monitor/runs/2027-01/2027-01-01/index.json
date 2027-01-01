@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
- "started": "2027-01-01T17:40:08+08:00",
- "finished": "2027-01-01T17:42:00+08:00",
+ "started": "2027-01-01T18:39:43+08:00",
+ "finished": "2027-01-01T18:41:05+08:00",
  "companies": [
   {
    "id": "02",
@@ -71,7 +71,7 @@
     "changed": 2,
     "same": 4
    },
-   "signals": 2,
+   "signals": 4,
    "details": "08.json"
   },
   {
@@ -120,8 +120,7 @@
    "name": "Bloom Energy",
    "direct": true,
    "counts": {
-    "same": 7,
-    "changed": 1
+    "same": 8
    },
    "signals": 2,
    "details": "13.json"
@@ -162,7 +161,7 @@
    "name": "WATT Fuel Cell",
    "direct": true,
    "counts": {
-    "same": 5
+    "failed": 5
    },
    "signals": 0,
    "details": "17.json"
@@ -228,7 +227,7 @@
     "same": 6,
     "changed": 1
    },
-   "signals": 5,
+   "signals": 6,
    "details": "23.json"
   },
   {
@@ -348,7 +347,7 @@
    "name": "Fiaxell",
    "direct": true,
    "counts": {
-    "same": 4
+    "failed": 4
    },
    "signals": 0,
    "details": "35.json"

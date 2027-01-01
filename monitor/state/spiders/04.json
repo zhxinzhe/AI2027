@@ -5,26 +5,79 @@
    "date": null,
    "listed_at": "https://www.xtalenergy.com/zh-cn/SOFC_System",
    "kind": "product",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-01",
+   "backfill": false,
+   "detail_title": "稀陶能源 - SOFC发电系统 - 稀陶能源产品中心",
+   "published": null,
+   "body_sha": "a1d7ee1c7fa1125e2f9c760665b4d50ed10b92fbc0792923b75db4fd0e46a2c0",
+   "chars": 1286,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "60%",
+    "90%",
+    "30%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.xtalenergy.com/zh-cn/SOC_Cell": {
    "title": "电池片",
    "date": null,
    "listed_at": "https://www.xtalenergy.com/zh-cn/SOFC_System",
    "kind": "article",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-01",
+   "backfill": false,
+   "detail_title": "稀陶能源 - 电池片- 稀陶能源产品中心",
+   "published": null,
+   "body_sha": "a654aeb75c6f82dd68eab2be6f4920c40d591ae883f4d1720ce4ee9f13338147",
+   "chars": 975,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "800 °C"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.xtalenergy.com/zh-cn/SOC_Stack": {
    "title": "SOC电堆",
    "date": null,
    "listed_at": "https://www.xtalenergy.com/zh-cn/SOFC_System",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "稀陶能源 - SOC电堆 - 稀陶能源产品中心",
+   "published": null,
+   "body_sha": "dbcc16532fd1120de81ec09e016db70eeec5c6438bcbaa14d3596f0933098a76",
+   "chars": 1066,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "20000小时",
+    "98%",
+    "65%",
+    "95%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.xtalenergy.com/zh-cn/hydrogen_production": {
    "title": "电解制氢",
    "date": null,
    "listed_at": "https://www.xtalenergy.com/zh-cn/SOFC_System",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "稀陶能源 - 电解制氢 - 稀陶能源 -   全产业链零碳能源解决方案",
+   "published": null,
+   "body_sha": "627cbc8167c7a157992c12991462824ff4733635212975b3721dc67b74b4bb36",
+   "chars": 774,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   }
  }
 }

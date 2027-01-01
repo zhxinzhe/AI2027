@@ -5,56 +5,105 @@
    "date": "2026-12-31",
    "listed_at": "https://www.xizice.com/news1/",
    "kind": "article",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-01",
+   "backfill": false
   },
   "https://www.xizice.com/news/879.html": {
    "title": "焊花里的“爬坡”人",
    "date": "2026-12-29",
    "listed_at": "https://www.xizice.com/news1/",
    "kind": "article",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-01",
+   "backfill": false
   },
   "https://www.xizice.com/news/877.html": {
    "title": "西子洁能签约越南规模最大LNG燃气电站余热锅炉订单",
    "date": "2026-12-29",
    "listed_at": "https://www.xizice.com/news1/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "西子洁能签约越南规模最大LNG燃气电站余热锅炉订单 - 集团新闻 - 西子洁能—成为全球领先的清洁能源装备及解决方案供应商",
+   "published": null,
+   "body_sha": "300b087b345aab4e48eb6eebcef870e5aa4d7460a8000c24960f588ffb0c18f0",
+   "chars": 701,
+   "files": [],
+   "topic": false,
+   "related_match": false,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.xizice.com/news/876.html": {
    "title": "碳路先行 绿动未来｜浙商研究中心绿色发展委员会“走进西子洁能”活动圆满举行",
    "date": "2026-12-17",
    "listed_at": "https://www.xizice.com/news1/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "碳路先行 绿动未来｜浙商研究中心绿色发展委员会“走进西子洁能”活动圆满举行 - 集团新闻 - 西子洁能—成为全球领先的清洁能源装备及解决方案供应商",
+   "published": null,
+   "body_sha": "defa712c406018b76824ce64d23759231ac023620ca7fac75686c7f4bd9d4c90",
+   "chars": 787,
+   "files": [],
+   "topic": false,
+   "related_match": false,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.xizice.com/news/875.html": {
    "title": "让焦炭余热 “再热” 一次，西子洁能问鼎行业特等奖",
    "date": "2026-12-14",
    "listed_at": "https://www.xizice.com/news1/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "让焦炭余热 “再热” 一次，西子洁能问鼎行业特等奖 - 集团新闻 - 西子洁能—成为全球领先的清洁能源装备及解决方案供应商",
+   "published": null,
+   "body_sha": "3c514837509d78d67b2592d296318c298e15e2528e70035be57ef0665a6a30c1",
+   "chars": 833,
+   "files": [],
+   "topic": false,
+   "related_match": false,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.xizice.com/news/874.html": {
    "title": "西子洁能签约浙石化120万吨/年丙烷脱氢（PDH）余热回收器项目",
    "date": "2026-11-24",
    "listed_at": "https://www.xizice.com/news1/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "西子洁能签约浙石化120万吨/年丙烷脱氢（PDH）余热回收器项目 - 集团新闻 - 西子洁能—成为全球领先的清洁能源装备及解决方案供应商",
+   "published": null,
+   "body_sha": "54af181e76fd2f7b1f9efc5eb41fd802dbdea2c91ffb2895ede33273f21c11be",
+   "chars": 507,
+   "files": [],
+   "topic": false,
+   "related_match": false,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.xizice.com/news/873.html": {
    "title": "西子洁能兰炭尾气锅炉入选2026年浙江省先进技术创新成果清单",
    "date": "2026-11-16",
    "listed_at": "https://www.xizice.com/news1/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.xizice.com/news/871.html": {
    "title": "西子洁能获评中国宝武2025‑2026年度全球优秀供应链合作伙伴",
    "date": "2026-11-11",
    "listed_at": "https://www.xizice.com/news1/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.xizice.com/news/870.html": {
    "title": "西子洁能获评2026中国能源上市公司ESG评价A级",
    "date": "2026-11-04",
    "listed_at": "https://www.xizice.com/news1/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   }
  }
 }

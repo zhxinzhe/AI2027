@@ -1,0 +1,158 @@
+{
+ "seen": {
+  "https://www.centrica.com/media-centre/news/2026/british-gas-to-support-customers-with-22-million-this-winter/": {
+   "title": "22 December 2026 British Gas to support customers with £22 million this winter Cost of Living Customers",
+   "date": null,
+   "listed_at": "https://www.centrica.com",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "British Gas to support customers with £22 million this winter",
+   "published": "2026-12-22",
+   "body_sha": "50336a4453816e4afac96f9197e301499933206693e125bf184c7636afce8c85",
+   "chars": 8300,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.centrica.com/media-centre/news/2026/british-gas-energy-trust-helps-100-000-people-facing-financial-hardship/": {
+   "title": "28 September 2026 British Gas Energy Trust helps 100,000 people facing financial hardship Customers Cost of Living",
+   "date": null,
+   "listed_at": "https://www.centrica.com",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "British Gas Energy Trust helps 100,000 people facing financial hardship",
+   "published": "2026-09-28",
+   "body_sha": "6e8965084113cee4646560da5852045375202d43f7ba6eae57066e8693a003bc",
+   "chars": 4783,
+   "files": [
+    "https://britishgasenergytrust.org.uk/wp-content/uploads/2026/09/WEB_British_Gas_Energy_Trust_2026_Impact_Report_FINAL.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.centrica.com/media-centre/news/2026/british-gas-launches-pass-it-on-campaign-with-judi-love/": {
+   "title": "16 September 2026 British Gas launches Pass It On campaign with Judi Love Customers Cost of Living",
+   "date": null,
+   "listed_at": "https://www.centrica.com",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "British Gas launches Pass It On campaign with Judi Love",
+   "published": "2026-09-16",
+   "body_sha": "63a979247e6890b83179e392a7d56356948a4f053354e3077438acf758a0ba5f",
+   "chars": 6090,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.centrica.com/media-centre/news/2026/chris-oshea-comment-on-vat-reduction-for-energy-bills/": {
+   "title": "21 July 2026 Chris O'Shea comment on VAT reduction for energy bills Cost of Living Customers",
+   "date": null,
+   "listed_at": "https://www.centrica.com",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Chris O'Shea comment on VAT reduction for energy bills",
+   "published": "2026-07-21",
+   "body_sha": "212e170fe979c182961cf8e0cb4bdf8a9f106685d2cca8b03aeb41b287be15c1",
+   "chars": 1552,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
+  },
+  "https://www.centrica.com/media-centre/news/2026/british-gas-launches-new-fix-fall-tariff/": {
+   "title": "26 May 2026 British Gas launches new 'Fix & Fall' tariff Customers Cost of Living",
+   "date": null,
+   "listed_at": "https://www.centrica.com",
+   "kind": "article",
+   "backfill": false
+  },
+  "https://www.centrica.com/media-centre/news/2026/british-gas-to-offer-free-boiler-services-and-home-upgrades-to-cut-winter-bills/": {
+   "title": "5 May 2026 British Gas to offer free boiler services and home upgrades to cut winter bills Customers Cost of Living",
+   "date": null,
+   "listed_at": "https://www.centrica.com",
+   "kind": "article",
+   "backfill": false
+  },
+  "https://www.centrica.com/media-centre/news/2026/british-gas-energy-trust-receives-40m-to-support-households-struggling-with-energy-bills/": {
+   "title": "29 April 2026 British Gas Energy Trust receives £40m to support households struggling with energy bills Customers Cost of Living",
+   "date": null,
+   "listed_at": "https://www.centrica.com",
+   "kind": "article",
+   "backfill": false
+  },
+  "https://www.centrica.com/media-centre/news/2026/british-gas-finds-that-half-of-home-buyers-overlook-energy-efficiency-in-favour-of-property-aesthetics/": {
+   "title": "20 April 2026 British Gas finds that half of home buyers overlook energy efficiency in favour of property aesthetics Customers Cost of Living",
+   "date": null,
+   "listed_at": "https://www.centrica.com",
+   "kind": "article",
+   "backfill": false
+  },
+  "https://www.centrica.com/media-centre/news/2026/british-gas-business-customers-set-for-six-weeks-of-half-price-electricity-this-spring/": {
+   "title": "16 February 2026 British Gas Business customers set for six weeks of half-price electricity this Spring Cost of Living Our Communities",
+   "date": null,
+   "listed_at": "https://www.centrica.com",
+   "kind": "article",
+   "backfill": false
+  },
+  "https://www.centrica.com/media-centre/news/2026/more-than-1-000-000-provided-to-households-this-winter-as-british-gas-energy-support-fund-remains-open/": {
+   "title": "16 February 2026 More than £1m provided to households this winter Customers Cost of Living",
+   "date": null,
+   "listed_at": "https://www.centrica.com",
+   "kind": "article",
+   "backfill": false
+  },
+  "https://www.centrica.com/media-centre/news/2026/completion-of-cygnus-greater-markham-area-and-southern-north-sea-interests-sale/": {
+   "title": "1 October 2026 Completion of Cygnus, Greater Markham Area and Southern North Sea interests sale Infrastructure",
+   "date": null,
+   "listed_at": "https://www.centrica.com/investors",
+   "kind": "article",
+   "backfill": false
+  },
+  "https://www.centrica.com/media-centre/news/2026/interim-results-for-the-period-ended-30-june-2026/": {
+   "title": "23 July 2026 Interim results for the period ended 30 June 2026",
+   "date": null,
+   "listed_at": "https://www.centrica.com/investors",
+   "kind": "article",
+   "backfill": false
+  },
+  "https://www.centrica.com/media-centre/news/2026/further-life-extensions-for-nuclear-power-stations/": {
+   "title": "22 July 2026 Further life extensions for nuclear power stations Infrastructure",
+   "date": null,
+   "listed_at": "https://www.centrica.com/investors",
+   "kind": "article",
+   "backfill": false
+  },
+  "https://www.centrica.com/media-centre/news/2026/sizewell-b-life-extension-and-regulated-returns-agreement/": {
+   "title": "9 July 2026 Sizewell B life extension and regulated returns agreement Infrastructure",
+   "date": null,
+   "listed_at": "https://www.centrica.com/investors",
+   "kind": "article",
+   "backfill": false
+  },
+  "https://www.centrica.com/media-centre/news/2026/ofgem-closes-investigation-of-british-gas-s-installation-of-prepayment-meters-under-warrant/": {
+   "title": "15 May 2026 Ofgem closes investigation of British Gas’s installation of prepayment meters under warrant",
+   "date": null,
+   "listed_at": "https://www.centrica.com/investors",
+   "kind": "article",
+   "backfill": false
+  },
+  "https://www.centrica.com/media-centre/news/2026/centrica-appoints-non-executive-director/": {
+   "title": "12 May 2026 Centrica appoints Non-Executive Director",
+   "date": null,
+   "listed_at": "https://www.centrica.com/investors",
+   "kind": "article",
+   "backfill": false
+  }
+ }
+}

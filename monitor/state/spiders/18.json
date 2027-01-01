@@ -16,7 +16,8 @@
    "topic": false,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-secures-significant-longterm-lifecycle-services-agreement-supporting-nextdecades-rio": {
    "title": "Press Release December 21, 2026 Baker Hughes Secures Significant Long-Term Lifecycle Services Agreement Supporting…",
@@ -34,49 +35,105 @@
    "topic": false,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-advances-portfolio-transformation-35-billion-agreement-sell-subsea-surface-pressure": {
    "title": "Press Release December 13, 2026 Baker Hughes Advances Portfolio Transformation with $3.5 Billion Agreement to Sell…",
    "date": "2026-12-13",
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "News Details",
+   "published": null,
+   "body_sha": "b89a8a621879b7acfc538f40893a701ae7ea509e7ba9f1e3acfada17bdd0e920",
+   "chars": 10838,
+   "files": [
+    "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-Advances-Portfolio-Transformation-with-3-5-Billion-Agreement-to-Sell-Subsea--Surface-Pressure-Systems-Business-to-Expro-2026.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-supply-modular-scalable-lng-solution-lng-canada-phase-2-expansion": {
    "title": "Press Release November 30, 2026 Baker Hughes to Supply Modular, Scalable LNG Solution for LNG Canada Phase 2…",
    "date": "2026-11-30",
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "News Details",
+   "published": null,
+   "body_sha": "cfee0cbbaa3f30cfbecbd9149e1bbc9b2d48d0d3cadf20e0b8e4363a1cdee211",
+   "chars": 2463,
+   "files": [
+    "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-to-Supply-Modular-Scalable-LNG-Solution-for-LNG-Canada-Phase-2-Expansion-Supporting-Global-Energy-Continuity-2026.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bakerhughes.com/company/news/inpex-awards-mcdermottbaker-hughes-consortium-contract-ichthys-lng-development": {
    "title": "Press Release November 19, 2026 INPEX Awards McDermott-Baker Hughes Consortium Contract for Ichthys LNG Development",
    "date": "2026-11-19",
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "News Details",
+   "published": null,
+   "body_sha": "d4036ec9e55c4047495fb224e2036e78a3cf97b951033bd2fd315700697ed9d3",
+   "chars": 5945,
+   "files": [
+    "https://s21.q4cdn.com/548121662/files/doc_news/INPEX-Awards-McDermott-Baker-Hughes-Consortium-Contract-for-Ichthys-LNG-Development-2026.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-and-tpao-explore-industrializing-nextgeneration-geothermal-turkiye": {
    "title": "Press Release November 12, 2026 Baker Hughes and TPAO Explore Industrializing Next-generation Geothermal in Türkiye…",
    "date": "2026-11-12",
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "News Details",
+   "published": null,
+   "body_sha": "51c2b9764202c4f7284fe1f9eca416ad646dd41bc0474bcb2fa2160944144ca7",
+   "chars": 4602,
+   "files": [
+    "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-and-TPAO-Explore-Industrializing-Next-generation-Geothermal-inTrkiye-for-Always-on-Power-Generation-2026.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-launches-global-mature-assets-solutions-hub-network-help-customers": {
    "title": "News November 3, 2026 Baker Hughes Launches Global Mature Assets Solutions Hub Network to Help Customers…",
    "date": "2026-11-03",
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-closes-sale-waygate-technologies-hexagon": {
    "title": "Press Release November 2, 2026 Baker Hughes Closes Sale of Waygate Technologies to Hexagon",
    "date": "2026-11-02",
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-wins-significant-subsea-production-systems-and-services-award-enis-cronos": {
    "title": "Press Release October 28, 2026 Baker Hughes Wins Significant Subsea Production Systems and Services Award for Eni’s…",
    "date": "2026-10-28",
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   }
  }
 }

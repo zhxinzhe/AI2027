@@ -4,25 +4,29 @@
    "title": "Download Document",
    "date": "2026-11-16",
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/owvjwyy4/doosan-fuel-cell-sofc-order-with-reverion-gmbh.pdf": {
    "title": "Download Document",
    "date": "2026-08-06",
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/2dtcn4ns/weichai-signs-manufacturing-licence-for-sofc-power-rns.pdf": {
    "title": "Download Document",
    "date": "2025-11-05",
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/32qlw5jw/soec-teach-in_final.pdf": {
    "title": "Download Presentation",
    "date": "2021-07-01",
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-signs-european-sofc-manufacturing-licence/": {
    "title": "Read news article",
@@ -38,7 +42,8 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/doosan-fuel-cell-targets-global-market-with-sofc-stack-exports/": {
    "title": "Watch video",
@@ -54,7 +59,8 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/doosan-fuel-cell-and-reverion-sign-large-scale-supply-agreement/": {
    "title": "Read news article",
@@ -70,19 +76,22 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://ceres.tech/media/rsrbfjhx/ceres-endura-fuel-cell-data-sheet-december-2026.pdf": {
    "title": "View the full data sheet",
    "date": null,
    "listed_at": "https://ceres.tech/products-and-applications/products/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/catlkuad/data-sheet_ceres-endura-electrolysis-december-2026.pdf": {
    "title": "View the full data sheet",
    "date": null,
    "listed_at": "https://ceres.tech/products-and-applications/products/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-sofc-systems-for-data-centres/": {
    "title": "Watch video",
@@ -98,1141 +107,1397 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-solid-oxide-fuel-cells-playing-a-critical-role-in-powering-data-centres/": {
    "title": "Read sector update",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Ceres solid oxide fuel cells: playing a critical role in powering data centres",
+   "published": "2026-03-19",
+   "body_sha": "caa7475386b2dc6ec68ce57c2a1774f5d6066077f3584f9675d53818878cc04c",
+   "chars": 419,
+   "files": [
+    "https://ceres.tech/media/r4mphav1/sector-focus-data-centres-version-4.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://ceres.tech/newsroom/news-and-insights/powering-data-centres-with-solid-oxide-fuel-cells/": {
    "title": "Watch webinar",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Powering data centres with solid oxide fuel cells",
+   "published": "2026-03-02",
+   "body_sha": "5bc5c03c11e6fceef23de53d965c2e688696902e8e0e4daf6a703cdd3d87e5e6",
+   "chars": 547,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://ceres.tech/newsroom/news-and-insights/weichai-sign-manufacturing-licence-for-sofc-power/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Weichai sign manufacturing licence for SOFC power",
+   "published": "2025-11-05",
+   "body_sha": "f54aa4788229b844d384df371499257ccc5c4bcd3dca5e41d7ff8574e26c40ee",
+   "chars": 2195,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-celebrates-fcheas-11th-annual-hydrogen-and-fuel-cell-day/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Ceres celebrates FCHEA's 11th annual hydrogen and fuel cell day",
+   "published": "2025-10-08",
+   "body_sha": "deb4fc49a06e38c4cd206e709f45d2aed907378cb90dea602c06d9fa75f4b24e",
+   "chars": 1352,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://ceres.tech/newsroom/news-and-insights/denso-and-jera-announce-demonstration-of-soec-hydrogen-production/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "DENSO and JERA announce demonstration of SOEC hydrogen production",
+   "published": "2025-09-29",
+   "body_sha": "1eb2e7d19a81f40a973e8fb421ab8ff48e2d4bc5269d4927f6a8e27f02c91c3a",
+   "chars": 796,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "200kW"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-electrolysis-technology-supports-green-ammonia/": {
    "title": "Read sector update",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Ceres electrolysis technology supports green ammonia",
+   "published": "2025-08-20",
+   "body_sha": "590149dfc015e2df8f27b1a3174a707ac3272c37fba65f7d46b48adc44e5c4a4",
+   "chars": 406,
+   "files": [
+    "https://ceres.tech/media/pdhhafjs/sector-focus-ammonia-aug-2025.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://ceres.tech/newsroom/news-and-insights/why-ceres-solid-oxide-electrolyser-has-the-lowest-cost-potential/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/doosan-fuel-cell-begins-mass-production-of-fuel-cell-power-systems-using-ceres-technology/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-welcomes-delta-electronics-investment-in-factory-site-for-solid-oxide-hydrogen-energy-solutions/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/powering-sustainable-growth-electrolyser-integration-in-ammonia-production/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/shell-ceres-mw-scale-electrolyser-project-produces-first-hydrogen/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/the-ai-energy-challenge-ceres-sofc-solutions-for-data-centres/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/how-ceres-sofc-can-provide-fuel-flexibility-and-value/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/when-it-comes-to-solid-oxide-it-is-all-about-structure-structure-structure/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/the-goldilocks-zone-how-ceres-has-optimised-solid-oxide/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/the-challenges-of-a-desert-climate-for-electrolysis-and-how-ceres-soec-overcomes-them/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/solid-oxide-technology-powering-the-net-zero-future/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/three-reasons-why-ceria-is-a-low-risk-choice-for-soec-stack-manufacturing/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-and-atkinsrealis-collaborate-to-drive-industrial-decarbonisation-with-solid-oxide-electrolysis/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/thermax-partners-with-ceres-for-green-hydrogen-production-with-large-scale-soec-manufacturing-in-india/": {
    "title": "Read case study",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-sign-agreement-with-shell-to-design-a-soec-module/": {
    "title": "Read case study",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/sofc-with-ccs-the-optimal-path-to-carbon-free-electricity-from-carbon-based-fuels/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/doosan-s-10kw-fuel-cell-system-ready-for-launch/": {
    "title": "Read case study",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-power-takes-another-leap-into-soec-stack-production/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/jon-harman-presents-at-h2-tech-series-solid-oxide-technology/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/energy-transitions-podcast-the-green-promise-of-next-gen-fuel-cells/": {
    "title": "Listen to podcast",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/weichai-120kw-ce-certified-fuel-cell-system-uses-ceres-technology/": {
    "title": "Read case study",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/edf-led-study-demonstrates-the-benefits-of-ceres-electrolysis-tech-for-hard-to-abate-industry/": {
    "title": "Read case study",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-power-deepens-bosch-linde-engineering-partnership-for-electrolyser-technology/": {
    "title": "Watch video",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/jon-harman-technology-delivery-director-at-ceres-talks-soec/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-partner-weichai-launches-stationary-power-sofc-system-at-ceremony-to-mark-its-ce-certification-with-tuev-sued/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-soec-technology/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/interview-with-ceres-technology-delivery-director-jon-harman-at-the-2022-world-electrolysis-congress/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/agreement-with-shell-to-locate-a-mw-scale-electrolyser-in-bangalore-india/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-sofc-technology-offers-a-highly-differentiated-and-fuel-flexible-solution-for-maritime/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/doosan-announces-joint-development-with-hyundai-heavy-industries-for-an-sofc-marine-system/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/media/unvi2ebg/ceres-power-interim-results-23-sept-2026-final.pdf": {
    "title": "Download Presentation",
    "date": "2026-09-23",
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/t1ade4q4/ceres-power-interim-results-26-sept-2025.pdf": {
    "title": "Download Document",
    "date": "2025-09-26",
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/0enmebom/interim-results-presentation-2025-09-26-final.pdf": {
    "title": "Download Presentation",
    "date": "2025-09-26",
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/plmgm0c4/ceres-power-holdings-plc-final-results-statement-final.pdf": {
    "title": "Download Document",
    "date": "2025-03-21",
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/qozfrxm1/ceres-power-holdings-plc_fy-results_-final.pdf": {
    "title": "Download Presentation",
    "date": "2025-03-21",
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/uifficiv/ceres-power-holdings-plc_interim-results-for-the-12mths_final.pdf": {
    "title": "Download Document",
    "date": "2020-09-28",
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/bmpegwjs/ceres-power-interim-results-31-dec-2019-final-version.pdf": {
    "title": "Download Document",
    "date": "2020-03-16",
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/time-to-power-becoming-a-major-challenge-to-uk-growth-as-grid-connections-take-up-to-a-decade-new-industry-report-highlights/": {
    "title": "Read whitepaper",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-named-net-zero-champion-at-the-2026-engineering-matters-awards/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/rfc-power-secures-10-million-series-a-funding-and-rebrands-as-certain-energy/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/five-questions-with-our-chief-product-officer-building-a-technology-platform-for-today-s-energy-landscape/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/behind-the-meter-power-why-air-quality-matters-for-data-centre-deployment/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/meeting-japans-power-demand-the-case-for-a-new-energy-approach/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/centrica-and-delta-electronics-announce-partnership/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/media/jpmpucda/ceres-power-holdings-plc-final-results-statement-2026-march-26.pdf": {
    "title": "Download Document",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/jt1fopms/ceres-2025-full-year-results-2026-march-26.pdf": {
    "title": "Download Presentation",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/elmpga13/ceres-power-holdings-plc_final-results-statement_final.pdf": {
    "title": "Download Document",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/1emh4ucy/cwr_interim-results_28-sept-2023.pdf": {
    "title": "Download Document",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/hjbhtuvw/cwr_interim-results-presentation_28-sept-2023.pdf": {
    "title": "Download Presentation",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/fphawpeb/ceres-power-holdings-plc_final-results-statement_final.pdf": {
    "title": "Download Document",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/4pqimk5k/ceres-power-holdings-plc_full-year-results-2022.pdf": {
    "title": "Download Presentation",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/x3dnklil/financial-results-presentation-2019.pdf": {
    "title": "Download Presentation",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/c5rhfqux/half-year-results-2019.pdf": {
    "title": "Download Presentation",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/tcffu5k2/09-10-18-ceres-2018-results-presentation.pdf": {
    "title": "Download Presentation",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/zkvd2xzb/ceres-power_half-year-results_20-march-2018.pdf": {
    "title": "Download Document",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/cb2lpjom/ceres-half-year-results-march-2018-presentation-web-version.pdf": {
    "title": "Download Presentation",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/s4phtqmx/final-results-2017.pdf": {
    "title": "Download Presentation",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/vvufk2hj/ceres-power_half-year-results_20-march-2017.pdf": {
    "title": "Download Document",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/lfqe40rl/final-results-2017-presentation.pdf": {
    "title": "Download Presentation",
    "date": null,
    "listed_at": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/media/wjxhcqms/ceres-endura-brochure-december-2026.pdf": {
    "title": "Explore the Ceres Endura™ brochure",
    "date": null,
    "listed_at": "https://ceres.tech/products-and-applications/products/",
-   "kind": "pdf"
+   "kind": "pdf",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-wins-innovation-award-at-25th-data-center-summit-awards/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-launches-ceres-endura/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/centrica-and-ceres-sign-strategic-partnership-to-bring-multi-gw-on-site-fuel-power-to-the-uk-and-europe/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-and-the-university-of-surrey-collaborate-to-accelerate-clean-power-and-hydrogen-technologies/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/taking-the-heat-out-of-global-warming-in-india/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/making-it-in-india/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/the-technologies-driving-indias-energy-transition/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/filip-smeets-at-world-hydrogen-week/": {
    "title": "Watch video",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/could-india-be-the-shining-example-of-the-energy-transition/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/stuart-paynter-featured-in-hydrogen-insight/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/h2-view-hydrogen-can-turn-india-into-a-low-carbon-export-power/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/in-conversation-with-ceres-webinar/": {
    "title": "Watch webinar",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/will-clean-power-adoption-overtake-data-centre-demand/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-selected-as-an-exemplary-case-of-europe-china-energy-cooperation/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-wins-at-the-british-renewable-energy-awards/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-joins-global-hydrogen-council-to-accelerate-clean-energy-transition/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/from-patents-to-partnerships-ceres-ip-strategy/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/could-ai-outgrow-the-world-s-power-supply/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/deltas-innovation-for-the-global-energy-transition-video/": {
    "title": "Watch video",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/cell-to-system-explained/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-shortlisted-for-a-hydrogen-uk-award/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/how-the-uk-can-be-a-world-leader-in-decarbonising-aviation/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/phil-caldwell-ceo-sits-down-with-peel-hunt-to-discuss-ceres-record-year-and-the-hydrogen-market/": {
    "title": "Listen to podcast",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-and-atkinsrealis-soe-technology-readiness/": {
    "title": "Read whitepaper",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-shortlisted-for-two-prestigious-collaborate-to-innovate-awards/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/not-one-but-two-business-tech-awards/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/role-of-hydrogen-in-decarbonising-uk-power-generation/": {
    "title": "Read whitepaper",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/bosch-centrica-and-ceres-launch-role-of-hydrogen-in-decarbonising-uk-power-generation/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-confirms-denso-as-the-latest-licence-partner/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/new-manufacturing-licence-partner/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/future-generation-reimagine-a-clean-energy-future/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-signs-contract-with-shell-for-green-hydrogen/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/bioenergy-insights-ceres-and-atkinsrealis-to-design-modularised-green-hydrogen-production-system/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/caroline-hargrove-joins-cnbc-panel-in-paris/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/doosan-factory-construction/": {
    "title": "Watch video",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/university-of-liverpool-and-ceres-formalise-partnership-to-boost-clean-energy-research-collaborations/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/clean-energy-starts-with-people/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-and-atkinsrealis-to-design-modularised-green-hydrogen-production-system/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/exploring-technology-careers-at-ceres-a-conversation-with-nick-lawrence/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-attends-india-energy-week-to-discuss-hydrogen-s-role-in-industrial-decarbonisation/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/delta-secures-license-to-hydrogen-energy-technology-from-uk-listed-ceres/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-joins-lot-network-to-strengthen-patent-strategy-deter-litigation/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/create-the-future-podcast-the-future-of-green-hydrogen/": {
    "title": "Listen to podcast",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/commercial-technology-of-the-year-award/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/climate-change-appeal/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/meet-our-ceres-grad-students/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/technology-that-could-supercharge-a-green-hydrogen-economy/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-green-hydrogen-programme-hits-key-milestone/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/unlocking-the-future-of-clean-energy-with-digitalisation/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/life-as-an-apprentice-at-ceres/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-and-alma-announce-maritime-collaboration/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/interim-results-2023/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-launches-2024-reimagine-clean-energy-competition/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/winner-of-the-impact-technology-of-the-year-award/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/technology-to-unlock-the-energy-systems-of-the-future/": {
    "title": "Listen to podcast",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/feasibility-study-with-atkinsrealis-for-large-scale-green-hydrogen-production/": {
    "title": "Read case study",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/collaboration-with-shell-for-green-hydrogen/": {
    "title": "Read case study",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-technology-for-maritime-applications/": {
    "title": "Read case study",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/su-ceres-and-alma-announce-maritime-collaboration/": {
    "title": "Read case study",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-wins-prestigious-macrobert-award-for-engineering-innovation/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/technology-teach-in/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/winner-of-the-2023-reimagine-clean-energy-competition-announced-at-the-science-museum-london/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-power-2023-macrobert-award-finalist/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-seeks-listing-on-the-main-market/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/tony-cochrane-on-commercialising-ceres-ip/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-announces-full-year-results-for-2022/": {
    "title": "Watch video",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-collaborates-with-bosch-and-linde-engineering-on-a-1mw-green-hydrogen-demonstration/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/the-leader-of-the-opposition-keir-starmer-and-shadow-chancellor-rachel-reeves-visited-ceres-manufacturing-innovation-centre/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/international-women-s-day-2023/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/rfc-power-expands-its-partnership-with-ceres-to-accelerate-the-development-of-its-unique-flow-battery-technology/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-animation-creating-clean-energy-for-a-clean-world/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/phil-caldwell-ceo-at-ceres-talks-to-peel-hunt-about-the-drivers-for-adoption-of-ceres-technology/": {
    "title": "Listen to podcast",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/biogas-has-kept-the-bankers-busy/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/dipak-mistry-discusses-the-route-to-decarbonisation-for-the-marine-sector/": {
    "title": "Listen to podcast",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-first-sustainability-report-is-here/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/beyond-our-business/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-launches-2023-reimagine-clean-energy-competition/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/the-time-is-now-for-our-technology/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/jon-harman-talks-about-ceres-new-prototype/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/phil-caldwell-speaks-with-proactive-about-ceres-first-half-performance-and-outlook/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/jon-harman-talks-ceres-technology/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/embedding-clean-energy-technology-with-partners/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/phil-caldwell-s-keynote-address-at-hydrogen-for-life/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/matt-mustard-talks-about-how-the-ceres-graduate-programme-helped-kick-start-his-career/": {
    "title": "Watch video",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/phil-caldwell-talks-to-proactive-about-ceres-collaboration-with-shell/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/2041-do-we-need-an-energy-transition/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/2041-lessons-from-antarctica/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/2041-land-ahoy/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/2041-climateforce-antarctic-expedition/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/high-calibre-judging-panel-announced-for-ceres-challenge-to-pupils-to-reimagine-a-clean-energy-future/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/appointment-of-trine-borum-bojsen-as-a-non-executive-director/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/keep-your-eyes-peeled-on-steel/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/official-signing-of-the-ceres-royal-academy-of-engineering-research-chair-in-electrochemical-devices-for-a-zero-carbon-economy/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/weichai-bosch-and-ceres-plan-strategic-collaboration-for-the-chinese-market/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/phil-caldwell-talks-to-proactive-investors-about-the-china-jv/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/the-rt-hon-anne-marie-trevelyan-mp-the-secretary-of-state-of-international-trade-visits-ceres/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/caroline-hargrove-talks-about-joining-ceres-as-cto/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/strategic-collaboration-with-rfc-power-for-long-duration-energy-storage/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/phil-caldwell-talks-at-hydrogen-for-life-in-london/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-reports-solid-set-of-results/": {
    "title": "Watch video",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/caroline-hargrove-appointed-as-chief-technology-officer/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-successful-in-two-maritime-consortia-awarded-uk-funding/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/hydrogen-decarbonises-the-parts-other-technologies-cannot-reach/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/mark-selby-joins-leaders-live-for-a-discussion-on-the-hydrogen-future/": {
    "title": "Watch video",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/appointment-of-julia-king-baroness-brown-of-cambridge-as-a-non-executive-director/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-awarded-queen-s-award-for-enterprise-2021/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-royal-academy-of-engineering-research-chair/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-and-the-boom-in-clean-technology/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/phil-caldwell-talks-electric-vehicles-and-the-path-to-profit/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/appointment-of-william-tudor-brown-as-a-non-executive-director/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-power-says-its-right-time-to-grow-into-world-class-player-after-completing-181m-fundraise/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-and-doosan-expand-strategic-collaboration/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/interim-results-for-the-12-months-ended-30-june-2020/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/trading-update-july-2020/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/appointment-of-mark-garrett-as-chief-operating-officer/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-steelcell-how-and-where-it-works/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/dr-mark-selby-keynote-at-bosch-connected-world-2020-4600/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-awarded-green-economy-mark-by-the-london-stock-exchange/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-and-doosan-sign-collaboration-and-licensing-agreement-for-korean-market/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-and-weichai-finalise-strategic-collaboration-and-jv-agreement/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/weichai-power-s-strategic-equity-investment-in-ceres-receives-final-chinese-approval/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-completes-200-million-fundraising/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://ceres.tech/newsroom/news-and-insights/strategic-partnership-with-weichai-power/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   }
  }
 }

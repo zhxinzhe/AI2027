@@ -14,7 +14,8 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://elcogen.com/the-case-for-solid-oxide-electrolysis-technology/": {
    "title": "The Case for Solid Oxide Electrolysis Technology New whitepaper from Elcogen explains the potential of high-efficiency SOEC technology for affordable green",
@@ -32,7 +33,8 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://elcogen.com/elcogen-and-metrosert-enter-multi-year-cooperation-to-strengthen-solid-oxide-technology-testing/": {
    "title": "Elcogen and Metrosert enter multi-year cooperation to strengthen solid oxide technology testing The agreement marks the beginning of a multi-year cooperati",
@@ -48,7 +50,8 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://elcogen.com/elcogen-and-shanghai-hyenergy-advance-collaboration-on-commercial-deployment-of-solid-oxide-cell-technologies-in-china/": {
    "title": "Elcogen and Shanghai HyEnergy advance collaboration on commercial deployment of solid oxide cell technologies in China Under the agreement, Shanghai HyEner",
@@ -66,43 +69,123 @@
    "values": [
     "200 kW"
    ],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://elcogen.com/could-one-fuel-cell-system-power-shippings-multi-fuel-future-join-fuelsome-project-seminar-on-october-7th/": {
    "title": "Could one fuel cell system power shipping’s multi-fuel future? Join Fuelsome project seminar on October 7th! The industry is facing a future in which there",
    "date": "2026-09-08",
    "listed_at": "https://elcogen.com/newsinsights",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Could one fuel cell system power shipping’s multi-fuel future? Join Fuelsome project seminar on October 7th!",
+   "published": "2026-09-08",
+   "body_sha": "4b48cae3db41532c896e1e861c01e5e5de8c166cf4a1d86981fceedc282a1074",
+   "chars": 7696,
+   "files": [
+    "https://elcogen.com/Invitation%20to%20the%20FuelSOME%20project%20workshop%20and%20training%20day.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "55%",
+    "61%",
+    "60.2%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://elcogen.com/elcogen-and-china-southern-power-grid-group-company-sign-mou-on-solid-oxide-technology/": {
    "title": "Elcogen and China Southern Power Grid group company sign MoU on solid oxide technology The MoU was signed in Paris, France, on Monday August 24, 2026, by E",
    "date": "2026-08-31",
    "listed_at": "https://elcogen.com/newsinsights",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Elcogen and China Southern Power Grid group company sign MoU on solid oxide technology",
+   "published": "2026-08-31",
+   "body_sha": "213928449cee32d707205972e3e2629b1a2ebba10acd5d0c6e717ca824a99d18",
+   "chars": 4612,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://elcogen.com/what-could-electrification-mean-for-the-chemical-industry/": {
    "title": "What could electrification mean for the chemical industry? Elcogen has been a partner in ECOLEFINS, an EU/UK-funded research project exploring new ways to",
    "date": "2026-10-06",
    "listed_at": "https://elcogen.com/newsinsights",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "What could electrification mean for the chemical industry?",
+   "published": "2026-10-06",
+   "body_sha": "31485aa95cefa083273035289abf0542acc758f5784f7e9c36eccffe5da5cd2e",
+   "chars": 2844,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://elcogen.com/indias-green-hydrogen-race-enters-the-execution-phase/": {
    "title": "India’s green hydrogen race enters the execution phase Summary of a seminar held by Frost & Sullivan, with Anil Srikar Pavuluri, Business Development Direc",
    "date": "2026-08-03",
    "listed_at": "https://elcogen.com/newsinsights",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "India’s green hydrogen race enters the execution phase",
+   "published": "2026-08-03",
+   "body_sha": "64f10f744e7d8c06bc140eaf24d5b5f3b8598e09eb02cf29772d369470b299dc",
+   "chars": 12152,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "1%",
+    "3 GW",
+    "90%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://elcogen.com/elcogen-recognised-for-advancing-china-eu-clean-energy-collaboration/": {
    "title": "Elcogen recognised for advancing China-EU clean energy collaboration",
    "date": "2026-06-30",
    "listed_at": "https://elcogen.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Elcogen recognised for advancing China-EU clean energy collaboration",
+   "published": "2026-06-30",
+   "body_sha": "54e8dcce169a18193d5616c9f17647729233920eace53c3d65f311764e666fa4",
+   "chars": 3783,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://elcogen.com/inside-the-challenge-of-scaling-clean-power-with-elcogen-coo-stefano-piscitelli/": {
    "title": "Inside the challenge of scaling clean power with Elcogen COO Stefano Piscitelli",
    "date": "2026-06-15",
    "listed_at": "https://elcogen.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Inside the challenge of scaling clean power with Elcogen COO Stefano Piscitelli",
+   "published": "2026-06-15",
+   "body_sha": "2dc421f476050788a7be80b6aee4c9dbb177d807c836c2cf0536dac1463021ba",
+   "chars": 11746,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "75%",
+    "90%"
+   ],
+   "last_success": "2027-01-01"
   }
  }
 }

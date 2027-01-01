@@ -6,44 +6,63 @@
    "listed_at": "https://sunfire.de/en/newsroom/",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "Sunfire Secures 200 MW Electrolyzer Orders in Spain",
-   "published": null,
    "body_sha": "d0d8e63e6283531fc2bb3567f102bac57df5b5b18d5e71f2174157b1830d6f79",
-   "chars": 1693,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "backfill": false,
+   "detail_title": "Sunfire Secures 200 MW Electrolyzer Orders in Spain",
+   "published": null,
+   "chars": 1693,
    "related_match": true,
    "values": [
     "100 MW",
     "10 MW",
     "200 MW"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://sunfire.de/en/cases/e-co2-met-sunfires-soec-technology-for-total-energies-first-hydrogen-activity/": {
    "title": "View case",
    "date": null,
    "listed_at": "https://sunfire.de/en/products/sunfire-hylink-soec/",
    "kind": "article",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-01",
+   "backfill": false
   },
   "https://sunfire.de/en/cases/grinhy3-0-validation-of-sunfires-soec-gen-3-technology-for-industrial-use/": {
    "title": "View case",
    "date": null,
    "listed_at": "https://sunfire.de/en/products/sunfire-hylink-soec/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   "https://sunfire.de/en/news/nordic-ren-gas-announces-partnership-agreement-with-sunfire/": {
    "title": "Nordic Ren-Gas Announces Partnership Agreement with Sunfire",
    "date": null,
    "listed_at": "https://sunfire.de/en/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Nordic Ren-Gas Announces Partnership Agreement with Sunfire",
+   "published": null,
+   "body_sha": "d01da6dab08044929dea25172e15fdc0e1cc8a956a23f31745d562685cb03820",
+   "chars": 2854,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "50 MW"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://sunfire.de/en/cases/ramping-up-the-first-industrial-scale-green-hydrogen-plant/": {
    "title": "View case",
    "date": null,
    "listed_at": "https://sunfire.de/en/products/sunfire-hylink-soec/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01"
   }
  }
 }

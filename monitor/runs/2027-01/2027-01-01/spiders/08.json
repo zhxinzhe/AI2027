@@ -8,28 +8,32 @@
  "issues": [],
  "parsed": 1,
  "candidates": 1,
+ "backlog": 0,
  "pdf_links": 0,
- "changes": [],
+ "changes": [
+  "https://www.phpowers.com/gongsixinwen/359.html"
+ ],
  "items": [
   {
    "uid": "1bab33efa51d",
    "url": "https://www.phpowers.com/gongsixinwen/359.html",
-   "event": "baseline",
+   "event": "retitled",
    "check": "parsed",
-   "title": "泛氢科技与华丰动力举行SOFC行业应用专题研讨会并签署投资合作协议 2026-03-01 11:40:58 692 近日，泛氢科技与华丰动力在上海举行“SOFC行业应用专题研讨会暨投资合作协议签约仪式”，双方围绕固体氧化物燃料电池（SO... MORE",
+   "title": "泛氢科技与华丰动力举行SOFC行业应用专题研讨会并签署投资合作协议 2026-03-01 11:40:58 693 近日，泛氢科技与华丰动力在上海举行“SOFC行业应用专题研讨会暨投资合作协议签约仪式”，双方围绕固体氧化物燃料电池（SO... MORE",
    "date": "2026-03-01",
    "listed_at": "https://www.phpowers.com/gongsixinwen.html",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "泛氢科技与华丰动力举行SOFC行业应用专题研讨会并签署投资合作协议",
-   "published": "2026-03-01",
    "body_sha": "b2924d0d13e5ccb0eed123636f3256e1b079c4dded9eb9c90a129c3ddcbf16f2",
-   "chars": 642,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "backfill": false,
+   "detail_title": "泛氢科技与华丰动力举行SOFC行业应用专题研讨会并签署投资合作协议",
+   "published": "2026-03-01",
+   "chars": 642,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   }
  ]
 }

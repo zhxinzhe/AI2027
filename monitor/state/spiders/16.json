@@ -14,7 +14,8 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/doe-awards-nexceris-3-million-for-the-advancement-of-soec-applications/": {
    "title": "October 2, 2020 DOE Awards Nexceris $3 Million for the Advancement of SOEC Applications",
@@ -32,139 +33,204 @@
    "values": [
     "100 kW"
    ],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://nexceris.com/article/large-scale-sofc-reforming-feedstock-architecture/": {
    "title": "Large-scale SOFC reforming by feedstock and architecture",
    "date": "2026-09-21",
    "listed_at": "https://nexceris.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Large-scale SOFC reforming by feedstock and architecture",
+   "published": "2026-09-21",
+   "body_sha": "d315b279c01d2b0cc603a1a91f65b9322ee39e734f1868d7bc890fb638aafb9d",
+   "chars": 5288,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "72.9 MW"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://nexceris.com/newsroom/nexceris-lab-to-launch-platform/": {
    "title": "April 22, 2026 Nexceris Unifies Brands and Launches Lab to Launch Platform to Accelerate Commercialization in Clean Energy",
    "date": "2026-04-22",
    "listed_at": "https://nexceris.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Nexceris Unifies Brands and Launches Lab to Launch Platform to Accelerate Commercialization in Clean Energy",
+   "published": "2026-04-22",
+   "body_sha": "d158fcb1ca7ab303cee3108a1cdcad73fde3adfd7d9bccf47b537447c67279c0",
+   "chars": 3679,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://nexceris.com/newsroom/nexceris-sells-li-ion-tamer-lithium-ion-battery-monitoring-products-to-honeywell/": {
    "title": "July 15, 2025 Nexceris sells Li-ion Tamer® lithium-ion battery monitoring products to Honeywell",
    "date": "2025-07-15",
    "listed_at": "https://nexceris.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/nexceris-honored-to-make-2024-fast-50-list/": {
    "title": "October 21, 2024 Nexceris Honored to Make 2024 Fast 50 List",
    "date": "2024-10-21",
    "listed_at": "https://nexceris.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/heatpath-solutions-awarded-part-of-does-41-million-investment-in-renewables-to-liquids-technology/": {
    "title": "August 1, 2024 HeatPath Solutions Awarded Part of DOE’s $41 Million Investment in Renewables-to-Liquids Technology!",
    "date": "2024-08-01",
    "listed_at": "https://nexceris.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/lewis-center-firm-receives-transformative-30m-in-doe-clean-energy-funding/": {
    "title": "March 18, 2024 Lewis Center Firm Receives Transformative $30M In DOE Clean Energy Funding",
    "date": "2024-03-18",
    "listed_at": "https://nexceris.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/heatpath-solutions-receives-doe-funded-support-to-accelerate-clean-energy-technology-to-market/": {
    "title": "January 25, 2024 HeatPath Solutions receives DOE-funded support to accelerate clean energy technology to market",
    "date": "2024-01-25",
    "listed_at": "https://nexceris.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/honeywell-and-nexceris-work-to-improve-safety-for-electric-vehicles/": {
    "title": "December 1, 2022 Honeywell and Nexceris Work to Improve Safety for Electric Vehicles",
    "date": "2022-12-01",
    "listed_at": "https://nexceris.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/nexceris-named-2022-smart-50-awards-honoree/": {
    "title": "June 29, 2022 Nexceris Named 2022 Smart 50 Awards Honoree",
    "date": "2022-06-29",
    "listed_at": "https://nexceris.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/nexceris-advances-product-readiness-of-new-energy-storage-solution/": {
    "title": "April 28, 2022 Nexceris to Advance Product Readiness of a New Energy Storage Solution that will Help Modernize the U.S. Energy Grid",
    "date": "2022-04-28",
    "listed_at": "https://nexceris.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/nexceris-honored-to-make-fast-50-list/": {
    "title": "October 26, 2021 Nexceris Honored to Make Fast 50 List",
    "date": "2021-10-26",
    "listed_at": "https://nexceris.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/doe-awards-nexceris-1-1m-for-tailored-cathode-chemistry-for-next-generation-lithium-ion-batteries/": {
    "title": "August 10, 2021 DOE Awards Nexceris $1.1M for Tailored Cathode Chemistry for Next-Generation Lithium-Ion Batteries",
    "date": "2021-08-10",
    "listed_at": "https://nexceris.com/newsroom/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/nexceris-university-of-louisiana-and-idaho-national-lab-are-partnering-on-new-power-generation-system-project/": {
    "title": "December 15, 2020 Nexceris, University of Louisiana, and Idaho National Lab are Partnering on New Power Generation System Project",
    "date": "2020-12-15",
    "listed_at": "https://nexceris.com/newsroom/page/2/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/nexceris-named-2020-smart-50-awards-honoree/": {
    "title": "November 2, 2020 Nexceris Named 2020 Smart 50 Awards Honoree",
    "date": "2020-11-02",
    "listed_at": "https://nexceris.com/newsroom/page/2/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/nexceris-awarded-8m-for-phase-ii-of-the-arpa-e-integrate-program/": {
    "title": "October 12, 2020 Nexceris Awarded $8M for Phase II of the ARPA-E Integrate Program",
    "date": "2020-10-12",
    "listed_at": "https://nexceris.com/newsroom/page/2/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/nexceris-li-ion-tamer-announces-partnership-with-honeywell/": {
    "title": "February 11, 2020 Nexceris’ Li-ion Tamer Announces Partnership with Honeywell",
    "date": "2020-02-11",
    "listed_at": "https://nexceris.com/newsroom/page/2/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/nexceris-li-ion-tamer-receives-award-for-its-impact-on-the-global-economy/": {
    "title": "September 24, 2019 Nexceris’ Li-ion Tamer Receives Award for its Impact on the Global Economy",
    "date": "2019-09-24",
    "listed_at": "https://nexceris.com/newsroom/page/2/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/nexceris-named-2019-smart-50-awards-honoree/": {
    "title": "August 22, 2019 Nexceris Named 2019 Smart 50 Awards Honoree",
    "date": "2019-08-22",
    "listed_at": "https://nexceris.com/newsroom/page/2/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/battery-materials-project-2/": {
    "title": "March 14, 2019 Nexceris Awarded Low-Cobalt Battery Materials Project",
    "date": "2019-03-14",
    "listed_at": "https://nexceris.com/newsroom/page/2/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/newsroom/nexceris-iso-90012015-announcement/": {
    "title": "August 3, 2017 Nexceris ISO 9001:2015 Announcement",
    "date": "2017-08-03",
    "listed_at": "https://nexceris.com/newsroom/page/2/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://nexceris.com/article/how-to-source-500-kg-skid-scale-catalyst/": {
    "title": "How to source 500 kg of skid-scale catalyst",
    "date": "2026-09-21",
    "listed_at": "https://nexceris.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "How to source 500 kg of skid-scale catalyst",
+   "published": "2026-09-21",
+   "body_sha": "31515fc4de2c883e3dab7c404b6c4df8fd4107f231fea970e66925fa936e30cf",
+   "chars": 9237,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://nexceris.com/article/de-risking-catalyst-scale-up-for-pilot-reactors/": {
    "title": "De-risking catalyst scale-up for pilot reactors",
    "date": "2026-09-18",
    "listed_at": "https://nexceris.com/feed/",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "De-risking catalyst scale-up for pilot reactors",
+   "published": "2026-09-18",
+   "body_sha": "1556739e0c53a0c9c1bd8ffdf8ab092799c23d479fef282abc07c2c590ecdf49",
+   "chars": 4365,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   }
  }
 }

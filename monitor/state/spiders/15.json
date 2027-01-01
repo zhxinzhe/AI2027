@@ -14,7 +14,8 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/sooper-sofc": {
    "title": "Space SOOPER SOFC NASA SBIR Phase III Solid oxide fuel cell power for Mars entry, descent, and landing. Read more",
@@ -30,115 +31,186 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/oxeon-energy-wins-36-million-in-hydrogen-funding-from-us-department-of-energy": {
    "title": "SOEC Manufacturing OxEon Energy wins $36 million in hydrogen funding from US Department of Energy OxEon Energy secures US Department of Energy funding under the Bipartisan Infrastructure Law to scale solid oxid",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "OxEon Energy wins $36 million in hydrogen funding from US Department of Energy",
+   "published": null,
+   "body_sha": "820611391182ebf3bc161ea286975c310ca917e4c68d741bb4eca153c9dca190",
+   "chars": 3422,
+   "files": [
+    "https://oxeonenergy.com/sites/default/files/OxEon%20Press%20Release%20-%2014Mar24%20-%2025MW%20SOEC%20System.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "25 MWe",
+    "25MW"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.oxeonenergy.com/post/moxie-makes-oxygen-on-mars": {
    "title": "News MOXIE Makes Oxygen on Mars! OxEon Energy's solid oxide electrolysis stack successfully produced oxygen from Martian CO2 aboard NASA's Perseverance rover in a historic first demonstration. The MOXIE system,",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects?562bf1c2_page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "MOXIE Makes Oxygen on Mars!",
+   "published": null,
+   "body_sha": "717709c436b3836841a2833127a01d682509fe48acf575af18838135a35fa362",
+   "chars": 2832,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.oxeonenergy.com/post/5-kw-stack-started-in-idaho": {
    "title": "News 5 KW Stack Started in Idaho OxEon's 5 kW solid oxide electrolysis stack exceeded performance expectations by over 10% at an Idaho customer site, prompting interest in an additional 20 kW purchase and valid",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects?562bf1c2_page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "5 KW Stack Started in Idaho",
+   "published": null,
+   "body_sha": "14497ce71735f417cf6d74a317eae6acb0dd7089ce2cfeb2faffcb5e67523484",
+   "chars": 531,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "10%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.oxeonenergy.com/post/biogas-to-oils-fuel-synthesis-system": {
    "title": "Synthetic Fuels Biogas-to-Oils Fuel Synthesis System OxEon's first-of-its-kind pilot plant converts both methane and carbon dioxide into liquid transportation fuels. Read more",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Biogas-to-Oils Fuel Synthesis System",
+   "published": null,
+   "body_sha": "ad317cff375aa980aca7f1e696f444b2607b3f8faa31401ffea17690180666f0",
+   "chars": 2670,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "53%",
+    "71%",
+    "100%",
+    "90%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.oxeonenergy.com/post/18-months-of-moxie-mars-oxygen-isru-experiment-operations-on-the-surface-of-mars---preparing-for-human-mars-exploration": {
    "title": "News 18 Months of MOXIE (Mars oxygen ISRU experiment) operations on the surface of Mars - Preparing for human Mars exploration OxEon Energy offers free access to its IAA Acta Astronautica publication detailing ",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/utah-is-the-place-to-set-up-shop": {
    "title": "News Utah is the place to set up shop! Senator Mitt Romney visited OxEon Energy for a facility tour and townhall address, where the team showcased aerospace and defense contributions and discussed OxEon's role ",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/oxeon-transforms-energy-conversion": {
    "title": "News OxEon transforms energy conversion We are excited to partner with UADA as we move forward in growth in this challenging industry! Learn more about OxEon Energy in this overview from the The Utah Aerospace ",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/does-national-energy-technology-laboratory-project": {
    "title": "News DOE's National Energy Technology Laboratory Project OxEon Energy launches new DOE National Energy Technology Laboratory-funded project with Pacific Northwest National Laboratory to develop stable solid oxi",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/a-tribute-to-moxie": {
    "title": "News A Tribute to Moxie Wren House Brewing Company honors the MOXIE program with a special beer release, with proceeds supporting women in STEM scholarships. The brew celebrates OxEon Energy's continued oxygen ",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/nasas-perseverance-mars-rover-extracts-first-oxygen-from-red-planet": {
    "title": "News NASA’s Perseverance Mars Rover Extracts First Oxygen from Red Planet NASA's Perseverance rover achieved another historic first on Mars using the MOXIE experiment—a toaster-sized instrument that successfull",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/interplanetary-first-utah-companys-device-extracts-oxygen-on-mars": {
    "title": "News Interplanetary First!: Utah company’s device extracts oxygen on Mars NASA's MOXIE experiment achieved a historic first: extracting oxygen on another planet using Utah's OxEon Energy technology. The SOXE de",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects?562bf1c2_page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/utah-company-celebrates-major-achievement-on-mars": {
    "title": "News Utah Company Celebrates Major Achievement On Mars OxEon marks Earth Day with an eye on Mars after producing a critical component on the Perseverance rover. Read more",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects?562bf1c2_page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/perseverance-rover-has-successfully-landed-on-mars-and-sent-back-its-first-images": {
    "title": "News Perseverance rover has successfully landed on Mars and sent back its first images NASA's Perseverance rover successfully landed on Mars after a 292.5 million-mile journey, touching down flawlessly in Jezer",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects?562bf1c2_page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/mars-rover-includes-utah-companys-tech-that-could-convert-carbon-dioxide-to-oxygen": {
    "title": "News Mars Rover Includes Utah Company’s Tech That Could Convert Carbon Dioxide To Oxygen Salt Lake City-based OxEon Energy's revolutionary technology aboard NASA's Mars rover converts Martian CO2 and water vapo",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects?562bf1c2_page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/mars-utah-company-has-the-m-o-x-i-e-to-manufacture-on-an-alien-planet": {
    "title": "News Mars: Utah company has the M.O.X.I.E. to manufacture on an alien planet Utah's OxEon Energy contributes to NASA's MOXIE experiment aboard the Perseverance rover—the first attempt to manufacture resources o",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects?562bf1c2_page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/uc-san-diegos-center-for-energy-research-awarded-over-5m-for-energy-projects": {
    "title": "News UC San Diego’s Center for Energy Research Awarded over $5M for Energy Projects UC San Diego's Center for Energy Research receives two DOE grants totaling millions for clean energy development, including $2",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects?562bf1c2_page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/this-low-cost-catalyst-helps-turn-seawater-into-fuel-at-scale": {
    "title": "News This low-cost catalyst helps turn seawater into fuel at scale University of Rochester chemical engineers, partnering with the Naval Research Laboratory and OxEon Energy, successfully demonstrated a potassi",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects?562bf1c2_page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.oxeonenergy.com/post/oxeon-energy-has-received-a-contract-from-midrex": {
    "title": "News OxEon Energy has received a contract from Midrex OxEon Energy secures contract from Midrex/Kobe Steel for non-thermal plasma oxidizers that convert gas streams to CO2 and water, with delivery in seven mont",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects?562bf1c2_page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   }
  }
 }

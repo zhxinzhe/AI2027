@@ -14,7 +14,8 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-adjusts-soec-commercialization-pathway-to-match-market-outlook-financial-guidance-updated": {
    "title": "Read Financial Release",
@@ -33,7 +34,8 @@
     "9.0%",
     "5.0%"
    ],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.topsoe.com/news/topsoe-2026-half-year-results-impacted-by-challenging-market": {
    "title": "Press Release Topsoe 2026 half-year results impacted by challenging market Topsoe, a leading global provider of advanced energy transition solutions for producing clean and conventional fuels and chemicals, del",
@@ -59,7 +61,8 @@
     "8.5%",
     "8.9%"
    ],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.topsoe.com/news/topsoe-wins-contract-for-unipers-e-methanol-facility-in-sweden": {
    "title": "Press Release Topsoe wins contract for Uniper’s e-methanol facility in Sweden Topsoe has signed a contract with Uniper, to provide front-end engineering and design (FEED) for the NorthStarH2 e-methanol project ",
@@ -79,277 +82,394 @@
     "8.5%",
     "8.9%"
    ],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.topsoe.com/news/topsoe-named-to-corporate-knights-25-most-sustainable-private-corporations-in-the-world": {
    "title": "Press Release Topsoe named to Corporate Knights’ 25 most sustainable private corporations in the world For the second consecutive year, Topsoe has been named to Corporate Knights’ prestigious list of 25 most su",
    "date": "2026-11-25",
    "listed_at": "https://www.topsoe.com/news",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Topsoe named to Corporate Knights’ 25 most sustainable private corporations in the world",
+   "published": "2026-11-25",
+   "body_sha": "0ccb1591b343f579f853e14c3e80ba10274dee5616ce0b3680cdf4d8b35a00f9",
+   "chars": 3038,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.topsoe.com/news/topsoe-secures-technology-contract-for-pupuk-indonesias-ammonia-project-in-indonesia": {
    "title": "Press Release Topsoe secures technology contract for Pupuk Indonesia’s ammonia project in Indonesia Pupuk Indonesia has selected Topsoe’s SynCOR Ammonia technology for production of ammonia at its project in We",
    "date": "2026-11-16",
    "listed_at": "https://www.topsoe.com/news",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Topsoe secures technology contract for Pupuk Indonesia’s ammonia project in Indonesia",
+   "published": "2026-11-16",
+   "body_sha": "b5e85d96298234b9014f2cb47f4a2e60fd96e1ac125636cadeec03546ead8637",
+   "chars": 4138,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.topsoe.com/news/topsoe-and-sasol-selected-for-e-saf-project-in-sweden": {
    "title": "Press Release Topsoe and Sasol selected for e-SAF project in Sweden Alby PtX has selected Topsoe and Sasol as technology licensors for its planned e-SAF plant in Alby, Sweden, which is designed to produce appro",
    "date": "2026-11-12",
    "listed_at": "https://www.topsoe.com/news",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Topsoe and Sasol selected for e-SAF project in Sweden",
+   "published": "2026-11-12",
+   "body_sha": "d3d30f1e713c5653bb61d6c3d2ab1a22e947d6e90787031d6ffe5f8d94b471ea",
+   "chars": 6008,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.topsoe.com/news/low-carbon-power-for-data-centers-in-texas-with-topsoe-technology": {
    "title": "Press Release Low-carbon power for data centers in Texas with Topsoe technology HDF Energy has selected Topsoe as technology licensor for BaseBlue Power, a 250 MW power project planned in Texas, the US. The pro",
    "date": "2026-10-29",
    "listed_at": "https://www.topsoe.com/news",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Low-carbon power for data centers in Texas with Topsoe technology",
+   "published": "2026-10-29",
+   "body_sha": "9c4b2377531264f2d22241187c4cbb63d3551982c3b5d4d601988e0ea4b4a174",
+   "chars": 4059,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "250 MW",
+    "95%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.topsoe.com/news/topsoe-secures-technology-contract-for-bharat-petroleums-saf-project-in-india": {
    "title": "Press Release Topsoe secures technology contract for Bharat Petroleum’s SAF project in India Topsoe has signed a licensing agreement to provide its advanced Kerosene Hydrotreating Technology for co-processing t",
    "date": "2026-10-14",
    "listed_at": "https://www.topsoe.com/news",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Topsoe secures technology contract for Bharat Petroleum’s SAF project in India",
+   "published": "2026-10-14",
+   "body_sha": "d7879417ce55bece0bfe9e06faefd8447830def977081f6c07e9c6a697a9b53a",
+   "chars": 4428,
+   "files": [
+    "https://www.icao.int/sites/default/files/environmental-protection/Documents/ACT-SAF/Feasibility_Study_India.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.topsoe.com/news/topsoe-updates-financial-outlook-for-2026": {
    "title": "Press Release Topsoe updates financial outlook for 2026 Based on strong execution within our Technology business, and an improved outlook for catalyst sales for the second half of 2026, the full year guidance o",
    "date": "2026-08-27",
    "listed_at": "https://www.topsoe.com/news",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Topsoe updates financial outlook for 2026",
+   "published": "2026-08-27",
+   "body_sha": "2973c1a42eb17a080bfef4534c3c6bb39fc6033c0ed476520a1e38f7cbf767ed",
+   "chars": 6738,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "10.0%",
+    "9.0%",
+    "100 MW",
+    "8.5%",
+    "8.9%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.topsoe.com/news/topsoe-to-provide-ammonia-technology-for-first-ammonias-green-ammonia-project-in-texas": {
    "title": "Press Release Topsoe to provide ammonia technology for First Ammonia’s green ammonia project in Texas Topsoe has signed an agreement with First Ammonia to provide its dynamic ammonia synthesis technology for th",
    "date": "2026-08-11",
    "listed_at": "https://www.topsoe.com/news",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/news/topsoe-and-sasol-bring-advanced-saf-technology-to-allied-biofuels-landmark-project-in-uzbekistan": {
    "title": "Topsoe and Sasol bring advanced SAF technology to Allied Biofuels' landmark project in Uzbekistan",
    "date": "2026-07-14",
    "listed_at": "https://www.topsoe.com/news/rss.xml",
-   "kind": "feed"
+   "kind": "feed",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-a/s-financial-calendar-for-2027": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/allan-bødskov-andersen-to-step-down-as-cfo": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-2026-half-year-results-impacted-by-challenging-market": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-updates-financial-outlook-for-2026": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/resolutions-of-the-2026-annual-general-meeting-of-topsoe-a/s": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/election-of-employee-representatives-to-the-board-of-directors-of-topsoe-a/s": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/notice-convening-the-annual-general-meeting-of-topsoe-a/s-2026": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/supply-agreements-between-topsoe-and-first-ammonia-not-extended": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-reports-satisfactory-financial-results-for-2025-in-a-challenging-market": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/elena-scaltritti-takes-on-the-role-as-ceo-of-topsoe": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-a/s-upgrade-of-the-guidance-for-the-ebit-before-special-items-margin-for-2025": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/roeland-baan-to-step-down-as-ceo-of-topsoe-elena-scaltritti-appointed-new-ceo": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-a/s-financial-calendar-for-2026": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-results-impacted-by-challenging-global-market": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-updates-financial-outlook-for-2025": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-a/s-succesfully-issues-green-hybrid-securities": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-delivers-solid-financial-results-for-2024": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-a-s-financial-calendar-for-2025": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-delivers-solid-financial-results-for-first-half-year-2024": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/annual-report-2023-topsoe-reports-record-financial-results": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-delivers-strong-half-year-2023-0": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/annual-report-2022-topsoe-delivers-strong-revenue-growth-in-challenging-environment": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/first-half-year-strong-revenue-growth-in-challenging-environment-underlines-topsoes-position-as-a-leader-in-the-energy-transition": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/solid-financial-results-in-2021-topsoe-decarbonization-solutions-in-high-demand": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/first-half-year-financial-results": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/annual-results-2020": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/first-half-year-16-revenue-growth-driven": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/annual-report-2019-record-results": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/roeland-baan-new-ceo-of-haldor-topsoe": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoes-revenue-increased": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/agreement-for-temasek": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-annual-report-2018-growth": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-sells-minority-stake-to-temasek": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/half-year-results-in-line": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/search-to-find-a-financial-minority-investor": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-annual-report-2017": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.topsoe.com/investors/financial-releases/annual-general-meeting-in-haldor-topsoe-a/s-2018": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   }
  }
 }

@@ -14,7 +14,8 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://huatsing.cnpowder.com.cn/product_345221.html": {
    "title": "固体氧化物燃料电池测试系统",
@@ -32,85 +33,139 @@
    "values": [
     "5kW"
    ],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://huatsing.cnpowder.com.cn/product_345209.html": {
    "title": "电解质粉体8YSZ",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "电解质粉体8YSZ",
+   "published": null,
+   "body_sha": "214484094e3b78755cb1aefd5cf1c28877cfc90cf12a2239ecb482ec558d4d8c",
+   "chars": 1001,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://huatsing.cnpowder.com.cn/product_345210.html": {
    "title": "电解质粉体10ScSZ",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "电解质粉体10ScSZ",
+   "published": null,
+   "body_sha": "2821da654c4e061934257204a45fdd63f62a7005e47618c45deb32ce128eb285",
+   "chars": 1065,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://huatsing.cnpowder.com.cn/product_345211.html": {
    "title": "电解质粉体GDC",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "电解质粉体GDC",
+   "published": null,
+   "body_sha": "40860ea46f3740e3eec328ba8f4607482a128a16f5f2d1647a4c35893833baf6",
+   "chars": 929,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://huatsing.cnpowder.com.cn/product_345212.html": {
    "title": "阴极粉体LSM",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "阴极粉体LSM",
+   "published": null,
+   "body_sha": "22abc2024bdd3dcf3092d63812296469fd167886e9d61dc5a67b72cfda32531d",
+   "chars": 926,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://huatsing.cnpowder.com.cn/product_345213.html": {
    "title": "阴极粉体LSCF",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://huatsing.cnpowder.com.cn/product_345214.html": {
    "title": "阳极粉体NiO",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://huatsing.cnpowder.com.cn/product_345217.html": {
    "title": "阳极支撑单电池",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://huatsing.cnpowder.com.cn/product_345218.html": {
    "title": "HS-101型电堆",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://huatsing.cnpowder.com.cn/product_345220.html": {
    "title": "HS-103型电堆",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://huatsing.cnpowder.com.cn/product_345216.html": {
    "title": "电解质支撑单电池",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://huatsing.cnpowder.com.cn/product_345223.html": {
    "title": "HS-203型发电系统",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://huatsing.cnpowder.com.cn/product_345219.html": {
    "title": "HS-102型电堆",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://huatsing.cnpowder.com.cn/product_345222.html": {
    "title": "HS-201",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   }
  }
 }

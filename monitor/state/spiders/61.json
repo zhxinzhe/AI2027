@@ -6,12 +6,14 @@
    "listed_at": "https://www.h2epower.net",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "Solid Oxide Fuel Cell - H2E Power",
-   "published": null,
    "body_sha": "dab93b133268652a99b9dcbf50a08d2bfeffd6c873c639f93ddb4c87242d9908",
-   "chars": 5099,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "backfill": false,
+   "detail_title": "Solid Oxide Fuel Cell - H2E Power",
+   "published": null,
+   "chars": 5099,
    "related_match": true,
    "values": [
     "600°C",
@@ -34,8 +36,7 @@
     "30°C",
     "45%",
     "55%"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://www.h2epower.net/solid-oxide-electrolyser-cell/": {
    "title": "H2E POWER",
@@ -43,12 +44,14 @@
    "listed_at": "https://www.h2epower.net",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "Solid Oxide Electrolyser Cell - H2E Power",
-   "published": null,
    "body_sha": "c2d6251d6c3816db0809a17f073a8a8a8bf30f249224fa3b62c1ff3d942ed939",
-   "chars": 2107,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "backfill": false,
+   "detail_title": "Solid Oxide Electrolyser Cell - H2E Power",
+   "published": null,
+   "chars": 2107,
    "related_match": true,
    "values": [
     "600°C",
@@ -56,14 +59,24 @@
     "3.1 kWh",
     "5 kWh",
     "850 °C"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://www.h2epower.net/": {
    "title": "首页或主入口",
    "date": null,
    "listed_at": "https://www.h2epower.net",
-   "kind": "product"
+   "kind": "product",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Home - H2E Power",
+   "published": null,
+   "body_sha": "dc05760f70ea1ce8e14d0141acbf55fa732a931be71473fc1e0872e0d861b9a0",
+   "chars": 2398,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   }
  }
 }

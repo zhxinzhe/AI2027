@@ -14,7 +14,8 @@
    "topic": false,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=217": {
    "title": "新春第一会 | 壹石通荣获“安徽省2025年度表现突出创新型企业”等多项表彰",
@@ -30,109 +31,167 @@
    "topic": true,
    "related_match": true,
    "values": [],
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-01",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=216": {
    "title": "诚邀您参与 | 壹石通《2025年度ESG报告》利益相关方调研问卷",
    "date": "2026-01-21",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "诚邀您参与 | 壹石通《2025年度ESG报告》利益相关方调研问卷",
+   "published": "2026-01-21",
+   "body_sha": "05637d06381e554af8ce2bf5b93acb8622742eeae888f38a4d62b3a775ccbe66",
+   "chars": 138,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.estonegroup.com/display.php?id=215": {
    "title": "喜讯！壹石通荣获“全国就业与社会保障先进民营企业”称号",
    "date": "2026-01-08",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "喜讯！壹石通荣获“全国就业与社会保障先进民营企业”称号",
+   "published": "2026-01-08",
+   "body_sha": "15c80e200adef30be305e3c47cafe4294202938e86499323a89fc06a360b49ef",
+   "chars": 1025,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.estonegroup.com/display.php?id=214": {
    "title": "喜报 | 壹石通新型功能陶瓷材料创新中心成功通过省级验收，荣获“安徽省产业创新中心”认定",
    "date": "2025-11-04",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "喜报 | 壹石通新型功能陶瓷材料创新中心成功通过省级验收，荣获“安徽省产业创新中心”认定",
+   "published": "2025-11-04",
+   "body_sha": "7e3e6a7daab5da597644c4afce24a60b1251cb080dc3c9523acd95cac7112bc0",
+   "chars": 719,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.estonegroup.com/display.php?id=199": {
    "title": "国家级表彰，壹石通荣获“全国工业和信息化系统先进集体”称号",
    "date": "2025-05-06",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "国家级表彰，壹石通荣获“全国工业和信息化系统先进集体”称号",
+   "published": "2025-05-06",
+   "body_sha": "c458920e2678bf7c4e5e52edc26d579ec6e47ed0270cee23e2d223833008b3ce",
+   "chars": 694,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.estonegroup.com/display.php?id=198": {
    "title": "喜报｜壹石通荣膺“安徽省优秀创新型企业”殊荣",
    "date": "2025-02-08",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=190": {
    "title": "情暖学子，筑梦未来 安徽壹石通材料科技股份有限公司“第四届金秋助学”活动启动",
    "date": "2024-08-17",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=188": {
    "title": "喜报！壹石通荣获评23年安徽省优秀省级企业技术中心评价",
    "date": "2024-03-29",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=187": {
    "title": "喜报！壹石通致力提升新质生产力，上榜国家级制造业单项冠军企业",
    "date": "2024-03-16",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=185": {
    "title": "​喜报！公司荣获“安徽省制造业创新中心”认定，实力诠释创新引领之路",
    "date": "2024-01-10",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=184": {
    "title": "喜报丨壹石通荣获首批安徽省企业研发中心认定",
    "date": "2024-01-08",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=183": {
    "title": "壹石通董事长蒋学鑫先生荣获“蚌埠市突出贡献人才”荣誉称号",
    "date": "2023-10-20",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=182": {
    "title": "壹石通成功入选安徽省第一批省级商业秘密保护创新试点单位",
    "date": "2023-10-11",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=147": {
    "title": "壹石通董事长蒋总荣获“安徽省劳动模范”荣誉称号",
    "date": "2022-11-09",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=146": {
    "title": "​壹石通与双日签署战略合作协议",
    "date": "2022-09-02",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101&page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=98": {
    "title": "壹石通荣膺财联社“2021年最具投资价值上市公司”奖项",
    "date": "2021-12-31",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101&page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=96": {
    "title": "壹石通热烈祝贺上海证券报创刊三十周年！",
    "date": "2021-12-22",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101&page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   },
   "https://www.estonegroup.com/display.php?id=85": {
    "title": "壹石通成功在科创板上市",
    "date": "2021-08-18",
    "listed_at": "https://www.estonegroup.com/info.php?class_id=103101&page=2",
-   "kind": "article"
+   "kind": "article",
+   "backfill": false
   }
  }
 }
