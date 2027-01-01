@@ -1,0 +1,225 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.greatpower.net/en/news/product-certification": {
+   "title": "Product Certifications",
+   "source": "https://www.greatpower.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Product Certifications",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "650mAh",
+    "2000mAh",
+    "1400mAh",
+    "1300mAh",
+    "1200mAh",
+    "1100mAh"
+   ],
+   "topic": false,
+   "digest": "c02898b083ededba2a9cec56393492bd6bfb2fdc04b30fb3a060e8b38e0cc21b",
+   "last_success": "2027-01-01"
+  },
+  "https://www.greatpower.net/en/news/product-certification/储能电芯": {
+   "title": "Energy Storage Cells",
+   "source": "https://www.greatpower.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Energy Storage Cells",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "17885196a0ba8ccb29177253ce636a2660730ab358876282393fc8a33a4db7c9",
+   "last_success": "2027-01-01"
+  },
+  "https://www.greatpower.net/en/news/product-certification/储能电池包与电池簇": {
+   "title": "Battery Packs & Racks",
+   "source": "https://www.greatpower.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Battery Packs & Racks",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5f2ed82e8d5c63559b8611b9e24a2e03859e7f82093663cf89a3f98527c22954",
+   "last_success": "2027-01-01"
+  },
+  "https://www.greatpower.net/en/news/product-certification/储能系统-1": {
+   "title": "Energy Storage Systems",
+   "source": "https://www.greatpower.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/news/product-certification/消费电池": {
+   "title": "Consumer Batteries",
+   "source": "https://www.greatpower.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/news/product-certification/document": {
+   "title": "EU DOC For DELL",
+   "source": "https://www.greatpower.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/news/product-certification/lithium": {
+   "title": "Lithium-manganese EU standard",
+   "source": "https://www.greatpower.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/news/product-certification/lithiumiron": {
+   "title": "Lithium iron European and American standards",
+   "source": "https://www.greatpower.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/news/product-certification/portable-battery": {
+   "title": "Rechargeable portable battery",
+   "source": "https://www.greatpower.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/news/product-certification/nickel-metal": {
+   "title": "Nickel-metal hydride battery",
+   "source": "https://www.greatpower.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/article/great-power-skylis-colombo-storage-forum": {
+   "title": "Company News 2026-12-14 Great Power and Skylis Host C&I Energy Storage Forum in Colombo",
+   "source": "https://www.greatpower.net/",
+   "date": "2026-12-14",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/article/residential-storage-cell-shipments-january-september-2026": {
+   "title": "Company News 2026-11-30 Great Power Leads Global Residential Storage Cell Shipments in the First Nine Months of 2026",
+   "source": "https://www.greatpower.net/",
+   "date": "2026-11-30",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/article/great-power-alpha-ai-data-center-power": {
+   "title": "Company News 2026-11-04 Great Power Unveils ALPHA Battery Series for AI Data Centers",
+   "source": "https://www.greatpower.net/",
+   "date": "2026-11-04",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/article/high-voltage-photovoltaic-safety-best-practices": {
+   "title": "Feature Paper 2026.10.28 Safety Best Practices for Operating High-Voltage Photovoltaic Solutions",
+   "source": "https://www.greatpower.net/en/news",
+   "date": "2026-10-28",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/article/compare-ess-suppliers-b2b-checklist": {
+   "title": "Feature Paper 2026.10.28 How to Compare Energy Storage System Suppliers: A B2B Buyer’s Checklist",
+   "source": "https://www.greatpower.net/en/news",
+   "date": "2026-10-28",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/article/choose-right-energy-storage-system": {
+   "title": "Feature Paper 2026.10.28 How to Choose the Right Energy Storage System for Your Project",
+   "source": "https://www.greatpower.net/en/news",
+   "date": "2026-10-28",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/article/ultra-587-ah-mass-production-quzhou": {
+   "title": "Company News 2026.10.13 Great Power Begins Mass Production of Ultra 587 Ah Cells in Quzhou",
+   "source": "https://www.greatpower.net/en/news",
+   "date": "2026-10-13",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/article/great-power-5-mwh-full-scale-fire-test": {
+   "title": "Company News 2026.09.08 Great Power Completes Full-Scale Fire Test on Its 5 MWh BESS",
+   "source": "https://www.greatpower.net/en/news",
+   "date": "2026-09-08",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/en/article/magna-520-data-access-europe-commercial-storage": {
+   "title": "Company News 2026.09.07 What European Businesses Look for in Battery Storage",
+   "source": "https://www.greatpower.net/en/news",
+   "date": "2026-09-07",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.greatpower.net/vancheerfile/files/2026/8/20260807153752547.pdf": {
+   "title": "",
+   "source": "https://www.greatpower.net/en/news/product-certification",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.greatpower.net/vancheerfile/files/2026/8/20260807153728905.pdf": {
+   "title": "",
+   "source": "https://www.greatpower.net/en/news/product-certification",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.greatpower.net/vancheerfile/files/2026/7/20260720180921562.pdf": {
+   "title": "",
+   "source": "https://www.greatpower.net/en/news/product-certification",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.greatpower.net/vancheerfile/files/2026/7/20260720180856053.pdf": {
+   "title": "",
+   "source": "https://www.greatpower.net/en/news/product-certification",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  }
+ }
+}

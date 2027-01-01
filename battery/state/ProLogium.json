@@ -1,0 +1,144 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://prologium.com/prologium-technology-teams-up-with-germanys-fev-group-at-ces-to-showcase-next-generation-solid-state-battery-module/": {
+   "title": "",
+   "source": "https://prologium.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ProLogium Teams Up with Germany’s FEV Group at CES to Showcase Next-Generation Solid-State Battery Module - ProLogium Technology Co., Ltd",
+   "published": "2026-01-06",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "80%",
+    "100%"
+   ],
+   "topic": true,
+   "digest": "577c81145c95d1de1347b997ba1a7206945c9b91fcd457ece1d697bd33d1e86f",
+   "last_success": "2027-01-01"
+  },
+  "https://prologium.com/cea-prologium-toward-new-removable-and-recyclable-solid-state-battery-modules/": {
+   "title": "",
+   "source": "https://prologium.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "CEA & ProLogium: Toward New Removable and Recyclable Solid-State Battery Modules - ProLogium Technology Co., Ltd",
+   "published": "2025-09-03",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "100%",
+    "4 GWh"
+   ],
+   "topic": true,
+   "digest": "abaafecd43d5d091548248dfc5770e45d23199b1001d950ebc6c034e37116226",
+   "last_success": "2027-01-01"
+  },
+  "https://prologium.com/prologium-and-mercedes-benz-entered-into-a-technology-cooperation-agreement-to-develop-solid-state-battery-cells-for-electric-vehicles/": {
+   "title": "",
+   "source": "https://prologium.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ProLogium and Mercedes-Benz entered into a technology cooperation agreement - ProLogium Technology Co., Ltd",
+   "published": "2022-01-27",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "5370ba81c79f0f5581c480b82c0aa7226f65364478bc319570bcaa3b1a2ac33a",
+   "last_success": "2027-01-01"
+  },
+  "https://prologium.com/mercedes-benz-and-prologium-have-entered-into-a-joint-testing-agreement-including-a-preliminary-platform-evaluation-of-of-prologiums-latest-gen4-superfluidized-all-inorganic-solid-state-batt/": {
+   "title": "Mercedes-Benz and ProLogium have entered into a joint testing agreement, including a preliminary technology evaluation of ProLogium’s latest Gen4 Superfluidized All Inorganic Solid State Battery Cell Technology",
+   "source": "https://prologium.com/feed/",
+   "date": "Thu, 24 Sep 2026 15:30:27 +0000",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://prologium.com/prologium-and-tdac-provide-update-on-proposed-business-combination/": {
+   "title": "ProLogium and TDAC Provide Update on Proposed Business Combination",
+   "source": "https://prologium.com/feed/",
+   "date": "Fri, 18 Dec 2026 03:46:16 +0000",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://prologium.com/prologium-expands-beyond-evs-into-high-performance-markets-with-next-generation-battery-technology-at-ces-2027/": {
+   "title": "ProLogium Expands Beyond EVs into High-Performance Markets with Next-Generation Battery Technology at CES 2027",
+   "source": "https://prologium.com/feed/",
+   "date": "Mon, 14 Dec 2026 12:00:31 +0000",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://prologium.com/prologium-presents-battery-pack-2-0-at-nasa-aerospace-battery-workshop-for-space-missions-and-lunar-infrastructure/": {
+   "title": "ProLogium Presents Battery Pack 2.0 at NASA Aerospace Battery Workshop for Space Missions and Lunar Infrastructure",
+   "source": "https://prologium.com/feed/",
+   "date": "Tue, 24 Nov 2026 04:32:48 +0000",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://prologium.com/prologium-and-tdac-announce-prospective-investments-of-135-million/": {
+   "title": "ProLogium and TDAC Announce Prospective Investments of $135 Million",
+   "source": "https://prologium.com/feed/",
+   "date": "Fri, 20 Nov 2026 04:42:46 +0000",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://prologium.com/prologium-announces-appointment-of-airbus-senior-vice-president-greg-ombach-as-independent-director/": {
+   "title": "ProLogium Announces Appointment of Airbus Senior Vice President Greg Ombach as Independent Director",
+   "source": "https://prologium.com/feed/",
+   "date": "Mon, 02 Nov 2026 03:09:38 +0000",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://prologium.com/prologium-and-rimac-technology-advance-next-generation-ev-battery-development/": {
+   "title": "ProLogium and Rimac Technology Advance Next-Generation EV Battery Development",
+   "source": "https://prologium.com/feed/",
+   "date": "Mon, 12 Oct 2026 07:00:56 +0000",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://prologium.com/prologium-unveils-dcn-opening-a-third-state-electrolyte-universe-at-paris-motor-show/": {
+   "title": "ProLogium Unveils DCN, Opening a “Third State” Electrolyte Universe at Paris Motor Show",
+   "source": "https://prologium.com/feed/",
+   "date": "Thu, 08 Oct 2026 13:12:00 +0000",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://prologium.com/evolution-of-prologiums-lithium-ceramic-battery-technology/": {
+   "title": "Evolution of ProLogium’s Lithium Ceramic Battery Technology",
+   "source": "https://prologium.com/feed/",
+   "date": "Thu, 08 Oct 2026 08:40:04 +0000",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://prologium.com/prologium-advances-dunkirk-gigafactory-as-site-infrastructure-and-localization-work-accelerate/": {
+   "title": "ProLogium Advances Dunkirk Gigafactory as Site Infrastructure and Localization Work Accelerate",
+   "source": "https://prologium.com/feed/",
+   "date": "Tue, 29 Sep 2026 07:00:57 +0000",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

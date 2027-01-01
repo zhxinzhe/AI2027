@@ -1,0 +1,22 @@
+{
+ "name": "Toray",
+ "group": "材料",
+ "sections": 2,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.toray.com/global/news/",
+  "https://www.toray.com/news/"
+ ],
+ "checked": [
+  "https://www.toray.com/global/news/",
+  "https://www.toray.com/news/"
+ ],
+ "external": [],
+ "items": []
+}

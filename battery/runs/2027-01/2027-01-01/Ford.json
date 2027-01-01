@@ -1,0 +1,23 @@
+{
+ "name": "Ford",
+ "group": "整车",
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://media.ford.com/",
+   "HTTP_403"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://media.ford.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

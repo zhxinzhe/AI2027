@@ -1,0 +1,23 @@
+{
+ "name": "天齐锂业",
+ "group": "材料",
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.tianqilithium.com/",
+   "robots_policy"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.tianqilithium.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

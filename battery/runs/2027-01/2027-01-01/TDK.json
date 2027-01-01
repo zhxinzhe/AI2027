@@ -1,0 +1,23 @@
+{
+ "name": "TDK",
+ "group": "海外及其他电池",
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.tdk.com/en/news_center/",
+   "HTTP_403"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.tdk.com/en/news_center/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

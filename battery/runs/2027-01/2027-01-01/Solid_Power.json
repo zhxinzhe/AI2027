@@ -1,0 +1,80 @@
+{
+ "name": "Solid_Power",
+ "group": "US",
+ "sections": 8,
+ "candidates": 2,
+ "parsed": 2,
+ "issues": [],
+ "checks": {
+  "parsed": 2
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.solidpowerbattery.com/overview/default.aspx",
+  "https://www.solidpowerbattery.com/investor-relations/investor-news/default.aspx",
+  "https://www.solidpowerbattery.com/investor-relations/financials/sec-filings/default.aspx",
+  "https://solidpowerbattery.com/",
+  "https://www.solidpowerbattery.com/investor-relations/investor-overview/default.aspx",
+  "https://www.solidpowerbattery.com/investor-relations/events-and-presentations/default.aspx",
+  "https://www.solidpowerbattery.com/investor-relations/stock-info/default.aspx",
+  "https://www.solidpowerbattery.com/investor-relations/stock-info/analyst-coverage/default.aspx"
+ ],
+ "checked": [
+  "https://www.solidpowerbattery.com/overview/default.aspx",
+  "https://www.solidpowerbattery.com/investor-relations/investor-news/default.aspx",
+  "https://www.solidpowerbattery.com/investor-relations/financials/sec-filings/default.aspx",
+  "https://solidpowerbattery.com/",
+  "https://www.solidpowerbattery.com/investor-relations/investor-overview/default.aspx",
+  "https://www.solidpowerbattery.com/investor-relations/events-and-presentations/default.aspx",
+  "https://www.solidpowerbattery.com/investor-relations/stock-info/default.aspx",
+  "https://www.solidpowerbattery.com/investor-relations/stock-info/analyst-coverage/default.aspx"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.solidpowerbattery.com/all-solid-state-batteries/default.aspx",
+   "title": "All-Solid-State Batteries",
+   "source": "https://www.solidpowerbattery.com/overview/default.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Solid Power Inc. - Solid Power’s  All-Solid-State  Battery Cell Technology",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "35%",
+    "390 Wh/kg",
+    "930 Wh/L",
+    "440 Wh/kg",
+    "560 Wh/kg",
+    "785 Wh/L"
+   ],
+   "topic": true,
+   "digest": "de04e20a7f88ac35aed1f41664e2b5ae6eeafd72a2653d34e602be0f57cfa144",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.solidpowerbattery.com/investor-relations/resources/information-request-form/default.aspx",
+   "title": "Information Request Form",
+   "source": "https://www.solidpowerbattery.com/overview/default.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Solid Power Inc. - Investor Resources - Information Request Form",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "3515bf910591925c54e2edd4e0ef62ede95f7d0b767b830bab38b3c41d1f1e02",
+   "last_success": "2027-01-01"
+  }
+ ]
+}

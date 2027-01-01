@@ -1,0 +1,395 @@
+{
+ "name": "Hyundai",
+ "group": "整车",
+ "sections": 2,
+ "candidates": 38,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 35
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.hyundai.com/worldwide/en/newsroom/",
+  "https://www.hyundai.com/worldwide/en/company/ir"
+ ],
+ "checked": [
+  "https://www.hyundai.com/worldwide/en/newsroom/",
+  "https://www.hyundai.com/worldwide/en/company/ir"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.hyundai.com/worldwide/en/brand-journal/lifestyle",
+   "title": "Lifestyle",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Lifestyle",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "2ccc02a80c9c7b13937f03b1bcbd723c41cbe8a1ac29b9f8db07ed160f461a15",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/brand-journal/lifestyle/rewild-yourself",
+   "title": "Wellness David de Rothschild on Rewilding Everyday Life",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "David de Rothschild on Rewilding Everyday Life",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "909084dafb88b4991760f0cb4f4aafd3386ce5cc358c7d0882e0ee1d680b9e19",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/brand-journal/sports-gaming/the-crew-motorfest",
+   "title": "Sports Hyundai CRATER Concept Conquers New Terrain in The Crew™ Motorfest",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Hyundai CRATER Concept Conquers New Terrain in The Crew™ Motorfest",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "0117bb918c7ae6bda21b3ebec0b87b64b64a2a96f98bd640380fc11378a69ea5",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/news-releases",
+   "title": "All news releases",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001328",
+   "title": "Editorials | December 23, 2026 How five Ponys began our journey in South America Hyundai Motor's 50-Year South-American Journey",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-23",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001327",
+   "title": "Technology & Innovation | December 23, 2026 HMG Teases Motional Campaign in Las Vegas Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-23",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001322",
+   "title": "N Brand | December 18, 2026 Hyundai N announces new Project N GT Race Car Hyundai N announces new Purpose-Built Race Car for Entry Level Customer GT Racing",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-18",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001316",
+   "title": "Corporate Information | December 03, 2026 Hyundai Motor Completes Ulsan EV Plant Hyundai Motor Completes Ulsan EV Plant, Leading Future Mobility Manufacturing Innovation",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-03",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001312",
+   "title": "Robotics | November 30, 2026 Robotics LAB MobED: First Industrial Deployment Hyundai Motor and Kia’s Robotics LAB Deploys MobED at Radioactive Waste Facility for First Industrial Application",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-11-30",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/future-mobility",
+   "title": "Future Mobility 3",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/media-contacts",
+   "title": "Media contacts",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001317",
+   "title": "Corporate Information December 09, 2026 Hyundai Motor Group Breaks Ground on New R&D Center  in India to Advance Global Development Capabilities",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-09",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001315",
+   "title": "Editorials December 02, 2026 Motional Robotaxis Now Fully Driverless on Uber in Las Vegas",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-02",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001326",
+   "title": "Autonomous & SDV December 23, 2026 Hyundai Motor Group to Preview SDV, Autonomous Driving and Robotics Technologies at Pleos 27 Developer Conference",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-23",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001329",
+   "title": "Technology & Innovation December 28, 2026 Hyundai Motor Group Continues to Lead Industry with Most IIHS Top Safety Awards in 2026",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-28",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001325",
+   "title": "Corporate Information December 18, 2026 Hyundai Motor Group Signs Investment Agreements for Saemangeum AI Data Center and Solar Power Projects",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-18",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001320",
+   "title": "Corporate Information December 17, 2026 Hyundai Motor Group to Donate Battery Research Equipment to Support Joint Research at IIT Bombay and IIT Madras",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-17",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001321",
+   "title": "Corporate Information December 17, 2026 Hyundai Motor Group Appoints Dr. Ingo Albers as Managing Director of Hyundai Motor Europe Technical Center",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-17",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001319",
+   "title": "Corporate Information December 14, 2026 Hyundai Motor to Acquire Majority Stake in Hyundai Motor Argentina, Strengthening Central and South American Presence",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-14",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001318",
+   "title": "Awards December 09, 2026 Hyundai Motor’s NEXO Sets Guinness World Record for Longest Distance by Hydrogen Fuel Cell Electric Vehicle",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-09",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001314",
+   "title": "Business December 02, 2026 Hyundai Motor Group Honored with Inaugural U.S.-Korea Business Alliance Award for Advancing Economic Partnership",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-02",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001309",
+   "title": "Editorials December 02, 2026 Founded in the Desert, Tested for Tarmac and Offroad Terrain: Inside Hyundai Motor Group’s California Proving Ground",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-02",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001313",
+   "title": "Awards December 01, 2026 Hyundai Motor Group Secures Double Win at 2027 TopGear.com Awards as Genesis and IONIQ 3 Take Top Honors",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-12-01",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001311",
+   "title": "Hyundai Motor Accelerates China Expansion with Showcase of IONIQ Brand and Flagship Vehicles at Auto Guangzhou 2026",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001308",
+   "title": "Hyundai IONIQ 3 Crowned Small Car of the Year at the TopGear.com Awards 2027",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001307",
+   "title": "Hyundai Motor Group Shares Inside Look at Luc Donckerwolke’s Design Archive Exhibition in Seoul",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001306",
+   "title": "Hyundai Motor Unveils The all-new ELANTRA, Bringing Dynamic Confidence to the Compact Sedan",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001305",
+   "title": "Hyundai Motor Group Invites Visitors to Chief Creative Officer Luc Donckerwolke’s Design Archive Exhibition",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001304",
+   "title": "Hyundai Motor Group Outlines Future Mobility Technology Roadmap at FISITA World Mobility Summit 2026",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001303",
+   "title": "Hyundai Motor Group Showcases Integrated Hydrogen Solutions at World Hydrogen Expo 2026",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001301",
+   "title": "Hyundai IONIQ 3 Named European Car of the Year 2027 Finalist",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001297",
+   "title": "Hyundai Motor Rises to No. 29 in Interbrand’s “Best Global Brands 2026”, Moves Up to Fourth Among Automotive Brands",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001296",
+   "title": "Kumho FIA TCR World Tour Review: Round 7 – Zhejiang",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001295",
+   "title": "Hyundai Motor Delivers Bali’s First Electric Buses for Public Transport",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001294",
+   "title": "Hyundai Motor Group and Rhode Island School of Design Collaborate on Regenerative Biodesign Strategies and the Future of Mobility",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/worldwide/en/newsroom/regional-newsrooms",
+   "title": "Regional newsrooms",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/in/en/hyundai-story/media-center/press-release/hmil-association-radio-mirchi-launch-hyundai-traffic-quality-index",
+   "title": "Go to India newsroom August 17, 2026 HMIL in Association with Radio Mirchi Launch Hyundai Traffic Quality Index (TQI)",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-08-17",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.hyundai.com/jp/newsroom/news-detail-462",
+   "title": "Go to Japan newsroom August 18, 2026 Hyundai CXC Osaka to launch brand experience event series 'Hyundai Terrace' from August 20",
+   "source": "https://www.hyundai.com/worldwide/en/newsroom/",
+   "date": "2026-08-18",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

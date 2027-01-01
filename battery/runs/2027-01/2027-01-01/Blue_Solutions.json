@@ -1,0 +1,23 @@
+{
+ "name": "Blue_Solutions",
+ "group": "海外及其他电池",
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.blue-solutions.com/",
+   "ConnectTimeout"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.blue-solutions.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

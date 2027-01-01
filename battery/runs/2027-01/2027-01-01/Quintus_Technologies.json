@@ -1,0 +1,27 @@
+{
+ "name": "Quintus_Technologies",
+ "group": "设备",
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://quintustechnologies.com/",
+   "render_sparse_or_dynamic"
+  ],
+  [
+   "https://quintustechnologies.com/",
+   "no_links"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://quintustechnologies.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

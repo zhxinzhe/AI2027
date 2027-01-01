@@ -1,0 +1,80 @@
+{
+ "name": "欣旺达",
+ "group": "国内电池",
+ "sections": 2,
+ "candidates": 5,
+ "parsed": 0,
+ "issues": [],
+ "checks": {
+  "short_body": 3,
+  "pending": 2
+ },
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.sunwoda.com/",
+  "https://www.sunwoda.com/power_technology"
+ ],
+ "checked": [
+  "https://www.sunwoda.com/",
+  "https://www.sunwoda.com/power_technology"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.sunwoda.com/article/1244/9.html",
+   "title": "查看详情",
+   "source": "https://www.sunwoda.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "安永全球产业与能源高层代表团到访欣旺达，共话储能与AIDC新机遇",
+   "published": "2026-10-29"
+  },
+  {
+   "url": "https://www.sunwoda.com/article/1223/9.html",
+   "title": "公司新闻 2026-07-09 欣旺达全球新总部正式启用",
+   "source": "https://www.sunwoda.com/",
+   "date": "2026-07-09",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "欣旺达全球新总部正式启用",
+   "published": "2026-07-09"
+  },
+  {
+   "url": "https://www.sunwoda.com/article/1245/9.html",
+   "title": "公司新闻 2026-10-22 携手共进 向绿而行｜连云港港口集团与欣旺达签署合作框架协议",
+   "source": "https://www.sunwoda.com/",
+   "date": "2026-10-22",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "携手共进 向绿而行｜连云港港口集团与欣旺达签署合作框架协议",
+   "published": "2026-10-22"
+  },
+  {
+   "url": "https://www.sunwoda.com/article/1243/9.html",
+   "title": "公司新闻 2026-10-18 可持续商业届“奥斯卡”！欣旺达入围2026年edie能源与技术大奖",
+   "source": "https://www.sunwoda.com/",
+   "date": "2026-10-18",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sunwoda.com/article/1242/9.html",
+   "title": "公司新闻 2026-10-17 持证启航！欣旺达高倍率船用电池获得中国船级社型式认可",
+   "source": "https://www.sunwoda.com/",
+   "date": "2026-10-17",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

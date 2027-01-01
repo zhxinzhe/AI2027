@@ -1,0 +1,23 @@
+{
+ "name": "LG_Chem",
+ "group": "材料",
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.lgchem.com/",
+   "external_link"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.lgchem.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

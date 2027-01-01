@@ -1,0 +1,23 @@
+{
+ "name": "LG_Energy_Solution",
+ "group": "海外及其他电池",
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://newsroom.lgensol.com/en/",
+   "ConnectionError"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://newsroom.lgensol.com/en/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

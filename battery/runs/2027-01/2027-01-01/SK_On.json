@@ -1,0 +1,224 @@
+{
+ "name": "SK_On",
+ "group": "海外及其他电池",
+ "sections": 2,
+ "candidates": 18,
+ "parsed": 3,
+ "issues": [
+  [
+   "https://www.sk-on.com/",
+   "SSLError"
+  ]
+ ],
+ "checks": {
+  "parsed": 3,
+  "pending": 15
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.sk-on.com/",
+  "https://eng.sk.com/",
+  "https://eng.sk.com/perspectives"
+ ],
+ "checked": [
+  "https://eng.sk.com/",
+  "https://eng.sk.com/perspectives"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://eng.sk.com/news/sk-on-presents-new-research-advances-in-solid-state-batteries",
+   "title": "News SK On Presents New Research Advances in Solid-State Batteries May 6, 2025",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2025-05-06",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "SK On Presents New Research Advances in Solid-State Batteries",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "9.1%",
+    "34%"
+   ],
+   "topic": true,
+   "digest": "97881d515bad5d44e788f1f79e54ed96614ea727dd22737155d10eb0013a9acd",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-hynix-indiana-groundbreaking-bringing-next-generation-ai-memory-to-the-u-s",
+   "title": "SK hynix Indiana Groundbreaking: Bringing Next-Generation AI Memory to the U.S.",
+   "source": "https://eng.sk.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "SK hynix Indiana Groundbreaking: Bringing Next-Generation AI Memory to the U.S.",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "61b1d4cdbb8ef2f946f836f15afd2a5e973634c7d2e27bed1e49563fd65d7f47",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-hosts-sk-ai-summit-2025-with-vision-to-solve-ai-challenges-through-memory-infrastructure-and-advanced-ai-solutions",
+   "title": "SK Hosts 'SK AI Summit 2025' with Vision to Solve AI Challenges through Memory, Infrastructure and Advanced AI Solutions",
+   "source": "https://eng.sk.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "SK Hosts 'SK AI Summit 2025' with Vision to Solve AI Challenges through Memory, Infrastructure and Advanced AI Solutions",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c3126f32c0d81b4c5b90dae8014833d3c19d44130ad1e1984cf894d5e97bd0da",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-on-expands-u-s-ess-push-at-acp-cleanpower-2026",
+   "title": "SK On Expands U.S. ESS Push at ACP CLEANPOWER 2026",
+   "source": "https://eng.sk.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-on-demonstrates-ess-fire-safety-in-large-scale-fire-test",
+   "title": "News SK On Demonstrates ESS Fire Safety in Large-Scale Fire Test October 28, 2026",
+   "source": "https://eng.sk.com/",
+   "date": "2026-10-28",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-on-adds-large-scale-battery-cell-agreement-as-u-s-ess-business-accelerates",
+   "title": "News SK On Adds Large-Scale Battery Cell Agreement as U.S. ESS Business Accelerates September 24, 2026",
+   "source": "https://eng.sk.com/",
+   "date": "2026-09-24",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-accelerates-ai-transformation-in-manufacturing-with-ai-factory-powered-by-nvidia",
+   "title": "News SK Accelerates AI Transformation in Manufacturing with AI Factory Powered By NVIDIA October 31, 2025",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2025-10-31",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-group-and-terrapower-strengthen-strategic-partnership-to-commercialize-advanced-nuclear-energy-technology",
+   "title": "News SK Group and TerraPower Strengthen Strategic Partnership to Commercialize Advanced Nuclear Energy Technology August 27, 2025",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2025-08-27",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-on-tennessee-becomes-newest-sk-on-u-s-company",
+   "title": "US Investments SK On Tennessee Becomes Newest SK On U.S. Company May 21, 2026",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2026-05-21",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/solidigm-expands-sacramento-development-fueling-global-ai-leadership",
+   "title": "News Solidigm Expands Sacramento Development, Fueling Global AI Leadership April 2, 2026",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2026-04-02",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-hynix-to-establish-u-s-arm-specialized-in-ai-solutions",
+   "title": "News SK hynix to Establish U.S. Arm Specialized in AI solutions January 28, 2026",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2026-01-28",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-hosts-future-tech-forum-ai-session-at-apec-ceo-summit",
+   "title": "News SK Hosts “Future Tech Forum: AI” Session at APEC CEO Summit October 28, 2025",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2025-10-28",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-group-partners-with-openai-to-advance-global-ai-infrastructure",
+   "title": "News SK Group Partners with OpenAI to Advance Global AI Infrastructure October 1, 2025",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2025-10-01",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-group-and-aws-team-up-to-build-cloud-computing-infrastructure-to-support-ai-innovation",
+   "title": "News SK Group and AWS Team Up to Build Cloud Computing Infrastructure to Support AI Innovation June 21, 2025",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2025-06-21",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-on-selected-as-battery-supplier-for-u-s-ev-startup-slate",
+   "title": "News SK On Selected as Battery Supplier for U.S. EV Startup Slate April 25, 2025",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2025-04-25",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-on-signs-battery-supply-agreement-with-nissan",
+   "title": "News SK On Signs Battery Supply Agreement with Nissan March 19, 2025",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2025-03-19",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-on-sk-enmove-to-showcase-lmmersion-cooling-at-interbattery-2025",
+   "title": "News SK On, SK Enmove to Showcase lmmersion Cooling at InterBattery 2025 March 4, 2025",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2025-03-04",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://eng.sk.com/news/sk-on-to-showcase-expanded-battery-portfolio-at-interbattery-2025",
+   "title": "News SK On to Showcase Expanded Battery Portfolio at InterBattery 2025 February 24, 2025",
+   "source": "https://eng.sk.com/perspectives",
+   "date": "2025-02-24",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

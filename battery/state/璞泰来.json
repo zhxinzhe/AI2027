@@ -1,0 +1,410 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.putailai.com/news/data_88.html": {
+   "title": "2025-04-29 璞泰来与Blue Solutions携手合作，共同开发第四代固态电池材料与装备的最佳解决方案 上海璞泰来新能源科技股份有限公司于2025年4月24日与Bolloré集团旗下Blue Solutions签订《联合开发协议》，双方将利用璞泰来在原材料供应和生产设备方面的优势和Blue Solutions在固态电池方面的深厚积累，携手探索并落地第四代固态电池材料与装备的最佳解决方案。 了解更多",
+   "source": "https://www.putailai.com/news",
+   "date": "2025-04-29",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻动态",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "6641a881423c8741cac4f635c4402c5be1daa8d4a6f5f2182c05629a388ecb24",
+   "last_success": "2027-01-01"
+  },
+  "https://www.putailai.com/news/data_86.html": {
+   "title": "2024-07-18 璞泰来助推锂电池市场新变革，平台化战略培育新突破 2024年7月18日，上海璞泰来新能源科技股份有限公司（以下简称“璞泰来”）与溧阳中科固能新能源科技有限公司（以下简称“中科固能”）在江苏溧阳签署战略合作协议。璞泰来董事总经理陈卫先生和中科固能董事长吴凡先生出席活动，双方正式签订战略合作协议。本次公司和中科固能签订战略合作协议，标志双方将共同致力于固态电池技术的开发，包括半固态电池到全固态电池的",
+   "source": "https://www.putailai.com/news",
+   "date": "2024-07-18",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻动态",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "766d86efcd8a10c7523e6b68a5aa527217f98b20a6dbe35f0fff6ca785cbe752",
+   "last_success": "2027-01-01"
+  },
+  "https://www.putailai.com/news/data_95.html": {
+   "title": "2026-08-25 璞泰来携手肇庆共建华南基地零碳园区 8月25日上午，肇庆市人民政府与上海璞泰来新能源科技集团股份有限公司合作共建璞泰来新能源装备和材料华南基地零碳园区框架协议签约仪式在市委小礼堂举行。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2026-08-25",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻动态",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "bf40a7c9a51452d98e1e9625f0c2f5882a742ee734644d8b7bd9134af8e4e9a8",
+   "last_success": "2027-01-01"
+  },
+  "https://www.putailai.com/news/data_83.html": {
+   "title": "2023-11-06 璞泰来湖北五峰县“珍珠班”暖心之旅 2023年10月26日，浙江省新华爱心教育基金会代表昌苗苗、王宇坤陪同上海璞泰来新能源科技股份有限公司代表胡阳、向阳、周涵前往湖北省五峰土家族自治县高级中学探望2023级“璞泰来珍珠班”的同学们。越过重岩叠嶂，峰峦连绵，漫漫跋涉的爱心之旅早已启程。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-11-06",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_82.html": {
+   "title": "2023-11-06 璞泰来获中诚信绿金ESG评级A级 近日公司收到来自中诚信绿金的ESG等级证书，就公司环境（E）、社会（S）、公司治理（G）的表现进行综合分析。经中诚信绿金评审委员会审定，公司主体ESG等级为A级。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-11-06",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_81.html": {
+   "title": "2023-10-25 璞泰来与宁德时代签订战略合作协议 为充分发挥业务的协同效应，实现资源共享、优势互补，就复合铜箔集流体 在新能源锂离子电池领域的应用，公司于 2023 年 10 月 9 日与宁德时代签订《战 略合作协议》，双方同意就复合铜箔集流体业务建立长期合作机制，共同开拓新能源海内外市场。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-10-25",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_79.html": {
+   "title": "2023-10-09 江西紫宸“绿色工厂”顺利过审 2023年9月13日，江西省工业和信息化厅印发《关于江西省2023年度省级绿色制造名单的公示》，公布了2023年度省级绿色工厂名单。江西紫宸科技有限公司顺利通过“绿色工厂”评定，标志着公司在绿色制造关键技术和应用领域取得了阶段性进展，成为璞泰来集团首个省级“绿色工厂”。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-10-09",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_80.html": {
+   "title": "2023-10-08 ESG评级连年提升，璞泰来获MSCI A级评级 2023年，根据国际权威指数机构摩根士丹利资本国际公司(中文简称“明晟”，英文简称“MSCI”) 最新的评级结果显示，上海璞泰来的MSCI ESG最新评级跃升至A级。公司自上市以来不断完善在环境、社会和公司治理方面的管理架构，建立从董事会、ESG工作小组到各部门和子公司的三级ESG管理架构，以2021-2023三年时间，完成了ESG评级的三级跳跃，",
+   "source": "https://www.putailai.com/",
+   "date": "2023-10-08",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_76.html": {
+   "title": "2023-07-13 璞泰来四川凉山“珍珠班”关怀之旅 7⽉1⽇上午，由璞泰来企业宣传部统筹策划胡阳、负极材料及⽯墨化事业部代表徐露、膜材料及涂覆事业部代表赵亚骋，以及⾃动化装备事业部代表郭志强组成的公益探访队前往四川凉⼭会理⼀中看望慰问 “璞泰来珍珠班” 的⼩朋友们，了解他们的学习和⽣活情况，并捐赠学习物资。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-07-13",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_77.html": {
+   "title": "2023-06-15 璞泰来荣获2023绿色可持续发展贡献奖 国际绿色低碳节致力于构建多元、开放的交流与合作平台，通过科技创新与数字化赋能，助力绿色理念与可持续发展，共创绿色零碳未来。本次国际绿色低碳节由数央网、数央公益联合国内众多大众及财经媒体共同主办，2023年6月15日在北京成功举办。本次活动以“迈向碳中和之路”为主题，汇聚全球超过300家绿色品牌，璞泰来在本次评选中荣获“2023年绿色可持续发展贡献奖”。 了",
+   "source": "https://www.putailai.com/",
+   "date": "2023-06-15",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_78.html": {
+   "title": "2023-06-06 璞泰来与邛崃市政府联合承办“2023年高工锂电材料大会” 6月6日，由高工锂电主办，上海璞泰来和邛崃市人民政府联合承办的主题为“穿越迷雾 破浪前行”的高工锂电材料大会在成都隆重举行。全国锂电行业专家、行业精英齐聚一堂，共同探讨如何应对市场新阶段下的供应链新局面，共谋新周期下锂电材料产业链破局之策。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-06-06",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_74.html": {
+   "title": "2023-05-25 加速全球化布局，嘉拓智能闪耀亮相The Battery Show Europe 2023 5月23-25日，一年一届的欧洲电池展(The Battery Show Europe 2023) 在德国斯图加特展览中心举办。嘉拓智能携单/双层高速涂布机、电解水制氢用涂布机及干法电极整线等多款新能源领域新工艺方案亮相展会，公司以完善的工艺流程、先进的生产制造交付能力，向来自欧美地区的知名电池厂、汽车主机",
+   "source": "https://www.putailai.com/",
+   "date": "2023-05-25",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_75.html": {
+   "title": "2023-05-18 溧阳卓越参展第十五届深圳国际电池技术交流会 5月16日-18日，由中国化学与物理电源行业协会主办的的第十五届深圳国际电池技术交流会（CIBF2023）在深圳国际会展中心举办，溧阳卓越作为深耕行业十余年铝塑膜行业领军企业，与璞泰来膜事业部兄弟公司卓高、卓越、卓勤、极盾共同受邀参展。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-05-18",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_72.html": {
+   "title": "2023-03-23 江苏卓高荣获2023年度高端化改造升级项目 近期，根据省工业和信息化厅、省财政厅《关于组织2023年度江苏省工业和信息产业转型升级专项资金项目申报入库的通知》（苏工信综合〔2022〕567号）公示文件，经层层审核评选，江苏卓高从全省重多参评项目中脱颖而出，荣获“智能化改造数字化转型-高端化改造升级”项目，该项目是本轮申报中资金补贴最大的项目，同时也是溧阳在本领域唯一上榜的项目。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-03-23",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_71.html": {
+   "title": "2023-03-23 溧阳极盾荣获“高新技术企业”称号 经江苏省科学技术厅、江苏省财政厅、国家税务总局江苏省税务局联合评审，溧阳极盾新材料科技有限公司成功获得国家“高新技术企业”认定殊荣，正式迈入高新技术企业行列。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-03-23",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_70.html": {
+   "title": "2023-03-09 成都市发改委领导莅临四川紫宸调研 3月6日，成都市发改委主任杨羽及邛崃市市委书记刘刚一行莅临我司调研“三个做优做强”蓉南新兴产业带建设工作，四川紫宸科技有限公司副总经理于宪代表公司出席参加。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-03-09",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_69.html": {
+   "title": "2023-03-01 璞泰来证券部与韩钟伟先生荣获最佳董办实践案例与董秘履职5A评级 2023年2月25日，中国上市公司协会于浙江乌镇举办“上市公司董秘履职评价上市公司董办最佳实践发布活动”。本次评选坚持科学合规公司治理理念，依据上市公司董办团队在报告期为投资者、股东创造价值的积极表现，依据董事会秘书在专业水平、职业操守、团队建设等方面的引领建树，经过上市公司自荐、评审会专家多轮审核，最终璞泰来董事会办公室（证券部）",
+   "source": "https://www.putailai.com/",
+   "date": "2023-03-01",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_68.html": {
+   "title": "2023-02-23 常州市盛蕾市长一行莅临璞泰来考察访问 2月21日，常州市盛蕾市长一行抵达上海璞泰来新能源科技股份有限公司进行经贸交流访问，与企业董事长梁丰和部分高管领导进行了深入的座谈交流。盛蕾一行认真观看了璞泰来企业宣传片，了解了企业多元协同的业务结构和研发导向的创新理念。盛磊对璞泰来十年取得的卓越业绩表示肯定，并对璞泰来与常州携手共建“新能源之都”表示欢迎。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-02-23",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_67.html": {
+   "title": "2023-02-22 喜讯！溧阳紫宸荣获江苏省“专精特新”中小企业认定 为贯彻落实党中央、国务院和省委、省政府关于加快培育专精特新中小企业的决策部署，推动中小企业高质量发展，江苏省工业和信息化厅组织开展了2022年度省级专精特新中小企业申报认定工作。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-02-22",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_66.html": {
+   "title": "2023-02-15 浙江极盾再次荣获高新技术企业认定 浙江极盾继2019年第一次获得高新技术企业称号后，2022年再次顺利通过高新技术企业审核。近日，收到由浙江省科学技术厅、浙江省财政厅、国家税务总局浙江省税务局联合颁发的《高新技术企业证书》，已连续两次荣获”高新技术企业”称号。  根据相关规定，浙江极盾新材料科技有限公司自本次通过高新技术企业认定连续三年（2022年-2024年）可享受国家关于高新技术企业的税收优",
+   "source": "https://www.putailai.com/",
+   "date": "2023-02-15",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_65.html": {
+   "title": "2023-01-04 祝贺璞泰来荣获第十二届公益节“ESG践行典范奖” “公益节”作为国内首个由大众媒体联袂发起的评选活动，举办至今已迎来它的第十二个年头，在过去的十一年里，公益节已覆盖530余家公益机构、770余个公益项目，累计传播与影响人群超过6000万人次。本次第十二届公益节于2022年12月28-29日在上海举行，璞泰来凭借在社会责任与公益领域多年来持之以恒的付出与实践，在本届公益节评选中荣获“ESG践行典范",
+   "source": "https://www.putailai.com/",
+   "date": "2023-01-04",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_64.html": {
+   "title": "2022-12-12 喜讯 | 江苏嘉拓荣获江苏省“专精特新”中小企业认定 近期，江苏省公布了2022年度江苏省专精特新中小企业名单，江苏中关村嘉拓新能源设备有限公司名列其中。  2022年12月1日，根据常州市工业和信息化局发布的《关于江苏省2022年专精特新中小企业名单的公示（第二批）》，江苏中关村嘉拓新能源设备有限公司被认定为“江苏省2022年专精特新中小企业”。2022年6月，江苏嘉拓已被认定为“2022年度",
+   "source": "https://www.putailai.com/",
+   "date": "2022-12-12",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_63.html": {
+   "title": "2022-11-19 以匠心拓五洲丨嘉拓智能全自动转盘式差压注液机荣获年度产品奖 11月16日晚，以“引领全球之中国力量”为主题的2022高工锂电金球奖颁奖典礼在深圳隆重启幕，来自锂电产业链上中下游企业的数百位嘉宾欢聚一堂，共襄盛典。通过专家打分和网络投票相结合的方式，嘉拓智能凭借“全自动转盘式差压注液机”的技术创新与应用能力，荣获“2022年度产品奖”。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2022-11-19",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_62.html": {
+   "title": "2022-11-03 致员工、股东、客户及合作伙伴的一封信 岁月更始，硕果华年。今天，我们隆重庆祝璞泰来成立十周年、上市五周年。谨代表璞泰来董事会及管理层向全体员工、股东、客户及合作伙伴等致以诚挚的问候！   回首璞泰来的这十年，是兄弟同心、艰苦创业的十年。筚路蓝缕，以启山林，从一个仅有数人的小团队，到一个营收过百亿的平台型上市公司。一路走来，我们通过强大的技术研发，高效的产业链协同，屡次实现了新能源电池相关材料及工",
+   "source": "https://www.putailai.com/",
+   "date": "2022-11-03",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_61.html": {
+   "title": "2022-08-16 喜讯！江苏卓高上榜国家专精特新“小巨人”企业名单 为深入贯彻习近平总书记关于“培育一批‘专精特新’中小企业”的重要指示精神，落实中办、国办《关于促进中小企业健康发展的指导意见》，工业和信息化部开展了第四批专精特新“小巨人”企业培育和第一批专精特新“小巨人”企业复核工作。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2022-08-16",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_60.html": {
+   "title": "2022-07-28 璞泰来“嘉拓锂电”项目：封顶！ 7月28日上午，伴随着最后一方顶板混凝土浇筑完成，上海璞泰来华南基地嘉拓锂电设备项目顺利封顶，这标志着项目建设取得了阶段性成果，为实现9月底投产目标奠定了坚实基础。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2022-07-28",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_55.html": {
+   "title": "2022-07-21 璞泰来入围世界动力电池大会 “动力电池产业链十强” “全球动力电池产业链十强榜单”的评选是在工业和信息部装备工业发展中心的支持下，中国汽车动力电池产业创新联盟组织公开评选出动力电池产业链的优秀企业，旨在树立行业标杆、建立行业榜样，鼓励动力电池行业技术创新，推动和引领行业健康、自律、快速发展。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2022-07-21",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_58.html": {
+   "title": "2022-01-15 协作共赢|深圳新嘉拓荣获时代一汽“2021年度优秀供应商 “芯”动时代，“智”启一汽。时代一汽动力电池有限公司成立于2019年1月，是动力电池龙头CATL和中国一汽的合资公司，致力于新能源动力电池及电池系统的开发、生产、销售、售后、技术服务。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2022-01-15",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_57.html": {
+   "title": "2021-12-23 嘉拓智能荣获高工锂电“年度创新技术奖” 公司将持续以用户需求为导向，坚持“创新设计、精密制造、持续改进、顾客满意”的经营理念，勇于开拓创新精神，引领行业发展2021年12月23日，嘉拓智能凭借“拆卸式卷针概念“从100余家企业、200余项参评产品/技术中脱颖而出，获得“年度创新技术奖“。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2021-12-23",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_54.html": {
+   "title": "2021-12-19 PVDF产能扩建，完善锂电隔膜产业闭环 上海璞泰来新能源科技股份有限公司（以下简称“公司”）控股子公司乳 源东阳光氟树脂有限公司（以下简称“东阳光氟树脂”）与广东省韶关市乳源 瑶族自治县人民政府达成初步投资意向，拟在乳源新建2万吨/年PVDF与4.5万吨 /年R142b项目。为进一步满足下游锂离子电池客户持续的产品需求，尽快促进东阳光氟树脂的 产能建设，加快PVDF产能布局，构建完善的涂覆材料、",
+   "source": "https://www.putailai.com/",
+   "date": "2021-12-19",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_56.html": {
+   "title": "2021-12-14 响应国家“双碳”号召，抢抓氢能与燃料电池发展机遇 东莞市嘉拓自动化技术有限公司专注于锂电行业自动化中后段设备的研发和制造，现拥有真空封装、切折烫一体、化成/分容一体、电压内阻检测、X-Ray集成检测等成熟设备，以专业的设计、产品创新、服务为一体的智能解决方案提供商。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2021-12-14",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_53.html": {
+   "title": "2021-11-09 增资设立四川嘉拓，设备供应能力进一步增强 为补充全资子公司江苏卓高新材料科技有限公司（以下简称“江苏卓高”）日 常生产经营所需资金，强化公司涂覆隔膜加工的规模效益，公司拟向江苏卓高增资 人民币20,000万元，增资完成后江苏卓高注册资本将增加至人民币30,000万元。为 快速响应客户需求，并与公司四川涂覆隔膜加工基地深入协同，公司拟通过全资子 公司江苏中关村嘉拓新能源设备有限公司出资5,000万",
+   "source": "https://www.putailai.com/",
+   "date": "2021-11-09",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_59.html": {
+   "title": "2021-10-14 协作共赢|深圳新嘉拓荣获 “2021年欣旺达战略供应商 南昌市招商引资大会暨2021年欣旺达动力电池全球供应商大会在南昌隆重召开，宏工科技等多家优秀供应商应邀出席。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2021-10-14",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_52.html": {
+   "title": "2021-07-08 投资建设广东肇庆生产基地，发挥隔膜涂覆与锂电设备的产业协同 粤港澳大湾区作为国内重要的锂电产业聚集地之一，汇集了众多国内外 知名的消费及动力电池客户；为进一步贴近华南市场，满足客户对涂覆隔膜及 自动化设备产品需求，尽快缓解公司产能不足的情形，同时提升公司研发能 力，公司拟通过设立全资子公司投资建设隔膜涂覆生产及锂电设备项目，项目计划总投资约为52亿元。项目包括年产40亿㎡隔膜涂覆生产基地与锂电自",
+   "source": "https://www.putailai.com/",
+   "date": "2021-07-08",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_15.html": {
+   "title": "2021-06-24 宁德卓高新材料有限公司荣获福建省优秀民营企业 福建省民营企业发展大会于2021年6月22日在福州召开。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2021-06-24",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_51.html": {
+   "title": "2021-05-25 强强联合，公司与东阳光就增资东阳光氟树脂签订投资协议 2021年5月25日，为整合上海璞泰来新能源科技股份有限公司（以下简称“公司”）与广东东阳光科技控股股份有限公司（以下简称“东阳光控股”）的优质资源，将公司在涂覆材料和粘结剂领域多年积累的工艺技术和客户渠道与东阳光的产业化生产能力相结合，经公司与乳源东阳光、东阳光氟树脂友好协商，三方共同签订《关于乳源东阳光氟树脂有限公司之增资协议》 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2021-05-25",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_16.html": {
+   "title": "2021-04-16 璞泰来受邀参加上海市民营企业总部颁证仪式 2021年4月15日下午，上海市民营企业总部颁证仪式暨上海市民营企业总部服务中心揭牌仪式在市政府举行。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2021-04-16",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_50.html": {
+   "title": "2021-01-04 于四川邛崃设立全资子公司四川紫宸科技 近年来，在国内新能源锂离子电池产业集群地区中，我国西南地区新能源汽车产业发展迅速，尤其是四川等地因其水电资源等清洁能源丰富、能源价格具有相对优势、基础设施配套完备、新能源产业政策支持力度大，同时具有丰富的人力资源，能够为企业发展提供较多优秀的生产经营和管理人才，已经逐步发展为国内新能源产业最重要聚集地之一。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2021-01-04",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_17.html": {
+   "title": "2020-11-18 祝贺宁德卓高成立五周年 宁德卓高新材料科技有限公司，是上海璞泰来新能源科技股份有限公司（股票代码：603659）旗下全资子公司。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2020-11-18",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_94.html": {
+   "title": "2026-06-04 紫宸马来西亚年产5万吨负极材料一体化项目开工 紫宸马来西亚年产5万吨负极材料一体化项目开工 了解更多",
+   "source": "https://www.putailai.com/news",
+   "date": "2026-06-04",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_93.html": {
+   "title": "2026-03-18 喜获双重荣誉！璞泰来旗下乳源氟树脂亮相乳源2026年产业高质量发展暨招商大会 3月10日，乳源瑶族自治县2026年产业高质量发展暨招商大会在大桥镇蓝山源岭南东方温泉酒店举办。璞泰来集团旗下乳源东阳光氟树脂有限公司（以下简称“乳源氟树脂”）总经理陈琼枫受邀出席大会，并在授牌仪式上荣获“高质量发展标杆企业”“公益贡献明星企业”双重荣誉。 了解更多",
+   "source": "https://www.putailai.com/news",
+   "date": "2026-03-18",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_91.html": {
+   "title": "2025-11-14 2025年“我是股东”走进璞泰来 倾听投资者心声，传递新能源机遇 为持续讲好沪市上市公司高质量发展故事，推动营造理性投资、价值投资、长期投资的市场氛围，公司在上交所的指导下，联合金圆统一证券共同开展2025年“我是股东”中小投资者走进沪市上市公司璞泰来活动。11月5日，15名中小投资者与璞泰来董事会秘书、证券代事务代表进行了现场座谈交流。 了解更多",
+   "source": "https://www.putailai.com/news",
+   "date": "2025-11-14",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_90.html": {
+   "title": "2025-08-08 璞泰来：MSCI ESG评级提升至AA级，实现跨越式提升 8月5日，国际权威指数机构摩根士丹利资本国际公司（Morgan Stanley Capital International，以下简称“MSCI”）发布最新ESG评级结果：上海璞泰来新能源科技股份有限公司评级从A级提升至AA级！ 了解更多",
+   "source": "https://www.putailai.com/news",
+   "date": "2025-08-08",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_89.html": {
+   "title": "2025-06-23 嘉拓智能亮相The Battery Show Europe 2025 2025年6月3日至5日，全球电池行业的重要盛会——The Battery Show Europe 2025在德国斯图加特圆满落幕。作为领先的中国锂电装备制造企业，璞泰来子品牌嘉拓智能携多款锂电关键制造设备精彩亮相，向国际客户展示了其最新的技术研发成果。 了解更多",
+   "source": "https://www.putailai.com/news",
+   "date": "2025-06-23",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_92.html": {
+   "title": "2025-04-20 公司控股子公司欧洲嘉拓与德国MOLL Batterien GmbH签订合作备忘录 2023年以来，为快速响应客户需求，公司在欧洲等海外地区组建了销售服务团队，致力于为海外客户提供良好的本地化解决方案。2025年4月，公司控股子公司Katop Automation Europe GmbH（以下简称“欧洲嘉拓”）与德国MOLL Batterien GmbH（以下简称“MOLL”）签订《合作备忘录》，",
+   "source": "https://www.putailai.com/news",
+   "date": "2025-04-20",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news/data_87.html": {
+   "title": "2024-11-18 璞泰来深入凉山开展暖心助学慰问活动 2024年11月5日，璞泰来总部及事业部代表组成探访队，赴四川凉山彝族自治州布拖县木尔小学，对学校进行慰问。探访队一行参观了校园环境，细致验收了公司今年捐赠的5间教室改造项目。在该项目中，璞泰来为老化严重的教室进行全面升级改造：对旧教室进行了粉刷，并加挂窗帘，改善了整体环境，安装了多媒体教学一体机，配置了全新的课桌椅，极大提升了学习条件。孩子们在焕然一新的教室",
+   "source": "https://www.putailai.com/news",
+   "date": "2024-11-18",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.putailai.com/news_10": {
+   "title": "10",
+   "source": "https://www.putailai.com/news",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

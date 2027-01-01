@@ -1,0 +1,217 @@
+{
+ "name": "赢合科技",
+ "group": "设备",
+ "sections": 2,
+ "candidates": 16,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 13
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.yhwins.com/",
+  "https://www.yhwins.com/investor.html"
+ ],
+ "checked": [
+  "https://www.yhwins.com/",
+  "https://www.yhwins.com/investor.html"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.yhwins.com/newsinfo399.html",
+   "title": "发布时间：2026.11.25 装备先行，破局固固界面｜赢合科技固态大幅宽转印设备量产发货 装备先行，破局固固界面｜赢合科技固态大幅宽转印设备量产发货",
+   "source": "https://www.yhwins.com/",
+   "date": "2026-11-25",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "公司动态",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "40μm",
+    "1℃"
+   ],
+   "topic": true,
+   "digest": "daf1cc192e848d281062b73e8c06643cfdd5e24060a68706533cd5e748fcb1c4",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.yhwins.com/product.html",
+   "title": "固态电池装备解决方案",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "锂电装备解决方案",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "2μm",
+    "0.2%",
+    "2.5%",
+    "1%",
+    "99.8%",
+    "99.5%",
+    "99%",
+    "250μm",
+    "314Ah",
+    "588Ah",
+    "92.5%",
+    "95%",
+    "99.7%",
+    "85%"
+   ],
+   "topic": true,
+   "digest": "ec327b42ad68bd5928c339e91e4ea7c10d4e2440dea7f9c240dbe07a44cb0004",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.yhwins.com/productinfo3.html",
+   "title": "固态湿法涂布设备",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "固态湿法涂布设备",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "2μm"
+   ],
+   "topic": true,
+   "digest": "41c6a0049189a0ff0b68538ba23f5780b4ebcc7477c4728a26c8ffcc79b97faa",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.yhwins.com/productinfo32.html",
+   "title": "固态电解质转印设备",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.yhwins.com/productinfo2.html",
+   "title": "固态干法分散+纤维化一体设备",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.yhwins.com/productinfo1.html",
+   "title": "固态干法成膜+复合一体设备",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.yhwins.com/product/2.html",
+   "title": "固态电池装备解决方案",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.yhwins.com/product/8.html",
+   "title": "湿法固态电池装备",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.yhwins.com/product/9.html",
+   "title": "干法固态电池装备",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.yhwins.com/news.html",
+   "title": "新闻中心",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.yhwins.com/news/12.html",
+   "title": "公司动态",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.yhwins.com/news/13.html",
+   "title": "媒体报道",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.yhwins.com/news/14.html",
+   "title": "行业动态",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.yhwins.com/newsinfo397.html",
+   "title": "发布时间：2026.11.14 赢合二十载，创新向未来｜赢合科技二十周年活动圆满落幕！",
+   "source": "https://www.yhwins.com/",
+   "date": "2026-11-14",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.yhwins.com/newsinfo390.html",
+   "title": "发布时间：2026.09.01 赢合科技多工位激光切叠一体机量产出货，助力大储能电芯高效生产！",
+   "source": "https://www.yhwins.com/",
+   "date": "2026-09-01",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.yhwins.com/newsinfo388.html",
+   "title": "发布时间：2026.07.31 星火筑梦，聚力启航—2026年赢合科技校招生集训燃情收官！",
+   "source": "https://www.yhwins.com/",
+   "date": "2026-07-31",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

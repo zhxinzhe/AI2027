@@ -1,0 +1,122 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.buhlergroup.com/global/en/media.html": {
+   "title": "Media corner",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Media corner",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b2cbb17543713890f0fc106aa18dbf2987620bee781f38ae5c316d4a7643628a",
+   "last_success": "2027-01-01"
+  },
+  "https://www.buhlergroup.com/global/en/media-downloads.html": {
+   "title": "Publications",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Media downloads",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "71e99892c93dbbb31e4859d75574b45ea1480ffca873fcf198d3276584353a59",
+   "last_success": "2027-01-01"
+  },
+  "https://www.buhlergroup.com/global/en/media/ad-hoc-announcements-pursuant-art-53-six-listing-rules.html": {
+   "title": "Ad hoc announcements",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Ad hoc announcements",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "9f19e8f6bb3e383e6288199bae36fa84dc11f02d749e23cae9ece7e3e387e29a",
+   "last_success": "2027-01-01"
+  },
+  "https://www.buhlergroup.com/global/en/media/media-releases/tradition-meets-transformation.html": {
+   "title": "Bühler introduces the Maltomat IV at BrauBeviale in Nuremberg",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.buhlergroup.com/global/en/media/media-releases/china-feed-20th-anniversary.html": {
+   "title": "As feed production faces growing pressures, Bühler Changzhou helps producers do more with less",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.buhlergroup.com/global/en/media/media-releases/buhler-megacasting-volvo-ex60.html": {
+   "title": "Bühler megacasting hits the road in the new Volvo EX60",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.buhlergroup.com/global/en/media/media-releases/buhler-at-worldskills-shanghai-2026.html": {
+   "title": "Bühler’s talent win Gold and Best of Nation at WorldSkills Shanghai 2026",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.buhlergroup.com/global/en/media/media-releases/olfc-new-flaker-system-for-processing-oilseeds.html": {
+   "title": "New Bühler OLFC flaker combines longer roll life, lower vibration, and smarter operation",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.buhlergroup.com/global/en/media/media-releases/die-casting-collaboration-with-hyundai.html": {
+   "title": "Bühler celebrates 20 years of die-casting collaboration with Hyundai",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.buhlergroup.com/content/buhlergroup/global/en/legal/privacy-policy.html": {
+   "title": "Bühler Privacy Policy",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.buhlergroup.com/global/en/legal/information-security.html": {
+   "title": "Information Security",
+   "source": "https://www.buhlergroup.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

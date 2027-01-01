@@ -1,0 +1,335 @@
+{
+ "name": "Umicore",
+ "group": "材料",
+ "sections": 2,
+ "candidates": 31,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 28
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.umicore.com/en/newsroom/",
+  "https://www.umicore.com/en/media/"
+ ],
+ "checked": [
+  "https://www.umicore.com/en/newsroom/",
+  "https://www.umicore.com/en/media/"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.umicore.com/en/markets-products/jewelry-lifestyle/",
+   "title": "Jewelry & Lifestyle",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Jewelry & Lifestyle | Umicore",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "95f98cc8ba7ae0ef141bd8b229594a9de7007771cdd7151ac2266f09482e060f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/?financial_news%5B%5D=32677&financial_news%5B%5D=32678",
+   "title": "Regulated announcements",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Newsroom\n        | Umicore",
+   "published": "2026-11-12",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a8399be180186cecffb1e53f52ecee64e67b1c712d9e6cdcdeaefaf6548fb5c1",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/cobalt-the-blue-metal-shaping-a-lower-carbon-future/",
+   "title": "Cobalt: the blue metal shaping a lower-carbon future",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Cobalt: the blue metal shaping a lower-carbon future\n        | Umicore",
+   "published": "2026-12-11",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "99%",
+    "75%"
+   ],
+   "topic": false,
+   "digest": "f652837c2ef0e016bf5c8909129796fb74f389b4312135789d233dc0d0f23121",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/umicores-role-in-next-generation-data-centers/",
+   "title": "Umicore’s role in next-generation data centers",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/umicore-appoints-nikolaj-svane/",
+   "title": "Umicore appoints Nikolaj Svane as Executive Vice President People & Organization, ESG and Communications",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/fuel-cell-catalysts-turning-hydrogen-into-power-on-the-road/",
+   "title": "Fuel cell catalysts: Turning hydrogen into power on the road",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/average-blood-lead-level-lower-than-last-autumn-but-above-the-historic-low-recorded-in-spring/",
+   "title": "Average blood lead level lower than last autumn, but above the historic low recorded in spring",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/umicore-sets-sbti-validated-net-zero-target/",
+   "title": "Umicore updates sustainability goals and sets SBTi-validated net-zero target",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/tungsten-built-to-take-the-heat/",
+   "title": "Tungsten: Built to take the heat",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/umicore-to-invest-450-million-euros-for-growth/",
+   "title": "Umicore to invest €450 million for growth; intends to strengthen operating model and reiterates FY 2026 guidance",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/from-molecules-to-manufacturing-the-lasting-impact-of-nobel-prize-winning-chemistry/",
+   "title": "From molecules to manufacturing: the lasting impact of Nobel Prize-winning chemistry",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/umicore-hoboken-inaugurates-zilverbos-green-zone/",
+   "title": "Umicore Hoboken inaugurates “Zilverbos” green zone and connecting road",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/manganese-essential-ingredient-of-the-modern-world/",
+   "title": "Manganese: Essential ingredient of the modern world",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/our-commitment-to-mental-wellbeing-at-work/",
+   "title": "Our commitment to mental wellbeing at work",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/ruthenium-the-hidden-champion-metal/",
+   "title": "Ruthenium: the ‘hidden champion’ metal",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/a-more-resource-efficient-future-starts-with-materials-innovation-and-recycling/",
+   "title": "A more resource-efficient future starts with materials, innovation and recycling",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/half-year-results-2026/",
+   "title": "Half Year Results 2026",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/advanced-notice-2026-hyr/",
+   "title": "Advanced notice of Umicore’s 2026 Half Year Results",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/copper-the-first-metal-ever-discovered/",
+   "title": "Copper: the first metal ever discovered",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/purpose-with-impact/",
+   "title": "Purpose with Impact – Veerle talks about leadership, safety and the hidden gem of Umicore",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/ocean-protection-also-happens-where-we-dont-look/",
+   "title": "Ocean protection also happens where we don’t look",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/average-blood-lead-levels-continue-to-decline-in-the-vicinity-of-umicore-in-hoboken/",
+   "title": "Average blood lead levels continue to decline in the vicinity of Umicore in Hoboken",
+   "source": "https://www.umicore.com/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/media/newsroom/strong-start-of-the-year-sets-umicore-up-for-solid-2026-performance",
+   "title": "",
+   "source": "https://www.umicore.com/en/media/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/strong-start-of-the-year-sets-umicore-up-for-solid-2026-performance/",
+   "title": "Strong start of the year sets Umicore up for solid 2026 performance",
+   "source": "https://www.umicore.com/en/media/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/full-year-results-2025/",
+   "title": "Full Year Results 2025",
+   "source": "https://www.umicore.com/en/media/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/umicore-unveils-roadmap-to-2028/",
+   "title": "Umicore unveils roadmap to 2028",
+   "source": "https://www.umicore.com/en/media/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/newsroom/?news%5B%5D=14143",
+   "title": "More press releases",
+   "source": "https://www.umicore.com/en/media/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/responsible-sourcing-of-cobalt/",
+   "title": "Responsible sourcing of cobalt",
+   "source": "https://www.umicore.com/en/media/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/historical-pollution/",
+   "title": "Management of historical pollution",
+   "source": "https://www.umicore.com/en/media/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/olen-historical-radioactive-materials/",
+   "title": "Historical radioactive materials in Olen under control",
+   "source": "https://www.umicore.com/en/media/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.umicore.com/en/media/overview-of-legacy-mining-sites/",
+   "title": "Former mining sites",
+   "source": "https://www.umicore.com/en/media/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

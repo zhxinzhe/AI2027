@@ -1,0 +1,16 @@
+{
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "seen": {
+  "https://www.poscofuturem.com/resources/file/media/2025_brochure(kor).pdf": {
+   "title": "회사소개서",
+   "source": "https://www.poscofuturem.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "oversize",
+   "attempt": "2027-01-01"
+  }
+ }
+}

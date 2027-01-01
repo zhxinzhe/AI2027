@@ -1,0 +1,91 @@
+{
+ "name": "Samsung_SDI",
+ "group": "海外及其他电池",
+ "sections": 2,
+ "candidates": 4,
+ "parsed": 2,
+ "issues": [
+  [
+   "https://www.samsungsdi.com/sdi-now/sdi-news.html",
+   "HTTP_404"
+  ]
+ ],
+ "checks": {
+  "parsed": 2,
+  "HTTP_404": 1,
+  "pending": 1
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.samsungsdi.com/",
+  "https://www.samsungsdi.com/sdi-now/sdi-news.html",
+  "https://www.samsungsdi.com/ir/financial/index.html"
+ ],
+ "checked": [
+  "https://www.samsungsdi.com/",
+  "https://www.samsungsdi.com/ir/financial/index.html"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.samsungsdi.com/esg/governance/articles-of-incorporation.html",
+   "title": "Articles of Incorporation",
+   "source": "https://www.samsungsdi.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": "2022-08-16",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1%",
+    "30%"
+   ],
+   "topic": false,
+   "digest": "ca90bd674030bff251543f1cbff66c2a380edb10f84692264e5058695bb2c7d6",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.samsungsdi.com/information.html",
+   "title": "Voice of Customers",
+   "source": "https://www.samsungsdi.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": "2022-08-16",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f4f36d8c59443f9a0203afe7da1820f8bd26de3171b59d22eb81e1902658d5b5",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.samsungsdi.com/sdi_now/news_view.html",
+   "title": "SAMSUNG SDI establishes R&D centers in Europe 2022.08.16",
+   "source": "https://www.samsungsdi.com/",
+   "date": "2022-08-16",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "HTTP_404",
+   "attempt": "2027-01-01"
+  },
+  {
+   "url": "https://www.samsungsdi.com/ir/sdi_now/news_view.html",
+   "title": "SAMSUNG SDI establishes R&D centers in Europe 2022.08.16",
+   "source": "https://www.samsungsdi.com/ir/financial/index.html",
+   "date": "2022-08-16",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

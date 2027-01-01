@@ -1,0 +1,63 @@
+{
+ "name": "赣锋锂业",
+ "group": "材料",
+ "sections": 2,
+ "candidates": 2,
+ "parsed": 2,
+ "issues": [],
+ "checks": {
+  "parsed": 2
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.ganfenglithium.com/",
+  "https://www.ganfenglithium.com/ir4.html"
+ ],
+ "checked": [
+  "https://www.ganfenglithium.com/",
+  "https://www.ganfenglithium.com/ir4.html"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.ganfenglithium.com/news.html",
+   "title": "新闻中心",
+   "source": "https://www.ganfenglithium.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "赣锋锂业集团股份有限公司--赣锋锂业丨Ganfeng Lithium",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "6.25MWh"
+   ],
+   "topic": true,
+   "digest": "2b9933d78e688fe6df906c0310bf8ff2de9d16836bf12682f9343d440c45847c",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.ganfenglithium.com/news2.html",
+   "title": "媒体资源",
+   "source": "https://www.ganfenglithium.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "赣锋锂业集团股份有限公司--赣锋锂业丨Ganfeng Lithium",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "93536223c18ecc7f3db29c794ee9db6e06899f8e5623e31ce56dcaf5445211e4",
+   "last_success": "2027-01-01"
+  }
+ ]
+}

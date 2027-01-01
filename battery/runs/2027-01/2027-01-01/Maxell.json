@@ -1,0 +1,24 @@
+{
+ "name": "Maxell",
+ "group": "海外及其他电池",
+ "sections": 3,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.maxell.co.jp/",
+  "https://www.maxell.co.jp/news/",
+  "https://www.maxell.co.jp/ir/ir_library/i_report.html"
+ ],
+ "checked": [
+  "https://www.maxell.co.jp/",
+  "https://www.maxell.co.jp/news/",
+  "https://www.maxell.co.jp/ir/ir_library/i_report.html"
+ ],
+ "external": [],
+ "items": []
+}

@@ -1,0 +1,22 @@
+{
+ "name": "奇瑞",
+ "group": "整车",
+ "sections": 2,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.chery.cn/",
+  "https://www.chery.cn/brandshow/news/"
+ ],
+ "checked": [
+  "https://www.chery.cn/",
+  "https://www.chery.cn/brandshow/news/"
+ ],
+ "external": [],
+ "items": []
+}

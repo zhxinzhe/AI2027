@@ -1,0 +1,122 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.lishen.com.cn/category/news.html": {
+   "title": "新闻中心",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "02e17c06bb2faf40561fdb1f95a03834e8f4d41546ad453e9a3ba83087a76347",
+   "last_success": "2027-01-01"
+  },
+  "https://www.lishen.com.cn/content/details_540_3000.html": {
+   "title": "祝贺！力神电池典型案例入选  《中央企业社会责任蓝皮书（2025）》",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "4489fea5b54e2910fdbd62bc47b7136005d1c20e86394bbb9e7bd288987af87b",
+   "last_success": "2027-01-01"
+  },
+  "https://www.lishen.com.cn/content/details_540_2144.html": {
+   "title": "力神电池召开深入学习贯彻习近平生态文明思想主题培训",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "01376c168e6ea0b3ada80aa3dfe5d726b816291b04d29bf0b174477bf6f5b7f6",
+   "last_success": "2027-01-01"
+  },
+  "https://www.lishen.com.cn/content/details_540_2143.html": {
+   "title": "力神电池与中国十五冶签订战略合作协议",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.lishen.com.cn/content/details_540_2142.html": {
+   "title": "祝贺！力神电池获评中央企业品牌引领行动第二批创建成果",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.lishen.com.cn/content/details_549_912.html": {
+   "title": "力神电池（苏州）有限公司圆型次品、梯次品竞价销售公告（2026-01-01次) 01-20 .2026",
+   "source": "https://www.lishen.com.cn/",
+   "date": "2026-01-01",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.lishen.com.cn/content/details_540_3011.html": {
+   "title": "力神电池亮相第三十九届中国国际五金博览会 04-07 . .2026",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.lishen.com.cn/content/details_540_3010.html": {
+   "title": "力神电池召开经营分析与运营承接能力提升专题培训会 03-26 . .2026",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.lishen.com.cn/content/details_540_3009.html": {
+   "title": "张强会见中国能建葛洲坝二公司党委书记、董事长王良军一行 03-24 . .2026",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.lishen.com.cn/content/details_540_3008.html": {
+   "title": "郭祥玉总经理赴力神电池开展调研 03-12 . .2026",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.lishen.com.cn/News_1/667.html": {
+   "title": "力神电池（苏州）有限公司圆型次品、梯次品竞价销售公告（2025-11-01次) 11-14 . 2025",
+   "source": "https://www.lishen.com.cn/",
+   "date": "2025-11-01",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

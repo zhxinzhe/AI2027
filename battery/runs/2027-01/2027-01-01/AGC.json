@@ -1,0 +1,156 @@
+{
+ "name": "AGC",
+ "group": "材料",
+ "sections": 2,
+ "candidates": 11,
+ "parsed": 2,
+ "issues": [],
+ "checks": {
+  "short_body": 1,
+  "parsed": 2,
+  "pending": 9
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.agc.com/en/news/",
+  "https://www.agc.com/en/company/agc_report/index.html"
+ ],
+ "checked": [
+  "https://www.agc.com/en/news/",
+  "https://www.agc.com/en/company/agc_report/index.html"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.agc.com/en/ir/news/index.html",
+   "title": "IR News",
+   "source": "https://www.agc.com/en/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "IR News",
+   "published": null
+  },
+  {
+   "url": "https://www.agc.com/en/ir/stock/articles/index.html",
+   "title": "Articles of Incorporation",
+   "source": "https://www.agc.com/en/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Articles of Incorporation",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "135daa5d8e9e6991d2e0dcf694e83da353906300fc6de185fa3bdc1b30ff7b28",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.agc.com/en/ir/contact/newsmail/index.html",
+   "title": "IR Email News",
+   "source": "https://www.agc.com/en/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "IR Email News",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b786a70fa06e8053de9c4cfdeeb8b089ebf84536e7ab8aa13a825fb78f0dd6c5",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.agc.com/en/news/index.html",
+   "title": "News",
+   "source": "https://www.agc.com/en/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.agc.com/news/index.html",
+   "title": "JP",
+   "source": "https://www.agc.com/en/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.agc.com/en/company/agc_report/pdf/agc_report_en_2026.pdf",
+   "title": "",
+   "source": "https://www.agc.com/en/company/agc_report/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.agc.com/en/company/agc_report/pdf/AGC_2026_en_01.pdf",
+   "title": "",
+   "source": "https://www.agc.com/en/company/agc_report/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.agc.com/en/company/agc_report/pdf/AGC_2026_en_02.pdf",
+   "title": "",
+   "source": "https://www.agc.com/en/company/agc_report/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.agc.com/en/company/agc_report/pdf/AGC_2026_en_03.pdf",
+   "title": "",
+   "source": "https://www.agc.com/en/company/agc_report/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.agc.com/en/company/agc_report/pdf/AGC_2026_en_04.pdf",
+   "title": "",
+   "source": "https://www.agc.com/en/company/agc_report/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.agc.com/en/company/agc_report/pdf/AGC_2026_en_data.pdf",
+   "title": "Data Section File",
+   "source": "https://www.agc.com/en/company/agc_report/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.agc.com/en/company/pdf/governance1.pdf",
+   "title": "",
+   "source": "https://www.agc.com/en/ir/stock/articles/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  }
+ ]
+}

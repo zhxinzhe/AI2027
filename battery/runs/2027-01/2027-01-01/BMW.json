@@ -1,0 +1,23 @@
+{
+ "name": "BMW",
+ "group": "整车",
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.press.bmwgroup.com/global/",
+   "robots_redirect"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.press.bmwgroup.com/global/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

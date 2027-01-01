@@ -1,0 +1,24 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://lyric-robot.com/news.html": {
+   "title": "新闻中心",
+   "source": "https://lyric-robot.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "公司新闻-广东利元亨智能装备股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "de88787c54a99fff3604f3f10165cab199c5d9a386fe1ce0838f8f5818019070",
+   "last_success": "2027-01-01"
+  }
+ }
+}

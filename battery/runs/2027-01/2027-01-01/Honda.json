@@ -1,0 +1,277 @@
+{
+ "name": "Honda",
+ "group": "整车",
+ "sections": 2,
+ "candidates": 23,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 20
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://global.honda/en/newsroom/",
+  "https://global.honda/en/investors/financial_data.html"
+ ],
+ "checked": [
+  "https://global.honda/en/newsroom/",
+  "https://global.honda/en/investors/financial_data.html"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261224eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Production, Sales and Export Results for November 2026",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "97.8%",
+    "134.8%",
+    "124.6%",
+    "261.6%",
+    "255.7%",
+    "66.7%",
+    "43.8%",
+    "91.4%",
+    "99.9%",
+    "81.4%",
+    "85.6%",
+    "224.3%",
+    "200.0%",
+    "94.0%",
+    "78.0%",
+    "80.4%"
+   ],
+   "topic": false,
+   "digest": "6de57d6e011cbac157022c15d3b5e380e2cf0003a0755c1729eb7da537133083",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261222eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Overview of Honda Booth Exhibit at Tokyo Auto Salon 2027",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "e623d938b761fd7c575d059cf3dda1fedc61897740003dc68d8d471206b41e8a",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.honda/en/topics/2026/c_2026-12-15eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Honda to Open “Honda Welcome Plaza: Hub” in Aoyama, Tokyo as New Hub for Brand Communication",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "45ed9a9f7195f99d1cbf1468d6841cb50a644b24b486ff37d168d94b99293002",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261210beng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261210aeng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/topics/2026/c_2026-12-05eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261127eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/4261120eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261110aeng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261110ceng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261110beng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/2261106eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/2261103eeng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/2261103deng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Fcorporate",
+   "title": "#Corporate management",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Fbusiness",
+   "title": "#Business",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Ftechnology",
+   "title": "#Technology, R&D",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Fcollaboration",
+   "title": "#Collaboration, Investment",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group3%3Anews%3Atopic%2Fcarbon",
+   "title": "#Carbon neutrality",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group3%3Anews%3Atopic%2Felectification",
+   "title": "#Electification",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group3%3Anews%3Atopic%2Fev",
+   "title": "#EV",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/search.html?ssr=group3%3Anews%3Atopic%2Fhydrogen",
+   "title": "#Hydrogen",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://global.honda/en/investors/news.html",
+   "title": "IR News",
+   "source": "https://global.honda/en/investors/financial_data.html",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

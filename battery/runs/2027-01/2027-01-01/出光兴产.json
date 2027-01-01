@@ -1,0 +1,25 @@
+{
+ "name": "出光兴产",
+ "group": "材料",
+ "sections": 1,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.idemitsu.com/jp/news/",
+   "render_Error"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.idemitsu.com/jp/news/"
+ ],
+ "checked": [
+  "https://www.idemitsu.com/jp/news/"
+ ],
+ "external": [],
+ "items": []
+}

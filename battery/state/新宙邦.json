@@ -1,0 +1,165 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.capchem.com/Products/3.html": {
+   "title": "电容化学品包括铝箔化学品、铝电解电容器电解液及化学品、固态电容器化学品、铝叠层/钽电容器化学品及电容器封装材料。",
+   "source": "https://www.capchem.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "产品中心",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "10000次循环",
+    "1%"
+   ],
+   "topic": true,
+   "digest": "66b9079c06a121d72e7b0a8a5f2c2a7285d09e93f9a5ba6756d8d207976ef567",
+   "last_success": "2027-01-01"
+  },
+  "https://www.capchem.com/Content.html": {
+   "title": "联系我们",
+   "source": "https://www.capchem.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "关于我们",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6a0981112bc20249a0ce1fd5baa9e78001c188331549b273243c98d4e811f93e",
+   "last_success": "2027-01-01"
+  },
+  "https://www.capchem.com/News_detail/124.html": {
+   "title": "",
+   "source": "https://www.capchem.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "9dac2a1be5b6554c4318fbae9aceb0f4b3f3d088737a4c38d2e3809a66b0ef4a",
+   "last_success": "2027-01-01"
+  },
+  "https://www.capchem.com/News_detail/123.html": {
+   "title": "",
+   "source": "https://www.capchem.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.capchem.com/News_detail/122.html": {
+   "title": "",
+   "source": "https://www.capchem.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.capchem.com/news/127.html": {
+   "title": "原材料轮番涨价 电解液2021“能者上”",
+   "source": "https://www.capchem.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.capchem.com/News_detail/119.html": {
+   "title": "",
+   "source": "https://www.capchem.com/news/2/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.capchem.com/News_detail/115.html": {
+   "title": "",
+   "source": "https://www.capchem.com/news/2/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.capchem.com/News_detail/114.html": {
+   "title": "",
+   "source": "https://www.capchem.com/news/2/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.capchem.com/News_detail/113.html": {
+   "title": "",
+   "source": "https://www.capchem.com/news/2/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.capchem.com/News_detail/112.html": {
+   "title": "",
+   "source": "https://www.capchem.com/news/2/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.capchem.com/News/1723258938509971456-0-8.html": {
+   "title": "<",
+   "source": "https://www.capchem.com/news/2/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.capchem.com/News/1723258938509971456-8-8.html": {
+   "title": "2",
+   "source": "https://www.capchem.com/news/2/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.capchem.com/News/1723258938509971456-16-8.html": {
+   "title": "3",
+   "source": "https://www.capchem.com/news/2/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.capchem.com/News/1723258938509971456-24-8.html": {
+   "title": "4",
+   "source": "https://www.capchem.com/news/2/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.capchem.com/News/1723258938509971456-128-8.html": {
+   "title": "17",
+   "source": "https://www.capchem.com/news/2/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

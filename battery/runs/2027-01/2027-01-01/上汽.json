@@ -1,0 +1,250 @@
+{
+ "name": "上汽",
+ "group": "整车",
+ "sections": 2,
+ "candidates": 19,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 16
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.saicmotor.com/",
+  "https://www.saicmotor.com/chinese/xwzx/index.shtml"
+ ],
+ "checked": [
+  "https://www.saicmotor.com/",
+  "https://www.saicmotor.com/chinese/xwzx/index.shtml"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/xwk/2026/66061.shtml",
+   "title": "",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "上汽集团",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "8b0fd5c9d0a8c1f87e360dc3d164478c25374e7c465571a0a6f6f1024841ca67",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/xwk/2026/65914.shtml",
+   "title": "",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "上汽集团",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "40.2%",
+    "8.8%",
+    "36.6%",
+    "28.4%",
+    "52.6%",
+    "9.2%",
+    "11.9%",
+    "74.3%",
+    "15.5%",
+    "32%",
+    "4.9%",
+    "32.6%",
+    "143.8%",
+    "77.5%",
+    "66.5%",
+    "51.6%",
+    "41.3%",
+    "23.9%",
+    "20%",
+    "33.1%",
+    "49.9%",
+    "75.1%"
+   ],
+   "topic": false,
+   "digest": "4f4fd68c5c36e96f01583fd9b24f1885d7d229855947e15bd78b9e6c9a21a7c2",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/xwk/2026/65890.shtml",
+   "title": "",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "上汽集团",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "80.6kWh",
+    "30%"
+   ],
+   "topic": false,
+   "digest": "a15c9affe445974a4dbbbe923a914ecc6f1a99432798ba7147d913a121fa62c9",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/xwk/2026/65866.shtml",
+   "title": "",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66057.shtml",
+   "title": "",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66052.shtml",
+   "title": "上汽大通TF7交付破百辆，携大众交通共塑申城品质出行新标杆",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66047.shtml",
+   "title": "上汽弄潮：瀚海扬帆，链通四海",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66042.shtml",
+   "title": "布局向深、动能向新，上汽全球化步入深耕期",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/mtbd/2026/66040.shtml",
+   "title": "上汽：根深叶茂自芬芳",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/12/1/FF0C6BDECF4C496BB5DBD89AF88D3355.pdf",
+   "title": "2026-12-02上海汽车集团股份有限公司2026年11月份产销快报",
+   "source": "https://www.saicmotor.com/",
+   "date": "2026-12-02",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/11/6/7F34741F45364C25BC0C0AA782800356.pdf",
+   "title": "2026-11-07上海汽车集团股份有限公司关于公司高级管理人员离任的公告",
+   "source": "https://www.saicmotor.com/",
+   "date": "2026-11-07",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/11/5/3658CACD0F7346C7B9E71C99FBF3ADC4.pdf",
+   "title": "2026-11-06上海汽车集团股份有限公司九届十四次董事会会议决议公告",
+   "source": "https://www.saicmotor.com/",
+   "date": "2026-11-06",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/11/2/CA9812873ED04105AD54EDA4D43C5566.pdf",
+   "title": "2026-11-02上海汽车集团股份有限公司2026年10月份产销快报",
+   "source": "https://www.saicmotor.com/",
+   "date": "2026-11-02",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/10/29/E129AC5F804349018B0EF25914664CA7.pdf",
+   "title": "2026-10-30上海汽车集团股份有限公司关于计提资产减值准备的公告",
+   "source": "https://www.saicmotor.com/",
+   "date": "2026-10-30",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/10/29/66E6D80DDA3A43D192AC19F8B64C7EC7.pdf",
+   "title": "2026-10-30上海汽车集团股份有限公司九届十三次董事会会议决议公告",
+   "source": "https://www.saicmotor.com/",
+   "date": "2026-10-30",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/10/28/8FEDB884BD304BD2BA37C24FD78FA75E.pdf",
+   "title": "2026-10-29上海汽车集团股份有限公司关于公司董事离任的公告",
+   "source": "https://www.saicmotor.com/",
+   "date": "2026-10-29",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/10/22/5BDA14535DD942CF8158784D4115FCCA.pdf",
+   "title": "2026-10-23上海汽车集团股份有限公司关于召开2026年第三季度业绩说明会的公告",
+   "source": "https://www.saicmotor.com/",
+   "date": "2026-10-23",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/10/8/BD98D1CC29B94FE8BAB0D442DE50F21D.pdf",
+   "title": "2026-10-08上海汽车集团股份有限公司2026年9月份产销快报",
+   "source": "https://www.saicmotor.com/",
+   "date": "2026-10-08",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.saicmotor.com/chinese/xwzx/xwk/2026/65823.shtml",
+   "title": "科技进阶，体验越级 上汽新车密集上市冲刺四季度",
+   "source": "https://www.saicmotor.com/chinese/xwzx/index.shtml",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

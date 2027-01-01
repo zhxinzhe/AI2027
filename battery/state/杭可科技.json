@@ -1,0 +1,18 @@
+{
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "seen": {
+  "https://www.chr-group.net/news.html": {
+   "title": "CONSULTING 杭可资讯 行业洞察、技术研究与专业咨询服务。",
+   "source": "https://www.chr-group.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "杭可资讯｜杭可集团官网",
+   "published": null
+  }
+ }
+}

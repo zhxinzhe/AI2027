@@ -1,0 +1,309 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.niterragroup.com/english/news/detail/0003731.html": {
+   "title": "2026年11月16日 トピックス 日本特殊陶業、創立90周年の感謝を込め「可搬型SOFC発電機」を 7自治体へ寄贈  ～独自技術を結集した\"静かで途切れない自律電源\"で、地域の防災力向上に貢献～",
+   "source": "https://www.niterragroup.com/english/",
+   "date": "2026-11-16",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "日本特殊陶業、創立90周年の感謝を込め「可搬型SOFC発電機」を 7自治体へ寄贈 ～独自技術を結集した\"静かで途切れない自律電源\"で、地域の防災力向上に貢献～",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "cc34f5d2531d9e0d4906db184126a53fc384553e38cdf331b3f61cb2748ff5d1",
+   "last_success": "2027-01-01"
+  },
+  "https://www.niterragroup.com/english/news/detail/0003729.html": {
+   "title": "2026年11月11日 トピックス 日本特殊陶業　コーポレートサイトリニューアルのお知らせ",
+   "source": "https://www.niterragroup.com/english/",
+   "date": "2026-11-11",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Announcement of the Renewal of  Corporate Website",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c0458a8f14e4177fff1fa8dec479b3d59d776cffd6c653b42d9e6139fd5e257c",
+   "last_success": "2027-01-01"
+  },
+  "https://www.niterragroup.com/news/upload/fe8b6aa506128195ba8954f9a8907499.pdf": {
+   "title": "2026年11月09日 その他 【森村SOFCテクノロジー株式会社】韓国サムスン重工業とSOFC システムの開発および将来的な商業化に向けた協業に合意 ～2028 年の陸上・洋上データセンターおよび船舶向けシステム販売を目指す～ 3,899.8KB",
+   "source": "https://www.niterragroup.com/english/",
+   "date": "2026-11-09",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "ff84f3c294ebf6f81c4f426d60d5cc7b10494a34c1f25aa4a3fdbf0feaebaaa8",
+    "pages": 3,
+    "hashes": [
+     "55b64cf18c448225f442d72e745031f3ac7cb21fb477470d0c387dc4803f38cc",
+     "b9900104c75ad38036b21774288b21e9121a90f22262caf7b7ee8bd55e4bcf62",
+     "1ce930c5ea96dafcaedc7e7fd62d1bb35e4c3ba37072b873d2c5a88cb2bafa33"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "03381aae257d0dff4e7253b552807f2990f6ab37b8a51d8f56594752b60bec41",
+   "last_success": "2027-01-01"
+  },
+  "https://www.niterragroup.com/resource/pdf/multi_stakeholder.pdf": {
+   "title": "Multi-Stakeholder Policy",
+   "source": "https://www.niterragroup.com/english/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2026.html": {
+   "title": "2026",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2025.html": {
+   "title": "2025",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2024.html": {
+   "title": "2024",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2023.html": {
+   "title": "2023",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2022.html": {
+   "title": "2022",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2021.html": {
+   "title": "2021",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2020.html": {
+   "title": "2020",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2019.html": {
+   "title": "2019",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2018.html": {
+   "title": "2018",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2017.html": {
+   "title": "2017",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2016.html": {
+   "title": "2016",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2015.html": {
+   "title": "2015",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2014.html": {
+   "title": "2014",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2013.html": {
+   "title": "2013",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2012.html": {
+   "title": "2012",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2011.html": {
+   "title": "2011",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2010.html": {
+   "title": "2010",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2009.html": {
+   "title": "2009",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2008.html": {
+   "title": "2008",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2007.html": {
+   "title": "2007",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2006.html": {
+   "title": "2006",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/2005.html": {
+   "title": "2005 and earlier",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/detail/0003750.html": {
+   "title": "2026年12月23日 イベント 「東京オートサロン2027」出展のお知らせ（2027年1月15日～1月17日）",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-12-23",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/detail/0003724.html": {
+   "title": "2026年11月06日 トピックス 創立90周年を記念した特別動画を公開",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-11-06",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/news/upload/105f4b44588793c6e38ece88b56fb643.pdf": {
+   "title": "2026年10月30日 企業情報 役員所管業務変更ならびに人事異動について 101.6KB",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-10-30",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/detail/003142.html": {
+   "title": "2026年10月29日 トピックス Announcement of Publication of \"Niterra Report 2026\"",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-10-29",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/detail/003141.html": {
+   "title": "2026年10月14日 サステナビリティ 第14回 日本特殊陶業ファミリーミュージカル 12月26日（土）に開催、3,600名を無料でご招待",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-10-14",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/english/news/detail/003140.html": {
+   "title": "On October 1, 2026, NGK Spark Niterra Co., Ltd. published its \"Health White Paper 2026\" for sustainability.",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-10-01",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.niterragroup.com/news/upload/b44a72ad9802fd45156ce2aff96f6829.pdf": {
+   "title": "September 30, 2026 Company information Regarding personnel changes 89.7KB",
+   "source": "https://www.niterragroup.com/english/news/",
+   "date": "2026-09-30",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

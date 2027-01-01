@@ -1,0 +1,24 @@
+{
+ "name": "比亚迪",
+ "group": "国内电池",
+ "sections": 3,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.bydglobal.com/",
+  "https://www.byd.com/",
+  "https://www.bydglobal.com/cn/investor-relations"
+ ],
+ "checked": [
+  "https://www.bydglobal.com/",
+  "https://www.byd.com/",
+  "https://www.bydglobal.com/cn/investor-relations"
+ ],
+ "external": [],
+ "items": []
+}

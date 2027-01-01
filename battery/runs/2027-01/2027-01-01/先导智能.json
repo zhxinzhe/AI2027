@@ -1,0 +1,235 @@
+{
+ "name": "先导智能",
+ "group": "设备",
+ "sections": 2,
+ "candidates": 18,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 15
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.leadintelligent.com/",
+  "https://www.leadintelligent.com/sustainability4/1"
+ ],
+ "checked": [
+  "https://www.leadintelligent.com/",
+  "https://www.leadintelligent.com/sustainability4/1"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.leadintelligent.com/news-detail/583",
+   "title": "先导智能温等静压设备成功交付",
+   "source": "https://www.leadintelligent.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "先导智能温等静压设备成功交付",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "150℃",
+    "600MPa",
+    "2℃",
+    "0.5%",
+    "0.2GWh"
+   ],
+   "topic": true,
+   "digest": "a6a7e5dc673f70d2fd074f6ef83123dd5179243bd2ee4573e6ebbb99d13d629f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/569",
+   "title": "先导智能为国内头部车企全固态电池中试线提供固态湿法涂布设备",
+   "source": "https://www.leadintelligent.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "先导智能为国内头部车企全固态电池中试线提供固态湿法涂布设备，助力硫化物固态电池产业化提速",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "70%",
+    "60℃",
+    "8GWh"
+   ],
+   "topic": true,
+   "digest": "4bb89c80b2d8e470c7f2404f3eea64ef252f623d3f46f150fc9f52086186fe0a",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.leadintelligent.com/product-list1-2",
+   "title": "固态电池智能制造",
+   "source": "https://www.leadintelligent.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "先导智能-致力于成为全球智能装备领军企业",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "587Ah",
+    "100%",
+    "60%",
+    "30%",
+    "20%",
+    "26.5%",
+    "95%",
+    "50%",
+    "99%"
+   ],
+   "topic": true,
+   "digest": "1d3bdf1d3bc8e6d2b47724b4b6249ed852a6c1e19d851cfe15ed3feea6965c19",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.leadintelligent.com/product-list1",
+   "title": "固态电池智能制造 解决方案",
+   "source": "https://www.leadintelligent.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/product-list2?cid=96&id=1",
+   "title": "化成分容解决方案",
+   "source": "https://www.leadintelligent.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/480",
+   "title": "查看更多",
+   "source": "https://www.leadintelligent.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/560",
+   "title": "先导集团董事长王燕清接受新华社《对话掌门人》栏目访谈",
+   "source": "https://www.leadintelligent.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/563",
+   "title": "先导智能无损检测实验室正式落成启用，面向全行业开放检测与验证服务",
+   "source": "https://www.leadintelligent.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/589",
+   "title": "2026-12-28 先导集团董事长王燕清博士接受封面新闻专访：AI是极佳的“放大器”，但制造业要筑牢“硬实力” 2026年，AI浪潮席卷全球，叠加全球产业链持续重构，制造业身处躁动与机遇并存的变局之中。AI能够高效整合信息、推演方案，大幅压缩研发周期，却难以替代产线里反复打磨的底层工艺、装备机理与工程验证。近日，先导集团董事长王燕清博士接受封面新闻专访，他回顾了2026年在AI热潮与全球产业链重构下的产业感悟与战略",
+   "source": "https://www.leadintelligent.com/",
+   "date": "2026-12-28",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/588",
+   "title": "2026-12-25 荣获机械工业科学技术奖一等奖！先导智能攻克大标方绿氢电解槽制造难题 近日，2026年度机械工业科学技术奖评选结果正式公布。由上海交通大学联合先导智能旗下全资子公司氢导智能及氢能产业链头部企业完成的“大标方绿氢电解槽精准制造技术及应用”项目，荣获技术发明奖一等奖。01行业权威奖彰显制造实力机械工业科学技术奖由中国机械工业联合会、中国机械工程学会联合设立，是我国机械工业领域具有... 查看详情",
+   "source": "https://www.leadintelligent.com/",
+   "date": "2026-12-25",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/587",
+   "title": "2026-12-25 先导智能入选虎嗅2026可持续品牌典范榜 近日，虎嗅“2026可持续品牌典范”榜单揭晓，无锡先导智能装备股份有限公司（以下简称“先导智能”）凭借在智能制造与可持续发展领域的系统性落地实践，与蔚来汽车、蒙牛乳业、长电科技等知名企业一同获评\"智造韧性奖\"。虎嗅“可持续品牌典范”榜单聚焦企业可持续落地实效，旨在发掘将可持续战略深度融入主营业务、依托... 查看详情",
+   "source": "https://www.leadintelligent.com/",
+   "date": "2026-12-25",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/586",
+   "title": "2026-12-18 先导智能助力“翼起行”残疾人赋能实训中心启用 近日，无锡市新吴区\"翼起行\"残疾人赋能实训中心正式启用。先导智能作为爱心企业代表，在中心建设前期即捐赠15万元，助力搭建\"绿·空间\"数据标注实训空间，并获颁首批\"金色雇主\"荣誉奖牌。该实训中心建筑面积300平方米，年培训能力达1500人次，集技能实训、岗位对接、创业孵化于一体，设有“绿·... 查看详情",
+   "source": "https://www.leadintelligent.com/",
+   "date": "2026-12-18",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/585",
+   "title": "2026-12-18 先导智能六工位丝网印刷整线顺利交付全球光伏标杆客户 近日，先导智能向某全球光伏领域标杆企业交付了光伏丝网印刷整线。该整线以六工位转盘式丝网印刷机为核心，覆盖上料输送、绝缘胶印刷固化、锡膏印刷烘干固化等全流程自动化工序，在客户GW级量产场景下交出了整线碎片率低至0.015%、印刷不良率≤0.03%的亮眼答卷，助力客户实现稳产提效与成本优化。01整线一体化交付打通BC印刷... 查看详情",
+   "source": "https://www.leadintelligent.com/",
+   "date": "2026-12-18",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/584",
+   "title": "2026-12-18 先导智能子公司立导科技荣膺2026 OPPO核心合作伙伴大会“最具创新奖” 近日，“聚力同行 凝创未来”2026 OPPO核心合作伙伴年度大会举行。先导智能子公司立导科技凭借自主研发的芯片级3D喷墨打印技术及其在折叠屏精密制造领域的创新应用，荣获“最具创新奖”。此次获奖，既是OPPO对立导科技技术创新实力与合作贡献的充分肯定，也体现了双方在先进制造领域深化协同、推动创新技术产业化应用的积极成果.",
+   "source": "https://www.leadintelligent.com/",
+   "date": "2026-12-18",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/574",
+   "title": "2026-11-20 入选联合国全球契约组织全球化发展报告案例，先导智能以高端装备赋能全球绿色转型 近日，由联合国全球契约组织与中国上市公司协会联合编撰的《2026中国上市公司全球化发展报告》正式发布。先导智能凭借《高端装备智造出海赋能全球新能源绿色转型》实践案例，与阿里巴巴、宁德时代、百度集团等知名企业共同入选报告收录的50家代表性企业，为中国高端装备制造高质量出海树立标杆。01技术自主+本地融合夯实全... 探索",
+   "source": "https://www.leadintelligent.com/sustainability4/1",
+   "date": "2026-11-20",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/570",
+   "title": "2026-11-13 先导智能入选生态环境部2026年企业ESG实践成果名单 近日，2026可持续全球领导者大会在上海黄浦区世博园区顺利举办，生态环境部宣传教育中心在会议现场发布了《2026年企业ESG实践成果汇编》。无锡先导智能装备股份有限公司（以下简称“先导智能”）申报的“以智能制造推动全球绿色能源转型”案例，成功入选生态环境部“创新ESG实践成果”名单，与宁德时代、中微公司、博世汽车、长飞... 探索更多",
+   "source": "https://www.leadintelligent.com/sustainability4/1",
+   "date": "2026-11-13",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/565",
+   "title": "2026-10-23 先导智能捐赠80万元公益资金助力西部校园饮水与助学项目 近日，先导智能携手中华环境保护基金会、无锡市新吴区慈善总会，分别开展“先导暖光环保行动”\u0005和“先导高原暖光助学”两项公益行动，累计投入慈善资金80万元，为青海、宁夏两地校园改善饮水条件，并持续支持家庭经济困难学生成长。企业的发展，根植于时代，也回馈于时代。此次公益行动精准落地国家乡村振兴重点帮扶县宁夏同心... 探索更多",
+   "source": "https://www.leadintelligent.com/sustainability4/1",
+   "date": "2026-10-23",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.leadintelligent.com/news-detail/548",
+   "title": "2026-09-04 护光成炬，温暖新吴——先导智能助力“护光计划”点亮困境儿童成长之路 8月26日，由新吴区民政卫健局发起的“护光耀夏日畅游润童心”2026年困境儿童亲子夏令营暨“护光计划”项目正式启动。该项目旨在依托专业化社工服务模式，为困境儿童搭建长效、温暖的成长守护体系。活动现场，先导智能宣布捐赠17.838万元，以实际行动全力支持困境儿童关爱服务。01护光计划以专业长效关爱，护航儿童向阳成长每一... 探索",
+   "source": "https://www.leadintelligent.com/sustainability4/1",
+   "date": "2026-09-04",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

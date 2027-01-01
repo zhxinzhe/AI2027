@@ -1,0 +1,27 @@
+{
+ "name": "卫蓝",
+ "group": "国内电池",
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.solidstatelion.com/",
+   "render_sparse_or_dynamic"
+  ],
+  [
+   "https://www.solidstatelion.com/",
+   "no_links"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.solidstatelion.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

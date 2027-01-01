@@ -1,0 +1,252 @@
+{
+ "name": "曼恩斯特",
+ "group": "设备",
+ "sections": 2,
+ "candidates": 21,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 18
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://manst.com/",
+  "https://manst.com/news/"
+ ],
+ "checked": [
+  "https://manst.com/",
+  "https://manst.com/news/"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://manst.com/nshow/1002.html",
+   "title": "曼恩斯特固态电解质核心装备实现交付，助力固态电池产业化提速",
+   "source": "https://manst.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "企业新闻_涂布模头_涂布技术_涂布设备_涂布配件_涂布头【深圳市曼恩斯特科技股份有限公司】",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "80 μm",
+    "1.5%",
+    "1.5 μm",
+    "60°C"
+   ],
+   "topic": true,
+   "digest": "6c0480e8b5bd60ac8128542be4c6f47bbbd3660e90851d51af4f8bfe876e70d2",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://manst.com/nshow/1001.html",
+   "title": "CBIS2026 | 曼恩斯特联合发布固态电池行业蓝皮书，助力关键制造技术产业化",
+   "source": "https://manst.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "企业新闻_涂布模头_涂布技术_涂布设备_涂布配件_涂布头【深圳市曼恩斯特科技股份有限公司】",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "d34f5b6cb5b38424efe1408becac1b6546b39d9474565da5f9d4ee4660024036",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://manst.com/nshow/998.html",
+   "title": "曼恩斯特固态电解质膜系统解决方案，破解“固态电解质膜”量产难题",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "企业新闻_涂布模头_涂布技术_涂布设备_涂布配件_涂布头【深圳市曼恩斯特科技股份有限公司】",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1.0%",
+    "80μm",
+    "95%",
+    "50%"
+   ],
+   "topic": true,
+   "digest": "79b732ff5e5a6e769e616e9e8a107dd51fe4f363b2f601590f55acd198dc7190",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://manst.com/nshow/894.html",
+   "title": "CIBF2026 盛会启幕 | 曼恩斯特固态电解质膜系统解决方案发布",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/nshow/893.html",
+   "title": "曼恩斯特湿法电解质薄涂系统：以自研技术助推固态电池量产",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_1.html",
+   "title": "企业新闻",
+   "source": "https://manst.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/426_1.html",
+   "title": "行业新闻",
+   "source": "https://manst.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_2.html",
+   "title": "2",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_3.html",
+   "title": "3",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_4.html",
+   "title": "4",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_5.html",
+   "title": "5",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_6.html",
+   "title": "6",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_7.html",
+   "title": "7",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_8.html",
+   "title": "8",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_9.html",
+   "title": "9",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_10.html",
+   "title": "10",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_11.html",
+   "title": "11",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_12.html",
+   "title": "12",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_13.html",
+   "title": "13",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_14.html",
+   "title": "14",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  },
+  {
+   "url": "https://manst.com/news/427_15.html",
+   "title": "15",
+   "source": "https://manst.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "name": "广汽",
+ "group": "整车",
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.gac.com.cn/",
+   "external_link"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.gac.com.cn/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

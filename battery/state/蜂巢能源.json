@@ -1,0 +1,99 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.svolt.cn/news/278": {
+   "title": "2026-12-22 魏牌V9X/V8X EV正式上市！蜂巢能源龙鳞甲混合固液超充电池，托起高端纯电出行的从容底气 了解详情",
+   "source": "https://www.svolt.cn/",
+   "date": "2026-12-22",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "魏牌V9X/V8X EV正式上市！蜂巢能源龙鳞甲混合固液超充电池，托起高端纯电出行的从容底气",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "155℃",
+    "100%",
+    "10%",
+    "80%",
+    "37%",
+    "20%",
+    "3000次循环"
+   ],
+   "topic": true,
+   "digest": "5d727f1c18cd400f07a64678bf9f14fb5ab01632492a8237bba30b31ceb92fdc",
+   "last_success": "2027-01-01"
+  },
+  "https://www.svolt.cn/news/277": {
+   "title": "2026-12-07 全球动力电池装机量稳居前十，蜂巢能源海外增长近100% 近日，SNE Research发布2026年1—10月全球动力电池装机量数据。蜂巢能源以29.7GWh位列全球第九，同比增长35.3%，高于全球市场21.4%的整体增速。其中，海外市场动力电池装机量15.0GWh，同比增长98.2%，接近翻倍，在全球市场中位列第八。从全球市场稳步增长到海外业务加速突破，蜂巢能源正以技术创新为核心驱动力，持续",
+   "source": "https://www.svolt.cn/",
+   "date": "2026-12-07",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "全球动力电池装机量稳居前十，蜂巢能源海外增长近100%",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "100%",
+    "29.7GWh",
+    "35.3%",
+    "21.4%",
+    "15.0GWh",
+    "98.2%",
+    "200Wh/kg",
+    "7℃",
+    "94.39%",
+    "100kWh",
+    "3.6kWh",
+    "80kWh"
+   ],
+   "topic": false,
+   "digest": "182e7658f6af3295f7b04b97bac1348c3cf7182f4c479885bd8d4bf5ebbbca70",
+   "last_success": "2027-01-01"
+  },
+  "https://www.svolt.cn/news/276": {
+   "title": "2026-12-04 蜂巢能源蜂行短刀电池护航欧拉7：续航、低温性能与安全全面进阶 欧拉7搭载的蜂巢能源蜂行短刀电池，正是围绕这三个真实场景展开——电芯能量密度超过200Wh/kg、电池包零下7℃低温电量保持率94.39%、从电芯到整包的多层安全防护，让纯电出行少一分顾虑，多一分从容。",
+   "source": "https://www.svolt.cn/",
+   "date": "2026-12-04",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "蜂巢能源蜂行短刀电池护航欧拉7：续航、低温性能与安全全面进阶",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "200Wh/kg",
+    "7℃",
+    "94.39%",
+    "8%",
+    "30%",
+    "80%",
+    "40%",
+    "20%",
+    "1300℃",
+    "50%",
+    "100%"
+   ],
+   "topic": false,
+   "digest": "4df0a397a236e9e15590ad14f5340fa45993520ce284ae426638d5726d96e10d",
+   "last_success": "2027-01-01"
+  },
+  "https://www.svolt.cn/news/275": {
+   "title": "2026-11-30 广州车展｜看魏牌V9X EV：蜂巢能源龙鳞甲混合固液超充电池，解锁纯电出行新体验 逛广州车展，很多人看的是新车、新设计、新体验。2026广州车展以“新科技·新生活”为主题，说的其实也是同一件事：科技最终要落到日常出行里。蜂巢能源全球首款龙鳞甲混合固液超充电池首发搭载魏牌V9X/V8X EV车型，其中，魏牌V9X EV作为首款搭载该电池的纯电量产车型之一，也在本届车展上正式亮相。",
+   "source": "https://www.svolt.cn/",
+   "date": "2026-11-30",
+   "first": "2027-01-01",
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}
