@@ -9,21 +9,21 @@ from v2 import collect
 from bs4 import BeautifulSoup
 DAY=dt.datetime.now(scan.TZ).date().isoformat()
 BASE=HERE/'runs'/DAY[:7]/DAY
-TOP=re.compile(r'电驱动?桥|电动驱动桥|电驱动桥|电动桥|电驱车桥|电动挂车桥|轮边电驱|電動アクスル|電動駆動軸|전기구동차축|전동화 액슬|\be[ ‐‑-]?axles?\b|electric(?:ally)?[ -](?:(?:rigid|drive|beam|driven|rear|portal|trailer)[ -]){0,2}axle|e[ -]?achse|elektrische[nr]? (?:Antriebs)?achse|AxTrax|eGen Power|14Xe|eS9000|eAX-375|电驱桥|SAF TRAK[rR]',re.I)
+TOP=re.compile(r'矩石|四合一电桥|分段式桥壳|电驱动?桥|电动驱动桥|电驱动桥|电动桥|电驱车桥|电动挂车桥|轮边电驱|電動アクスル|電動駆動軸|전기구동차축|전동화 액슬|\be[ ‐‑-]?axles?\b|electric(?:ally)?[ -](?:(?:rigid|drive|beam|driven|rear|portal|trailer)[ -]){0,2}axle|e[ -]?achse|elektrische[nr]? (?:Antriebs)?achse|AxTrax|eGen Power|14Xe|eS9000|eAX-375|电驱桥|SAF TRAK[rR]',re.I)
 ROUTES={'wheel_end':r'轮边|轮毂电机|wheel[ -]end|in[ -]wheel|Radnaben','central':r'中央电机|中央驱动|central (?:motor|drive)','regen':r'能量回收|制冷机组|recuperat|regenerati|refrigeration','integrated':r'集成式电驱桥|集成电驱桥|integrated electric axle|integrated e-?axle','trailer':r'挂车|trailer|Auflieger','passenger':r'乘用车|passenger car'}
-MODEL=re.compile(r'AxTrax[ -]?[A-Z0-9]+|eGen Power[ -]?[A-Z0-9]*|14Xe|eS9000R?|eAX-375-R|SAF TRAKr|eActros[ -]?\d*',re.I)
+MODEL=re.compile(r'矩石|惊蛰(?:雷震子S?)?|小满好运来|AxTrax[ -]?[A-Z0-9]+|eGen Power[ -]?[A-Z0-9]*|14Xe|eS9000R?|eAX-375-R|SAF TRAKr|eActros[ -]?\d*',re.I)
 VALUES=re.compile(r'(?<![\d.])\d+(?:[.,]\d+)*\s*(?:kW(?!h)|MW(?!h)|N[·. ]?m|rpm|r/min|kg|V|吨|挡|%|千瓦|牛米)(?![a-z])',re.I)
 SECT=re.compile(r'news|press|media|investor|financial|sec-filings|report|technology|新闻|公告|资讯|动态|공시|ニュース|お知らせ|보도자료',re.I)
 DETAIL=re.compile(r'/static-files/|news-release-details|news-details|\.pdf$|/(?:news|press|post|article|media|blog|detail|release|info|content)[^ ]*(?:\d{2,}|[a-z]{3,}-[a-z-]{8,}|\.html)|/20\d\d/|[?&]id=\d+',re.I)
 FOCUS={'国内配套','海外配套'}
-SPECIAL=re.compile(r'/(?:product|products|release|releases|pressrelease|article|stories|newsroom)/[^?#]{5,}|/media/media_\d+|/newsDetail|/newsinfo/',re.I)
+SPECIAL=re.compile(r'/page[0-9]+$|/news[-_]?detail|/news/[0-9]+|/explore/|/jingzhe/|/xiaoman/|/(?:product|products|release|releases|pressrelease|article|stories|newsroom)/[^?#]{5,}|/media/media_\d+|/newsDetail|/newsinfo/',re.I)
 def sources():
     rows=[]
     for line in (HERE/'sites.txt').read_text().splitlines():
         if line.startswith('#'):group=line[2:];continue
         name,*pages=line.split()
         rows.append((name,group,['https://'+x for x in pages if not x.startswith('+')],['https://'+x[1:] for x in pages if x.startswith('+')]))
-    assert len(rows)==len(set(x[0] for x in rows))==80
+    assert len(rows)==len(set(x[0] for x in rows))==86
     return rows
 
 def extract(s):
