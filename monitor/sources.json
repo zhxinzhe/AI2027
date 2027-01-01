@@ -1,19 +1,5 @@
 [
  {
-  "id": 1,
-  "name": "潍柴动力",
-  "region": "中国",
-  "role": "技术及制造跟踪",
-  "priority": "S",
-  "pages": {
-   "https://www.weichai.com/": "首页或主入口",
-   "https://www.weichai.com/group/weichai/cn/media-hub/news2/index.html": "新闻与事件",
-   "https://product.weichai.com/group/product/cn/products/energy-power/sofc/index.html": "固体氧化物燃料电池",
-   "https://www.weichai.com/group/weichai/cn/media-hub/tendering/index.html": "招标采购",
-   "https://www.weichai.com/group/weichai/cn/media-hub/information-disclosure/index.html": "信息公开"
-  }
- },
- {
   "id": 2,
   "name": "潮州三环",
   "region": "中国",
