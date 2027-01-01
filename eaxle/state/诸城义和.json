@@ -9,8 +9,8 @@
    "date": "2026-03-26",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "车桥常见故障诊断、原因分析与专业维修方案（车桥综合技术指南）",
    "published": null,
@@ -33,8 +33,8 @@
    "date": "2026-02-03",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "义和车桥定制服务流程2026版",
    "published": null,
@@ -62,8 +62,8 @@
    "date": "2026-01-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "2026年义和车桥董事长 春节献词",
    "published": null,
@@ -85,8 +85,8 @@
    "date": "2026-01-24",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "义和车桥 诚聘英才",
    "published": null,
@@ -108,8 +108,8 @@
    "date": "2026-12-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "出口超五万辆，车桥售后要跟着落地",
    "published": null,
@@ -134,8 +134,8 @@
    "date": "2026-12-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "4186辆换电重卡，车桥交付按批次排",
    "published": null,
@@ -158,8 +158,8 @@
    "date": "2026-12-26",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "车桥桥壳用管立项：材质焊接追溯清单",
    "published": null,
@@ -181,8 +181,8 @@
    "date": "2026-12-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "轻五百公斤跑干线，车桥承载先复核",
    "published": null,
@@ -206,8 +206,8 @@
    "date": "2026-12-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "车桥易损件备多少？看服务半径",
    "published": null,
@@ -233,8 +233,8 @@
    "date": "2026-12-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "两新政策接续，车桥换新按年排产",
    "published": null,
@@ -259,8 +259,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "超千项标准将修，车桥出口看认证",
    "published": null,
@@ -284,8 +284,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "义和车桥团队走进上海2026年世界人工智能大会",
    "published": null,
@@ -307,8 +307,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "义和车桥党委举行2026年庆七一 ·优秀党员表彰大会暨党员干部座谈会",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "85%"
+   ],
+   "topic": false,
+   "digest": "3cf3604895bd750d00c2a58e862b1cb354cb83fd8f3564ef08c5f21273f19497",
+   "last_success": "2027-01-01"
   },
   "https://www.yihecheqiao.com/newsinfo/11221142.html": {
    "title": "",
@@ -316,8 +330,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "祝贺义和鼎晟公司荣膺法亚集团优秀供应商殊荣",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "85%"
+   ],
+   "topic": false,
+   "digest": "eb405f3d40099f0b85704babe9430385adade904123b17ab67d466b61cd5300d",
+   "last_success": "2027-01-01"
   },
   "https://www.yihecheqiao.com/newsinfo/11176526.html": {
    "title": "",
@@ -325,8 +353,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "祝贺！义和车桥与一汽锻造公司签订战略合作协议",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "85%"
+   ],
+   "topic": false,
+   "digest": "b9e37037ea8f7161862af12dbcf21a1f68a39a710f718bfa78a9acf9a054f1cd",
+   "last_success": "2027-01-01"
   },
   "https://www.yihecheqiao.com/newsinfo/11091411.html": {
    "title": "",
@@ -334,8 +376,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "义和车桥深耕无人驾驶车桥研发 携手头部企业实现批量供货",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "85%"
+   ],
+   "topic": true,
+   "digest": "5c5eaa9561593fb53ee5c2ae3d225635a5e0e072d9711b609a9823500a921ce5",
+   "last_success": "2027-01-01"
   },
   "https://www.yihecheqiao.com/newsinfo/10853562.html": {
    "title": "公司制企业营业执照信息公示",
@@ -343,8 +399,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "公司制企业营业执照信息公示",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "85%"
+   ],
+   "topic": false,
+   "digest": "8d737b457fbb23d3b62407d72faa91eb6911b3422406a4c8d52394700d02a306",
+   "last_success": "2027-01-01"
   },
   "https://www.yihecheqiao.com/newsinfo/10798963.html": {
    "title": "中国重汽 一汽的重型前桥应用",
@@ -352,8 +422,26 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "中国重汽 一汽的重型前桥应用",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "3吨",
+    "9吨",
+    "7吨",
+    "10吨",
+    "85%"
+   ],
+   "topic": false,
+   "digest": "b1cd7eb161b8825679823a0db4195f6bdb46e0ae0bb445f08dc4bd68542e2c5d",
+   "last_success": "2027-01-01"
   },
   "https://www.yihecheqiao.com/newsinfo/10798920.html": {
    "title": "江铃五十铃商用车的高标准前桥配套",
@@ -361,8 +449,26 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "江铃五十铃商用车的高标准前桥配套",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "1.5吨",
+    "4.5吨",
+    "2吨",
+    "6吨",
+    "85%"
+   ],
+   "topic": false,
+   "digest": "3e46242949c418fb5fbf137200f153fdc6b4ab0237f1b80404ff3c1f28fd4549",
+   "last_success": "2027-01-01"
   },
   "https://www.yihecheqiao.com/newsinfo/10798908.html": {
    "title": "福田汽车全系列商用车的前桥应用",
@@ -370,8 +476,25 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "福田汽车全系列商用车的前桥应用",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "1吨",
+    "9吨",
+    "2吨",
+    "85%"
+   ],
+   "topic": false,
+   "digest": "c2227c6f01fdb17ca65010d9d02179dbcf8506f01cc568f7d6b3e282c6dec53f",
+   "last_success": "2027-01-01"
   },
   "https://www.yihecheqiao.com/newsinfo/10798906.html": {
    "title": "奇瑞开瑞系列商用车的前桥合作案例",
@@ -379,8 +502,24 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "奇瑞开瑞系列商用车的前桥合作案例",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "1.5吨",
+    "7吨",
+    "85%"
+   ],
+   "topic": false,
+   "digest": "4bdbad6fc196d89124d463a859bfa92f0e4debbb7dc4def23545177ea9c111be",
+   "last_success": "2027-01-01"
   },
   "https://www.yihecheqiao.com/newsinfo/10798902.html": {
    "title": "吉利远程商用车的前桥解决方案",
@@ -388,8 +527,24 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "吉利远程商用车的前桥解决方案",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "1.5吨",
+    "9吨",
+    "85%"
+   ],
+   "topic": false,
+   "digest": "3979c775e837e2c44932f59ab072554c3f1f11b1067803c6a89aa0b5f5362909",
+   "last_success": "2027-01-01"
   },
   "https://www.yihecheqiao.com/newsinfo/10798848.html": {
    "title": "车桥应用案例--1、比亚迪商用车-义和车桥官网",
@@ -397,8 +552,24 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "车桥应用案例--1、比亚迪商用车-义和车桥官网",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "2.2吨",
+    "4.5吨",
+    "85%"
+   ],
+   "topic": false,
+   "digest": "38fcfc868914eb77bd97c712fccf0d20addb9fe41cdd4852e93b049dd11aa74a",
+   "last_success": "2027-01-01"
   },
   "https://www.yihecheqiao.com/newsinfo/10766391.html": {
    "title": "诸城市义和车桥有限公司碳足迹报告",
@@ -406,8 +577,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "诸城市义和车桥有限公司碳足迹报告",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "85%"
+   ],
+   "topic": false,
+   "digest": "593383bf4bf9e2c0daa29d065beb362e333fe87b14a409fab59a4a49056a7e31",
+   "last_success": "2027-01-01"
   },
   "https://www.yihecheqiao.com/newsinfo/10766291.html": {
    "title": "诸城市义和车桥有限公司温室气体核查报告",
@@ -415,7 +600,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.yihecheqiao.com/newsinfo/8554248.html": {
@@ -424,7 +609,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.yihecheqiao.com/newsinfo/8554244.html": {
@@ -433,7 +618,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.yihecheqiao.com/newsinfo/8554241.html": {
@@ -442,7 +627,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

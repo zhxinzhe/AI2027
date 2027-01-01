@@ -3,10 +3,15 @@
  "group": "国内商用车",
  "priority": "standard",
  "topic_pages": 0,
- "sections": 1,
+ "sections": 0,
  "candidates": 0,
  "parsed": 0,
- "issues": [],
+ "issues": [
+  [
+   "https://www.jmc.com.cn/",
+   "ConnectTimeout"
+  ]
+ ],
  "checks": {},
  "day": "2027-01-01",
  "gap": 1,
@@ -14,9 +19,7 @@
  "entries": [
   "https://www.jmc.com.cn/"
  ],
- "checked": [
-  "https://www.jmc.com.cn/"
- ],
+ "checked": [],
  "external": [],
  "items": []
 }

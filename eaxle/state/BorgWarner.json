@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "reference_baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Commercial Vehicles",
@@ -27,8 +27,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner Unveils Newest Addition to Borg-Warner Trophy®: 2026 Indianapolis 500 Winner Felix Rosenqvist",
    "published": null,
@@ -45,8 +45,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner Included in Newsweek's America's Most Responsible Companies 2027 List",
    "published": null,
@@ -63,8 +63,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner Joins Open Compute Project, Expanding Collaboration on Next-Generation Data Center Power",
    "published": null,
@@ -83,8 +83,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner Awarded on America's Top Manufacturers 2027 Ranking",
    "published": null,
@@ -101,8 +101,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner Declares Quarterly Dividend",
    "published": null,
@@ -119,8 +119,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner Wins Multiple eMotor Business Awards in China",
    "published": null,
@@ -144,8 +144,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner Secures High-Voltage Inverter Business Win",
    "published": null,
@@ -162,8 +162,20 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BorgWarner to Supply New Aluminum-Wire eMotor to Major Chinese OEM",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "60%",
+    "80%"
+   ],
+   "topic": false,
+   "digest": "26db161447df786e94f183a7d0ae78739b41a26bf5de76f4de188f9b9bbf3c03",
+   "last_success": "2027-01-01"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-secures-engine-control-module-business-with-major-global-oem": {
    "title": "BorgWarner Secures Engine Control Module Business with Major Global OEM",
@@ -171,8 +183,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BorgWarner Secures Engine Control Module Business with Major Global OEM",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0335af503678dcce8266f637052452b6f5156849b2a4a3f1c11a08856c26fd51",
+   "last_success": "2027-01-01"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-wins-three-conquest-turbo-business-awards-with-global-powertrain-leader": {
    "title": "BorgWarner Wins Three Conquest Turbo Business Awards with Global Powertrain Leader",
@@ -180,8 +201,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BorgWarner Wins Three Conquest Turbo Business Awards with Global Powertrain Leader",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "645ddf0606b79e5e16196f0764610581bb8f7a480c0ad04c392c9c72fc3288f0",
+   "last_success": "2027-01-01"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-reports-strong-third-quarter-2026-results--increases-2026-adjusted-eps-guidance--announces-9-awards-across-portfolio-to-support-long-term-profitable-growth": {
    "title": "BorgWarner Reports Strong Third Quarter 2026 Results, Increases 2026 Adjusted EPS Guidance, Announces 9 Awards Across Portfolio to Support Long-Term Profitable Growth",
@@ -189,8 +219,32 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BorgWarner Reports Strong Third Quarter 2026 Results, Increases 2026 Adjusted EPS Guidance, Announces 9 Awards Across Portfolio to Support Long-Term Profitable Growth",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "8.7%",
+    "10.9%",
+    "2.9%",
+    "3.1%",
+    "47.9%",
+    "12.1%",
+    "2%",
+    "1%",
+    "4%",
+    "2.5%",
+    "1.7%",
+    "9.3%",
+    "9.6%",
+    "10.7%"
+   ],
+   "topic": false,
+   "digest": "f8c3d78e64bfa7c639d18a942a4bbf9930605d8f5036cc842a052e2c28132798",
+   "last_success": "2027-01-01"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/09/15/borgwarner-showcases-technologies-for-more-efficient-and-sustainable-commercial-vehicles-at-iaa-transportation-2026": {
    "title": "BorgWarner Showcases Technologies for More Efficient and Sustainable Commercial Vehicles at IAA Transportation 2026",
@@ -198,8 +252,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BorgWarner Showcases Technologies for More Efficient and Sustainable Commercial Vehicles at IAA Transportation 2026",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "800V"
+   ],
+   "topic": false,
+   "digest": "5f9726da8907448bd4a215609c9ebfa6704763ccd43917a57dfb3ee71585da3b",
+   "last_success": "2027-01-01"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/09/14/borgwarner-recognized-on-newsweek-s-world-s-most-trustworthy-companies-2026-list": {
    "title": "BorgWarner Recognized on Newsweek's World's Most Trustworthy Companies 2026 List",
@@ -207,8 +272,20 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BorgWarner Recognized on Newsweek's World's Most Trustworthy Companies 2026 List",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "80%",
+    "20%"
+   ],
+   "topic": false,
+   "digest": "69507ada7b8c964d13f6f18b3ede41fe08a2de4280547ae9d3753ecce94eb92b",
+   "last_success": "2027-01-01"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/09/10/borgwarner-to-showcase-expanded-aftermarket-portfolio-and-unified-customer-offering-at-automechanika-frankfurt-2026": {
    "title": "BorgWarner to Showcase Expanded Aftermarket Portfolio and Unified Customer Offering at Automechanika Frankfurt 2026",
@@ -216,7 +293,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/09/02/borgwarner-releases-2026-sustainability-report--powering-tomorrow": {
@@ -225,7 +302,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/08/17/borgwarner-announces-final-results-and-upsize-of-its-cash-tender-offers-for-its-senior-notes": {
@@ -234,7 +311,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/08/14/borgwarner-announces-pricing-terms-of-cash-tender-offers-for-its-senior-notes": {
@@ -243,7 +320,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/08/13/borgwarner-included-in-forbes-america-s-best-in-state-employers-2026-list": {
@@ -252,7 +329,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/08/10/borgwarner-announces-cash-tender-offers-for-its-senior-notes": {
@@ -261,7 +338,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/08/05/borgwarner-secures-new-variable-cam-timing-program-awards-in-europe-and-china": {
@@ -270,7 +347,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/newsroom/event-calendar": {
@@ -279,7 +356,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/08/05/borgwarner-reports-strong-second-quarter-2026-results--increases-2026-adjusted-eps-guidance-and-share-repurchase-authorization-by--1-billion--announces-7-awards-across-portfolio-to-support-long-term-profitable-growth": {
@@ -288,7 +365,7 @@
    "date": "2026-08-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/07/31/borgwarner-declares-quarterly-dividend": {
@@ -297,7 +374,7 @@
    "date": "2026-07-31",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/05/06/borgwarner-reports-strong-first-quarter-2026-results--returned--185-million-to-shareholders-during-first-quarter-2026--announces-12-awards-across-portfolio-to-support-long-term-profitable-growth": {
@@ -306,7 +383,7 @@
    "date": "2026-05-06",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/04/30/borgwarner-declares-quarterly-dividend": {
@@ -315,7 +392,7 @@
    "date": "2026-04-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/newsroom/leadership-biographies": {
@@ -324,7 +401,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/docs/default-source/investors/borg-00531_earnings_infographic_2026_q3_final.pdf": {
@@ -333,7 +410,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.borgwarner.com/docs/default-source/default-document-library/borgwarner_idm.pdf?sfvrsn=89a3853c_20": {
@@ -341,8 +418,10 @@
    "source": "https://www.borgwarner.com/technologies/commercial-vehicles",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "oversize",
+   "event": "known",
+   "reference": false,
+   "attempt": "2027-01-01"
   },
   "https://www.borgwarner.com/docs/default-source/default-document-library/2014_whitepaper_warm-up-optimisation-by-means-of-exhaust-heat-recovery_en.pdf?sfvrsn=550bcd3c_14": {
    "title": "Warm-up Optimisation by Means of Exhaust Heat Recovery",
@@ -350,7 +429,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.borgwarner.com/docs/default-source/default-document-library/2015_whitepaper_intake-throttle-and-pre-swirl-device-for-lp-egr-systems_en.pdf?sfvrsn=6e0bcd3c_12": {
    "title": "Intake Throttle and Pre-swirl Device for LP EGR Systems",
@@ -358,7 +438,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.borgwarner.com/docs/default-source/default-document-library/2014_whitepaper_thermomanagement_en.pdf?sfvrsn=5f0bcd3c_16": {
    "title": "Advanced Thermal Management of Diesel Engines",
@@ -366,7 +447,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.borgwarner.com/docs/default-source/default-document-library/2014_whitepaper_timing-chains-or-belts_en.pdf?sfvrsn=580bcd3c_14": {
    "title": "Timing Chains or Belts?",
@@ -374,7 +456,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.borgwarner.com/docs/default-source/default-document-library/2017_whitepaper_ebooster_en.pdf?sfvrsn=7a0bcd3c_24": {
    "title": "BorgWarner eBooster® - Electrically Driven Compressor",
@@ -555,6 +638,214 @@
   "https://www.borgwarner.com/docs/default-source/press-release-downloads/보도자료-보그워너-고전압-인버터-사업-신규-수주.pdf?sfvrsn=9187b83d_1": {
    "title": "[보도자료] 보그워너, 고전압 인버터 사업 신규 수주",
    "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-secures-high-voltage-inverter-business-win",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-to-supply-new-aluminum-wire-emotor-to-major-chinese-oem.pdf?sfvrsn=8614a63d_1": {
+   "title": "BorgWarner to Supply New Aluminum-Wire eMotor to Major Chinese OEM",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-to-supply-new-aluminum-wire-emotor-to-major-chinese-oem",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-liefert-neuen-e-motor-mit-aluminiumwicklung-an-renommierten-chinesischen-oem.pdf?sfvrsn=8286b93d_1": {
+   "title": "BorgWarner liefert neuen E-Motor mit Aluminiumwicklung an renommierten chinesischen OEM",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-to-supply-new-aluminum-wire-emotor-to-major-chinese-oem",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-fournira-un-nouveau-moteur-électrique-à-bobinage-en-aluminium-à-un-constructeur-oem-chinois.pdf?sfvrsn=5287b93d_1": {
+   "title": "BorgWarner fournira un nouveau moteur électrique à bobinage en aluminium à un constructeur OEM chinois",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-to-supply-new-aluminum-wire-emotor-to-major-chinese-oem",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/博格华纳将为中国知名主机厂供应新型铝线电机.pdf?sfvrsn=750ba63d_3": {
+   "title": "博格华纳将为中国知名主机厂供应新型铝线电机",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-to-supply-new-aluminum-wire-emotor-to-major-chinese-oem",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/プレスリリース-ボルグワーナー-中国大手自動車メーカーから新型アルミ巻線eモーターを初受注.pdf?sfvrsn=3b5da63d_1": {
+   "title": "【プレスリリース】ボルグワーナー、中国大手自動車メーカーから新型アルミ巻線eモーターを初受注",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-to-supply-new-aluminum-wire-emotor-to-major-chinese-oem",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/보도자료-보그워너-중국-주요-완성차-업체에-신규-알루미늄-와이어-전기모터-공급.pdf?sfvrsn=b551b93d_1": {
+   "title": "[보도자료] 보그워너, 중국 주요 완성차 업체에 신규 알루미늄 와이어 전기모터 공급",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-to-supply-new-aluminum-wire-emotor-to-major-chinese-oem",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-secures-engine-control-module-business-with-major-global-oem.pdf?sfvrsn=4b17a63d_1": {
+   "title": "BorgWarner Secures Engine Control Module Business With Major Global OEM",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-secures-engine-control-module-business-with-major-global-oem",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-sichert-sich-auftrag-für-motorsteuergeräte-bei-großem-globalem-automobilhersteller.pdf?sfvrsn=2801a63d_2": {
+   "title": "BorgWarner sichert sich Auftrag für Motorsteuergeräte bei großem globalem Automobilhersteller",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-secures-engine-control-module-business-with-major-global-oem",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-décroche-un-contrat-de-calculateurs-moteur-auprès-d'un-grand-constructeur-automobile-mondial.pdf?sfvrsn=7e01a63d_2": {
+   "title": "BorgWarner décroche un contrat de calculateurs moteur auprès d'un grand constructeur automobile mondial",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-secures-engine-control-module-business-with-major-global-oem",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/博格华纳获得国际知名主机厂发动机控制模块项目定点.pdf?sfvrsn=d60ba63d_3": {
+   "title": "博格华纳获得国际知名主机厂发动机控制模块项目定点",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-secures-engine-control-module-business-with-major-global-oem",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/보도자료-보그워너-글로벌-주요-완성차-업체와-엔진-제어-모듈-사업-수주.pdf?sfvrsn=f909b93d_1": {
+   "title": "[보도자료] 보그워너, 글로벌 주요 완성차 업체와 엔진 제어 모듈 사업 수주",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-secures-engine-control-module-business-with-major-global-oem",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-wins-three-conquest-turbo-business-awards-with-global-powertrain-leader.pdf?sfvrsn=db17a63d_1": {
+   "title": "BorgWarner Wins Three Conquest Turbo Business Awards with Global Powertrain Leader",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-wins-three-conquest-turbo-business-awards-with-global-powertrain-leader",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-gewinnt-drei-neuaufträge-für-turbolader-bei-global-führendem-antriebsstrang-spezialisten.pdf?sfvrsn=e401a63d_2": {
+   "title": "BorgWarner gewinnt drei Neuaufträge für Turbolader bei global führendem Antriebsstrang-Spezialisten",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-wins-three-conquest-turbo-business-awards-with-global-powertrain-leader",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-remporte-trois-nouveaux-contrats-de-turbocompresseurs-auprès-d'un-spécialiste-de-premier-plan-des-groupes-motopropulseurs.pdf?sfvrsn=844da63d_2": {
+   "title": "BorgWarner remporte trois nouveaux contrats de turbocompresseurs auprès d'un spécialiste de premier plan des groupes motopropulseurs",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-wins-three-conquest-turbo-business-awards-with-global-powertrain-leader",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/プレスリリース-ボルグワーナー-世界的な大手パワートレインメーカーから-ターボチャージャー関連の新規受注を3件獲得.pdf?sfvrsn=e44da63d_1": {
+   "title": "【プレスリリース】ボルグワーナー、世界的な大手パワートレインメーカーから ターボチャージャー関連の新規受注を3件獲得",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-wins-three-conquest-turbo-business-awards-with-global-powertrain-leader",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/보도자료-보그워너-글로벌-파워트레인-선도-기업과-터보차저-신규-사업-3건-계약-체결.pdf?sfvrsn=d4b8b93d_1": {
+   "title": "[보도자료] 보그워너, 글로벌 파워트레인 선도 기업과 터보차저 신규 사업 3건 계약 체결",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-wins-three-conquest-turbo-business-awards-with-global-powertrain-leader",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/博格华纳获得全球动力系统技术领先企业三项涡轮增压器业务定点.pdf?sfvrsn=372ab93d_3": {
+   "title": "博格华纳获得全球动力系统技术领先企业三项涡轮增压器业务定点",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-wins-three-conquest-turbo-business-awards-with-global-powertrain-leader",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/q3-2026-earnings.pdf?sfvrsn=41dfa63d_7": {
+   "title": "Q3 2026 Earnings",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-reports-strong-third-quarter-2026-results--increases-2026-adjusted-eps-guidance--announces-9-awards-across-portfolio-to-support-long-term-profitable-growth",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/investors/borg-00531_earnings_infographic_2026_q3_final.pdf?sfvrsn=7515a63d_5": {
+   "title": "Q3 2026 Infographic",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-reports-strong-third-quarter-2026-results--increases-2026-adjusted-eps-guidance--announces-9-awards-across-portfolio-to-support-long-term-profitable-growth",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/investors/investor-events-presentations/q3-2026-earnings-call-presentation.pdf?sfvrsn=db1fa63d_1": {
+   "title": "Q3 2026 Earnings Call Presentation",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/10/29/borgwarner-reports-strong-third-quarter-2026-results--increases-2026-adjusted-eps-guidance--announces-9-awards-across-portfolio-to-support-long-term-profitable-growth",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-showcases-technologies-for-more-efficient-and-sustainable-commercial-vehicles-at-iaa-transportation-2026.pdf?sfvrsn=30e3a73d_2": {
+   "title": "BorgWarner Showcases Technologies for More Efficient and Sustainable Commercial Vehicles at IAA Transportation 2026",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/15/borgwarner-showcases-technologies-for-more-efficient-and-sustainable-commercial-vehicles-at-iaa-transportation-2026",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/iaa-transportation-2026-borgwarner-zeigt-technologien-für-effizientere-und-nachhaltigere-nutzfahrzeuge.pdf?sfvrsn=9ce3a73d_1": {
+   "title": "IAA Transportation 2026 BorgWarner zeigt Technologien für effizientere und nachhaltigere Nutzfahrzeuge",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/15/borgwarner-showcases-technologies-for-more-efficient-and-sustainable-commercial-vehicles-at-iaa-transportation-2026",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/iaa-transportation-2026-borgwarner-présente-des-technologies-pour-des-véhicules-industriels-plus-efficaces-et-plus-durables.pdf?sfvrsn=9de3a73d_1": {
+   "title": "IAA Transportation 2026 BorgWarner présente des technologies pour des véhicules industriels plus efficaces et plus durables",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/15/borgwarner-showcases-technologies-for-more-efficient-and-sustainable-commercial-vehicles-at-iaa-transportation-2026",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/보도자료-보그워너-iaa-트랜스포테이션-2026서-더욱-효율적이고-지속가능한-상용차-기술-선보여.pdf?sfvrsn=e7e8a73d_1": {
+   "title": "[보도자료] 보그워너, IAA 트랜스포테이션 2026서 더욱 효율적이고 지속가능한 상용차 기술 선보여",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/15/borgwarner-showcases-technologies-for-more-efficient-and-sustainable-commercial-vehicles-at-iaa-transportation-2026",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/プレスリリース-ボルグワーナー-iaa-transportation-2026-でより効率的で持続可能な商用車向け技術を展示.pdf?sfvrsn=e4e8a73d_1": {
+   "title": "【プレスリリース】ボルグワーナー、「IAA Transportation 2026」でより効率的で持続可能な商用車向け技術を展示",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/15/borgwarner-showcases-technologies-for-more-efficient-and-sustainable-commercial-vehicles-at-iaa-transportation-2026",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-recognized-on-newsweeks-worlds-most-trustworthy-companies-2026-list.pdf?sfvrsn=a3fea73d_1": {
+   "title": "BorgWarner Recognized on Newsweeks Worlds Most Trustworthy Companies 2026 List",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/14/borgwarner-recognized-on-newsweek-s-world-s-most-trustworthy-companies-2026-list",
    "date": null,
    "first": "2027-01-01",
    "check": "pending",

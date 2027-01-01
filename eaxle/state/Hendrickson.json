@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "ELECTRAAX ™",
@@ -36,8 +36,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Corporate Graphics",
    "published": null,
@@ -55,16 +55,46 @@
    "source": "https://www.hendrickson-intl.com/company/media-events/corporate-graphics",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "pdf_ocr_review",
+   "event": "known",
+   "reference": false,
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "32750b80f0a8f60a9ec14e9e64643509623fb0f515b2b0faaed6b89c94601ca1",
+    "pages": 1,
+    "hashes": [
+     "afb818634c85f9336bda741e4736ffc9015305f7909c302c1a8ea6664affd85a"
+    ],
+    "ocr": [
+     1
+    ],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   }
   },
   "https://www.hendrickson-intl.com/getattachment/c956a009-43f1-4628-8fbf-fa86abd4dd08/h-hend_theworldrides_1c_black_registered.pdf": {
    "title": "Download File",
    "source": "https://www.hendrickson-intl.com/company/media-events/corporate-graphics",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "pdf_ocr_review",
+   "event": "known",
+   "reference": false,
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "e68f0a6d492c672da8067140022d610b0e768db2514c9eecac1dbd36648a8c87",
+    "pages": 1,
+    "hashes": [
+     "96ae1f4199860732511cead5031a0aa07d186eab50b42f9867f145b8e7ed7162"
+    ],
+    "ocr": [
+     1
+    ],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   }
   },
   "https://www.hendrickson-intl.com/getattachment/f3d2b168-f788-4524-be40-86b48de64b07/h-hend_theworldrides_2c_redblk_spot_registered.pdf": {
    "title": "Download File",
@@ -72,7 +102,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.hendrickson-intl.com/getattachment/f17417da-5da0-4474-9000-1352025c34aa/h-hendrickson_theworldridesonus_4c.pdf": {
    "title": "Download File",
@@ -80,7 +111,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   }
  }
 }

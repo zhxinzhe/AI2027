@@ -25,13 +25,36 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.dflzm.com.cn/index.php/news/newsinfo/2090/218",
+   "title": "从“护航”到“首航”，东风柳汽与平陆运河一路同行 9月17日",
+   "source": "https://www.dflzm.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "从“护航”到“首航”，东风柳汽与平陆运河一路同行 _东风柳汽官方网站",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "60%"
+   ],
+   "topic": false,
+   "digest": "bc8894af7622a93c4644cb9e0061288c2caf8a3a472320254bf9246e29ec8795",
+   "last_success": "2027-01-01"
+  },
+  {
    "url": "https://www.dflzm.com.cn/index.php/news/newsinfo/2099/218",
    "title": "TK系列欧洲首秀，东风柳汽开启新能源出海新篇章 10月19日",
    "source": "https://www.dflzm.com.cn/",
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "TK系列欧洲首秀，东风柳汽开启新能源出海新篇章 _东风柳汽官方网站",
@@ -55,7 +78,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "星海V6领衔 星海双子星闪耀广西民族运动会 _东风柳汽官方网站",
@@ -74,8 +97,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风柳汽2026年秋季新品发布会盛大举行 _东风柳汽官方网站",
    "published": null,
@@ -97,16 +120,6 @@
    "topic": false,
    "digest": "ca1e477917d93d2414c6e0739957bf790f9a259cebca77aff043cfae53746459",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.dflzm.com.cn/index.php/news/newsinfo/2090/218",
-   "title": "从“护航”到“首航”，东风柳汽与平陆运河一路同行 9月17日",
-   "source": "https://www.dflzm.com.cn/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

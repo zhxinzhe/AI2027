@@ -1,0 +1,44 @@
+{
+ "name": "深向科技",
+ "group": "国内配套",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 1,
+ "candidates": 1,
+ "parsed": 1,
+ "issues": [],
+ "checks": {
+  "parsed": 1
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.deepway.com/"
+ ],
+ "checked": [
+  "https://www.deepway.com/"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://deepway.com/about.html",
+   "title": "",
+   "source": "https://www.deepway.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "关于我们",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "3c6a7cd311f4d5bf3cb3107922bf2a0adbd3251f5db881177f15661573a465b7",
+   "last_success": "2027-01-01"
+  }
+ ]
+}

@@ -25,13 +25,35 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.renault-trucks.com/en/newsroom/press-releases/csr-renault-trucks-earns-ecovadis-platinum-joining-top-1-companies",
+   "title": "12 October 2026 CSR: Renault Trucks earns the Ecovadis Platinum, joining the top 1% of companies",
+   "source": "https://www.renault-trucks.com/en/",
+   "date": "2026-10-12",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "CSR: Renault Trucks earns the Ecovadis Platinum, joining the top 1% of companies",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "1%",
+    "10%"
+   ],
+   "topic": false,
+   "digest": "8d5a15ec78ce02bc55ffad8d01dfe376f3d1105b9298f943392ad98eb165c9ce",
+   "last_success": "2027-01-01"
+  },
+  {
    "url": "https://www.renault-trucks.com/en/newsroom/news/renault-trucks-shares-its-climate-change-adaptation-strategy",
    "title": "4 December 2026 Renault Trucks shares its climate change adaptation strategy Heatwaves, droughts, floods and hailstorms: climate change is already affecting industry. It threatens employees, equipment, producti",
    "source": "https://www.renault-trucks.com/en/",
    "date": "2026-12-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Renault Trucks shares its climate change adaptation strategy",
@@ -50,7 +72,7 @@
    "date": "2026-12-01",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "The Renault Trucks D is awarded a 4-star Euro NCAP rating plus the CitySafe label",
@@ -73,8 +95,8 @@
    "date": "2026-11-20",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Renault Trucks encourages more women to pursue careers in science and technology",
    "published": null,
@@ -84,16 +106,6 @@
    "topic": false,
    "digest": "15e909f79e90a6fde13c258dd3e657f2b2c238085cf276cd6334d76e841eac71",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.renault-trucks.com/en/newsroom/press-releases/csr-renault-trucks-earns-ecovadis-platinum-joining-top-1-companies",
-   "title": "12 October 2026 CSR: Renault Trucks earns the Ecovadis Platinum, joining the top 1% of companies",
-   "source": "https://www.renault-trucks.com/en/",
-   "date": "2026-10-12",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

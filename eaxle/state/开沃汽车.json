@@ -1,0 +1,19 @@
+{
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "seen": {
+  "https://www.skywellcorp.com/vehicle": {
+   "title": "",
+   "source": "https://www.skywellcorp.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "baseline",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
+  }
+ }
+}

@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "reference_baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "ELF EV | じんかい車 | ISUZU：エルフ（小型トラック）",
@@ -34,8 +34,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "タグ検索結果一覧",
    "published": "2026-11-06",
@@ -52,8 +52,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "タグ検索結果一覧",
    "published": "2026-12-25",
@@ -70,8 +70,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "ISUZU：エルフミオ（普通免許対応小型トラック）",
    "published": null,
@@ -88,8 +88,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "ELF EV | カーゴ系 | ISUZU：エルフ（小型トラック）",
    "published": null,
@@ -119,8 +119,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "ISUZU：フォワード（中型トラック）",
    "published": null,
@@ -137,8 +137,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "エルフ 小型トラック16年連続販売台数小型トラックNo.1",
    "published": null,
@@ -155,8 +155,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "New Five Star GIGA",
    "published": null,
@@ -173,8 +173,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "ERGA DUO つながろう。ERGA DUOで未来と。ERGA DUO",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b000c04d164bd4688c08903ea6a670d9557b85df143aea79a08938c217d26e7e",
+   "last_success": "2027-01-01"
   },
   "https://www.isuzu.co.jp/product/bus/erga_ev/": {
    "title": "ERGA EV （大型路線EVバス）",
@@ -182,8 +191,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "路線バスの、ゼロ革命。",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f4822c3760d6e43b53cd366659551939f49a15162112e8ce1325c2491bc13614",
+   "last_success": "2027-01-01"
   },
   "https://www.isuzu.co.jp/product/bus/erga_fcv/": {
    "title": "ERGA FCV （大型路線FCVバス）",
@@ -191,7 +209,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.isuzu.co.jp/product/bus/erga_rt/": {
@@ -200,7 +218,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.isuzu.co.jp/product/bus/ergamio_rt/": {
@@ -209,7 +227,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.isuzu.co.jp/product/bus/gala/": {
@@ -218,7 +236,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.isuzu.co.jp/product/bus/galamio/": {
@@ -227,7 +245,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.isuzu.co.jp/product/onebox/": {
@@ -236,7 +254,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.isuzu.co.jp/product/i_engine/industrial_engines/": {
@@ -245,7 +263,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.isuzu.co.jp/product/engine/": {
@@ -254,7 +272,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.isuzu.co.jp/product/p_car/": {
@@ -263,7 +281,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.isuzu.co.jp/product/truck/": {
@@ -272,7 +290,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.isuzu.co.jp/product/preism/": {
@@ -281,7 +299,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.isuzu.co.jp/product/elf/ev/pdf/ev_bodysoubi.pdf": {
@@ -289,40 +307,181 @@
    "source": "https://www.isuzu.co.jp/product/elf/ev/jinkai/",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "01e235703d4cce8864b8e8a5220b38b27f054a4788d4f10e19df8088d2737493",
+    "pages": 1,
+    "hashes": [
+     "96c639cc7ef1f39c1a23556e209979ede3935409598d3f0b38090f54b4d9bd3d"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "6kW",
+    "9.6kW",
+    "120kW",
+    "180kW",
+    "60kW",
+    "50kW",
+    "25kW",
+    "15kW",
+    "20kW",
+    "35kW",
+    "90kW",
+    "150kW",
+    "30kW",
+    "55kW",
+    "100kW",
+    "10kW"
+   ],
+   "topic": false,
+   "digest": "9ec32609f3d2c80ed7c42d79eb10d073efcdba5f2cd95fc093e2dfa03d3c4b72",
+   "last_success": "2027-01-01"
   },
   "https://www.isuzu.co.jp/product/elf/ev/pdf/ev_tenkai.pdf": {
    "title": "車型展開",
    "source": "https://www.isuzu.co.jp/product/elf/ev/jinkai/",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "2d792df8f701df11210996a8dd20a92c08968dbc4a33c6cdc467153125f248bc",
+    "pages": 3,
+    "hashes": [
+     "6e72b89e2d136a9f5579eda2fd2737a658e759ef3ad42fc9799cfeff2fc3639f",
+     "f2bfea1b6c408fb304f4c66f3d139cfc3459f669293d8c5d1f801a624b3c31eb",
+     "a33fe05d450636c2c73465e4d8f0800ff63bd99de1ada72b79a5cf2254cb7782"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "1800kg",
+    "2000kg",
+    "6815kg",
+    "6695kg",
+    "6745kg",
+    "6785kg",
+    "6935kg",
+    "1\nkW"
+   ],
+   "topic": false,
+   "digest": "3578ad151406f233012429920fedd132d80426d7ce0a045198c2f434daaac21c",
+   "last_success": "2027-01-01"
   },
   "https://www.isuzu.co.jp/newsroom/assets/pdf/20260421_1.pdf": {
    "title": "【バス版】「床下(部品)の防錆メンテナンス実施」のお願い [PDF:2.3 MB]",
    "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "9e05ad9c14be9a4a231b003b04a53af893b763df38a9d8d1c36eab68dd796552",
+    "pages": 19,
+    "hashes": [
+     "26d6e92c39719e625c95f19a10a02ad2d94d7f6ee36b351dde984c36428d94f3",
+     "7b0a6ebfdc82f29dd3d87086f166df51e8fc032779cb75abc52a59d044845178",
+     "885bc389685da3519d7e55e5ebc79824b3d1b48db49560f4cd4353679b79da4c",
+     "70ff7043e697cd90689c7b889a528e80d0ba947686eda0ab404e337c14cc9059",
+     "35ceeda5a828e4c562d0681a0c72a3db7d01d49e5bc01b2037cd35e54735e614",
+     "ea529def589b2bc6b80ec23b46193b2576dec54528ac0d030220fe36f4791672",
+     "c55f5926335cf0f7018a11a7db89edf55a1668f00c8e7fae7e7591d912ce00df",
+     "8fe2e4bdd3e28df789c9481e018b2eae7d5467d0d9d3027d60be347270d6713c",
+     "26d275abe6875480b52b9643a77ee701e4314cc12a7644ecac5bfd22fde7c7ac",
+     "2dff7ab6ebd4bd7621d14391a702eb650658d2cba2fcf5afb72c31fdc940257a",
+     "23f9510b0a32dd1b171c3a098a6d639bfcaee36e3aebdbc5ab5126d9bdea3d0a",
+     "5b71dbd34a3e20cb636e1e676f4f99155f46fe6b9ecb2babcb9f1f2ca3695eb0",
+     "979d62f9cd278eae893f316984c4e93f15ba37c8eaa4644aefbe1adb3de4cfae",
+     "e1cdcb7d5acd70cde69c273f456f92399f0619305b1185ae0184cda8b7de6c30",
+     "1e49369c07da2a7cbb99ef40f1832e16bd3b906fc646b2a730acfed17715c712",
+     "241a195e6d03dd5f4e2789a29093a5c5e654372f8bb05353fe2ed233af07f58b",
+     "19257998c8e16fc545fc27349ed5e957a85c2ecc5595fc5c05acc2a6fa2c45b8",
+     "716a1a5127dbb2d4ab524a4bde483d8646ef17385ee5d673b4336b81677a4a25",
+     "67dab3790a9233548a26fbea472dd921e2fc1a4168286a24194120e3a36a2436"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "eaaf9a235da6af42795f954c2af82c0180eea03e5c8c86cf1590b011a7598724",
+   "last_success": "2027-01-01"
   },
   "https://www.isuzu.co.jp/newsroom/assets/pdf/20230615_01.pdf": {
    "title": "デュアルリレーバルブの定期的なメンテナンスのお知らせ [PDF:176.2 KB]",
    "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "b6c15aa6b0489a64c4ed2a2433a5ec9d745a7c378de4b1a4c8ed871d4eb3eb54",
+    "pages": 1,
+    "hashes": [
+     "1b636e766377ba9b1e1ddb63e6371ec54f10751d3cd4380aaa8622ecf89baff5"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "e1f3407d73f9441409a5b228161123971f4e2ec36aeff8812b4685b4d3c9de27",
+   "last_success": "2027-01-01"
   },
   "https://www.isuzu.co.jp/newsroom/assets/pdf/20210331_01.pdf": {
    "title": "駐車ブレーキ用リレーバルブの定期的なメンテナンスのお知らせ（再掲載） [PDF:374.8 KB]",
    "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "23428286282f8d92956218ac29ce072aea9c647e411df2e3aedfa14997f3fa7e",
+    "pages": 1,
+    "hashes": [
+     "aa56b8624094b23b5d0cd7ecbb0b82811c6dc954d09ab76b2283491e9fa8d876"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6203fd672b20b5f0d088dbd76795f1562757872b1d7fcd577450f66a143739e3",
+   "last_success": "2027-01-01"
   },
   "https://www.isuzu.co.jp/newsroom/assets/pdf/20210712_01.pdf": {
    "title": "洗車時の注意事項について [PDF:406.2 KB]",

@@ -9,8 +9,8 @@
    "date": "2026-10-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "UD Trucks holds UD Extra Mile Challenge 2026 global final",
    "published": null,
@@ -27,8 +27,8 @@
    "date": "2026-10-06",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Isuzu and UD Trucks to exhibit at JAPAN MOBILITY SHOW BIZWEEK 2026",
    "published": null,
@@ -45,8 +45,8 @@
    "date": "2026-05-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Isuzu begins review of merger with UD Trucks",
    "published": null,
@@ -63,8 +63,17 @@
    "date": "2026-02-12",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Isuzu to transfer heavy-duty truck production from Fujisawa Plant to UD Trucks’ Ageo Plant",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a3f7b2c25a9a5f486a8741a3fc15a2692bce7285bede3e3c865a9757638ae4c7",
+   "last_success": "2027-01-01"
   },
   "https://www.udtrucks.com/news-and-stories/news/20251021/road-to-the-l4": {
    "title": "Press Release October 21, 2025 Commencement of Demonstration Tests for the Social Implementation of Level 4 Autonomous Driving Trucks",
@@ -72,8 +81,17 @@
    "date": "2025-10-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Commencement of Demonstration Tests for the Social Implementation of Level 4 Autonomous Driving Trucks",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f76bda15974088248ebd7fa2af78ef079e0040a0b270bd9d47aa43eb3f65d3db",
+   "last_success": "2027-01-01"
   },
   "https://www.udtrucks.com/news-and-stories/news/20251001/japan-moblity-show": {
    "title": "Press Release October 01, 2025 Isuzu and UD Trucks to exhibit at JAPAN MOBILITY SHOW 2025",
@@ -81,8 +99,17 @@
    "date": "2025-10-01",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Isuzu and UD Trucks to exhibit at JAPAN MOBILITY SHOW 2025",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "e25a080071dcd90c7db76ce745f3739eed8bd8eba921bc7df04d6e6cf889f223",
+   "last_success": "2027-01-01"
   },
   "https://www.udtrucks.com/news-and-stories/stories/quester-for-good-in-thailand": {
    "title": "UD Customer Stories June 15, 2020 Quester for good in Thailand",
@@ -90,7 +117,7 @@
    "date": "2020-06-15",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.udtrucks.com/news-and-stories/stories/15-years-of-quon": {
@@ -99,7 +126,7 @@
    "date": "2020-02-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.udtrucks.com/news-and-stories/stories/riding-the-highs-and-lows": {
@@ -108,7 +135,7 @@
    "date": "2019-12-02",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.udtrucks.com/news-and-stories/stories/a-century-of-waste-management": {
@@ -117,7 +144,7 @@
    "date": "2019-10-25",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.udtrucks.com/news-and-stories/stories/tamworth-car-carrying": {
@@ -126,7 +153,7 @@
    "date": "2019-03-12",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "reference_baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "电驱动桥-汉德车桥官网",
@@ -27,7 +27,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "reference_baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Electric Axle-HANDE AXLE",
@@ -48,7 +48,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "HanDe 11.5T Electric Axle has brought higher economic benefits to users  of the logistics and transportation industry-News-HANDE AXLE",
@@ -71,7 +71,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "HDE13t wheel-end electric drive axle is designed for 12m and above new energy low floor buses.-News-HANDE AXLE",
@@ -94,8 +94,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Shaanxi HanDe Axle Co., Ltd-HANDE AXLE",
    "published": null,
@@ -114,8 +114,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Steering Axle-HANDE AXLE",
    "published": null,
@@ -134,8 +134,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Drive Axle-Single Reduction-HANDE AXLE",
    "published": null,
@@ -154,8 +154,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Drive Axle- Hub reduction-HANDE AXLE",
    "published": null,
@@ -174,8 +174,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Steering Drive Axle-HANDE AXLE",
    "published": null,
@@ -194,8 +194,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Trailer Axle-HANDE AXLE",
    "published": null,
@@ -216,8 +216,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Hande Axle has delivered impressive results in the international market, with annual export sales exceeding 50,000 units, a year-on-year increase of 40%.-News-HANDE AXLE",
    "published": null,
@@ -238,8 +238,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Hande Axle’s Full Range of Off-Road Products Shines at bauma CHINA 2026-News-HANDE AXLE",
    "published": null,
@@ -259,8 +259,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Hande Axle Showcases Global One-Stop Service Solutions at the 2026 Shacman Global Partners Conference-News-HANDE AXLE",
+   "published": null,
+   "review_tags": [
+    "wheel_end"
+   ],
+   "models": [],
+   "values": [
+    "98.9%",
+    "40%"
+   ],
+   "topic": true,
+   "digest": "4ab92c0fb11efb96d673ed404f919417097c199d86193c1a4ec658729b478444",
+   "last_success": "2027-01-01"
   },
   "https://www.handeaxle.com/news/news-detail-3912.htm": {
    "title": "09/20，2026 Looking Back from IAA: How Hande Axle’s Smart Manufacturing Is Redefining Axle Quality on the Global Stage As IAA Transportation 2026 in Hannover draws to a close, the global commercial vehicle indus",
@@ -268,8 +282,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Looking Back from IAA: How Hande Axle’s Smart Manufacturing Is Redefining Axle Quality on the Global Stage-News-HANDE AXLE",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "98.9%",
+    "40%"
+   ],
+   "topic": true,
+   "digest": "8cffc721233ba830dfe2e726610ed4d9aa1b7f2daaa5931c2da3c7af38be5ea6",
+   "last_success": "2027-01-01"
   },
   "https://www.handeaxle.com/news/news-detail-3893.htm": {
    "title": "07/22，2026 Green E-Drive Solutions Shine in ASEAN! HanDe Axle Appears at Shandong Heavy Industry Group's Green Intelligent Products Exhibition! Green E-Drive Solutions Shine in ASEAN! Hande Axle Appears at Shan",
@@ -277,8 +305,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Green E-Drive Solutions Shine in ASEAN! HanDe Axle Appears at Shandong Heavy Industry Group's Green Intelligent Products Exhibition!-News-HANDE AXLE",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "40%"
+   ],
+   "topic": true,
+   "digest": "128af35184627d9373e0f241dd0d10af9a4c494d9cc711ba5888e8f002aa2fef",
+   "last_success": "2027-01-01"
   },
   "https://www.handeaxle.com/news/news-detail-3884.htm": {
    "title": "06/18，2026 HanDe Axle Shines at Busworld Istanbul 2026, China technology Enables Green Mobility HanDe Axle Shines at Busworld Istanbul 2026, China technology Enables Green Mobility read more",
@@ -286,8 +325,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "HanDe Axle Shines at Busworld Istanbul 2026, China technology Enables Green Mobility-News-HANDE AXLE",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "40%"
+   ],
+   "topic": false,
+   "digest": "396952331717cdfeffef90018972bd2da9f5e9311c677bc6ed6dfe40b88a49a6",
+   "last_success": "2027-01-01"
   },
   "https://www.handeaxle.com/news/company_news.jsp?nowPage=20": {
    "title": "",
@@ -295,7 +345,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.handeaxle.com/news/news-detail-3882.htm": {
@@ -304,8 +354,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Sany Crane Delegation Visited Hande Axle-News-HANDE AXLE",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "40%"
+   ],
+   "topic": true,
+   "digest": "1a4af89596448b55cc8d0b41f3a6751eb4cf717ef85beb2d351d8bbe040bbe8b",
+   "last_success": "2027-01-01"
   },
   "https://www.handeaxle.com/news/news-detail-3841.htm": {
    "title": "11/12，2024 HanDe Axle shined at SHACMAN Worldwide Partnership Conference HanDe Axle shined at SHACMAN Worldwide Partnership Conference on Nov.8 in Xian. With excellent produ read more",
@@ -313,8 +374,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "HanDe Axle shined at SHACMAN Worldwide Partnership Conference -News-HANDE AXLE",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "40%"
+   ],
+   "topic": true,
+   "digest": "4f3839322a484f1787438069dde43c18aaefaebf0faf5faac14de5723faa1d9a",
+   "last_success": "2027-01-01"
   },
   "https://www.handeaxle.com/news/news-detail-3839.htm": {
    "title": "10/24，2024 HanDe Q Series Coal Transportation Special Axle is  a upgraded product focusing on user segmented scenarios. In recent years, HanDe Axle has launched a series of upgraded products focusing on user se",
@@ -322,8 +394,23 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "HanDe Q Series Coal Transportation Special Axle is  a upgraded product focusing on user segmented scenarios.-News-HANDE AXLE",
+   "published": null,
+   "review_tags": [
+    "wheel_end"
+   ],
+   "models": [],
+   "values": [
+    "150kg",
+    "80kg",
+    "40%"
+   ],
+   "topic": false,
+   "digest": "b44f66ea6c5dbfcd5669cb770f5462e4d637c9e6da9db08d5dc041777e735160",
+   "last_success": "2027-01-01"
   },
   "https://www.handeaxle.com/news/news-detail-3836.htm": {
    "title": "09/18，2024 HanDe Axle Shines at IAA 2024, Hannover, Germany From Sept.17 to 20, 2024, the IAA TRANSPORATION 2024 was held in Hannover, Germany, with the theme of \"People and Goods ... read more",
@@ -331,8 +418,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "HanDe Axle Shines at IAA 2024, Hannover, Germany-News-HANDE AXLE",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "40%"
+   ],
+   "topic": false,
+   "digest": "68c92613f49713e28107f173cf2b88ee30b347ba52875049d982f705b07b63ec",
+   "last_success": "2027-01-01"
   },
   "https://www.handeaxle.com/news/news-detail-3834.htm": {
    "title": "09/10，2024 You are sincerely invited to visit our booth at IAA 2024 on Sept.17-22,2024. You are sincerely invited to visit our booth at IAA 2024 on Sept.17-22,2024.   IAA TRANSPORATION is one of the largest a..",
@@ -340,7 +438,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.handeaxle.com/news/news-detail-3833.htm": {
@@ -349,7 +447,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.handeaxle.com/news/news-detail-3832.htm": {
@@ -358,7 +456,7 @@
    "date": "2024-08-18",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.handeaxle.com/news/news-detail-3828.htm": {
@@ -367,7 +465,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.handeaxle.com/news/news-detail-3827.htm": {
@@ -376,7 +474,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

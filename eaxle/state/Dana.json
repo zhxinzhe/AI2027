@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "reference_baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "eS9000r e-Axle",
@@ -35,8 +35,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -53,8 +53,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -73,8 +73,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -93,8 +93,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -120,8 +120,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -145,8 +145,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -165,8 +165,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -188,8 +188,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -206,8 +206,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -231,8 +231,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -249,8 +249,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -272,8 +272,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Press Releases",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "71287f4455b3b024ca34d5bbc581b8f8ee0ebfe66ecd93c222be2037496e3429",
+   "last_success": "2027-01-01"
   },
   "https://www.dana.com/products/light-vehicle/": {
    "title": "Light Vehicle",
@@ -281,8 +290,23 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Light Vehicle",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [
+    "eS9000r"
+   ],
+   "values": [
+    "48V"
+   ],
+   "topic": true,
+   "digest": "eceb3f9ff575d2ad2814cc43d2500b8fb482c8847d99c7f98e093a6def3edc9f",
+   "last_success": "2027-01-01"
   },
   "https://www.dana.com/products/commercial-vehicle/": {
    "title": "Commercial Vehicle",
@@ -290,8 +314,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Commercial Vehicle",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "55df16b0f0ea12b5583d9ef118c5ccf3015145288202cf7de0be60693205ce4e",
+   "last_success": "2027-01-01"
   },
   "https://www.dana.com/products/hydraulics/": {
    "title": "Hydraulics",
@@ -299,8 +332,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Hydraulics",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "05dea612806304b08f107bc813e8345e796e3df18372b77d7c750fe805ddfb84",
+   "last_success": "2027-01-01"
   },
   "https://www.dana.com/products/light-vehicle/passenger-car/": {
    "title": "Passenger Car",
@@ -308,8 +350,21 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Passenger Car",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "48V"
+   ],
+   "topic": false,
+   "digest": "a0e152c2fb5e9378c2708dfedf41cc960d15905390c112c97e21c8cef1ffba02",
+   "last_success": "2027-01-01"
   },
   "https://www.dana.com/products/light-vehicle/light-truck/": {
    "title": "Light Truck",
@@ -317,8 +372,21 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Light Truck",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "48V"
+   ],
+   "topic": false,
+   "digest": "dddf1e4afee3ec990d7f37fbd7686c2f138b60b46c38516cd12d3073f9b5f0f7",
+   "last_success": "2027-01-01"
   },
   "https://www.dana.com/products/light-vehicle/suv-cuv/": {
    "title": "SUV/CUV",
@@ -326,8 +394,21 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "SUV/CUV",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "48V"
+   ],
+   "topic": false,
+   "digest": "d78e87c023f47193a6b8b91d01a8654f163c44037bcb74acb72865c63376ae83",
+   "last_success": "2027-01-01"
   },
   "https://www.dana.com/products/light-vehicle/high-performance-vehicle/": {
    "title": "High-Performance Vehicle",
@@ -335,8 +416,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "High-Performance Vehicle",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "27f355fe77ba068709d93421bbdd84a621b2eda32ef6fd100bbba09e40d2522f",
+   "last_success": "2027-01-01"
   },
   "https://www.dana.com/products/light-vehicle/van/": {
    "title": "Van",
@@ -344,8 +436,21 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Van",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "48V"
+   ],
+   "topic": false,
+   "digest": "6130c601082263dac605093ea8c69d7c0b56633219ecab8ba966f50dd6d0e6b0",
+   "last_success": "2027-01-01"
   },
   "https://www.dana.com/products/light-vehicle/specialty-electric-vehicle/": {
    "title": "Specialty Electric Vehicle",
@@ -353,8 +458,21 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Specialty Electric Vehicle",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "48V"
+   ],
+   "topic": true,
+   "digest": "a7f7abf2b6ba32b59821a1170c21024c17d8b77f88ccf30cd310f68e95fe64ac",
+   "last_success": "2027-01-01"
   },
   "https://www.dana.com/products/light-vehicle/defense/": {
    "title": "Defense",
@@ -362,8 +480,21 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Defense",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "48V"
+   ],
+   "topic": false,
+   "digest": "667469093ebc67801211a9ffabce324200ae78e77d49bc984bb176544dc7cb9f",
+   "last_success": "2027-01-01"
   },
   "https://www.dana.com/products/commercial-vehicle/linehaul/": {
    "title": "Linehaul",
@@ -371,7 +502,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dana.com/products/commercial-vehicle/heavy-haul/": {
@@ -380,7 +511,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dana.com/products/commercial-vehicle/medium-duty/": {
@@ -389,7 +520,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dana.com/products/commercial-vehicle/vocational/": {
@@ -398,7 +529,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dana.com/products/commercial-vehicle/defense/": {
@@ -407,7 +538,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dana.com/newsroom/events/": {
@@ -416,7 +547,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dana.com/newsroom/get-news/": {
@@ -425,7 +556,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dana.com/newsroom/media-contact/": {
@@ -434,7 +565,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dana.com/contentassets/0b71b9c2c8d549c7a92ce5b5c32b13c5/cartel-gov-navarra.pdf": {
@@ -443,7 +574,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dana.com/globalassets/company/sustainability/2025/Dana-Sustainability-Report-2025.pdf": {
@@ -452,7 +583,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

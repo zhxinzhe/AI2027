@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "baseline",
+   "event": "known",
    "check": "HTTP_403",
    "attempt": "2027-01-01"
   }

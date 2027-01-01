@@ -31,7 +31,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "reference_baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "High Voltage 3-in-1 Electric Axle",
@@ -51,14 +51,613 @@
    "last_success": "2027-01-01"
   },
   {
+   "url": "https://www.valeo.com/wp-content/uploads/2026/09/Code-of-good-conduct-relating-to-trading-in-financial-instruments-and-regulations-applicable-to-insider-trading.pdf",
+   "title": "Valeo – Code of good conduct relating to trading in financial instruments and regulations applicable to insider trading PDF.543.69 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "6d67fa0d3244c3f6734610cbfbfc126d8c88c1f487f7a36b2e560897a37e2e5f",
+    "pages": 24,
+    "hashes": [
+     "74f3d9552beb90ab8b86dd37411fead187ccebc0198444d2e2f5dace1f1c9a79",
+     "91c22c331069a880c82bc7d6fc44de2554c9216b49e967c97247070e919021d9",
+     "7e190459977442e72364803fbcb456a25b92e60f22c0e98054b37a78cf28fd7b",
+     "4fb87421997cd268d70692d821cf2040730bae8ab8f9af4aad85af7e9e391342",
+     "b5978eef5c9f53abd1403fc20828a51e7317026ae2bd2873e8b6a4baf96f4422",
+     "8a98cafe9e8798c37bd6748741f6980123e7659b38b2e0195088d5bae8f4fde4",
+     "39638a305f4e843df292748c157737a3479c42172962cb12963118827b7645e6",
+     "53a257beb395c0c83da618854e9049281e7777146bfeb25a48c33f9fae2d0b69",
+     "d586327194a37c480b325b2c35028e32d73ea986f20fe8d5cd5eb5b167590e62",
+     "f377314c1920e443a872cb5b4ca2df687abae6d1c97ffc7d9e47623a595a144d",
+     "0d4179913915ef59a880ca32ad25993809de9b683c2825f8e2c3b3c1e0e9a9f2",
+     "23bd82c3c22c906bd6d8ff8bf1700812d3f7798c5d11328af947bb391c26af5f",
+     "ee0d4ecc180ffbc471ca3ff2aa71725b5131813dc939e091dda179b506574bb8",
+     "296b55d946585f50ff9b4da101ed80ae2d9ed1561ad28d162d960c6924669699",
+     "d458cd723a8c3d6d717e527a733a98f0ec3d85bc6a138fb7e69c4991121820ad",
+     "5e4923fa94c55a25285e45b47d5ac61fb8a874db79e100238fcb2a48a9228fa1",
+     "ded591a24d37e8ce95bc22e040b7870379ba5deea9be7d7f6ed3d34e45d0c8b3",
+     "2e6c1dfb37cca379b0043a10b73501be545e8a3f914adbc1c0aa850b9ca6803f",
+     "017c3ce469c6f2f412f8c1f3ae5607e977855b94c3cb08b80a5eaa416282278e",
+     "d496d180934cee71f473611420ba36f5df37dea2a45ba4de05b1ca47bd43429e",
+     "2987c1cb7d60c0b689fbb1f8294fa248ac0813b2c803de6a242481c4ffbf8b51",
+     "da84d8176222018b26000c2186e6bc55fc6fcbe9278c6523f2a77176bee888e0",
+     "0122f34a304680f608e2dd05f763ed6dae16fb1f97a898d51cd392b971696da8",
+     "f82617df67ed38315e8f64458498d9e0ca6b74ac7358b851d05cc9f3bfaa4d70"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "15%",
+    "33%",
+    "40%",
+    "25%",
+    "7 %",
+    "30%",
+    "19%",
+    "6.375%",
+    "5.5%"
+   ],
+   "topic": false,
+   "digest": "b38024b47c45f860e1ca0b7492caeafa1b44e41f847c6c20628c93b8d4bbdbff",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2026/05/Allotment-of-performance-shares-to-the-Chief-Executive-Officer-2026.pdf",
+   "title": "Allotment of performance shares to the Chief Executive Officer 2026 PDF.134.98 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "7227bc9af6e16c6ada66f8aef1479bba2bcfc0ba24e779c8cf66d0cce664823a",
+    "pages": 1,
+    "hashes": [
+     "9507f1953413dc4dece934b140bb9c1971d07fde5dfb6bb60d90c769a36dffe8"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2eb281316ddf9d27dd8133e126e7e5b4ba105a59e82ff61a231f6027354b9ec3",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2026/05/Approval-of-corporate-officers-compensation-policies-for-2026.pdf",
+   "title": "Approval of corporate officers' compensation policies for 2026 PDF.230.51 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2026/03/Compensation-policy-of-the-Chief-Executive-Officer-for-the-2026-financial-year.pdf",
+   "title": "Compensation policy of the Chief Executive Officer for the 2026 financial year PDF.358.29 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2026/03/Compensation-policy-of-the-Chairman-of-the-Board-for-the-2026-financial-year.pdf",
+   "title": "Compensation policy of the Chairman of the Board of Directors for the 2026 financial year PDF.30.54 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2026/03/Information-relating-to-the-Chief-Executive-Officers-compensation-for-the-2025-financial-year-as-determined-by-the-Board-of-Directors-on-February-26-2026.pdf",
+   "title": "Information relating to the Chief Executive Officer’s compensation for the 2025 financial year as determined by the Board of Directors on February 26, 2026 PDF.283.68 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2025/05/Approval-of-corporate-officers-compensation-policies-for-2025.pdf",
+   "title": "Approval of corporate officers’ compensation policies for 2025 PDF.552.71 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2025/04/CEO-benchmarking-compensation-European-and-French-automotive-equipment-suppliers.pdf",
+   "title": "CEO benchmarking compensation - European and French automotive equipment suppliers PDF.374.62 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2025/04/Compensation-policy-of-the-Chief-Executive-Officer-Panels-November-2024.pdf",
+   "title": "Compensation policy of the Chief Executive Officer - Panels (November 2024) PDF.733.66 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2025/04/2025-Allotment-of-performance-shares.pdf",
+   "title": "Allotment of performance shares to the Chief Executive Officer PDF.404.42 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2025/04/Compensation-policy-of-the-Chief-Executive-Officer-for-the-2025-financial-year.pdf",
+   "title": "Compensation policy of the Chief Executive Officer for the 2025 financial year PDF.590.10 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2025/03/Compensation-policy-of-the-Chairman-of-the-Board-for-the-2025-financial-year-Final.pdf",
+   "title": "Compensation policy of the Chairman of the Board for the 2025 financial year PDF.22.41 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2025/03/Information-relating-to-the-Chief-Executive-Officers-compensation-for-the-2024-financial-as-determined-by-the-Board-of-Directors-on-February-27-2025-Final.pdf",
+   "title": "Information relating to the Chief Executive Officer’s compensation for the 2024 financial as determined by the Board of Directors on February 27, 2025 PDF.676.77 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2024/05/2024-Allotment-of-performance-shares.pdf",
+   "title": "2024 Allotment of performance shares PDF.184.47 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2024/05/Approval-of-corporate-officers-compensation-policies-for-2024.pdf",
+   "title": "Approval of corporate officers' compensation policies for 2024 PDF.550.17 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2024/04/Compensation-policy-of-the-Chief-Executive-Officer-for-the-2024-financial-year.pdf",
+   "title": "Compensation policy of the Chief Executive Officer for the 2024 financial year PDF.719.02 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2024/03/Compensation-policy-of-the-Chairman-of-the-Board-for-the-2024-financial-year.pdf",
+   "title": "Compensation policy of the Chairman of the Board for the 2024 financial year PDF.24.00 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2024/03/Information-relating-to-the-Chief-Executive-Officers-compensation-for-the-2023-financial-year-as-determined-by-the-Board-of-Directors-on-February-29-2024.pdf",
+   "title": "Information relating to the Chief Executive Officer's compensation for the 2023 financial year as determined by the Board of Directors on February 29, 2024 PDF.618.12 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2023/05/allotment-of-performance-shares-2023.pdf",
+   "title": "2023 Allotment of Performance Shares PDF.203.85 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2023/05/approval-of-corporate-officers-compensation-policies-for-2023.pdf",
+   "title": "Approval of corporate officers’ compensation policies for 2023 PDF.550.49 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2023/02/compensation-policy-of-the-chief-executive-officer-for-the-2023-financial-year.pdf",
+   "title": "Compensation policy of the Chief Executive Officer for the 2023 financial year PDF.701.46 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2023/03/INFORM2.pdf",
+   "title": "Information relating to the Chief Executive Officer’s compensation for the 2022 financial  year as determined by the Board of Directors on February 23, 2023 PDF.621.04 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2022/12/valeo-compensation-policy-of-the-new-chairman-of-the-bod_122022.pdf",
+   "title": "Compensation policy of the Chairman of the Board of Directors for the 2023 financial year PDF.27.32 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2022/12/valeo-compensation-ja-as-chairman-of-the-bod_122022.pdf",
+   "title": "Financial terms relating to the end of Jacques Aschenbroich’s term of office as Chairman of the Board of Directors PDF.227.54 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2022/05/Approval-of-corporate-officers-compensation-policies-for-2022.pdf",
+   "title": "Approval of corporate officers’ compensation policies for 2022 PDF.551.54 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2022/03/2022-Allotment-of-Performance-Shares.docx.pdf",
+   "title": "2022 Allotment Performance Share PDF.143.75 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2022/03/INFORM2.pdf",
+   "title": "Jacques Aschenbroich’s compensation policy for the financial year ending December 31, 2022 as Chairman and Chief Executive Officer, then as Chairman of the Board of Directors (as of the separation of roles on J",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": "2022-12-31",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2022/03/Information-relating-to-the-2022-compensation-policy-applicable-to-Christophe-Perillat-for-his-role-as-Deputy-Chief-Executive-Officer-and-then-as-Chief-Executive-Officer_since-January-26-2022.docx.pdf",
+   "title": "Christophe Périllat’s compensation policy for the financial year ending December 31, 2022 as Deputy Chief Executive Officer, then as Chief Executive Officer as of the separation of the roles on January 26, 2022",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": "2022-12-31",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2021/05/valeo_allotment_performance_shares_en_20210527.pdf",
+   "title": "2021 Allotment Performance Share PDF.17.48 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2021/04/compensation_policy_chairman_and_ceo_panel.pdf",
+   "title": "Panel used for the needs of determining the compensation policy applicable to the chairman and chief executive officer PDF.389.98 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2021/04/compensation_policy_ceo_panel-1.pdf",
+   "title": "Panel used for the needs of determining the compensation policy of the chief executive officer PDF.384.00 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2022/03/Information_Chairman_and_Chief_Executive_Officers_compensation_financial_year_ended_12312021.pdf",
+   "title": "Information relating to the Chairman and Chief Executive Officer’s compensation for the financial year ended December 31, 2021 as determined by the Board of Directors on February 24, 2022 PDF.269.54 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": "2021-12-31",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2022/03/Information_Deputy_Chief_Executive_Officers_compensation_financial_year_ended_12312021.pdf",
+   "title": "Information relating to the Deputy Chief Executive Officer’s compensation for the financial year ended December 31, 2021 (for the period from May 26, 2021 to December 31, 2021) as determined by the Board of Dir",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": "2021-12-31",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2021/04/compensation_of_chairmen_panel.pdf",
+   "title": "Panel used for the needs of determining Jacques Aschenbroich’s compensation for his role as Chairman of the Board of Directors in anticipation of the separation of the roles of Chairman of the Board of Director",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2021/04/tsr_measuring_panel.pdf",
+   "title": "Panel used for measuring TSR criterion PDF.367.25 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2021/03/pr_information_relating_to_the_2021_compensation_policy_chairman_and_ceo.pdf",
+   "title": "Information relating to the 2021 compensation policy applicable to the Chairman and Chief Executive Officer PDF.273.81 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2021/03/pr_information_relating_to_jacques_aschenbroichs_compensation.pdf",
+   "title": "Information relating to Jacques Aschenbroich’s compensation for his role as Chairman of the Board of Directors in anticipation of the separation of the roles of Chairman of the Board of Directors and Chief Exec",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2021/03/pr_information_relating_to_the_2021_compensation_policy_deputy_ceo.pdf",
+   "title": "Information relating to the 2021 compensation policy applicable to the Deputy Chief Executive Officer PDF.452.36 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2021/03/pr_information_relating_to_christophe_perillats_compensation_for_his_role_as_ceo.pdf",
+   "title": "Information relating to Christophe Périllat’s compensation for his role as Chief Executive Officer in anticipation of the separation of the roles of Chairman of the Board of Directors and Chief Executive Office",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2021/03/pr_information_relating_to_the_components_of_the_chairman_and_ceos_compensation.pdf",
+   "title": "Information relating to the components of the Chairman and Chief Executive Officer’s compensation for the financial year ended December 31, 2020 as determined by the Board of Directors on March 24, 2021 PDF.424",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": "2020-12-31",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2016/11/Fiche-convention-reglementee-site_engagement-de-retraite-JA-2020-_VANG.pdf",
+   "title": "Defined benefit pension plan in favour of Jacques Aschenbroich PDF.298.74 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2020/04/cp-aga-2020-version-anglaise-20042020.pdf",
+   "title": "2020 Allotment of performance shares PDF.147.59 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2020/04/cp-remuneration-2020-version-anglaise-20042020.pdf",
+   "title": "Information relating to the 2020 compensation policy applicable to the Chairman and Chief Executive Officer PDF.444.70 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2020/03/cp-remuneration-2019-version-anglaise-27-03-2020.pdf",
+   "title": "Information relating to the components of the Chairman and Chief Executive Officer’s compensation for the financial year ended December 31, 2019 as determined by the Board of Directors on March 24, 2020 PDF.250",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": "2019-12-31",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2019/09/vff-an-valeo-cp-aga-et-remuneration-fixe-pdg.pdf",
+   "title": "Information on the renewal of the Chairman and Chief Executive Officer’s term of office, annual fixed compensation, and allotment of performance shares PDF.18.87 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2019/08/Information-relating-to-the-2019-compensation-policy-applicable-to-the-CEO-EN-1.pdf",
+   "title": "Information relating to the 2019 compensation policy applicable to the Chairman and Chief Executive Officer PDF.212.98 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2016/11/Information_relating_to_the_components_of_the_Chairman_and_CEO_compensation_as_determined_by_the_Board_of_Directors_on_02_21_2019.pdf",
+   "title": "Information relating to the components of the Chairman and Chief Executive Officer’s compensation as determined by the Board of Directors on February 21, 2019 PDF.207.76 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": "2019-02-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2018/03/Valeo-attribution-2018-V-UK.pdf",
+   "title": "Information on the allotment of performance shares of the Company 2018 PDF.26.64 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2018/02/ENG_-CP-remuneration-PDG-22.02.2018-VF.pdf",
+   "title": "Information relating to the components of the Chairman and Chief Executive Officer’s compensation as determined by the Board of Directors on February 22, 2018 PDF.238.99 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": "2018-02-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2020/04/cp-ag-2020-en.pdf",
+   "title": "Valeo General Meeting 2020 PDF.133.56 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2020/04/2020_04_14_CP_Valeo_Guidance_ENG.pdf",
+   "title": "Valeo: Covid-19 update PDF.67.10 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2020/03/2020_03_25_press_release_co-optation_of_the_fsp_to_valeo_s_board_of_directors_eng.pdf",
+   "title": "Co-optation of the FSP to Valeo’s Board of Directors PDF.510.49 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2020/03/pr-report-annual-meeting-valeo-en.pdf",
+   "title": "Valeo’s General Meeting postponed to June 25, 2020 PDF.114.24 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": "2020-06-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.valeo.com/wp-content/uploads/2026/10/Internal-procedures-of-the-Board-of-Directors.pdf",
    "title": "Internal procedures of the Board of Directors PDF.562.61 KB",
    "source": "https://www.valeo.com/en/financial-and-legal-documents/",
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "ba03379414904b4176bf11bc3ce76e0596f15cafe1b7f2af4c51e7200cad7488",
@@ -127,8 +726,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "57033461b9757608c6fafaf70a59c027cdfa3af0248706556c1a3e81f7c2b808",
@@ -165,536 +764,6 @@
    "topic": false,
    "digest": "23675d7bbec04d1c75cff51a23f621165d6559769a7e030ad04a9d18818d3d34",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2026/09/Code-of-good-conduct-relating-to-trading-in-financial-instruments-and-regulations-applicable-to-insider-trading.pdf",
-   "title": "Valeo – Code of good conduct relating to trading in financial instruments and regulations applicable to insider trading PDF.543.69 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2026/05/Allotment-of-performance-shares-to-the-Chief-Executive-Officer-2026.pdf",
-   "title": "Allotment of performance shares to the Chief Executive Officer 2026 PDF.134.98 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2026/05/Approval-of-corporate-officers-compensation-policies-for-2026.pdf",
-   "title": "Approval of corporate officers' compensation policies for 2026 PDF.230.51 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2026/03/Compensation-policy-of-the-Chief-Executive-Officer-for-the-2026-financial-year.pdf",
-   "title": "Compensation policy of the Chief Executive Officer for the 2026 financial year PDF.358.29 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2026/03/Compensation-policy-of-the-Chairman-of-the-Board-for-the-2026-financial-year.pdf",
-   "title": "Compensation policy of the Chairman of the Board of Directors for the 2026 financial year PDF.30.54 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2026/03/Information-relating-to-the-Chief-Executive-Officers-compensation-for-the-2025-financial-year-as-determined-by-the-Board-of-Directors-on-February-26-2026.pdf",
-   "title": "Information relating to the Chief Executive Officer’s compensation for the 2025 financial year as determined by the Board of Directors on February 26, 2026 PDF.283.68 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2025/05/Approval-of-corporate-officers-compensation-policies-for-2025.pdf",
-   "title": "Approval of corporate officers’ compensation policies for 2025 PDF.552.71 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2025/04/CEO-benchmarking-compensation-European-and-French-automotive-equipment-suppliers.pdf",
-   "title": "CEO benchmarking compensation - European and French automotive equipment suppliers PDF.374.62 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2025/04/Compensation-policy-of-the-Chief-Executive-Officer-Panels-November-2024.pdf",
-   "title": "Compensation policy of the Chief Executive Officer - Panels (November 2024) PDF.733.66 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2025/04/2025-Allotment-of-performance-shares.pdf",
-   "title": "Allotment of performance shares to the Chief Executive Officer PDF.404.42 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2025/04/Compensation-policy-of-the-Chief-Executive-Officer-for-the-2025-financial-year.pdf",
-   "title": "Compensation policy of the Chief Executive Officer for the 2025 financial year PDF.590.10 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2025/03/Compensation-policy-of-the-Chairman-of-the-Board-for-the-2025-financial-year-Final.pdf",
-   "title": "Compensation policy of the Chairman of the Board for the 2025 financial year PDF.22.41 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2025/03/Information-relating-to-the-Chief-Executive-Officers-compensation-for-the-2024-financial-as-determined-by-the-Board-of-Directors-on-February-27-2025-Final.pdf",
-   "title": "Information relating to the Chief Executive Officer’s compensation for the 2024 financial as determined by the Board of Directors on February 27, 2025 PDF.676.77 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2024/05/2024-Allotment-of-performance-shares.pdf",
-   "title": "2024 Allotment of performance shares PDF.184.47 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2024/05/Approval-of-corporate-officers-compensation-policies-for-2024.pdf",
-   "title": "Approval of corporate officers' compensation policies for 2024 PDF.550.17 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2024/04/Compensation-policy-of-the-Chief-Executive-Officer-for-the-2024-financial-year.pdf",
-   "title": "Compensation policy of the Chief Executive Officer for the 2024 financial year PDF.719.02 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2024/03/Compensation-policy-of-the-Chairman-of-the-Board-for-the-2024-financial-year.pdf",
-   "title": "Compensation policy of the Chairman of the Board for the 2024 financial year PDF.24.00 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2024/03/Information-relating-to-the-Chief-Executive-Officers-compensation-for-the-2023-financial-year-as-determined-by-the-Board-of-Directors-on-February-29-2024.pdf",
-   "title": "Information relating to the Chief Executive Officer's compensation for the 2023 financial year as determined by the Board of Directors on February 29, 2024 PDF.618.12 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2023/05/allotment-of-performance-shares-2023.pdf",
-   "title": "2023 Allotment of Performance Shares PDF.203.85 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2023/05/approval-of-corporate-officers-compensation-policies-for-2023.pdf",
-   "title": "Approval of corporate officers’ compensation policies for 2023 PDF.550.49 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2023/02/compensation-policy-of-the-chief-executive-officer-for-the-2023-financial-year.pdf",
-   "title": "Compensation policy of the Chief Executive Officer for the 2023 financial year PDF.701.46 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2023/03/INFORM2.pdf",
-   "title": "Information relating to the Chief Executive Officer’s compensation for the 2022 financial  year as determined by the Board of Directors on February 23, 2023 PDF.621.04 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2022/12/valeo-compensation-policy-of-the-new-chairman-of-the-bod_122022.pdf",
-   "title": "Compensation policy of the Chairman of the Board of Directors for the 2023 financial year PDF.27.32 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2022/12/valeo-compensation-ja-as-chairman-of-the-bod_122022.pdf",
-   "title": "Financial terms relating to the end of Jacques Aschenbroich’s term of office as Chairman of the Board of Directors PDF.227.54 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2022/05/Approval-of-corporate-officers-compensation-policies-for-2022.pdf",
-   "title": "Approval of corporate officers’ compensation policies for 2022 PDF.551.54 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2022/03/2022-Allotment-of-Performance-Shares.docx.pdf",
-   "title": "2022 Allotment Performance Share PDF.143.75 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2022/03/INFORM2.pdf",
-   "title": "Jacques Aschenbroich’s compensation policy for the financial year ending December 31, 2022 as Chairman and Chief Executive Officer, then as Chairman of the Board of Directors (as of the separation of roles on J",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": "2022-12-31",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2022/03/Information-relating-to-the-2022-compensation-policy-applicable-to-Christophe-Perillat-for-his-role-as-Deputy-Chief-Executive-Officer-and-then-as-Chief-Executive-Officer_since-January-26-2022.docx.pdf",
-   "title": "Christophe Périllat’s compensation policy for the financial year ending December 31, 2022 as Deputy Chief Executive Officer, then as Chief Executive Officer as of the separation of the roles on January 26, 2022",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": "2022-12-31",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2021/05/valeo_allotment_performance_shares_en_20210527.pdf",
-   "title": "2021 Allotment Performance Share PDF.17.48 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2021/04/compensation_policy_chairman_and_ceo_panel.pdf",
-   "title": "Panel used for the needs of determining the compensation policy applicable to the chairman and chief executive officer PDF.389.98 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2021/04/compensation_policy_ceo_panel-1.pdf",
-   "title": "Panel used for the needs of determining the compensation policy of the chief executive officer PDF.384.00 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2022/03/Information_Chairman_and_Chief_Executive_Officers_compensation_financial_year_ended_12312021.pdf",
-   "title": "Information relating to the Chairman and Chief Executive Officer’s compensation for the financial year ended December 31, 2021 as determined by the Board of Directors on February 24, 2022 PDF.269.54 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": "2021-12-31",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2022/03/Information_Deputy_Chief_Executive_Officers_compensation_financial_year_ended_12312021.pdf",
-   "title": "Information relating to the Deputy Chief Executive Officer’s compensation for the financial year ended December 31, 2021 (for the period from May 26, 2021 to December 31, 2021) as determined by the Board of Dir",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": "2021-12-31",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2021/04/compensation_of_chairmen_panel.pdf",
-   "title": "Panel used for the needs of determining Jacques Aschenbroich’s compensation for his role as Chairman of the Board of Directors in anticipation of the separation of the roles of Chairman of the Board of Director",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2021/04/tsr_measuring_panel.pdf",
-   "title": "Panel used for measuring TSR criterion PDF.367.25 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2021/03/pr_information_relating_to_the_2021_compensation_policy_chairman_and_ceo.pdf",
-   "title": "Information relating to the 2021 compensation policy applicable to the Chairman and Chief Executive Officer PDF.273.81 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2021/03/pr_information_relating_to_jacques_aschenbroichs_compensation.pdf",
-   "title": "Information relating to Jacques Aschenbroich’s compensation for his role as Chairman of the Board of Directors in anticipation of the separation of the roles of Chairman of the Board of Directors and Chief Exec",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2021/03/pr_information_relating_to_the_2021_compensation_policy_deputy_ceo.pdf",
-   "title": "Information relating to the 2021 compensation policy applicable to the Deputy Chief Executive Officer PDF.452.36 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2021/03/pr_information_relating_to_christophe_perillats_compensation_for_his_role_as_ceo.pdf",
-   "title": "Information relating to Christophe Périllat’s compensation for his role as Chief Executive Officer in anticipation of the separation of the roles of Chairman of the Board of Directors and Chief Executive Office",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2021/03/pr_information_relating_to_the_components_of_the_chairman_and_ceos_compensation.pdf",
-   "title": "Information relating to the components of the Chairman and Chief Executive Officer’s compensation for the financial year ended December 31, 2020 as determined by the Board of Directors on March 24, 2021 PDF.424",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": "2020-12-31",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2016/11/Fiche-convention-reglementee-site_engagement-de-retraite-JA-2020-_VANG.pdf",
-   "title": "Defined benefit pension plan in favour of Jacques Aschenbroich PDF.298.74 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2020/04/cp-aga-2020-version-anglaise-20042020.pdf",
-   "title": "2020 Allotment of performance shares PDF.147.59 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2020/04/cp-remuneration-2020-version-anglaise-20042020.pdf",
-   "title": "Information relating to the 2020 compensation policy applicable to the Chairman and Chief Executive Officer PDF.444.70 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2020/03/cp-remuneration-2019-version-anglaise-27-03-2020.pdf",
-   "title": "Information relating to the components of the Chairman and Chief Executive Officer’s compensation for the financial year ended December 31, 2019 as determined by the Board of Directors on March 24, 2020 PDF.250",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": "2019-12-31",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2019/09/vff-an-valeo-cp-aga-et-remuneration-fixe-pdg.pdf",
-   "title": "Information on the renewal of the Chairman and Chief Executive Officer’s term of office, annual fixed compensation, and allotment of performance shares PDF.18.87 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2019/08/Information-relating-to-the-2019-compensation-policy-applicable-to-the-CEO-EN-1.pdf",
-   "title": "Information relating to the 2019 compensation policy applicable to the Chairman and Chief Executive Officer PDF.212.98 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2016/11/Information_relating_to_the_components_of_the_Chairman_and_CEO_compensation_as_determined_by_the_Board_of_Directors_on_02_21_2019.pdf",
-   "title": "Information relating to the components of the Chairman and Chief Executive Officer’s compensation as determined by the Board of Directors on February 21, 2019 PDF.207.76 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": "2019-02-21",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2018/03/Valeo-attribution-2018-V-UK.pdf",
-   "title": "Information on the allotment of performance shares of the Company 2018 PDF.26.64 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2018/02/ENG_-CP-remuneration-PDG-22.02.2018-VF.pdf",
-   "title": "Information relating to the components of the Chairman and Chief Executive Officer’s compensation as determined by the Board of Directors on February 22, 2018 PDF.238.99 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": "2018-02-22",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2020/04/cp-ag-2020-en.pdf",
-   "title": "Valeo General Meeting 2020 PDF.133.56 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2020/04/2020_04_14_CP_Valeo_Guidance_ENG.pdf",
-   "title": "Valeo: Covid-19 update PDF.67.10 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2020/03/2020_03_25_press_release_co-optation_of_the_fsp_to_valeo_s_board_of_directors_eng.pdf",
-   "title": "Co-optation of the FSP to Valeo’s Board of Directors PDF.510.49 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2020/03/pr-report-annual-meeting-valeo-en.pdf",
-   "title": "Valeo’s General Meeting postponed to June 25, 2020 PDF.114.24 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": "2020-06-25",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

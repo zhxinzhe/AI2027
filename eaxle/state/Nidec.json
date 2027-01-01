@@ -9,8 +9,8 @@
    "date": "2026-12-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "171b517f19ca2421c14ea28dd3b0daae23378ebfc61748182a7ef004c3994002",
@@ -37,8 +37,8 @@
    "date": "2026-12-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "We have updated our Sustainability website | NIDEC CORPORATION",
    "published": null,
@@ -55,8 +55,8 @@
    "date": "2026-12-18",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "a208fca14c9f9b50f47ee3650a174a3ab0827d16781210ed6f09004fd9de8698",
@@ -94,8 +94,79 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "f7bb946aef3570371d80aabb03d489cc5d41d3ec05469e84f48cfcafb4ba66f6",
+    "pages": 16,
+    "hashes": [
+     "965520787c096189a35b78f897f77e8277e31ff93408ba89f2d32d34d1d898f3",
+     "a64071f12dfb1a4982120bcf4ae6406d47e442c4ffa64c2a747082677b06f61e",
+     "5ef7da9c5d763b62eec96e6993b972062e0ff8317b2abdc5a4a89e3704d5ff99",
+     "c4c64c2ad8212f9172fde9ac842099acce6d70ea25c880a9bfd18c9f572ec04a",
+     "f489b91a04b055a288e671eb9d2cd7cb9616e4ab3df1f23625061aced96038f4",
+     "32ee954b1503feefd30993f70978e06090a59de2e6b619fa741ec08f56b992ed",
+     "672b44fb2ef79fe3ee05f78a86b58485f60879ad9bdcda59e6c09c9d6abe8068",
+     "aa19586a680c397a32a48607d30c964a21629a10071fcc0ba6c9d11f05e65cb8",
+     "76bd07dc52869769dd4b48c2d94c231f3687a65fecd39b992dd413bcc669b956",
+     "de9dc0093847ff8c65e1d54fa700453ed732225a4f408bce9cc921377443bc51",
+     "67f98b70b25d6860350f91c2b40a640b6d3120914212ed18f4a35c0414bad16f",
+     "dd04bb335738694a6c11e3254c5eb0ca695b97ff834f4a9654da91cd4c1efd0a",
+     "09cdb56bc6ad1ea5a8eaa8e83841d184561ab6fcde4c443e9dae506ea32a61b4",
+     "73958a3f912e5d39396504e265017a8de6ecf5ec1a8c2adf1a41e9284262f495",
+     "ab4051bb502b5c5f99e46ed566d86459b81fe8492d36b87666d9f4c2780ec531",
+     "b2a9ff0a93a0e8cb5da8f8227cecf92376213269ff16d1d2d34f3ba634539828"
+    ],
+    "ocr": [
+     16
+    ],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "74.0%",
+    "17.6%",
+    "215.1%",
+    "10.6%",
+    "10.7%",
+    "10.0%",
+    "7.4%",
+    "0.6%",
+    "9.0%",
+    "8.6%",
+    "6.4%",
+    "8.8%",
+    "4.9%",
+    "6.8%",
+    "18.7%",
+    "10.8%",
+    "11.6%",
+    "10.9%",
+    "8.5%",
+    "54.5%",
+    "14.1%",
+    "14.8%",
+    "16.5%",
+    "10.3%",
+    "7.0%",
+    "1.2%",
+    "15.4%",
+    "13.7%",
+    "9.7%",
+    "8.3%",
+    "7.7%",
+    "15.3%",
+    "13.5%",
+    "12.4%",
+    "3.9%"
+   ],
+   "topic": false,
+   "digest": "f043519c6ddb2575621ebc0bf5d66fae7c23eae555846f592b538e39a7b7b71f",
+   "last_success": "2027-01-01"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-07/261216-07en.pdf": {
    "title": "16/12/2026 Investor Relations Financial Statements Summary for the Six Months Ended September 30, 2026 [IFRS] (Consolidated)",
@@ -103,8 +174,102 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "801ee8c592ecfc5636fdce5bf2f56d9516c44d8f25f80f1d398b4156144a090a",
+    "pages": 37,
+    "hashes": [
+     "f85adcf8ae98ecd2242a4536418daceb2b8f483e55f2d0ade9d0b68b9f46b780",
+     "f56a17d5916c9de7b3804330c166d44adcfd9107c2fffdc8d620a2bbc9bafb8d",
+     "39655066be7efe08e581a088c6041cacf6e4cc3644e1ddc855b7f834afa93b73",
+     "1226bbd3c6d81e1935cdcda27dd6850b3cc1ed72d0534d7ea8d55a0d7fde918f",
+     "858350d03cd8cb1b5f11cfe417e8b348a55295ea4bc3844ba1dd5ca5eb966da1",
+     "1dfbd58b41589e7a05cd227dc0df37a8fb55afa3ab0d33dfcfa4aeb01c77d766",
+     "976b32fdb12f40bf7652dacb274bda0fc7cbc5280604928f84c62e6a3126e83c",
+     "72b47d989c9cd1b04a11fee547c63102bc5baad3c5c24657448e7796450b477e",
+     "890e79b04569d660cf492287ba617f731fc8ac9a4ee076d4b12a06d80c1051aa",
+     "9f50b1c595ed9bc20c1b8d8d6d799c176aa22a061c88ec86668f66ecc809aaf8",
+     "5d9706239abb0450c0b8ceb6c5cc470d2479dc8d9e287e28c5b59b62efa7bc53",
+     "619050635e3fbbac00304d9e22fdb3ff109a442ba8d612977fb8ba6e34970f3f",
+     "905c37a5f97117a94008c30571340b23b36e14bcb29bf40ef726565d6f60f41d",
+     "bf55853bc4b3d33d23728e6457088ef594db19ee132b54281abab85687d861f2",
+     "5a3a3044ef114efc8e20aa7e69df85f12a84afae88e28d9fa20c31d83fd08dbd",
+     "bc0650e42a78f1147d0cc7d28875171440492e3c3429c32840b71afa3fbe7e6e",
+     "2d0fba83ebc081666793c84bb402770a7f70e1cef5a2ea079a10f6763295a511",
+     "a27f32a3d5809de9c916758fc76398b387f8e2bc5ad8b2ae0e3eda91d5a73607",
+     "989703daa64c0b30473619861ea57dc3df9032c828ef0176d1375c0f9c68b892",
+     "47d91966037d442eaa38cec0cc4ab7694197a1a4d18950b2b04b1d74495a8740",
+     "f768c984db6690daab2e9f074c59a3846cefe911557b87577d0a28ff01f16ebf",
+     "70393effa976dd14254d6681b1c9ede691ac909900cf2459754c8c7f70b1466d",
+     "8a544d872afca3ebf63c41c8bf48a0ccbad111169d50c72a9c80b90f47d7ce74",
+     "c3cc34140e28d31c2bd7c3ac69a4028164b1f778e2e6ee8daa53b861d5c4bc7d",
+     "aef91d722d8e850cee803d3351e39ec3f7a12914698b34cd64a6cfdb093d03ea",
+     "33b0784eebfe69a7cfc17b8a0ddadac791d4b7c9aee832076ae36b04b3b99729",
+     "77337360c979abc0ac0e7ef189aeaea4cceb2bbaabcdcbed6fcd6d22748c2793",
+     "b9028cd98313a46d7fc1f94027d4361371d6eb3a2ff5d5553abb9ae2eafade05",
+     "9ab4756d9c8310f86bfc6ad13fac2fcd4e948cd24502a2b758e03fb3ae102887",
+     "f01534215c393e1be0b085537b667d2d2779ca9d4475d00d8100535b44d1a2a4",
+     "78025f84a1fe8cc900398800450db7e3e9f7950b8dddc3b848e18a314c0328b1",
+     "91d6d76da893a2de833d8eb3aeca3433d94080d04b157037967d175b70d642c3",
+     "0ca23dfb36e34051f685932e5fb961d7cc64fc0c5fba17e96738a2fb41702fe2",
+     "eb1e33e8a81b697b75855af6bfcdbcbf7cbbde9f94962ceaec1ed8af21f5a50f",
+     "ca945e6709bee8b93936e606b429e739fd01bb1b58e58ef9838e750a1319ace9",
+     "38dc838be5b9686ae4107503b7d350208ed2538cef021852c67f7b1b676b4794",
+     "b6edeeaf175617d90460e5c540febb89fd70bd2deb8013a1562a37c0e56a0fa3"
+    ],
+    "ocr": [
+     34
+    ],
+    "unreadable": [
+     34
+    ],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "10%",
+    "30%",
+    "60%",
+    "17.6%",
+    "74.0%",
+    "7.1%",
+    "10.6%",
+    "49.1%",
+    "389.2%",
+    "215.1%",
+    "9%",
+    "12.8%",
+    "16.5%",
+    "11.8%",
+    "14.5%",
+    "12.3%",
+    "4.1%",
+    "12.7%",
+    "21.0%",
+    "23.2%",
+    "8.1%",
+    "11.3%",
+    "9.9%",
+    "8.6%",
+    "8.0%",
+    "19.5%",
+    "73.9%",
+    "13.5%",
+    "19.6%",
+    "3.0%",
+    "21.2%",
+    "6.6%",
+    "67.9%",
+    "66.3 %",
+    "13.0%"
+   ],
+   "topic": false,
+   "digest": "b47e1c64d7b7d4b4a712d51dc399ce1c25b0e0a51de3db8e1a3c5f6797a5aa92",
+   "last_success": "2027-01-01"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-06/261216-06en.pdf": {
    "title": "16/12/2026 Investor Relations Financial Statements Summary for the Three Months Ended June 30, 2026[IFRS](Consolidated)",
@@ -112,8 +277,102 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "057197e0e184921a8eeabfdb3af6ee5f7259177f7b86323da62684aabe201b13",
+    "pages": 37,
+    "hashes": [
+     "b49e9b768cfd8c96cecb68705308f2f847d2574e07b5077ac7db45d3f0539de4",
+     "832285bc0a825ff66fb954d1cb5614027bdfa2c6e7ed8e76b835d1db5dc598eb",
+     "031b495fd2e63be9a8d43ed5130ed6620c3ccdd1bb980dbd6360fa7bc45eafa7",
+     "183a9c7b829be767fb42588af051ced0f2e5aa89b99e1a150d44c9db999d58b8",
+     "c7d846c2793fb6fdda2f72ed8152ad1e665c39d621a9f8d32cdcd4de4ec29c6d",
+     "d559132351cb913fc15ad22a48cd0cf0117d1c2b29928a890e3f82b9fd267e38",
+     "302909080e36b40f5efc7a53843989c31241415650505ea2b1d28a2c6724f290",
+     "02989b9ac4b66879afaf349825c0885fcf1bbe58ce89474eb3c8259c0d794da8",
+     "9ea35379416d54524bc617a18d4156eafea15659ed330a6534256cf49af6398f",
+     "975ebda3d818e0a5a2214780093338ddd2da9cb013559b2b4cd92a51dd884159",
+     "acde5a1914566925f7b68f5430b96d27e7aef13e695b1397a387325254a3f7ef",
+     "e8ce60d5f474d7777f7be8423c502f762499785536942fc7027fa8451781f7b2",
+     "729f132696d547947b413638db5d49a508f6f0a773ac1a910f164653f08a1ed8",
+     "40d82575f40754fd3cd7a38a245dcc6db52c5238e6e615e11ffa88de7aae3bde",
+     "047ec9360e0bcc364af2a78c974b09911d00c7949e708ace66d2b55bc0d0b63d",
+     "bc0650e42a78f1147d0cc7d28875171440492e3c3429c32840b71afa3fbe7e6e",
+     "c343583b4da6c8ae0927da7a7dedf8d00256c86116a411db94443ca72b332bb5",
+     "b7f6bc47db8c0b504c15ade60bec8075fcc578fba95c708a2b68bfd3d20c2fec",
+     "67bc47423f7605a5c7f442d1737dd9773bb1732e36df883979cffc23fefa3054",
+     "b48c0963a1e18d6aca0cc05811eaba4ca440f02d4a3fe7aa07f764f0b4a319b0",
+     "31931d9aa3714e50ee2144a308fe29b8726bd0d4d949b2c554d084e4e3b3108b",
+     "4b11bfff7e906ce5bb2c9cfcb16c74b947acc5fa1c52ff363cc6ea238747de33",
+     "4cc57ecd786d2c83ab416a828b8de76e4694e2bc59680437a560708ce0fdb151",
+     "ec1b31e6bcc131ae531a5ec52cb998a18eabd41aa944654cf8eae1aa65670f01",
+     "7cfadd2280db3f5756351297ce79bfc3db73049841df9ee7eac658380a9e4731",
+     "0189a0f791510cade6687dd521e5ba06dae65bab7575de61562b313c3deaca43",
+     "aebded94e3ee2f75fab34718059307c9cc27c8d9f214368599afdc60e1eaac96",
+     "05ba8980f8d4d4db736bcbb1fa7550055ac95ae32e80cc4be04d20bb7707fe4d",
+     "926709be4870caae83c3489410f8cacf4790d9d637c0322160995be02ae01b64",
+     "d219f485b1c9f74642864c32325c5d57245316d219b7319a4bbb3bd855a7f44e",
+     "fde88e1ef04ef6ad13bb7e06e11c9d441c47ffd88ce04ba99fbaf942e0e16bc2",
+     "911452e153b2713e8be4fcafdb8b1c28f4f6031d706d6daddd49883b3211dde5",
+     "fb896c1d3113a881cdf581c375ecc4d7a02f99a101c0b42aa7560dfb2627c9c6",
+     "7fb8b72d8f37b4ec84b4b3bb81ad185de086165bba8ee291534eae976821f52a",
+     "0ed5a4017d7817b09cad6b5f5110c385b17b62cf2d9e94e5a94810e4963fd217",
+     "0f8817156ccfa5adb229d3be885385348b0f9b39696942d00049a4ec46585057",
+     "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ],
+    "ocr": [
+     37
+    ],
+    "unreadable": [
+     37
+    ],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "10%",
+    "30%",
+    "60%",
+    "18.3%",
+    "69.1%",
+    "5.6%",
+    "8.1%",
+    "73.1%",
+    "467.9%",
+    "143.9%",
+    "13%",
+    "11.4%",
+    "14.5%",
+    "10.6%",
+    "8.4%",
+    "14.1%",
+    "13.7%",
+    "12.8%",
+    "8.8%",
+    "23.7%",
+    "7.2%",
+    "11.6%",
+    "10.0%",
+    "22.8%",
+    "10.3%",
+    "7.7%",
+    "9.1%",
+    "19.4%",
+    "35.1%",
+    "17.5%",
+    "19.8%",
+    "23.9%",
+    "13.9%",
+    "16.0%",
+    "51.1%"
+   ],
+   "topic": false,
+   "digest": "36ac233eb54d9fc7c9f02c75b7a1f6d2b6bf6638786e61f1d3991bc3fcfcae85",
+   "last_success": "2027-01-01"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-05/261216-05en.pdf": {
    "title": "16/12/2026 Investor Relations Notice regarding Differences between Forecast of Consolidated Financial Performance and Actual Results for the Second Quarter of the Fiscal Year Ending March 31, 2027, and Revision",
@@ -121,7 +380,7 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-04/261216-04en.pdf": {
@@ -130,7 +389,7 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-03/261216-03en.pdf": {
@@ -139,7 +398,7 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-02/261216-02en.pdf": {
@@ -148,7 +407,7 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1215-01/261215-01en.pdf": {
@@ -157,7 +416,7 @@
    "date": "2026-12-15",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1214-01/261214-01en.pdf": {
@@ -166,7 +425,7 @@
    "date": "2026-12-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1201-01/261201-01en.pdf": {
@@ -175,7 +434,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1130-01/261130-01en.pdf": {
@@ -184,7 +443,7 @@
    "date": "2026-11-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1116-03/261116-03en.pdf": {
@@ -193,7 +452,7 @@
    "date": "2026-11-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1116-02/261116-02en.pdf": {
@@ -202,7 +461,7 @@
    "date": "2026-11-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1116-01/261116-01en.pdf": {
@@ -211,7 +470,7 @@
    "date": "2026-11-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1114-01/261114-01en.pdf": {
@@ -220,7 +479,7 @@
    "date": "2026-11-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1113-02/261113-02en.pdf": {
@@ -229,7 +488,7 @@
    "date": "2026-11-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1113-01/261113-01en.pdf": {
@@ -238,7 +497,7 @@
    "date": "2026-11-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1110-01/261110-01en.pdf": {
@@ -247,7 +506,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1105-01/261105-01en.pdf": {
@@ -256,7 +515,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1030-01/261030-01en.pdf": {
@@ -265,7 +524,7 @@
    "date": "2026-10-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1029-01/261029-01en.pdf": {
@@ -274,7 +533,7 @@
    "date": "2026-10-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1028-02/261028-02en.pdf": {
@@ -283,7 +542,7 @@
    "date": "2026-10-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1028-01/261028-01en.pdf": {
@@ -292,7 +551,7 @@
    "date": "2026-10-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1027-01/261027-01en.pdf": {
@@ -301,7 +560,7 @@
    "date": "2026-10-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1023-01/261023-01en.pdf": {
@@ -310,7 +569,7 @@
    "date": "2026-10-23",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1020-02/261020-02en.pdf": {
@@ -319,7 +578,7 @@
    "date": "2026-10-20",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1016-02/261016-02en.pdf": {
@@ -328,7 +587,7 @@
    "date": "2026-10-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1016-01/261016-01en.pdf": {
@@ -337,7 +596,7 @@
    "date": "2026-10-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1002-01/261002-01en.pdf": {
@@ -346,7 +605,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1001-01/261001-01enr.pdf": {
@@ -355,7 +614,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1001-02/261001-02en.pdf": {
@@ -364,7 +623,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0930-02/260930-02en.pdf": {
@@ -373,7 +632,7 @@
    "date": "2026-09-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0930-04/260930-04en.pdf": {
@@ -382,7 +641,7 @@
    "date": "2026-09-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0930-03/260930-03en.pdf": {
@@ -391,7 +650,7 @@
    "date": "2026-09-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0930-05/260930-05en.pdf": {
@@ -400,7 +659,7 @@
    "date": "2026-09-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0930-08/260930-08en.pdf": {
@@ -409,7 +668,7 @@
    "date": "2026-09-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0930-09/260930-09en.pdf": {
@@ -418,7 +677,7 @@
    "date": "2026-09-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0930-06/260930-06en.pdf": {
@@ -427,7 +686,7 @@
    "date": "2026-09-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0930-10/260930-10en.pdf": {
@@ -436,7 +695,7 @@
    "date": "2026-09-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0930-07/260930-07en.pdf": {
@@ -445,7 +704,7 @@
    "date": "2026-09-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0930-01/260930-01en.pdf": {
@@ -454,7 +713,7 @@
    "date": "2026-09-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0929-01/260929-01en.pdf": {
@@ -463,7 +722,7 @@
    "date": "2026-09-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0929-02/260929-02en.pdf": {
@@ -472,7 +731,7 @@
    "date": "2026-09-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0928-02/260928-02en.pdf": {
@@ -481,7 +740,7 @@
    "date": "2026-09-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0928-03/260928-03en.pdf": {
@@ -490,7 +749,7 @@
    "date": "2026-09-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0928-01/260928-01en.pdf": {
@@ -499,7 +758,7 @@
    "date": "2026-09-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0915-02/260915-02en.pdf": {
@@ -508,7 +767,7 @@
    "date": "2026-09-24",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0915-01/260915-01en.pdf": {
@@ -517,7 +776,7 @@
    "date": "2026-09-15",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0914-01/260914-01en.pdf": {
@@ -526,7 +785,7 @@
    "date": "2026-09-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0914-02/260914-02en.pdf": {
@@ -535,7 +794,7 @@
    "date": "2026-09-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0910-01/260910-01en.pdf": {
@@ -544,7 +803,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0904-03/260904-03enr.pdf": {
@@ -553,7 +812,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0904-01/260904-01en.pdf": {
@@ -562,7 +821,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0902-01/260902-01en.pdf": {
@@ -571,7 +830,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0831-01/260831-01en.pdf": {
@@ -580,7 +839,7 @@
    "date": "2026-08-31",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0821-01/260821-01en.pdf": {
@@ -589,7 +848,7 @@
    "date": "2026-08-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/en/corporate/news/2026/news0817-01/": {
@@ -598,7 +857,7 @@
    "date": "2026-08-17",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0805-02/260805-02en.pdf": {
@@ -607,7 +866,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0805-01/260805-01en.pdf": {
@@ -616,7 +875,7 @@
    "date": "2027-03-31",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0804-01/260804-01en.pdf": {
@@ -625,7 +884,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0731-01/260731-01en.pdf": {
@@ -634,7 +893,7 @@
    "date": "2026-07-31",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0721-01/260721-01en.pdf": {
@@ -643,7 +902,7 @@
    "date": "2026-07-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0630-01/260630-01en.pdf": {
@@ -652,7 +911,7 @@
    "date": "2026-06-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0630-02/260630-02en.pdf": {
@@ -661,7 +920,7 @@
    "date": "2026-06-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0629-03/260629-03en.pdf": {
@@ -670,7 +929,7 @@
    "date": "2026-06-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0624-01/260624-01en.pdf": {
@@ -679,7 +938,7 @@
    "date": "2026-06-24",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0618-03/260618-03en.pdf": {
@@ -688,7 +947,7 @@
    "date": "2026-06-18",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0618-01/260618-01en.pdf": {
@@ -697,7 +956,7 @@
    "date": "2026-06-18",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0618-02/260618-02en.pdf": {
@@ -706,7 +965,7 @@
    "date": "2026-06-18",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0616-01/260616-01en.pdf": {
@@ -715,7 +974,7 @@
    "date": "2026-06-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0602-01/260602-01en.pdf": {
@@ -724,7 +983,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0530-01/260530-01en.pdf": {
@@ -733,7 +992,7 @@
    "date": "2026-05-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0528-01/260528-01en.pdf": {
@@ -742,7 +1001,7 @@
    "date": "2026-05-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0513-05/260513-05en.pdf": {
@@ -751,7 +1010,7 @@
    "date": "2026-05-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0513-03/260513-03en.pdf": {
@@ -760,7 +1019,7 @@
    "date": "2026-05-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0513-02/260513-02en.pdf": {
@@ -769,7 +1028,7 @@
    "date": "2026-05-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0513-04/260513-04en.pdf": {
@@ -778,7 +1037,7 @@
    "date": "2026-05-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0513-01/260513-01en.pdf": {
@@ -787,7 +1046,7 @@
    "date": "2026-05-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0501-01/260501-01en.pdf": {
@@ -796,7 +1055,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0427-01/260427-01en.pdf": {
@@ -805,7 +1064,7 @@
    "date": "2026-04-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0427-03/260427-03en.pdf": {
@@ -814,7 +1073,7 @@
    "date": "2026-04-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0417-01/260417-01en.pdf": {
@@ -823,7 +1082,7 @@
    "date": "2026-04-17",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/en/corporate/news/2026/news0406-01/": {
@@ -832,7 +1091,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0331-01/260331-01en.pdf": {
@@ -841,7 +1100,7 @@
    "date": "2026-03-31",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0330-01/260330-01en.pdf": {
@@ -850,7 +1109,7 @@
    "date": "2026-03-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0327-01/260327-01en.pdf": {
@@ -859,7 +1118,7 @@
    "date": "2026-03-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0313-01/260313-01en.pdf": {
@@ -868,7 +1127,7 @@
    "date": "2026-03-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0303-04/260303-04e.pdf": {
@@ -877,7 +1136,7 @@
    "date": "2026-03-03",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0303-03/260303-03en.pdf": {
@@ -886,7 +1145,7 @@
    "date": "2026-03-03",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0303-02/260303-02en.pdf": {
@@ -895,7 +1154,7 @@
    "date": "2026-03-03",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0303-01/260303-01en.pdf": {
@@ -904,7 +1163,7 @@
    "date": "2026-03-03",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0227-03/260227-03en.pdf": {
@@ -913,7 +1172,7 @@
    "date": "2026-02-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0227-01/260227-01en.pdf": {
@@ -922,7 +1181,7 @@
    "date": "2026-02-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0226-01/260226-01e.pdf": {
@@ -931,7 +1190,7 @@
    "date": "2026-02-26",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/en/sustainability/news/2026/news0202-01/": {
@@ -940,7 +1199,7 @@
    "date": "2026-02-02",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0128-06/260128-06en.pdf": {
@@ -949,7 +1208,7 @@
    "date": "2026-01-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0128-05/260128-05en.pdf": {
@@ -958,7 +1217,7 @@
    "date": "2026-01-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0128-04/260128-04en.pdf": {
@@ -967,7 +1226,7 @@
    "date": "2026-01-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0128-03/260128-03en.pdf": {
@@ -976,7 +1235,7 @@
    "date": "2026-01-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0128-02/260128-02en.pdf": {
@@ -985,7 +1244,7 @@
    "date": "2026-01-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/0128-01/260128-01en.pdf": {
@@ -994,7 +1253,7 @@
    "date": "2026-01-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

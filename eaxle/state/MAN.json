@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "reference_baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Sale of the new MAN eTruck starts",
@@ -38,8 +38,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Christmas present in red: FC Bayern hits the road in an electric MAN coach",
    "published": null,
@@ -56,8 +56,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "MAN delivers first eTGL to a customer",
    "published": null,
@@ -76,8 +76,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "MAN reaches milestone in next phase of company development",
    "published": null,
@@ -94,8 +94,8 @@
    "date": "2026-12-17",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Record order from Kenya: 80 coaches on MAN chassis for long-distance travel in East Africa",
    "published": null,
@@ -115,8 +115,8 @@
    "date": "2026-12-03",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "A new era of electric travel: MAN Lion's Coach E makes its premiere in France",
    "published": null,
@@ -133,8 +133,8 @@
    "date": "2026-12-02",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "MAN and Flux electrify van",
    "published": null,
@@ -154,8 +154,8 @@
    "date": "2026-11-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Government ship rethinks drive technology – hybrid system from MAN Engines",
    "published": null,
@@ -176,8 +176,17 @@
    "date": "2026-11-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Home game in Nuremberg: 21 new VAG eBuses run on batteries from the MAN plant",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "10d50d2b207ef914de9b1bcdae82c22b825092527b4786c0929742c6e6c3e9b5",
+   "last_success": "2027-01-01"
   },
   "https://press.mantruckandbus.com/corporate/man-strengthens-its-presence-in-egypt-with-new-service-center-and-customer-event/": {
    "title": "MAN strengthens its presence in Egypt with new service center and customer event 27 November 2026 | 12:00 Europe/Amsterdam More",
@@ -185,8 +194,20 @@
    "date": "2026-11-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "MAN strengthens its presence in Egypt with new service center and customer event",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "4.6%",
+    "11.8%"
+   ],
+   "topic": false,
+   "digest": "40edeb1f29bd59d812a8a2a2a7107db65df053553d6382a7dfa1b0cbc0627ab2",
+   "last_success": "2027-01-01"
   },
   "https://press.mantruckandbus.com/corporate/man-wins-automotive-lean-production-award-2026/": {
    "title": "MAN wins Automotive Lean Production Award 2026 25 November 2026 | 10:30 Europe/Amsterdam More",
@@ -194,8 +215,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "MAN wins Automotive Lean Production Award 2026",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f8c345c1417b62420d44f3bd4689acb0329b5d0c122847c9be7f8bd992a9228a",
+   "last_success": "2027-01-01"
   },
   "https://press.mantruckandbus.com/corporate/convincing-on-every-route-man-lions-city-e-le-is-international-bus-of-the-year-2027/": {
    "title": "Convincing on every route: MAN Lion’s City E LE is international “Bus of the Year 2027” 25 November 2026 | 09:15 Europe/Amsterdam More",
@@ -203,8 +233,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Convincing on every route: MAN Lion’s City E LE is international “Bus of the Year 2027”",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "240 kW"
+   ],
+   "topic": false,
+   "digest": "30798d8611a5a437dadde79e51027effc54decd230f0778d87c3af23b4848af5",
+   "last_success": "2027-01-01"
   },
   "https://press.mantruckandbus.com/corporate/man-engines-and-sunseeker-deepen-strategic-partnership/": {
    "title": "MAN Engines and Sunseeker deepen strategic partnership 24 November 2026 | 10:01 Europe/Amsterdam More",
@@ -212,8 +253,19 @@
    "date": "2026-11-24",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "MAN Engines and Sunseeker deepen strategic partnership",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "1,618 kW"
+   ],
+   "topic": false,
+   "digest": "fd82f5bb99da5b74a3a5aadae484c9037144b85df5815ec9496dc635b3a1e7b2",
+   "last_success": "2027-01-01"
   },
   "https://press.mantruckandbus.com/corporate/?h=1&t=engines+%26+components": {
    "title": "Engines & Components",
@@ -221,8 +273,26 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Articles tagged with 'engines & components' | MAN Truck & Bus SE",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "735 kW",
+    "840 kW",
+    "960 kW",
+    "200 kW",
+    "2 MW",
+    "920 kW",
+    "1,800 rpm",
+    "1,618 kW"
+   ],
+   "topic": false,
+   "digest": "210b4fc3c29cd94f8e6fbd0e1218c6268f36e12c98a5da1ca7775645a6b46d1b",
+   "last_success": "2027-01-01"
   },
   "https://press.mantruckandbus.com/corporate/?h=1&t=research+%26+development": {
    "title": "Research & Development",
@@ -230,8 +300,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Articles tagged with 'research & development' | MAN Truck & Bus SE",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "350 kW",
+    "3000 kW",
+    "1000 kW",
+    "700 kW"
+   ],
+   "topic": false,
+   "digest": "67e0a93aa4155e5dcad99696c168bde01d120b1be790133013d091b3bc145abd",
+   "last_success": "2027-01-01"
   },
   "https://press.mantruckandbus.com/corporate/?h=1&t=events+%26+fairs": {
    "title": "Events & Fairs",
@@ -239,7 +323,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/all-aboard-man-and-mvg-launch-autonomous-bus-rides-with-test-users-in-munich/": {
@@ -248,7 +332,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/autonomous-e-bus-for-munich-man-and-mvg-bring-autonomous-driving-to-city-traffic/": {
@@ -257,7 +341,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/a-milestone-down-under-the-70th-man-bus-for-the-fallon-bus-group/": {
@@ -266,7 +350,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/international-success-over-300-coaches-on-man-chassis-strengthen-thailands-long-distance-transport/": {
@@ -275,7 +359,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/new-season-new-bus-man-delivers-innovative-team-bus-to-fc-bayern-munich/": {
@@ -284,7 +368,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/lion-and-foals-head-into-the-future-together-man-remains-premium-partner-of-borussia-moenchengladbach/": {
@@ -293,7 +377,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/premiere-man-showcases-high-quality-chassis-solutions-at-busworld-southeast-asia-2026/": {
@@ -302,7 +386,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/electric-vehicles-continue-their-success-story-more-than-100-man-e-buses-for-vilnius-in-lithuania/": {
@@ -311,7 +395,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/barbaros-oktay-appointed-new-acea-bus-chairman/": {
@@ -320,7 +404,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-automates-ebus-for-pilot-operation-in-munich/": {
@@ -329,7 +413,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/viva-mexico-man-strategically-expands-its-presence-in-central-america/": {
@@ -338,7 +422,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/electric-lions-from-ankara-man-ebus-production-launched-at-turkish-bus-plant/": {
@@ -347,7 +431,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/boarding-by-ebus-taking-the-electric-bus-to-your-flight/": {
@@ -356,7 +440,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/a-new-lion-king/": {
@@ -365,7 +449,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/tested-to-the-limit-man-lions-coach-e-defies-snow-and-ice-in-harsh-winter-trials/": {
@@ -374,7 +458,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/fantastico-man-scores-a-triple-success-at-the-national-transport-awards-in-spain/": {
@@ -383,7 +467,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/largest-e-bus-order-in-austria-man-delivers-63-man-lions-city-e-buses-for-use-in-vorarlberg/": {
@@ -392,7 +476,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/largest-bus-contract-in-company-history-man-and-deutsche-bahn-conclude-framework-agreement-for-more-than-3000-buses/": {
@@ -401,7 +485,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/100-electric-buses-for-south-africa-man-truck--bus-receives-largest-ebus-order-outside-europe/": {
@@ -410,7 +494,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/successful-world-premiere-man-lions-coach-e-awarded-sustainable-bus-of-the-year-2026/": {
@@ -419,7 +503,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/press-kit-man-at-the-busworld-europe-2025/": {
@@ -428,7 +512,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/guardian-angel-in-an-emergency-man-safestop-assist-takes-over-if-the-bus-driver-is-incapacitated/": {
@@ -437,7 +521,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/new-ai-assistant-from-man-makes-digital-fleet-management-even-easier-and-faster/": {
@@ -446,7 +530,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/mans-first-fully-electric-coach/": {
@@ -455,7 +539,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-strengthens-international-business-partnership-with-azerbaijan-for-sustainable-urban-mobility/": {
@@ -464,7 +548,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/20-new-etgx-trucks-man-and-hylane-deepen-their-partnership/": {
@@ -473,7 +557,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/five-stars-for-the-man-tgl-the-safest-urban-distribution-truck-in-euro-ncap-tests/": {
@@ -482,7 +566,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/bidirectional-charging-of-etrucks-spirit-e-research-project-lays-the-foundation/": {
@@ -491,7 +575,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/german-federal-minister-of-transport-tests-man-electric-truck-suitable-for-long-haul-transport/": {
@@ -500,7 +584,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/more-efficiency-availability-and-safety-man-truck-innovations-at-iaa-2026/": {
@@ -509,7 +593,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/premiere-at-the-iaa-60-tonne-truck-for-mining/": {
@@ -518,7 +602,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-tgm-4x4-specialist-for-forest-firefighting/": {
@@ -527,7 +611,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/world-premiere-at-the-iaa-man-etgx-with-greater-range-efficiency-and-safety/": {
@@ -536,7 +620,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/beyond-diesel-how-electric-trucks-become-a-competitive-advantage-today/": {
@@ -545,7 +629,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/from-water-to-wheels-man-sends-bayernflotte-into-everyday-operations/": {
@@ -554,7 +638,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-starts-series-production-of-mcs-ready-etrucks/": {
@@ -563,7 +647,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/for-those-who-deliver-every-day-the-new-man-tgx-truckers-edition/": {
@@ -572,7 +656,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-advances-electrification-of-inbound-logistics/": {
@@ -581,7 +665,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/one-year-of-eletric-trucks-from-man/": {
@@ -590,7 +674,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/fire-service-goes-electric/": {
@@ -599,7 +683,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/initiative-green-brenner-e-trucks-as-relief/": {
@@ -608,7 +692,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/waste-collection-goes-electric/": {
@@ -617,7 +701,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/world-premiere-for-the-man-etgm-at-transpotec/": {
@@ -626,7 +710,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/sweet-wafers-with-an-electric-truck/": {
@@ -635,7 +719,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/many-european-stadiums-meet-the-requirements-for-truck-charging-infrastructure/": {
@@ -644,7 +728,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/5-stars-in-euro-ncap-for-the-man-tgm/": {
@@ -653,7 +737,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/power-bank-on-wheels/": {
@@ -662,7 +746,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/with-the-man-etruck-from-paris-to-berlin/": {
@@ -671,7 +755,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/stronger-together-for-ukraine/": {
@@ -680,7 +764,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-with-third-robust-year-in-a-row/": {
@@ -689,7 +773,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-demonstrates-megawatt-charging-in-swedish-winter/": {
@@ -698,7 +782,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-continues-to-perform-robustly-in-the-first-nine-months-of-2026/": {
@@ -707,7 +791,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-opens-new-service-center-in-lithuania/": {
@@ -716,7 +800,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/drivingpeoplepartner-man--iaa-transportation-2026-press-kit/": {
@@ -725,7 +809,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/michael-kobriger-reappointed-as-man-executive-board-member-for-production-and-logistics-for-another-five-years/": {
@@ -734,7 +818,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-forms-strategic-partnership-with-rmmv-and-wb-group-and-revives-polish-truck-brand-star/": {
@@ -743,7 +827,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-financialservices-puts-more-etrucks-on-the-road/": {
@@ -752,7 +836,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-partners-step-up-investment-in-service-network/": {
@@ -761,7 +845,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/more-than-500-new-talents-at-man-are-starting-apprenticeships-and-dual-study-programs-in-germany/": {
@@ -770,7 +854,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-reports-strong-first-half-year/": {
@@ -779,7 +863,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/comeback-in-algeria-man-launches-ckd-partnership/": {
@@ -788,7 +872,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/driving-people-partner-man-at-the-iaa-transportation-2026/": {
@@ -797,7 +881,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-continues-to-invest-in-poland/": {
@@ -806,7 +890,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-increases-unit-sales-by-8-per-cent-in-the-first-half-of-2026--electric-vehicles-grow-even-more-strongly/": {
@@ -815,7 +899,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/charging-the-future-at-record-speed-man-achieves-3000-amperes-for-the-first-time-in-nefton-project/": {
@@ -824,7 +908,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/on-track-man-significantly-reduces-greenhouse-gas-emissions-at-its-plants/": {
@@ -833,7 +917,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/300-million-service-initiative-man-sets-one-of-the-first-milestones-with-new-branch-in-portugal/": {
@@ -842,7 +926,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/mans-upward-trend-continues/": {
@@ -851,7 +935,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/viva-italia-man-truck--bus-italia-celebrates-its-anniversary-with-record-results/": {
@@ -860,7 +944,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-increases-unit-sales-in-2025--electric-truck-business-picks-up/": {
@@ -869,7 +953,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/up-to-1800-electric-and-diesel-trucks-man-and-tip-group-sign-new-framework-agreement/": {
@@ -878,7 +962,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-truck--bus-invests-nearly-one-billion-euros-in-german-sites-and-sets-course-for-the-future/": {
@@ -887,7 +971,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/zero-emissions-volkswagen-group-logistics-and-man-drive-transformation-forward/": {
@@ -896,7 +980,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://press.mantruckandbus.com/corporate/man-truck--bus-posts-robust-results-in-weak-market-in-the-first-nine-months-of-2025/": {
@@ -905,7 +989,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

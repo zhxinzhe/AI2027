@@ -1,29 +1,1517 @@
 {
  "name": "三一集团",
- "group": "国内商用车",
- "priority": "standard",
+ "group": "国内配套",
+ "priority": "focus",
  "topic_pages": 0,
- "sections": 2,
- "candidates": 20,
- "parsed": 3,
+ "sections": 5,
+ "candidates": 141,
+ "parsed": 7,
  "issues": [],
  "checks": {
-  "parsed": 3,
-  "pending": 17
+  "oversize": 1,
+  "parsed": 7,
+  "pending": 133
  },
  "day": "2027-01-01",
  "gap": 0,
  "last": "2027-01-01",
  "entries": [
   "https://www.sanyglobal.com/",
-  "https://www.sanyglobal.com/press_releases/"
+  "https://transmission.sany.com.cn/",
+  "https://www.sanyglobal.com/press_releases/",
+  "https://www.sanyglobal.com/social_media/",
+  "https://www.sanyglobal.com/news_list/4_0_0/"
  ],
  "checked": [
   "https://www.sanyglobal.com/",
-  "https://www.sanyglobal.com/press_releases/"
+  "https://transmission.sany.com.cn/",
+  "https://www.sanyglobal.com/press_releases/",
+  "https://www.sanyglobal.com/social_media/",
+  "https://www.sanyglobal.com/news_list/4_0_0/"
  ],
  "external": [],
  "items": [
+  {
+   "url": "https://transmission.sany.com.cn/upload/file/2025/08/12/1109c80a-dced-4115-8d84-30ad01cb0958.pdf",
+   "title": "",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "candidate",
+   "check": "oversize",
+   "attempt": "2027-01-01"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/concrete_machinery/truck-mounted_concrete_pump/",
+   "title": "Concrete Machinery",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Truck-mounted Concrete Pump | Concrete Machinery",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "30V"
+   ],
+   "topic": false,
+   "digest": "aee6d696022f8734e08bb655017ad6b295e184e2c61b963d8ae6d51a79840f42",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/concrete_machinery/trailer_pump/",
+   "title": "Trailer Pump",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Trailer Pump | Concrete Machinery",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "80 kW",
+    "120 kW",
+    "73,6 kW",
+    "180 kW",
+    "297 kW"
+   ],
+   "topic": false,
+   "digest": "9f17755579b7b5f82c9b38fb9c4c238eeef436678bb1ea1813a27c8f493f748f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/concrete_machinery/line_pump/",
+   "title": "Line Pump",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Line Pump | Concrete Machinery",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "230 kW"
+   ],
+   "topic": false,
+   "digest": "b816676642799a8e8d14638369f20c0f05f7733fa4c4c707c8a03953de61f247",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/concrete_machinery/placing_boom/",
+   "title": "Placing Boom",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Placing Boom | Concrete Machinery",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "37 kW",
+    "7.5 kW"
+   ],
+   "topic": false,
+   "digest": "c5c466761c0d12e07f32ad40cf634d287a2cbbaf6542912f9771c6ca03a3d7b1",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/concrete_machinery/truck_mixer/",
+   "title": "Truck Mixer",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Truck Mixer | Concrete Machinery",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "15%",
+    "50%",
+    "10%",
+    "0.4%"
+   ],
+   "topic": false,
+   "digest": "164bcfec65f86cd35587776a050d3c08787f947584decc4a18b2f9cd8c48eb13",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/concrete_machinery/batching_plant/",
+   "title": "Batching Plant",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Batching Plant | Concrete Machinery",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "20%"
+   ],
+   "topic": false,
+   "digest": "d97eceedd07ef5229dd8b9f00030cde8803a994900d543aabe54d97dc29f0541",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/mini_excavator/",
+   "title": "Excavator",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Mini Excavator | Excavator",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "29.1 kW",
+    "10 kW",
+    "14.6 kW",
+    "29.1 kW"
+   ],
+   "topic": false,
+   "digest": "77b350e23eda5d5d6d5762c6e4cb0bf7c7354ef66b785accdfd8f06f77c098da",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/small_excavator/",
+   "title": "Small Excavator",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/medium_excavator/",
+   "title": "Medium Excavator",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/large_excavator/",
+   "title": "Large Excavator",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/mining-excavators/",
+   "title": "Mining Excavator",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/long-reach_excavator/",
+   "title": "Long-reach Excavator",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/wheel_excavator/",
+   "title": "Wheel Excavator",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/crane/truck_crane/",
+   "title": "Crane",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/crane/all-terrain_crane/",
+   "title": "All-terrain Crane",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/crane/rough-terrain_crane/",
+   "title": "Rough-terrain Crane",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/crane/truck-mounted_crane/",
+   "title": "Truck-mounted Crane",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/crane/crawler_crane/",
+   "title": "Crawler Crane",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/crane/tower_crane/",
+   "title": "Tower Crane",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/crane/loader_crane/",
+   "title": "Loader Crane",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/road_machinery/roller/",
+   "title": "Road Machinery",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/road_machinery/motor_grader/",
+   "title": "Motor Grader",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/road_machinery/paver/",
+   "title": "Paver",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/road_machinery/milling_machine/",
+   "title": "Milling Machine",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/road_machinery/asphalt_batching/",
+   "title": "Asphalt Batching Plant",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/port_machinery/reach_stacker/",
+   "title": "Port Machinery",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/port_machinery/forklift_truck/",
+   "title": "Forklift Truck",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/port_machinery/empty_container_handler/",
+   "title": "Empty Container Handler",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/port_machinery/telehandler/",
+   "title": "Telehandler",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/port_machinery/material_handler/",
+   "title": "Material Handler",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/port_machinery/portal_slewing_crane/",
+   "title": "Portal Slewing Crane",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/port_machinery/customized_container_cranes/",
+   "title": "Customized Container Cranes",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/port_machinery/electric_terminal_tractor/",
+   "title": "Electric Terminal Tractor",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/mining_&_tunneling/roadheader/",
+   "title": "Mining & Tunneling",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/mining_&_tunneling/coal_cutter/",
+   "title": "Coal Cutter",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/mining_&_tunneling/drag_conveyor/",
+   "title": "Drag Conveyor",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/truck/off-highway_mining_truck/",
+   "title": "Truck",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/truck/dump_truck/",
+   "title": "Dump Truck",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/truck/semi-trailer_tractor/",
+   "title": "Semi-trailer Tractor",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/truck/light_truck/",
+   "title": "Light Truck",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/piling_machinery/rotary_drilling_rig/",
+   "title": "Piling Machinery",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/piling_machinery/hydraulic_grab/",
+   "title": "Hydraulic Grab",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/piling_machinery/trench_cutter/",
+   "title": "Trench Cutter",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/fire-fighting_&_rescue/water_tower_fire_truck/",
+   "title": "Fire-fighting Equipment",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/fire-fighting_&_rescue/foam_fire_truck/",
+   "title": "Foam Fire Truck",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/fire-fighting_&_rescue/platform_fire_truck/",
+   "title": "Aerial Platform Fire Truck",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/fire-fighting_&_rescue/21234/",
+   "title": "Water Mist Fire Truck",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/mobile_crusher/mobile_impact_crusher/",
+   "title": "Mobile Crusher",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/mobile_crusher/mobilejawcrusher/",
+   "title": "Mobile Jaw Crusher",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/mobile_crusher/mobile_cone_crusher/",
+   "title": "Mobile Cone Crusher",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/mobile_crusher/mobile_screening_plants/",
+   "title": "Mobile Screening Plants",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/hydrogen_energy_equipment/hydrogen_production_equipment/",
+   "title": "Hydrogen Energy Equipment",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/hydrogen_energy_equipment/hydrogen_refueling_equipment_/",
+   "title": "Hydrogen Refueling Equipment",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/hydrogen_energy_equipment/hydrogen_refuelling_stations/",
+   "title": "Hydrogen Refuelling Station",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/photovoltaics/solarcells2/",
+   "title": "Photovoltaics",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/photovoltaics/solar_modules/",
+   "title": "Solar Modules",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/photovoltaics/allinonepvenergystoragehomesystem2/",
+   "title": "All-in-one PV+Energy Storage Home System",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/photovoltaics/photovoltaics21/",
+   "title": "All-in-one PV+Energy Storage C&I System",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/petroleum_equipment/fracking_unit/",
+   "title": "Petroleum Equipment",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/petroleum_equipment/coiled_tubing_unit/",
+   "title": "Coiled Tubing Equipment",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/petroleum_equipment/drilling/",
+   "title": "Drilling Equipment",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/petroleum_equipment/others/",
+   "title": "Others",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/wind_turbine/wind_turbine_generator/",
+   "title": "Wind Turbine",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/loader/wheel_loader_new/",
+   "title": "Loader",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/loader/backhoe_loader_new/",
+   "title": "Backhoe Loader",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/loader/skid333_new/",
+   "title": "Skid steer loader",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/lithiumenergy/container_energy_storage/",
+   "title": "LithiumEnergy",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/lithiumenergy/energy_storage_products/",
+   "title": "Industrial & Commercial Integrated Cabinet",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/generator_set/diesel_genset/",
+   "title": "Generator Set",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/generator_set/gas_generatorset/",
+   "title": "Gas generator set",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/electric_forklift/electric_forklift1/",
+   "title": "Electric Forklift",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/electric_forklift/material_handling_robot_/",
+   "title": "Material Handling Robot",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/sanitation_equipment/cleaning_trolley/",
+   "title": "Sanitation equipment",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/sanitation_equipment/sprinkler_truck/",
+   "title": "Electric Sprinkler truck",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/sanitation_equipment/road_sweeper/",
+   "title": "Electric Road Sweeper",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/sanitation_equipment/chassis/",
+   "title": "Chassis",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/sanitation_equipment/fuel_powered_sweeper_truck/",
+   "title": "Fuel Powered Sweeper Truck",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/sanitation_equipment/fuel_collection_and_transportation_equipment/",
+   "title": "Fuel Collection and Transportation Equipment",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/sanitation_equipment/electriccollectionandtransportationequipment_/",
+   "title": "Electric Collection and Transportation Equipment",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/sanitation_equipment/fuel_powered_sprinkler_truck/",
+   "title": "Fuel Powered Sprinkler Truck",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/aerial_work_platform/scissorlift1/",
+   "title": "Aerial Work Platform",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/aerial_work_platform/articulated_boom_lift/",
+   "title": "Articulated Boom Lift",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/aerial_work_platform/telescopic_boom_lift/",
+   "title": "Telescopic Boom Lift",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/inquiry/",
+   "title": "Request a Quote",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/large_excavator/115/",
+   "title": "HOT Over 36T Large Excavator Configured To Pursue Peak Performance Bucket Capacity: 1.5 - 8 m³ Engine Power: 205 - 567 kW Operating Weight: 36 - 98 t Inquiry Learn More",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/medium_excavator/114/",
+   "title": "HOT 22 - 35T Medium Excavator Premium Productivity With Lower Consumption Bucket Capacity: 1.3 - 1.7 m³ Engine Power: 122 - 212 kW Operating Weight: 22 - 35 t Inquiry Learn More",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/medium_excavator/113/",
+   "title": "HOT 20 - 21.5T Medium Excavator Doer Of Earthmoving Bucket Capacity: 0.83 - 1.2 m³ Engine Power: 104 - 125 kW Operating Weight: 20 - 24 t Inquiry Learn More",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/large_excavator/115/320/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/large_excavator/115/430/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/excavator/large_excavator/115/847/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/crane/rough-terrain_crane/87/856/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/crane/crawler_crane/101/555/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/crane/crawler_crane/101/1012/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/concrete_machinery/truck-mounted_concrete_pump/14/400/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/concrete_machinery/truck-mounted_concrete_pump/14/401/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/concrete_machinery/truck-mounted_concrete_pump/15/724/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/road_machinery/roller/51/282/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/road_machinery/motor_grader/37/433/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/road_machinery/roller/51/281/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/port_machinery/reach_stacker/58/146/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/port_machinery/reach_stacker/58/142/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/product/port_machinery/reach_stacker/58/538/",
+   "title": "View Detail",
+   "source": "https://www.sanyglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/product/index.html",
+   "title": "产品中心",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/news/index.html",
+   "title": "新闻动态",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/news/information.html",
+   "title": "行业资讯",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/news/image.html",
+   "title": "多彩三一",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/news/details_375_1206.html",
+   "title": "",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/news/details_375_1200.html",
+   "title": "",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/news/details_375_1178.html",
+   "title": "",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/news/details_375_1177.html",
+   "title": "",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/news/details_375_1212.html",
+   "title": "",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/news/details_376_1219.html",
+   "title": "GT110D62系列行走减速机  40-50吨挖掘机的黄金搭档",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/news/details_376_1215.html",
+   "title": "三一荣光丨向善而行，三一人在路上",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/news/details_376_1214.html",
+   "title": "员工优先！63组三一家庭乐享亲子音乐时光",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://transmission.sany.com.cn/news/details_376_1204.html",
+   "title": "拍视频，赢好礼！三一传动首届创意短视频挑战赛开始啦！",
+   "source": "https://transmission.sany.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4812/",
+   "title": "Updates The World Brand Lab released the 2025 (20th edition) “Asia’s Top 500 Brands” annual report, featuring leading brands from 20 countries and regions. SANY successfully made the list, ranking 54th in China",
+   "source": "https://www.sanyglobal.com/news_list/4_0_0/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4799/",
+   "title": "Updates On September 9, the 2025 Fortune “China’s Most Admired Companies” list was released. SANY Group was named to the “Aerospace, Shipbuilding & Machinery Equipment Manufacturing” Industry Star List. This ma",
+   "source": "https://www.sanyglobal.com/news_list/4_0_0/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4800/",
+   "title": "Updates SANY successfully delivered 40 electric forklifts to Qatar’s Al Baida Group, marking its largest electric forklift order in the Middle East. 02/09/2025",
+   "source": "https://www.sanyglobal.com/news_list/4_0_0/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4801/",
+   "title": "Updates SANY, together with VITRAC, successfully delivered 12 SKT160V mining trucks to customers in Vietnam, representing another breakthrough for SANY in Vietnam’s new-energy mining truck market. 01/09/2025",
+   "source": "https://www.sanyglobal.com/news_list/4_0_0/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4802/",
+   "title": "Updates SANY’s first overseas battery-swapping station project—the “SANY Silicon Energy Zambia Chowa Mine Battery-Swapping Station Project”—broke ground at Chowa Mine. The project is a key step in SANY Silicon ",
+   "source": "https://www.sanyglobal.com/news_list/4_0_0/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4890/",
+   "title": "2026-11-16 Service Stories Celebrating fifteen years of cross-cultural collaboration, versatility, and dedication—a career journey marked by pride, adaptability, and lasting human bonds within the SANY Algeria ",
+   "source": "https://www.sanyglobal.com/",
+   "date": "2026-11-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4887/",
+   "title": "2026-08-20 Press releases SANY Group on August 12 shipped its first batch of SKT110Ei pure-electric autonomous mining trucks to South America, the company’s first autonomous mining truck project in the region. ",
+   "source": "https://www.sanyglobal.com/",
+   "date": "2026-08-20",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4886/",
+   "title": "2026-08-06 Press releases On 28th July, SANY’s authorized heavy truck dealer EGME in the UAE delivered the first batch of 110 heavy trucks to Noatum Logistics, a global leading company in transport and logistic",
+   "source": "https://www.sanyglobal.com/",
+   "date": "2026-08-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4883/",
+   "title": "2026-07-23 Press releases On the morning of 23 July, a delegation of leading Moroccan media visited SANY’s No. 18 Lighthouse Factory in Changsha to gain first-hand insight into the company’s achievements in int",
+   "source": "https://www.sanyglobal.com/",
+   "date": "2026-07-23",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4884/",
+   "title": "2026-07-21 Press releases To further enhance service capabilities across the Latin America and Caribbean (LACA) region and strengthen collaboration between SANY and Putzmeister, SANY Concrete & Road BU, togethe",
+   "source": "https://www.sanyglobal.com/",
+   "date": "2026-07-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4879/",
+   "title": "2026-07-13 Service Stories “Exceptional Service!” SANY Poland Team Ensures Smooth Equipment Delivery",
+   "source": "https://www.sanyglobal.com/",
+   "date": "2026-07-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4881/",
+   "title": "2026-07-10 Press releases July 10, 2026 — SANY Marine and Hanseatic Global Terminals (HGT) officially signed an agreement for the purchase of 26 large port machines, including six ship-to-shore (STS) cranes and",
+   "source": "https://www.sanyglobal.com/",
+   "date": "2026-07-10",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4831/",
+   "title": "08/12/2025 SANY Brazil recently held the grand “SANY Celebration 2025” event in São Paulo. More than 200 customers, dealers, and partners from across the country attended. The event marked two major milestones ",
+   "source": "https://www.sanyglobal.com/press_releases/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4829/",
+   "title": "03/12/2025 Recently, the SANY Heavy Truck Functional Safety System Development and Certification Project successfully passed the joint final audit by CATARC Huacheng Certification and TÜV NORD (Europe). This ac",
+   "source": "https://www.sanyglobal.com/press_releases/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4827/",
+   "title": "18/11/2025 SANY Group successfully hosted the Global Launch of the Green Mine Microgrid Integrated Solution in Lusaka, Zambia. During the event, SANY signed strategic cooperation agreements with several interna",
+   "source": "https://www.sanyglobal.com/press_releases/",
+   "date": "2025-11-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4813/",
+   "title": "13/10/2025 Recently, 120 SANY dump trucks departed from Tianjin Port, heading to countries in Central America to support national municipal engineering projects. 13/10/2025",
+   "source": "https://www.sanyglobal.com/press_releases/",
+   "date": "2025-10-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/4124/",
+   "title": "Ten Years of Impact: The SANY Foundation's Enduring Mission in Philanthropy 11/11/2024",
+   "source": "https://www.sanyglobal.com/press_releases/",
+   "date": "2024-11-11",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/3802/",
+   "title": "Shaping the Future: SANY’s Commitment to Diversified Education 04/10/2024",
+   "source": "https://www.sanyglobal.com/press_releases/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/2645/",
+   "title": "SANY Heavy Industry Publishes 2023 Sustainable Development Report 14/05/2024",
+   "source": "https://www.sanyglobal.com/press_releases/",
+   "date": "2024-05-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/2326/",
+   "title": "SANY Promotes Innovation-driven Development with Global Talent Program 22/03/2024",
+   "source": "https://www.sanyglobal.com/press_releases/",
+   "date": "2024-03-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/2286/",
+   "title": "Xiang Wenbo: Summon up Courage Rather than Cowering in Fear 17/03/2024",
+   "source": "https://www.sanyglobal.com/press_releases/",
+   "date": "2024-03-17",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.sanyglobal.com/press_releases/2249/",
+   "title": "Nurturing Minds, Spreading Warmth: The Inspiring Expedition of SANY Tinker Education 11/03/2024",
+   "source": "https://www.sanyglobal.com/press_releases/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
   {
    "url": "https://www.sanyglobal.com/press_releases/4894/",
    "title": "2026-11-24 Press releases SHANGHAI, Nov. 23, 2026 /PRNewswire/ -- As bauma CHINA 2026 opens in Shanghai on November 23, SANY Group is marking its 40th anniversary with a showcase of intelligent, electrified con",
@@ -31,8 +1519,8 @@
    "date": "2026-11-24",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "SANY Showcases Intelligent, Electrified Solutions from Energy to Equipment at bauma CHINA 2026",
    "published": null,
@@ -50,8 +1538,8 @@
    "date": "2026-11-22",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "SANY Group and AlamTri Sign Five-Year Strategic Cooperation Agreement",
    "published": null,
@@ -69,8 +1557,8 @@
    "date": "2026-11-19",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "AHMED'S LEGACY: BUILDING SUCCESS FROM THE GROUND UP",
    "published": null,
@@ -80,176 +1568,6 @@
    "topic": false,
    "digest": "d3a76f13fa883cb7159f152e17691a690cd8c3f5a942074c6027d9686d8020cd",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/4890/",
-   "title": "2026-11-16 Service Stories Celebrating fifteen years of cross-cultural collaboration, versatility, and dedication—a career journey marked by pride, adaptability, and lasting human bonds within the SANY Algeria ",
-   "source": "https://www.sanyglobal.com/",
-   "date": "2026-11-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/4887/",
-   "title": "2026-08-20 Press releases SANY Group on August 12 shipped its first batch of SKT110Ei pure-electric autonomous mining trucks to South America, the company’s first autonomous mining truck project in the region. ",
-   "source": "https://www.sanyglobal.com/",
-   "date": "2026-08-20",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/4886/",
-   "title": "2026-08-06 Press releases On 28th July, SANY’s authorized heavy truck dealer EGME in the UAE delivered the first batch of 110 heavy trucks to Noatum Logistics, a global leading company in transport and logistic",
-   "source": "https://www.sanyglobal.com/",
-   "date": "2026-08-06",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/4883/",
-   "title": "2026-07-23 Press releases On the morning of 23 July, a delegation of leading Moroccan media visited SANY’s No. 18 Lighthouse Factory in Changsha to gain first-hand insight into the company’s achievements in int",
-   "source": "https://www.sanyglobal.com/",
-   "date": "2026-07-23",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/4884/",
-   "title": "2026-07-21 Press releases To further enhance service capabilities across the Latin America and Caribbean (LACA) region and strengthen collaboration between SANY and Putzmeister, SANY Concrete & Road BU, togethe",
-   "source": "https://www.sanyglobal.com/",
-   "date": "2026-07-21",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/4879/",
-   "title": "2026-07-13 Service Stories “Exceptional Service!” SANY Poland Team Ensures Smooth Equipment Delivery",
-   "source": "https://www.sanyglobal.com/",
-   "date": "2026-07-13",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/4881/",
-   "title": "2026-07-10 Press releases July 10, 2026 — SANY Marine and Hanseatic Global Terminals (HGT) officially signed an agreement for the purchase of 26 large port machines, including six ship-to-shore (STS) cranes and",
-   "source": "https://www.sanyglobal.com/",
-   "date": "2026-07-10",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/4831/",
-   "title": "08/12/2025 SANY Brazil recently held the grand “SANY Celebration 2025” event in São Paulo. More than 200 customers, dealers, and partners from across the country attended. The event marked two major milestones ",
-   "source": "https://www.sanyglobal.com/press_releases/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/4829/",
-   "title": "03/12/2025 Recently, the SANY Heavy Truck Functional Safety System Development and Certification Project successfully passed the joint final audit by CATARC Huacheng Certification and TÜV NORD (Europe). This ac",
-   "source": "https://www.sanyglobal.com/press_releases/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/4827/",
-   "title": "18/11/2025 SANY Group successfully hosted the Global Launch of the Green Mine Microgrid Integrated Solution in Lusaka, Zambia. During the event, SANY signed strategic cooperation agreements with several interna",
-   "source": "https://www.sanyglobal.com/press_releases/",
-   "date": "2025-11-18",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/4813/",
-   "title": "13/10/2025 Recently, 120 SANY dump trucks departed from Tianjin Port, heading to countries in Central America to support national municipal engineering projects. 13/10/2025",
-   "source": "https://www.sanyglobal.com/press_releases/",
-   "date": "2025-10-13",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/4124/",
-   "title": "Ten Years of Impact: The SANY Foundation's Enduring Mission in Philanthropy 11/11/2024",
-   "source": "https://www.sanyglobal.com/press_releases/",
-   "date": "2024-11-11",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/3802/",
-   "title": "Shaping the Future: SANY’s Commitment to Diversified Education 04/10/2024",
-   "source": "https://www.sanyglobal.com/press_releases/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/2645/",
-   "title": "SANY Heavy Industry Publishes 2023 Sustainable Development Report 14/05/2024",
-   "source": "https://www.sanyglobal.com/press_releases/",
-   "date": "2024-05-14",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/2326/",
-   "title": "SANY Promotes Innovation-driven Development with Global Talent Program 22/03/2024",
-   "source": "https://www.sanyglobal.com/press_releases/",
-   "date": "2024-03-22",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/2286/",
-   "title": "Xiang Wenbo: Summon up Courage Rather than Cowering in Fear 17/03/2024",
-   "source": "https://www.sanyglobal.com/press_releases/",
-   "date": "2024-03-17",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.sanyglobal.com/press_releases/2249/",
-   "title": "Nurturing Minds, Spreading Warmth: The Inspiring Expedition of SANY Tinker Education 11/03/2024",
-   "source": "https://www.sanyglobal.com/press_releases/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

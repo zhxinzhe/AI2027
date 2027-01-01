@@ -30,7 +30,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Safety Benefits Overview: What 1,000+ Test Runs Show About Trailer Stability and Stopping",

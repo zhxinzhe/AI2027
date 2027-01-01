@@ -1,0 +1,30 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://www.windrose.tech/about-us.html": {
+   "title": "",
+   "source": "https://www.windrose.tech/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Building the electric trucks that move the world",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "800V",
+    "1,045 kW",
+    "37%",
+    "46%"
+   ],
+   "topic": true,
+   "digest": "45b9be877be156555c264de6884e59cc898da651c2d6f73741aa80e147626d13",
+   "last_success": "2027-01-01"
+  }
+ }
+}

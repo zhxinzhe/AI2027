@@ -9,7 +9,7 @@
    "date": "2026-12-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Renault Trucks shares its climate change adaptation strategy",
@@ -27,7 +27,7 @@
    "date": "2026-12-01",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "The Renault Trucks D is awarded a 4-star Euro NCAP rating plus the CitySafe label",
@@ -49,8 +49,8 @@
    "date": "2026-11-20",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Renault Trucks encourages more women to pursue careers in science and technology",
    "published": null,
@@ -67,8 +67,20 @@
    "date": "2026-10-12",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "CSR: Renault Trucks earns the Ecovadis Platinum, joining the top 1% of companies",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "1%",
+    "10%"
+   ],
+   "topic": false,
+   "digest": "8d5a15ec78ce02bc55ffad8d01dfe376f3d1105b9298f943392ad98eb165c9ce",
+   "last_success": "2027-01-01"
   }
  }
 }

@@ -5,7 +5,7 @@
    "name": "汉德车桥",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 11,
+   "topic_pages": 9,
    "sections": 5,
    "candidates": 26,
    "parsed": 12,
@@ -22,7 +22,7 @@
    "name": "东风德纳",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 1,
+   "topic_pages": 6,
    "sections": 6,
    "candidates": 59,
    "parsed": 11,
@@ -40,7 +40,7 @@
    "name": "青特集团",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 5,
+   "topic_pages": 1,
    "sections": 4,
    "candidates": 21,
    "parsed": 12,
@@ -78,7 +78,7 @@
    "name": "诸城义和",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 8,
+   "topic_pages": 1,
    "sections": 2,
    "candidates": 28,
    "parsed": 12,
@@ -120,7 +120,7 @@
    "name": "Dana",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 1,
+   "topic_pages": 4,
    "sections": 6,
    "candidates": 33,
    "parsed": 12,
@@ -187,11 +187,10 @@
    "topic_pages": 1,
    "sections": 5,
    "candidates": 7,
-   "parsed": 7,
+   "parsed": 9,
    "issues": [],
    "checks": {
-    "parsed": 7,
-    "pending": 2
+    "parsed": 9
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -217,14 +216,159 @@
    "name": "BPW",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 2,
+   "topic_pages": 1,
    "sections": 5,
    "candidates": 28,
    "parsed": 12,
    "issues": [],
    "checks": {
     "parsed": 12,
-    "pending": 63
+    "pending": 50
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "零一汽车",
+   "group": "核心车桥",
+   "priority": "core",
+   "topic_pages": 12,
+   "sections": 5,
+   "candidates": 39,
+   "parsed": 12,
+   "issues": [],
+   "checks": {
+    "parsed": 12,
+    "pending": 27
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "深向科技",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 1,
+   "candidates": 1,
+   "parsed": 1,
+   "issues": [],
+   "checks": {
+    "parsed": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "苇渡科技",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 1,
+   "sections": 1,
+   "candidates": 1,
+   "parsed": 1,
+   "issues": [],
+   "checks": {
+    "parsed": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "速豹科技",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 6,
+   "parsed": 5,
+   "issues": [],
+   "checks": {
+    "parsed": 5,
+    "short_body": 1
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "前晨汽车",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.newrizon.com/",
+     "SSLError"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "开沃汽车",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 1,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.skywellcorp.com/",
+     "render_sparse_or_dynamic"
+    ],
+    [
+     "https://www.skywellcorp.com/",
+     "no_links"
+    ]
+   ],
+   "checks": {
+    "short_body": 1
+   },
+   "day": "2027-01-01",
+   "gap": 1,
+   "last": null
+  },
+  {
+   "name": "徐工",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 1,
+   "sections": 5,
+   "candidates": 80,
+   "parsed": 8,
+   "issues": [],
+   "checks": {
+    "parsed": 8,
+    "pending": 72
+   },
+   "day": "2027-01-01",
+   "gap": 0,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "三一集团",
+   "group": "国内配套",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 5,
+   "candidates": 141,
+   "parsed": 7,
+   "issues": [],
+   "checks": {
+    "oversize": 1,
+    "parsed": 7,
+    "pending": 133
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -235,25 +379,20 @@
    "group": "国内配套",
    "priority": "focus",
    "topic_pages": 0,
-   "sections": 3,
-   "candidates": 9,
-   "parsed": 5,
+   "sections": 4,
+   "candidates": 10,
+   "parsed": 6,
    "issues": [
     [
-     "https://en.byd.com/feed/",
-     "ReadTimeout"
-    ],
-    [
      "https://en.byd.com/comments/feed/",
-     "HTTP_500"
+     "no_feed_items"
     ]
    ],
    "checks": {
-    "parsed": 5,
+    "parsed": 6,
     "oversize": 1,
     "short_body": 1,
-    "ReadTimeout": 1,
-    "pending": 1
+    "pending": 2
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -281,13 +420,13 @@
    "group": "国内配套",
    "priority": "focus",
    "topic_pages": 2,
-   "sections": 4,
-   "candidates": 9,
-   "parsed": 7,
+   "sections": 1,
+   "candidates": 8,
+   "parsed": 4,
    "issues": [],
    "checks": {
-    "short_body": 1,
-    "parsed": 7,
+    "short_body": 4,
+    "parsed": 4,
     "pending": 1
    },
    "day": "2027-01-01",
@@ -320,11 +459,12 @@
    "topic_pages": 0,
    "sections": 4,
    "candidates": 9,
-   "parsed": 1,
+   "parsed": 2,
    "issues": [],
    "checks": {
-    "parsed": 1,
-    "oversize": 7,
+    "parsed": 2,
+    "oversize": 5,
+    "SSLError": 1,
     "pending": 1
    },
    "day": "2027-01-01",
@@ -373,13 +513,14 @@
    "name": "陕汽",
    "group": "国内配套",
    "priority": "focus",
-   "topic_pages": 0,
+   "topic_pages": 1,
    "sections": 5,
    "candidates": 22,
-   "parsed": 8,
+   "parsed": 7,
    "issues": [],
    "checks": {
-    "parsed": 8,
+    "parsed": 7,
+    "ocr_sparse": 1,
     "pending": 14
    },
    "day": "2027-01-01",
@@ -443,7 +584,7 @@
    "name": "宇通",
    "group": "国内配套",
    "priority": "focus",
-   "topic_pages": 2,
+   "topic_pages": 0,
    "sections": 3,
    "candidates": 26,
    "parsed": 8,
@@ -472,11 +613,12 @@
    "topic_pages": 1,
    "sections": 4,
    "candidates": 28,
-   "parsed": 8,
+   "parsed": 7,
    "issues": [],
    "checks": {
-    "parsed": 8,
-    "pending": 48
+    "oversize": 1,
+    "parsed": 7,
+    "pending": 51
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -530,8 +672,8 @@
    "parsed": 6,
    "issues": [],
    "checks": {
-    "parsed": 6,
     "oversize": 2,
+    "parsed": 6,
     "pending": 7
    },
    "day": "2027-01-01",
@@ -562,11 +704,10 @@
    "topic_pages": 1,
    "sections": 2,
    "candidates": 20,
-   "parsed": 7,
+   "parsed": 8,
    "issues": [],
    "checks": {
-    "parsed": 7,
-    "external_link": 1,
+    "parsed": 8,
     "pending": 12
    },
    "day": "2027-01-01",
@@ -619,7 +760,7 @@
    "issues": [],
    "checks": {
     "parsed": 8,
-    "pending": 56
+    "pending": 18
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -694,10 +835,15 @@
    "group": "国内商用车",
    "priority": "standard",
    "topic_pages": 0,
-   "sections": 1,
+   "sections": 0,
    "candidates": 0,
    "parsed": 0,
-   "issues": [],
+   "issues": [
+    [
+     "https://www.jmc.com.cn/",
+     "ConnectTimeout"
+    ]
+   ],
    "checks": {},
    "day": "2027-01-01",
    "gap": 1,
@@ -710,11 +856,10 @@
    "topic_pages": 0,
    "sections": 2,
    "candidates": 13,
-   "parsed": 2,
+   "parsed": 3,
    "issues": [],
    "checks": {
-    "HTTP_500": 1,
-    "parsed": 2,
+    "parsed": 3,
     "pending": 10
    },
    "day": "2027-01-01",
@@ -805,39 +950,6 @@
    "last": "2027-01-01"
   },
   {
-   "name": "徐工",
-   "group": "国内商用车",
-   "priority": "standard",
-   "topic_pages": 0,
-   "sections": 2,
-   "candidates": 3,
-   "parsed": 3,
-   "issues": [],
-   "checks": {
-    "parsed": 3
-   },
-   "day": "2027-01-01",
-   "gap": 0,
-   "last": "2027-01-01"
-  },
-  {
-   "name": "三一集团",
-   "group": "国内商用车",
-   "priority": "standard",
-   "topic_pages": 0,
-   "sections": 2,
-   "candidates": 20,
-   "parsed": 3,
-   "issues": [],
-   "checks": {
-    "parsed": 3,
-    "pending": 17
-   },
-   "day": "2027-01-01",
-   "gap": 0,
-   "last": "2027-01-01"
-  },
-  {
    "name": "中联重科",
    "group": "国内商用车",
    "priority": "standard",
@@ -884,7 +996,7 @@
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 33
+    "pending": 27
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -933,7 +1045,7 @@
    "topic_pages": 0,
    "sections": 1,
    "candidates": 180,
-   "parsed": 3,
+   "parsed": 2,
    "issues": [
     [
      "https://www.mitsubishi-fuso.com/en/feed/",
@@ -945,7 +1057,8 @@
     ]
    ],
    "checks": {
-    "parsed": 3,
+    "parsed": 2,
+    "external_link": 1,
     "pending": 177
    },
    "day": "2027-01-01",
@@ -1276,11 +1389,12 @@
    "topic_pages": 1,
    "sections": 2,
    "candidates": 2,
-   "parsed": 2,
+   "parsed": 1,
    "issues": [],
    "checks": {
-    "parsed": 2,
-    "pending": 4
+    "parsed": 1,
+    "pdf_ocr_review": 2,
+    "pending": 3
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -1297,7 +1411,7 @@
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 4
+    "pending": 5
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -1422,11 +1536,10 @@
    "topic_pages": 1,
    "sections": 2,
    "candidates": 52,
-   "parsed": 1,
+   "parsed": 2,
    "issues": [],
    "checks": {
-    "parsed": 1,
-    "oversize": 1,
+    "parsed": 2,
     "short_body": 1,
     "pending": 49
    },
@@ -1461,14 +1574,18 @@
    "group": "电驱系统",
    "priority": "standard",
    "topic_pages": 0,
-   "sections": 2,
-   "candidates": 5,
+   "sections": 1,
+   "candidates": 0,
    "parsed": 2,
-   "issues": [],
+   "issues": [
+    [
+     "https://www.magna.com/company/investors",
+     "ReadTimeout"
+    ]
+   ],
    "checks": {
     "parsed": 2,
-    "oversize": 1,
-    "pending": 2
+    "oversize": 1
    },
    "day": "2027-01-01",
    "gap": 0,
@@ -1479,73 +1596,81 @@
   [
    [
     "东风德纳",
-    "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-third-quarter-results-eaton-mobility-transaction-on-track-increases-share-repurchases/"
+    "https://www.dana.com/products/light-vehicle/high-performance-vehicle/"
    ],
    [
     "Dana",
-    "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-third-quarter-results-eaton-mobility-transaction-on-track-increases-share-repurchases/"
+    "https://www.dana.com/products/light-vehicle/high-performance-vehicle/"
    ]
   ],
   [
    [
     "东风德纳",
-    "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-second-quarter-results-increases-full-year-guidance-restarts-share-repurchase-program/"
+    "https://www.dana.com/products/light-vehicle/van/"
    ],
    [
     "Dana",
-    "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-second-quarter-results-increases-full-year-guidance-restarts-share-repurchase-program/"
+    "https://www.dana.com/products/light-vehicle/van/"
    ]
   ],
   [
    [
     "东风德纳",
-    "https://www.dana.com/newsroom/press-releases/dana-incorporated-announces-agreement-to-combine-with-eatons-mobility-business-strengthens-danas-position-as-a-leading-global-powertrain-systems-provider/"
+    "https://www.dana.com/products/light-vehicle/specialty-electric-vehicle/"
    ],
    [
     "Dana",
-    "https://www.dana.com/newsroom/press-releases/dana-incorporated-announces-agreement-to-combine-with-eatons-mobility-business-strengthens-danas-position-as-a-leading-global-powertrain-systems-provider/"
+    "https://www.dana.com/products/light-vehicle/specialty-electric-vehicle/"
    ]
   ],
   [
    [
     "东风德纳",
-    "https://www.dana.com/newsroom/press-releases/dana-and-paccar-announce-formation-of-joint-venture-for-commercial-vehicle-axle-and-driveline-manufacturing/"
+    "https://www.dana.com/products/light-vehicle/defense/"
    ],
    [
     "Dana",
-    "https://www.dana.com/newsroom/press-releases/dana-and-paccar-announce-formation-of-joint-venture-for-commercial-vehicle-axle-and-driveline-manufacturing/"
+    "https://www.dana.com/products/light-vehicle/defense/"
    ]
   ],
   [
    [
-    "东风德纳",
-    "https://www.dana.com/newsroom/press-releases/dana-prices-$1.7-billion-senior-notes-offering"
+    "零一汽车",
+    "https://zerontruck.com/explore/?type=1"
    ],
    [
-    "Dana",
-    "https://www.dana.com/newsroom/press-releases/dana-prices-$1.7-billion-senior-notes-offering"
+    "零一汽车",
+    "https://www.zerontruck.com/explore/?type=1"
+   ],
+   [
+    "零一汽车",
+    "https://www.zerontruck.com/explore/"
+   ],
+   [
+    "零一汽车",
+    "https://www.zerontruck.com/explore/?type=2"
    ]
   ],
   [
    [
     "陕汽",
-    "https://www.sxqc.com/product/pro_list.htm?id=109440"
+    "https://szq.sxqc.com/product/pro-center.htm"
    ],
    [
     "陕汽",
-    "https://www.sxqc.com/product/pro_list.htm?id=109421"
+    "https://szq.sxqc.com/product/pro-center.htm?catId=112665"
    ],
    [
     "陕汽",
-    "https://www.sxqc.com/product/pro_list.htm?id=109442"
+    "https://szq.sxqc.com/product/pro-center.htm?catId=112642"
    ],
    [
     "陕汽",
-    "https://www.sxqc.com/product/pro_list.htm?id=109422"
+    "https://szq.sxqc.com/product/pro-center.htm?catId=112666"
    ],
    [
     "陕汽",
-    "https://www.sxqc.com/product/pro_list.htm?id=109441"
+    "https://szq.sxqc.com/product/pro-center.htm?catId=112643"
    ]
   ],
   [
@@ -1560,16 +1685,6 @@
    [
     "Bosch",
     "https://www.bosch-mobility.com/en/solutions/powertrain/battery-electric/eaxle/"
-   ]
-  ],
-  [
-   [
-    "Bosch",
-    "https://www.bosch-mobility.com/en/solutions/actuators/pressure-or-flow-activated-direct-electric-shift-control/"
-   ],
-   [
-    "Bosch",
-    "https://www.bosch-mobility.com/en/solutions/transmission-technology/pressure-or-flow-activated-direct-electric-shift-control/"
    ]
   ]
  ]

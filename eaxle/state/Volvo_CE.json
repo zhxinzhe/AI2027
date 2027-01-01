@@ -9,8 +9,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "First excavator from Volvo CE’s new U.S. assembly line goes to work for North Carolina contractor",
    "published": null,
@@ -27,8 +27,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "How Volvo CE develops and tests construction machines for the real world",
    "published": null,
@@ -45,8 +45,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Lower Thames Crossing becomes world’s first project to deploy Volvo A40 Electric",
    "published": null,
@@ -69,8 +69,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Press Contacts",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "dd2009ca571237f89dedc9c02b64e6b911d6c0ab34bb37a631820529efc3dba3",
+   "last_success": "2027-01-01"
   },
   "https://www.volvoce.com/global/en/news-and-events/events-and-trade-shows/online-launch-show-new-generation-wheel-loaders/": {
    "title": "",
@@ -78,8 +87,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Online launch show – New generation wheel loaders",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "972bb7793265f3cac413ca5237c409bd721d5aa8745468b4244c59b991c0df61",
+   "last_success": "2027-01-01"
   },
   "https://www.volvoce.com/global/en/news-and-events/events-and-trade-shows/volvo-masters/": {
    "title": "",
@@ -87,8 +105,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Volvo CE Masters - The Battle of Skills!",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "93f6268bed85916c00cf81ea2f27799df3e8dc8920746b147f77825692455005",
+   "last_success": "2027-01-01"
   },
   "https://www.volvoce.com/global/en/news-and-events/events-and-trade-shows/digital-launch-event-built-for-the-wild/": {
    "title": "",
@@ -96,7 +123,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.volvoce.com/-/media/web2/03-global-site/news-and-events/news-and-stories/2026/first-us-assembled-excavator/first-us-assembled-excavator-final.pdf?v=sQeDPw": {
@@ -105,7 +132,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.volvoce.com/-/media/web2/03-global-site/news-and-events/news-and-stories/2026/volvo-ce-and-lower-thames-crossing/volvo-ce-ltc-final.pdf?v=H4uCPw": {
    "title": "Volvo CE and Lower Thames Crossing  (PDF, 3.5MB)",
@@ -113,7 +141,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   }
  }
 }

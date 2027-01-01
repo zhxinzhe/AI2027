@@ -9,8 +9,8 @@
    "date": "2026-03-25",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "What Is Yutong EV Long-Life Tech?_Product-Yutong",
    "published": null,
@@ -36,8 +36,8 @@
    "date": "2026-02-09",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Yutong left-hand drive diesel coach T12 debuts: superior reliability for premium travel_Product-Yutong",
    "published": null,
@@ -59,8 +59,8 @@
    "date": "2026-01-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Yutong V6 van, The Professional van That Conquers the Blizzard, Wins Global Customers' Trust and Delivers Better Operation_Product-Yutong",
    "published": null,
@@ -80,8 +80,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "E-Bus",
    "published": null,
@@ -106,8 +106,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "E-Coach",
    "published": null,
@@ -132,8 +132,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "City Bus",
    "published": null,
@@ -150,8 +150,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Coach",
    "published": null,
@@ -168,8 +168,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Apron bus",
    "published": null,
@@ -186,8 +186,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Specialty Vehicles",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "df2d49875d8b741af94a82a6da332a627135b0fd94a623f1aa02fb959edc8fe5",
+   "last_success": "2027-01-01"
   },
   "https://en.yutong.com/products/T14Left.shtml": {
    "title": "",
@@ -195,8 +204,21 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "premium tourism coach",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "350 kW",
+    "2,500 N·m",
+    "20%"
+   ],
+   "topic": false,
+   "digest": "e80b0e8aab7b239efe54b1041691df6a7da4b0b2a6ccc8b0a6485103863b2e3a",
+   "last_success": "2027-01-01"
   },
   "https://en.yutong.com/products/IC12E_2026.shtml": {
    "title": "",
@@ -204,8 +226,20 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "High Standard Battery Electric Intercity Bus",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "3,800 N·m",
+    "20%"
+   ],
+   "topic": false,
+   "digest": "b30ad63983ae796115c4ce90ee14f60b64f1ff003445063f761cd3241e4bd7b2",
+   "last_success": "2027-01-01"
   },
   "https://en.yutong.com/products/H10.shtml": {
    "title": "",
@@ -213,8 +247,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Yutong H10 10m Hybrid City Bus",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "10%"
+   ],
+   "topic": false,
+   "digest": "fd010e7290c742dad0865f1a0475bdd8664a7e9c4208b003b5c8908a5b0c3f8d",
+   "last_success": "2027-01-01"
   },
   "https://en.yutong.com/products/T12.shtml": {
    "title": "",
@@ -222,8 +267,23 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Premium Tourist Coach Redefining Efficiency & Comfort",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "80%",
+    "85%",
+    "15%",
+    "330kW",
+    "2300Nm"
+   ],
+   "topic": false,
+   "digest": "e2a25928051d48efd28bf9ec481647ad95561576cbd80d7d1e934c96e67f32b2",
+   "last_success": "2027-01-01"
   },
   "https://en.yutong.com/products/C12PRO.shtml": {
    "title": "Read More",
@@ -231,7 +291,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://en.yutong.com/products/T14.shtml": {
@@ -240,7 +300,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://en.yutong.com/products/U12.shtml": {
@@ -249,7 +309,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://en.yutong.com/products/E7S.shtml": {
@@ -258,7 +318,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://en.yutong.com/products/T12E.shtml": {
@@ -267,7 +327,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://en.yutong.com/products/C13E.shtml": {
@@ -276,7 +336,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://en.yutong.com/products/T15E.shtml": {
@@ -285,7 +345,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://en.yutong.com/products/ZK6890HG.shtml": {
@@ -294,7 +354,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://en.yutong.com/products/AB14E.shtml": {
@@ -303,7 +363,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://en.yutong.com/products/AB14.shtml": {
@@ -312,7 +372,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://en.yutong.com/pressmedia/news/2137448499090952192.shtml": {
@@ -321,8 +381,17 @@
    "date": "2026-12-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Media Voices |Yutong's DMT Hybrid Fuel Efficiency in Real-World Urban Operations_Yutong News-Yutong",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "4cee71e20dce56198712151b8080db024d0562a088b21553f01ad7f0dfbde6dc",
+   "last_success": "2027-01-01"
   },
   "https://en.yutong.com/pressmedia/news/2130942354457235456.shtml": {
    "title": "News December 10, 2026 Strengthening Service Capabilities: Yutong Enhances Overseas Operational Support",
@@ -330,8 +399,17 @@
    "date": "2026-12-10",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Strengthening Service Capabilities: Yutong Enhances Overseas Operational Support_Yutong News-Yutong",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a93e7533c7412cbb34524db18eddf81f7d3062570b24bdcd8f31716db21d9fee",
+   "last_success": "2027-01-01"
   },
   "https://en.yutong.com/pressmedia/news/2129030381687672832.shtml": {
    "title": "News December 04, 2026 One Bus, One Tree | Planting Green Hope Together with Global Partners",
@@ -339,8 +417,17 @@
    "date": "2026-12-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "One Bus, One Tree | Planting Green Hope Together with Global Partners_Yutong News-Yutong",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d1193a29d269b42135816fa71be683fad62da6793bff37cb662403111885f357",
+   "last_success": "2027-01-01"
   }
  }
 }

@@ -1,0 +1,621 @@
+{
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "seen": {
+  "https://zerontruck.com/explore/?type=1": {
+   "title": "",
+   "source": "https://www.zerontruck.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "核心技术-零一汽车-开创运输机器人新时代",
+   "published": null,
+   "review_tags": [
+    "central"
+   ],
+   "models": [
+    "矩石"
+   ],
+   "values": [
+    "30 %",
+    "48700 N·m",
+    "37.1 %",
+    "94 %",
+    "100 kg",
+    "70 %",
+    "70%",
+    "50 %",
+    "50%",
+    "90 %",
+    "90%",
+    "62 kg",
+    "43 %",
+    "18 %"
+   ],
+   "topic": true,
+   "digest": "eb057df47344517f4da203e35dc27593a9b8b35ee51d8682230653882fdd1314",
+   "last_success": "2027-01-01"
+  },
+  "https://www.zerontruck.com/jingzhe/": {
+   "title": "",
+   "source": "https://www.zerontruck.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "惊蛰-零一汽车-开创运输机器人新时代",
+   "published": null,
+   "review_tags": [
+    "regen",
+    "integrated"
+   ],
+   "models": [
+    "惊蛰",
+    "矩石"
+   ],
+   "values": [
+    "1吨",
+    "37.1%",
+    "25%",
+    "60%",
+    "20%",
+    "80%"
+   ],
+   "topic": true,
+   "digest": "b46feef6009a453fb5bbc2374694c460481751643b8b505cd5cb67073a2a60b0",
+   "last_success": "2027-01-01"
+  },
+  "https://www.zerontruck.com/explore/?type=1": {
+   "title": "Matrix矩石智能集成电驱系统 行业首发的高集成四合一电驱桥 了解详情>",
+   "source": "https://www.zerontruck.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "核心技术-零一汽车-开创运输机器人新时代",
+   "published": null,
+   "review_tags": [
+    "central"
+   ],
+   "models": [
+    "矩石"
+   ],
+   "values": [
+    "30 %",
+    "48700 N·m",
+    "37.1 %",
+    "94 %",
+    "100 kg",
+    "70 %",
+    "70%",
+    "50 %",
+    "50%",
+    "90 %",
+    "90%",
+    "62 kg",
+    "43 %",
+    "18 %"
+   ],
+   "topic": true,
+   "digest": "eb057df47344517f4da203e35dc27593a9b8b35ee51d8682230653882fdd1314",
+   "last_success": "2027-01-01"
+  },
+  "https://zerontruck.com/about/": {
+   "title": "",
+   "source": "https://www.zerontruck.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "关于零一-零一汽车-开创运输机器人新时代",
+   "published": null,
+   "review_tags": [],
+   "models": [
+    "惊蛰",
+    "矩石"
+   ],
+   "values": [
+    "334.6%"
+   ],
+   "topic": true,
+   "digest": "bfe89db5700aa088960e35e5ece9109bfeb726cd36f1324a016eaf3983085b48",
+   "last_success": "2027-01-01"
+  },
+  "https://www.zerontruck.com/xiaoman/": {
+   "title": "小满",
+   "source": "https://www.zerontruck.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "小满-零一汽车-开创运输机器人新时代",
+   "published": null,
+   "review_tags": [
+    "central",
+    "regen",
+    "integrated"
+   ],
+   "models": [
+    "矩石"
+   ],
+   "values": [
+    "1吨",
+    "94%",
+    "30%",
+    "60%",
+    "20%",
+    "80%"
+   ],
+   "topic": true,
+   "digest": "ffb78fdc9d092c5448f4b5cff1e00f317ff70ad06c31069dc8be4dc556712461",
+   "last_success": "2027-01-01"
+  },
+  "https://www.zerontruck.com/explore/": {
+   "title": "核心技术",
+   "source": "https://www.zerontruck.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "核心技术-零一汽车-开创运输机器人新时代",
+   "published": null,
+   "review_tags": [
+    "central"
+   ],
+   "models": [
+    "矩石"
+   ],
+   "values": [
+    "30 %",
+    "48700 N·m",
+    "37.1 %",
+    "94 %",
+    "100 kg",
+    "70 %",
+    "70%",
+    "50 %",
+    "50%",
+    "90 %",
+    "90%",
+    "62 kg",
+    "43 %",
+    "18 %"
+   ],
+   "topic": true,
+   "digest": "eb057df47344517f4da203e35dc27593a9b8b35ee51d8682230653882fdd1314",
+   "last_success": "2027-01-01"
+  },
+  "https://www.zerontruck.com/explore/?type=2": {
+   "title": "整车五合一热管理系统 行业首创的三源热泵技术 了解详情>",
+   "source": "https://www.zerontruck.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "核心技术-零一汽车-开创运输机器人新时代",
+   "published": null,
+   "review_tags": [
+    "central"
+   ],
+   "models": [
+    "矩石"
+   ],
+   "values": [
+    "30 %",
+    "48700 N·m",
+    "37.1 %",
+    "94 %",
+    "100 kg",
+    "70 %",
+    "70%",
+    "50 %",
+    "50%",
+    "90 %",
+    "90%",
+    "62 kg",
+    "43 %",
+    "18 %"
+   ],
+   "topic": true,
+   "digest": "eb057df47344517f4da203e35dc27593a9b8b35ee51d8682230653882fdd1314",
+   "last_success": "2027-01-01"
+  },
+  "https://www.zerontruck.com/mediareport/811.html": {
+   "title": "2026-11-09 一辆新能源重卡，怎样才算“好”？",
+   "source": "https://www.zerontruck.com/",
+   "date": "2026-11-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "一辆新能源重卡，怎样才算“好”？",
+   "published": "2026-11-09",
+   "review_tags": [
+    "integrated"
+   ],
+   "models": [
+    "惊蛰",
+    "惊蛰雷震子S"
+   ],
+   "values": [
+    "780kW",
+    "9.5吨",
+    "11吨"
+   ],
+   "topic": true,
+   "digest": "6d570b219116854968cebbf8a7112b04a3bc8d744bd7482e7baac24193af036c",
+   "last_success": "2027-01-01"
+  },
+  "https://www.zerontruck.com/mediareport/810.html": {
+   "title": "2026-11-09 48.5万起 零一惊蛰雷震子S上市并首批交付 为何备受客户信赖？",
+   "source": "https://www.zerontruck.com/",
+   "date": "2026-11-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "48.5万起 零一惊蛰雷震子S上市并首批交付 为何备受客户信赖？",
+   "published": "2026-11-09",
+   "review_tags": [
+    "central",
+    "integrated"
+   ],
+   "models": [
+    "惊蛰雷震子S",
+    "惊蛰"
+   ],
+   "values": [
+    "64%",
+    "9吨",
+    "94%",
+    "780千瓦",
+    "5600rpm",
+    "15%",
+    "90%"
+   ],
+   "topic": true,
+   "digest": "bc069150a2ed466fc0804d8b00fea3de30994a52f1b4dc261c34a0ef4c86e17e",
+   "last_success": "2027-01-01"
+  },
+  "https://www.zerontruck.com/mediareport/809.html": {
+   "title": "2026-11-09 手握1061马力却不玩噱头 零一惊蛰雷震子S的“取舍”",
+   "source": "https://www.zerontruck.com/",
+   "date": "2026-11-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "手握1061马力却不玩噱头 零一惊蛰雷震子S的“取舍”",
+   "published": "2026-11-09",
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [
+    "惊蛰雷震子S",
+    "惊蛰"
+   ],
+   "values": [
+    "780千瓦",
+    "90%"
+   ],
+   "topic": true,
+   "digest": "fb17cfc52ec7bf6933a7f3c9c9ca088d392872e144a02eaf34b933aeb88172b4",
+   "last_success": "2027-01-01"
+  },
+  "https://www.zerontruck.com/mediareport/681.html": {
+   "title": "2025-12-09 登陆 CCTV！零一汽车亮相央视黄金时段专题报道！",
+   "source": "https://www.zerontruck.com/",
+   "date": "2025-12-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "登陆 CCTV！零一汽车亮相央视黄金时段专题报道！",
+   "published": "2025-12-09",
+   "review_tags": [],
+   "models": [
+    "惊蛰",
+    "矩石",
+    "惊蛰雷震子",
+    "小满好运来",
+    "惊蛰雷震子S"
+   ],
+   "values": [
+    "94%",
+    "95%",
+    "20%",
+    "80%",
+    "70%"
+   ],
+   "topic": true,
+   "digest": "5230e7b94cfb1def0261bf84438f6472cc9566344d3a6d83a19864df9053d77e",
+   "last_success": "2027-01-01"
+  },
+  "https://www.zerontruck.com/mediareport/680.html": {
+   "title": "2025-12-09 智联世界 驾驭未来！零一汽车携 “ZSD” 智驾科技亮相第七届全球智能驾驶大会",
+   "source": "https://www.zerontruck.com/",
+   "date": "2025-12-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "智联世界 驾驭未来！零一汽车携 “ZSD” 智驾科技亮相第七届全球智能驾驶大会",
+   "published": "2025-12-09",
+   "review_tags": [],
+   "models": [
+    "惊蛰",
+    "矩石",
+    "小满好运来",
+    "惊蛰雷震子"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "506f4b3801eeff79931957901520dac8da97762702117c57ec641a907b45421d",
+   "last_success": "2027-01-01"
+  },
+  "https://www.zerontruck.com/mediareport/679.html": {
+   "title": "2025-12-09 星耀启程，共驭未来！零一汽车焦作生态体验中心盛大启幕",
+   "source": "https://www.zerontruck.com/",
+   "date": "2025-12-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/678.html": {
+   "title": "2025-11-20 零一智卡“惊蛰雷震子”震撼发布，电桥专家创领智运新篇章",
+   "source": "https://www.zerontruck.com/",
+   "date": "2025-11-20",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/677.html": {
+   "title": "2025-11-20 零一汽车云南交付中心盛大开业！",
+   "source": "https://www.zerontruck.com/",
+   "date": "2025-11-20",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/676.html": {
+   "title": "2025-09-24 零一汽车广东联省城生态店盛大开业 “小满好运来”华南重磅上市",
+   "source": "https://www.zerontruck.com/",
+   "date": "2025-09-24",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/675.html": {
+   "title": "“服务零距离 故障不过夜” 零一汽车盖章承诺！ 2025-09-24",
+   "source": "https://www.zerontruck.com/mediareport_2/",
+   "date": "2025-09-24",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/674.html": {
+   "title": "山河壮阔阅荣光，零一同心向家国 2025-09-04",
+   "source": "https://www.zerontruck.com/mediareport_2/",
+   "date": "2025-09-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/673.html": {
+   "title": "零一智卡小满好运来正式发布，电桥专家亮出新能源重卡新名片 2025-09-03",
+   "source": "https://www.zerontruck.com/mediareport_2/",
+   "date": "2025-09-03",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/672.html": {
+   "title": "零一汽车与特来电达成战略合作丨共筑新能源重卡与充电生态新格局 2025-05-21",
+   "source": "https://www.zerontruck.com/mediareport_2/",
+   "date": "2025-05-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/671.html": {
+   "title": "服务零距离|助客户创富无忧，零一汽车主动关怀在身边 2025-05-16",
+   "source": "https://www.zerontruck.com/mediareport_2/",
+   "date": "2025-05-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/670.html": {
+   "title": "顶尖学府深度赋能！零一汽车携手浙大ZIBS共探全球化新征程 2025-05-03",
+   "source": "https://www.zerontruck.com/mediareport_2/",
+   "date": "2025-05-03",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/668.html": {
+   "title": "太仓市人大常委会调研零一汽车：独角兽企业领跑新能源智能重卡新赛道 2025-04-29",
+   "source": "https://www.zerontruck.com/mediareport_2/",
+   "date": "2025-04-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/667.html": {
+   "title": "闪亮百城·上海站 | 零一智卡交车仪式暨产品推介活动圆满落幕 2025-04-28",
+   "source": "https://www.zerontruck.com/mediareport_2/",
+   "date": "2025-04-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/669.html": {
+   "title": "百年技术领导者与国产新锐的强强对话：共绘电动重卡技术新蓝图 2025-04-25",
+   "source": "https://www.zerontruck.com/mediareport_2/",
+   "date": "2025-04-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/666.html": {
+   "title": "零一汽车荣膺「福布斯中国投资价值初创企业100」：以创新科技引领新能源重卡未来 2025-04-11",
+   "source": "https://www.zerontruck.com/mediareport_3/",
+   "date": "2025-04-11",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/665.html": {
+   "title": "全栈自研成果首发+智驾全球战略 | 零一汽车开启“运输机器人”新时代！ 2025-03-27",
+   "source": "https://www.zerontruck.com/mediareport_3/",
+   "date": "2025-03-27",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/664.html": {
+   "title": "2025 自动驾驶峰会：零一汽车端到端 + 大模型引领行业变革 2025-01-18",
+   "source": "https://www.zerontruck.com/mediareport_3/",
+   "date": "2025-01-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/662.html": {
+   "title": "追加订单！零一汽车完成二次交付!客户满意度再创新高！ 2024-11-21",
+   "source": "https://www.zerontruck.com/mediareport_3/",
+   "date": "2024-11-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/663.html": {
+   "title": "首次亮相进博会！出席电动汽车百人会沙龙！入选胡润U35中国创业先锋榜 2024-11-19",
+   "source": "https://www.zerontruck.com/mediareport_3/",
+   "date": "2024-11-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/661.html": {
+   "title": "零一豫南总经销店盛大开幕！零一汽车开放全国经销商报名 2024-08-26",
+   "source": "https://www.zerontruck.com/mediareport_3/",
+   "date": "2024-08-26",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/660.html": {
+   "title": "零一汽车，邀您一同品鉴新能源重卡美学 2024-08-14",
+   "source": "https://www.zerontruck.com/mediareport_3/",
+   "date": "2024-08-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/659.html": {
+   "title": "持续交付！零一汽车两周签约150台，华南与西南绿色物流的新能源重卡领跑者 2024-07-06",
+   "source": "https://www.zerontruck.com/mediareport_3/",
+   "date": "2024-07-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/658.html": {
+   "title": "零一汽车领跑西南：50台新能源重卡签约，首批交车仪式盛大举行 2024-07-01",
+   "source": "https://www.zerontruck.com/mediareport_3/",
+   "date": "2024-07-01",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/657.html": {
+   "title": "零一汽车获近亿元A1轮融资，强势推进新能源智能重卡技术飞跃 2024-06-25",
+   "source": "https://www.zerontruck.com/mediareport_4/",
+   "date": "2024-06-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/655.html": {
+   "title": "正反馈的良性循环才是自动驾驶规模化落地的最优途径丨发布会演讲集锦 黄泽铧篇 2024-05-30",
+   "source": "https://www.zerontruck.com/mediareport_4/",
+   "date": "2024-05-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/654.html": {
+   "title": "在新能源和智能化这个新兴行业里抓住商用车百年之大变局丨发布会演讲集锦 张红松篇 2024-05-28",
+   "source": "https://www.zerontruck.com/mediareport_4/",
+   "date": "2024-05-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/656.html": {
+   "title": "零一汽车战略发布会暨太仓总部启用仪式举行，打造新能源重卡“造车新势力” 2024-05-22",
+   "source": "https://www.zerontruck.com/mediareport_4/",
+   "date": "2024-05-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  },
+  "https://www.zerontruck.com/mediareport/653.html": {
+   "title": "零一汽车，焕新启程 2024-02-18",
+   "source": "https://www.zerontruck.com/mediareport_4/",
+   "date": "2024-02-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "pending"
+  }
+ }
+}

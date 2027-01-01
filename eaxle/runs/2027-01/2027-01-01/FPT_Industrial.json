@@ -5,11 +5,10 @@
  "topic_pages": 1,
  "sections": 5,
  "candidates": 7,
- "parsed": 7,
+ "parsed": 9,
  "issues": [],
  "checks": {
-  "parsed": 7,
-  "pending": 2
+  "parsed": 9
  },
  "day": "2027-01-01",
  "gap": 0,
@@ -37,7 +36,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "reference_baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "eAX 375-R",
@@ -59,7 +58,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "FPT Powers Italyure Yachts | FPT",
@@ -78,7 +77,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Marine Conservation & Vessel Technology  | FPT",
@@ -97,7 +96,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "FPT ENGINES TRIUMPH AT DAKAR 2026",
@@ -116,7 +115,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Marine Ecosystem Restoration Mediterranean | FPT",
@@ -138,7 +137,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "WHERE INNOVATION MEETS DESIGN",
@@ -151,13 +150,75 @@
    "last_success": "2027-01-01"
   },
   {
+   "url": "https://www.fptindustrial.com/-/media/FPT/Corporate-Governance/Quality-Policy/MQ_ed_15_Quality_Policy.pdf?rev=0e8100af19604bb59ec46d5fef49c3c7",
+   "title": "DISCOVER MORE",
+   "source": "https://www.fptindustrial.com/en/media/corporate-governance/governance",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "602d73653c712838d6896d56bdfea6465ba7d3cbbd5262bd627dbcb5f52ce508",
+    "pages": 1,
+    "hashes": [
+     "233ebdf8b72e5c07c5de8719f63b6b03f6bf426a1c5f3538d1806a0dc72a7f3f"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [
+    "regen"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "22a919bd6e2759f7797a0aa082625acd5736e407bb8b04312ac40c0f5ff10844",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.fptindustrial.com/-/media/FPT/Corporate-Governance/FPT_CRA-CVD_Policy.pdf?rev=0e64db4033d3432381bc04c4d82423c8",
+   "title": "CLICK HERE",
+   "source": "https://www.fptindustrial.com/en/media/corporate-governance/governance",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "b8d66f24a5ce1d32aa97b3b99ebaf66f624050ae75c2298924450e39d2d58423",
+    "pages": 5,
+    "hashes": [
+     "2662d3fc662af2069b907da9d14b91b68a40ce7f321de25852d68d8842ab2f63",
+     "ef14987cb17ac34fd4dc1f4f541a93c7d9697d32384a176270b0d1d88fe9ff82",
+     "68f4ff9b79fbf71001940d5e3f2046cafa1520adbc3e4780ea3f131a313961f4",
+     "a0d58b0674c2c1bed331d4c8e7f36b3b9c30dc568f4919d3a178538ec39e531e",
+     "9935eba850cfd7188d69f9851376bd3c935d61ff1017390386ed8f7de64df799"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d31be072f02f69f920c478faef40fb3859aca37ba3fc7ef8107a0a1a86c1c2b6",
+   "last_success": "2027-01-01"
+  },
+  {
    "url": "https://www.fptindustrial.com/en/media/corporate-governance/governance",
    "title": "CYBERSECURITY RESILIENCE ACT (CRA)",
    "source": "https://www.fptindustrial.com/en/",
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "GOVERNANCE",
@@ -168,24 +229,6 @@
    "topic": false,
    "digest": "a9c5a9386d2697de4ce88d903b98723a3402c9e7adc1b413ff6c863f52d564ed",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.fptindustrial.com/-/media/FPT/Corporate-Governance/Quality-Policy/MQ_ed_15_Quality_Policy.pdf?rev=0e8100af19604bb59ec46d5fef49c3c7",
-   "title": "DISCOVER MORE",
-   "source": "https://www.fptindustrial.com/en/media/corporate-governance/governance",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
-  },
-  {
-   "url": "https://www.fptindustrial.com/-/media/FPT/Corporate-Governance/FPT_CRA-CVD_Policy.pdf?rev=0e64db4033d3432381bc04c4d82423c8",
-   "title": "CLICK HERE",
-   "source": "https://www.fptindustrial.com/en/media/corporate-governance/governance",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
   }
  ]
 }

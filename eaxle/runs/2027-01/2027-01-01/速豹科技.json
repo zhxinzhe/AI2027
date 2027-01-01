@@ -1,0 +1,147 @@
+{
+ "name": "速豹科技",
+ "group": "国内配套",
+ "priority": "focus",
+ "topic_pages": 1,
+ "sections": 2,
+ "candidates": 6,
+ "parsed": 5,
+ "issues": [],
+ "checks": {
+  "parsed": 5,
+  "short_body": 1
+ },
+ "day": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-01",
+ "entries": [
+  "https://www.superpanther.com/",
+  "https://www.superpanther.com/column103"
+ ],
+ "checked": [
+  "https://www.superpanther.com/",
+  "https://www.superpanther.com/column103"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.superpanther.com/page115",
+   "title": "",
+   "source": "https://www.superpanther.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "reference_baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "四大核心技术-福建速豹动力科技有限公司",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "900V",
+    "1吨"
+   ],
+   "topic": true,
+   "digest": "3077119fc2eed7f82fce637a5b4aae751f3b298163b6e7e52701dd6b01cbf02a",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.superpanther.com/page116",
+   "title": "了解速豹",
+   "source": "https://www.superpanther.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "关于我们-福建速豹动力科技有限公司",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "900V"
+   ],
+   "topic": false,
+   "digest": "246375e840592c27e5992d0aa806da088889818b1a3a7fabbd71d5da4aa32247",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.superpanther.com/page103",
+   "title": "媒体中心",
+   "source": "https://www.superpanther.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
+  },
+  {
+   "url": "https://www.superpanther.com/page98",
+   "title": "图片",
+   "source": "https://www.superpanther.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "图片-福建速豹动力科技有限公司",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "900V"
+   ],
+   "topic": false,
+   "digest": "ee6c2537b211c73eb12f05467f1d721aac66bd3dd22547964ab4994c37fe50c6",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.superpanther.com/page143",
+   "title": "隐私政策",
+   "source": "https://www.superpanther.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "隐私政策-福建速豹动力科技有限公司",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "900V"
+   ],
+   "topic": false,
+   "digest": "3cc0c90ecebb261f5652f8f3d1b511623af6dc747949fcdbc7ecaa0e4501c473",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.superpanther.com/page144",
+   "title": "用户协议",
+   "source": "https://www.superpanther.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "baseline",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "用户协议-福建速豹动力科技有限公司",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "900V"
+   ],
+   "topic": false,
+   "digest": "6656e764c1445ac31620784dd7c5975505d27d618ca2cb9fd114504c20dbdde2",
+   "last_success": "2027-01-01"
+  }
+ ]
+}

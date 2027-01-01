@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "reference_baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "EPOWER: THE POWER AXLE.",
@@ -33,8 +33,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Intelligent running gears from BPW",
    "published": null,
@@ -53,8 +53,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Rigid Axles",
    "published": null,
@@ -75,8 +75,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Steering axles",
    "published": null,
@@ -95,8 +95,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Air suspension",
    "published": null,
@@ -117,8 +117,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Mechanical suspension",
    "published": null,
@@ -135,8 +135,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "You have the idea, we have the appropriate components.",
    "published": null,
@@ -156,8 +156,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "ACTIVE REVERSE CONTROL: MASTER OF MANOEUVRING.",
    "published": null,
@@ -176,8 +176,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BPW AirSave: Always under the right pressure.",
    "published": null,
@@ -197,8 +197,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "DRUM BRAKE ECO DRUM: THE COST BRAKE.",
    "published": null,
@@ -217,8 +217,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "ECO Meter",
    "published": null,
@@ -237,8 +237,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Wheelend",
    "published": null,
@@ -258,8 +258,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Strong connections: Landing gear and drawbar assemblies from BPW",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "be6365757a48d3dcd25b0af84fe72aa82daf328db25991a0ff39e9292daa0b7c",
+   "last_success": "2027-01-01"
   },
   "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/landing-gear": {
    "title": "Landing gear",
@@ -267,8 +278,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "LANDING GEAR",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b3b018b05af5e247b7b542178b1a5238a9eea708b969dc5aa7ef28c73b766a97",
+   "last_success": "2027-01-01"
   },
   "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/turntables": {
    "title": "Turntables",
@@ -276,8 +298,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BPW turntables have got the answer",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "7ca6f8e066500e7f55d2f64f4108287679ff352c17a207ba9a4b7f682272ddf0",
+   "last_success": "2027-01-01"
   },
   "https://www.bpw.de/en/products/fasteners-and-superstructure-technology": {
    "title": "Fasteners and superstructure technology",
@@ -285,8 +318,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Fasteners and superstructure technology from Hesterberg",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "851ceeb5559828fdeb6e5840a37d7f5a1b6bd0ded6753fc665024030947e5777",
+   "last_success": "2027-01-01"
   },
   "https://www.bpw.de/en/products/lighting-cable-systems": {
    "title": "Lighting & cable systems",
@@ -294,8 +336,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Lighting & cable systems from Ermax",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5809588cc73ea1b8b3a9862ec2a586d47a1959ee8ae635df14d469a3f1b38305",
+   "last_success": "2027-01-01"
   },
   "https://www.bpw.de/en/products/mud-wings-mudguards": {
    "title": "Mud wings & mudguards",
@@ -303,8 +356,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Plastic mud wings and mudguards from HBN",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0d30e24aa0de00e95e32f360e136a84dc23ed7e55134d99a95bf64bca2588bd7",
+   "last_success": "2027-01-01"
   },
   "https://www.bpw.de/en/products/services": {
    "title": "Services",
@@ -312,8 +376,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Services",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ceb590621cebc06fb4ea1cd40062fb656977cd8d63f892569670a2159eb6dad8",
+   "last_success": "2027-01-01"
   },
   "https://www.bpw.de/en/products/services/maintenance-contract": {
    "title": "Maintenance contract",
@@ -321,8 +394,20 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BPW maintenance contract: We keep your fleet mobile!",
+   "published": null,
+   "review_tags": [
+    "regen",
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b97b4ac985a6405dca8e06b5664c714ab4ef25330ff8af09ca8df5765693c6fb",
+   "last_success": "2027-01-01"
   },
   "https://www.bpw.de/en/products/services/engineering": {
    "title": "Engineering",
@@ -330,8 +415,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Engineering services to optimise your vehicle development",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "68d9ecfbc9972d984b43df10a647de0e16ce7486492f43e8a812a5613cbfce15",
+   "last_success": "2027-01-01"
   },
   "https://www.bpw.de/en/products/services/logistical-concepts": {
    "title": "Logistical concepts",
@@ -339,8 +433,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Logistics concepts for worldwide spare parts supply",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "120 kg"
+   ],
+   "topic": false,
+   "digest": "00191e1b9619b76871991ff644233d634cc6f2c959a42046bc384a3dbc2fdc8f",
+   "last_success": "2027-01-01"
   },
   "https://www.bpw.de/en/products/axle-running-gears/air-suspension/eco-air": {
    "title": "Jetzt informieren!",
@@ -348,8 +453,21 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BPW ECO Air: ONE FOR ALL.",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "27 kg"
+   ],
+   "topic": false,
+   "digest": "8eb3925d72d616c883b9b4d00bc9e12e112ee0c608c7bb2ed7826022898d42ab",
+   "last_success": "2027-01-01"
   },
   "https://www.bpw.de/en/products/axle-running-gears/air-suspension/airlight-ii": {
    "title": "discover now!",
@@ -357,7 +475,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.bpw.de/en/products/amortisation-calculator-airsave": {
@@ -366,7 +484,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.bpw.de/en/products/amortisation-calculator-maintenance-contract": {
@@ -375,7 +493,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.bpw.de/en/about-us/news-media/bpw-newsletter": {
@@ -384,7 +502,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.bpw.de/ueber-uns/news-media/bpw-newsletter": {
@@ -393,7 +511,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2025-ePower_Achse_ECOAir_Werkstatthandbuch_-WH-ePower_35642501d.pdf": {
@@ -402,7 +520,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2025-ePower_axle_ECOAir_Workshop_manual_WH-ePower_35652501e.pdf": {
    "title": "download",
@@ -410,7 +529,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.bpw.de/fileadmin/user_upload/PDF-Downloads/Technische-PDFs/Werkstatthandbcher/BPW-2025-Essieu_ePower_axle_ECOAir_Manuel_de_reparation_BPW_2025_fr_WH-ePower_35662501f.pdf": {
    "title": "download",
@@ -418,7 +538,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.bpw.de/fileadmin/user_upload/Produkte/Axleguide/Running_gears_for_commercial_vehicles_AxleGuide_BPW_2026_en_BPW-AG36052601e.pdf": {
    "title": "MORE ABOUT AXLEGUIDE",
@@ -426,7 +547,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/Erfassungsbogen_Ersatzachse-2_de-20230512-Formular.pdf": {
    "title": "download",
@@ -434,7 +556,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/Erfassungsbogen_Ersatzachse-2e-20230512-Formular.pdf": {
    "title": "download",
@@ -767,6 +890,238 @@
   "https://www.bpw.de/en/products/components-systems/fileadmin/user_upload/PDF-Downloads/Technische-PDFs/Einbauanleitung/Digitaler_ECOMETER_ECO_Plus_Bedienungs-_und_Montageanleitung_BPW_2014_def_EA-ECOMETER-EP-0400121240_V4_37011401.pdf": {
    "title": "download",
    "source": "https://www.bpw.de/en/products/components-systems/eco-meter",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-20234-Flyer_landing_gear-19622401e.pdf": {
+   "title": "Flyer",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/landing-gear",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-Stuetzvorrichtung-DE-2026.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/landing-gear",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW_SPT_Landing-gear-with-KTL-Surface_FLY_Product_Information_PDF_EN_2026_002__1_.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/landing-gear",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2024-Flyer-Deichselstuetze-219632401d.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/landing-gear",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/PDF-Downloads/Werbliche-Flyer/Deutsch/BPW-2024-Flyer-drawbar_supports-19642401e.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/landing-gear",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/PDF-Downloads/Technische-PDFs/Montage-%20und%20Bedienungsanleitungen/Stuetzvorrichtungen_Montage-_und_Bedienungsanleitung_BPW_2024_de_BA-SV_37442401d.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/landing-gear",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/PDF-Downloads/Technische-PDFs/Montage-%20und%20Bedienungsanleitungen/Landing_Gear_Installation_and_operating_instructions_BPW_2024_en_BA-SV_37452401e.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/landing-gear",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/PDF-Downloads/Technische-PDFs/Montage-%20und%20Bedienungsanleitungen/Bequilles_Instructions_de_montage_et_d_utilisation_BPW_2024_fr_BA-SV_37462401f.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/landing-gear",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/PDF-Downloads/Technische-PDFs/Montage-%20und%20Bedienungsanleitungen/Sollevatori_Telescopici_Montaggio_uso_e_manutenzione_BPW_2024_it_BA-SV_37512401i.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/landing-gear",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/PDF-Downloads/Technische-PDFs/Montage-%20und%20Bedienungsanleitungen/Opornye_ustroistva_INSTRUKCIJA_PO_MONTAZHU_I_EHKSPLUATACII_BPW_2024_ru_BA-SV_37212401r.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/landing-gear",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2024-FLY-turntables-en.pdf": {
+   "title": "BPW turntable brochure",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/turntables",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/fileadmin/user_upload/Service/Downloads/BPW-2024-FLY-Lenkkraenze-de.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/turntables",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/fileadmin/user_upload/PDF-Downloads/Werbliche-Flyer/Deutsch/BPW-2024-FLY-turntables-en.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/turntables",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/fileadmin/user_upload/PDF-Downloads/Technische-PDFs/Einbauanleitung/Lenkkraenze_Einbauanleitung_BPW_2024-36012401d.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/turntables",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/fileadmin/user_upload/PDF-Downloads/Technische-PDFs/Einbauanleitung/Installation_and_maintenance_instruction-Turntables_BPW_2024_BPW_2024_36022401e.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/turntables",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/fileadmin/user_upload/PDF-Downloads/Technische-PDFs/Einbauanleitung/Installation_and_maintenance_instruction-Turntables_BPW-2024-_36032401f.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/turntables",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/uploads/tx_szdownloadcenter/BPW_Lenkkraenze_News-72831402d-ECE-Verbindungseinrichtungen_01.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/turntables",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/fileadmin/user_upload/Themen/Nutzfahrzeuge/Verbindungseinrichtungen/Lenkkraenze/Downloads/BPW_Lenkkraenze_News-72841402e-ECE-Verbindungseinrichtungen.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/landing-gear-drawbar-assemblies/turntables",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/en/products/fileadmin/user_upload/Service/Downloads/2018_HBN-Produkt-Katalog_FINAL.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/mud-wings-mudguards",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/en/products/fileadmin/user_upload/PDF-Downloads/Werbliche-Flyer/Deutsch/2018_HBN-Product-Catalogue_FINAL.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/mud-wings-mudguards",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/en/products/fileadmin/data/downloads/Flyer_SPRAYFLEX_17861601_d.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/mud-wings-mudguards",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/en/products/uploads/tx_szdownloadcenter/Flyer_SPRAYFLEX_17871601_e.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/mud-wings-mudguards",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2023-Flyer_Wartungsvertrag_Leistungsuebersicht-en.pdf": {
+   "title": "Learn more",
+   "source": "https://www.bpw.de/en/products/services/maintenance-contract",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-DienstleistungenFZH-18671801e.pdf": {
+   "title": "Download now",
+   "source": "https://www.bpw.de/en/products/services/engineering",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/Luftfederung_BPW_Bro_DE_042021.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/axle-running-gears/air-suspension/eco-air",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/PDF-Downloads/Werbliche-Flyer/Deutsch/Luftfederung_BPW_EN_2021_BRO.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/axle-running-gears/air-suspension/eco-air",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/BPW_News/2019/BPW-News_74141901d_Serieneinfuehrung_der_neuen_ECO_Air.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/axle-running-gears/air-suspension/eco-air",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/uploads/tx_szdownloadcenter/BPW-News_74151901e_Serieneinfuehrung_der_neuen_ECO_Air.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/axle-running-gears/air-suspension/eco-air",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/BPW_News/2019/BPW-News_74231901d_Informationen_zur_neuen_TS2_und_ECO_Air.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/axle-running-gears/air-suspension/eco-air",
    "date": null,
    "first": "2027-01-01",
    "check": "pending",

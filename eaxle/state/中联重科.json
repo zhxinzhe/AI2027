@@ -9,8 +9,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "微端资讯_新闻中心_中联重科股份有限公司",
    "published": null,
@@ -27,8 +27,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "农业机械",
    "published": null,
@@ -45,8 +45,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "农业机械",
    "published": null,
@@ -63,8 +63,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "农业机械",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "100吨"
+   ],
+   "topic": false,
+   "digest": "ad94af4345306d9a96f3fff6f405983201c5171bb48bef942400aeeefaec7543",
+   "last_success": "2027-01-01"
   },
   "https://www.zoomlion.com/content/details329_88.html": {
    "title": "农业机具",
@@ -72,8 +83,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "农业机械",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "25f46c0283cbf340b1944ca1a927874a03276daf72acf4932b77f66df636909b",
+   "last_success": "2027-01-01"
   },
   "https://www.zoomlion.com/content/details332_99.html": {
    "title": "云梯消防车",
@@ -81,8 +101,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "应急设备",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "de4116a31bc22033866149d283e8da010f6afd3e8a69cad3013cd878d0f9caf6",
+   "last_success": "2027-01-01"
   },
   "https://www.zoomlion.com/content/details332_98.html": {
    "title": "登高平台消防车",
@@ -90,7 +119,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_97.html": {
@@ -99,7 +128,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_96.html": {
@@ -108,7 +137,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_94.html": {
@@ -117,7 +146,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_95.html": {
@@ -126,7 +155,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_93.html": {
@@ -135,7 +164,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_92.html": {
@@ -144,7 +173,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_23825.html": {
@@ -153,7 +182,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_23824.html": {
@@ -162,7 +191,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_23826.html": {
@@ -171,7 +200,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_23827.html": {
@@ -180,7 +209,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_29955.html": {
@@ -189,7 +218,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_29953.html": {
@@ -198,7 +227,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_29950.html": {
@@ -207,7 +236,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_29944.html": {
@@ -216,7 +245,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details332_29350.html": {
@@ -225,7 +254,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/news/insight.html": {
@@ -234,7 +263,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/news/industry.html": {
@@ -243,7 +272,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/news/trends.html": {
@@ -252,7 +281,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/news/special_index.html": {
@@ -261,7 +290,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/news/media.html": {
@@ -270,7 +299,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/news/video.html": {
@@ -279,7 +308,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/news/information.html": {
@@ -288,7 +317,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details17_34282.html": {
@@ -297,7 +326,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details18_33852.html": {
@@ -306,7 +335,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details16_33378.html": {
@@ -315,7 +344,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details90_2094.html": {
@@ -324,7 +353,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details90_2093.html": {
@@ -333,7 +362,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details90_2092.html": {
@@ -342,7 +371,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details18_34448.html": {
@@ -351,7 +380,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details18_34427.html": {
@@ -360,7 +389,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details18_34408.html": {
@@ -369,7 +398,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details18_34315.html": {
@@ -378,7 +407,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details18_34305.html": {
@@ -387,7 +416,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details26_34109.html": {
@@ -396,7 +425,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details26_23041.html": {
@@ -405,7 +434,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details26_23043.html": {
@@ -414,7 +443,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details26_4729.html": {
@@ -423,7 +452,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details26_4728.html": {
@@ -432,7 +461,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/content/details17_30989.html": {
@@ -441,7 +470,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.zoomlion.com/investor/release_policies.html": {
@@ -450,7 +479,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

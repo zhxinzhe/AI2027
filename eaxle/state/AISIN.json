@@ -9,7 +9,7 @@
    "date": "2022-11-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Test ride event for Aisin's new electrification technologies demonstrates how  ultra-compact eAxle revolutionizes vehicles",
@@ -31,8 +31,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "oversize",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01"
   },
   "https://www.aisin.com/en/news/2026/": {
@@ -41,8 +41,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "short_body",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "News",
    "published": "2026-12-04"
@@ -53,8 +53,11 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "known",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "News",
+   "published": "2026-12-04"
   },
   "https://www.aisin.com/en/news/2026/news_release/": {
    "title": "News Release",
@@ -62,8 +65,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "News",
+   "published": "2026-10-28",
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2a14465718b81b8f5da1eb76cc88c960d9db00c9a50373fa7a68533cdb574fe7",
+   "last_success": "2027-01-01"
   },
   "https://www.aisin.com/en/news/uploads/20261204_1610_en.pdf": {
    "title": "Dec. 4, 2026 IR Notice Concerning the Status of Stock Repurchases",
@@ -71,7 +83,7 @@
    "date": "2026-12-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20261105_1610_en.pdf": {
@@ -80,7 +92,7 @@
    "date": "2026-11-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010734.html": {
@@ -89,7 +101,7 @@
    "date": "2026-10-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010732.html": {
@@ -98,7 +110,7 @@
    "date": "2026-10-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20261006_1610_en.pdf": {
@@ -107,7 +119,7 @@
    "date": "2026-10-06",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010714.html": {
@@ -116,7 +128,7 @@
    "date": "2026-10-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260904_1610_en.pdf": {
@@ -125,7 +137,7 @@
    "date": "2026-09-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010694.html": {
@@ -134,7 +146,7 @@
    "date": "2026-08-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010689.html": {
@@ -143,7 +155,7 @@
    "date": "2026-08-17",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260806_1610_en.pdf": {
@@ -152,7 +164,7 @@
    "date": "2026-08-06",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010688.html": {
@@ -161,7 +173,7 @@
    "date": "2026-08-03",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010671.html": {
@@ -170,7 +182,7 @@
    "date": "2026-07-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260706_en.pdf": {
@@ -179,7 +191,7 @@
    "date": "2026-07-06",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260622_1630_En.pdf": {
@@ -188,7 +200,7 @@
    "date": "2026-06-22",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010660.html": {
@@ -197,7 +209,7 @@
    "date": "2026-06-19",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010659.html": {
@@ -206,7 +218,7 @@
    "date": "2026-06-19",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010650.html": {
@@ -215,7 +227,7 @@
    "date": "2026-06-11",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260604_e.pdf": {
@@ -224,7 +236,7 @@
    "date": "2026-06-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260602_e.pdf": {
@@ -233,7 +245,7 @@
    "date": "2026-06-02",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010638.html": {
@@ -242,7 +254,7 @@
    "date": "2026-05-26",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260520_en.pdf": {
@@ -251,7 +263,7 @@
    "date": "2026-05-20",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010630.html": {
@@ -260,7 +272,7 @@
    "date": "2026-05-20",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260511_en.pdf": {
@@ -269,7 +281,7 @@
    "date": "2026-05-11",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/202604284e.pdf": {
@@ -278,7 +290,7 @@
    "date": "2026-04-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/202604283e.pdf": {
@@ -287,7 +299,7 @@
    "date": "2026-04-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260428-2-e.pdf": {
@@ -296,7 +308,7 @@
    "date": "2026-04-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260428-1-e.pdf": {
@@ -305,7 +317,7 @@
    "date": "2026-04-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010574.html": {
@@ -314,7 +326,7 @@
    "date": "2026-04-22",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010573.html": {
@@ -323,7 +335,7 @@
    "date": "2026-04-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260406_en.pdf": {
@@ -332,7 +344,7 @@
    "date": "2026-04-06",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260306_en.pdf": {
@@ -341,7 +353,7 @@
    "date": "2026-03-06",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260305_en.pdf": {
@@ -350,7 +362,7 @@
    "date": "2026-03-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260302_en.pdf": {
@@ -359,7 +371,7 @@
    "date": "2026-03-02",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010529.html": {
@@ -368,7 +380,7 @@
    "date": "2026-02-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260225_en.pdf": {
@@ -377,7 +389,7 @@
    "date": "2026-02-25",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010523.html": {
@@ -386,7 +398,7 @@
    "date": "2026-02-25",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010522.html": {
@@ -395,7 +407,7 @@
    "date": "2026-02-25",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010517.html": {
@@ -404,7 +416,7 @@
    "date": "2026-02-24",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010512.html": {
@@ -413,7 +425,7 @@
    "date": "2026-02-19",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260205_en.pdf": {
@@ -422,7 +434,7 @@
    "date": "2026-02-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010484.html": {
@@ -431,7 +443,7 @@
    "date": "2026-02-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010482.html": {
@@ -440,7 +452,7 @@
    "date": "2026-02-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/2026011402en.pdf": {
@@ -449,7 +461,7 @@
    "date": "2026-01-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/2026011401en.pdf": {
@@ -458,7 +470,7 @@
    "date": "2026-01-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/uploads/20260109_en.pdf": {
@@ -467,7 +479,7 @@
    "date": "2026-01-09",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/news/2026/010457.html": {
@@ -476,7 +488,7 @@
    "date": "2026-01-06",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.aisin.com/en/aithink/innovation/blog/005821.html": {
@@ -485,7 +497,7 @@
    "date": "2023-01-20",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

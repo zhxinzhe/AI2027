@@ -9,8 +9,8 @@
    "date": "2026-09-23",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "SIAP invests in the future: new company canteen inaugurated as part of a major plant development programme",
    "published": "2026-09-23",
@@ -27,8 +27,8 @@
    "date": "2026-09-22",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "First Half 2026: Volumes and Profitability continue to Grow",
    "published": "2026-09-22",
@@ -52,8 +52,8 @@
    "date": "2026-12-02",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Carraro Cultura chapter six now online: “Words that become awareness in the workplace”",
    "published": "2026-12-02",
@@ -70,8 +70,17 @@
    "date": "2026-11-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Carraro wins the first prize at CONAI packaging awards",
+   "published": "2026-11-30",
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ba86a96f37d69536e68b2081ebd5e8e6cc5c598940a4444172cdf48eb833f695",
+   "last_success": "2027-01-01"
   },
   "https://www.carraro.com/storage/app/uploads/public/684/bfd/7c0/carraro_press_pack_en__684bfd7c08263955478980.pdf": {
    "title": "Carraro Press Pack EN 21 May 2026, 444.56 KB , pdf Download",
@@ -79,20 +88,85 @@
    "date": "2026-05-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "c840994ed4e8f3fe80e2303d13e2e9f476ed45ec20e64b33c30e0693299feec7",
+    "pages": 14,
+    "hashes": [
+     "2d07768c4b07d84f4749e9866d777026bbd67cdca4faf7ad5105359d37df9811",
+     "7c635d7477ee00068b3f7b5e9a7a83c976eae63c8d8062576a7734c7a7a6e887",
+     "538dc0ac87e86d9d235a42efed11693f913fdd5facab6e04483a7145f04052b3",
+     "ffd72994192b0a982d3979e22bb1d41d90456824149e14fda899f52606fde25e",
+     "6b64fbb31f41e6087c5b6148ecf5044d0d96116e7095dd100f98ee67318d9ca7",
+     "d40c09f1e7f74d67cb7568a32440f0d2aa9b0fe11b2cf2363c59c472f55dc856",
+     "3c34d3f546ec0975b7ab14144e6c56ed048517b5c540672a7656a8da374c96df",
+     "a29abe5ffafcd7984e617cb38e0f03194468c60760fee5fa1971f285d3fc6d01",
+     "74b79df7e771715e6930f1c8219c293456ca0090d9383ecb7383ea3276443122",
+     "6b6b404154819bed63a6d2708a9be7b55628df8fcf9168d9d1a436bec911b9e9",
+     "1c63c0918076f20341eaa88abf64a553223417942570750ab3cb447d4cf4e00a",
+     "afa4d5707306ac3abeb0b20793ff361d834b61fec01f2cdf5f4e2c1badc98e0d",
+     "926ff6a14b21c910b95ee0683d76de573835c553d44e51c874d855325a1e2bbe",
+     "ed6e2bc1ca0bb2ab9eb40a751ba71f102079d9d3400c79d3be65856c382909ca"
+    ],
+    "ocr": [
+     1
+    ],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "51%",
+    "31.2%"
+   ],
+   "topic": false,
+   "digest": "5dff1631261dc430bc4e9275536b9d5a5d3c89bf6aa0136f152033f28471aa71",
+   "last_success": "2027-01-01"
   },
   "https://www.carraro.com/storage/app/uploads/public/6ab/2a5/6d4/cs_230926_eng__6ab2a56d468af193163080.pdf": {
    "title": "Press Release 23.09.2026 22 September 2026, 284.27 KB , pdf Download",
    "source": "https://www.carraro.com/en/financial-data/press-news/post/siap-invests-future-new-company-canteen-inaugurated-part-major-plant-development-programme",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "66b349c8281def7ec163fffc89e330dfbe78c8fbea70a88d6e5ae04a53579d80",
+    "pages": 2,
+    "hashes": [
+     "87fa65a3f970236a82bb2690c427c44456bb75eac0ca8de8869fea8f16d59604",
+     "09e94fde052ec231cc4519f04c9bccde859e63d96b836acddf2d37e3fe82e2fb"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "9d1786e7f13f9ee60b57f92cd3a2197e79c0e37e2ade7d82501c3ceb39cc449f",
+   "last_success": "2027-01-01"
   },
   "https://www.carraro.com/storage/app/uploads/public/6ab/25f/7ea/cs_220926_eng__6ab25f7ea56bb066088806.pdf": {
    "title": "Press Release 22.09.2026 22 September 2026, 338.45 KB , pdf Download",
    "source": "https://www.carraro.com/en/financial-data/press-news/post/first-half-2026-volumes-and-profitability-continue-grow",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "known",
+   "reference": false
+  },
+  "https://www.carraro.com/storage/app/uploads/public/6b0/93e/fb1/cs_201126_eng__6b093efb1024c071613478.pdf": {
+   "title": "Press Release 27 November 2026, 119.63 KB , pdf Download",
+   "source": "https://www.carraro.com/en/media-news/news/post/carraro-wins-first-prize-conai-packaging-awards",
    "date": null,
    "first": "2027-01-01",
    "check": "pending",

@@ -9,8 +9,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Subscribe to press releases - DAF Trucks N.V.",
    "published": null,
@@ -27,8 +27,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "DAF Imagebank",
    "published": null,
@@ -45,8 +45,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "DAF Document Library",
    "published": null,
@@ -63,8 +63,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "DAF in Action Magazine",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "42d19d17aa1d0eaf0260815a1fc8372bb95caadb3f1c4c9e101b70e001ad7a55",
+   "last_success": "2027-01-01"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/paccar-financial-europe-25-years-of-dedicated-transport-finance": {
    "title": "12/1/2026\r\n                                            - Eindhoven PACCAR Financial Europe: 25 years of dedicated transport finance",
@@ -72,8 +81,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "PACCAR Financial Europe: 25 years of dedicated transport finance",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "422ce0f937b578bfad8056d53f4956f4d8ac410c8403abaa0d4b70827572211c",
+   "last_success": "2027-01-01"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/27-10-2026-paccar-achieves-excellent-quarterly-revenues-and-profits": {
    "title": "10/27/2026\r\n                                            - Bellevue, Washington PACCAR Achieves Excellent Quarterly Revenues and Profits",
@@ -81,8 +101,23 @@
    "date": "2026-10-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "PACCAR Achieves Excellent Quarterly Revenues and Profits",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "19%",
+    "44%",
+    "9.4%"
+   ],
+   "topic": false,
+   "digest": "0a3b9fe128e9b3cf1fc94c1dcf3c8dff85a7fa0c783d7c4b514c392944dc1c82",
+   "last_success": "2027-01-01"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/26-10-2026-daf-xdc-named-construction-truck-of-the-year-2027": {
    "title": "10/26/2026\r\n                                            - Eindhoven DAF XDC named ‘Construction Truck of the Year 2027’",
@@ -90,7 +125,7 @@
    "date": "2026-10-26",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/06-10-2026-daf-ergon-en-summa-winnen-ser-diversiteit-in-bedrijf-award": {
@@ -99,7 +134,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/01-10-2026-arla-foods-improves-its-transport-with-daf-xd-electric": {
@@ -108,7 +143,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/29-09-2026-daf-trucks-receives-order-for-131-vehicles-from-fedex": {
@@ -117,7 +152,7 @@
    "date": "2026-09-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/14-09-2026-daf-presents-a-full-suite-of-product-innovations-at-the-iaa-2026": {
@@ -126,7 +161,7 @@
    "date": "2026-09-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/27-08-2026-unique-daf-xd-electric-finds-a-typically-dutch-application": {
@@ -135,7 +170,7 @@
    "date": "2026-08-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/12-08-2026-einride-and-daf-partner-to-accelerate-scaleup-of-autonomous-electric-freight": {
@@ -144,7 +179,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/28-07-2026-paccar-increases-quarterly-revenues-and-profits": {
@@ -153,7 +188,7 @@
    "date": "2026-07-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.daf.com/en/news-and-media/daf-stories/daf-in-action-magazine/daf-in-action-magazine-01-2026": {
@@ -162,7 +197,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.daf.com/-/media/files/news-and-media/spreekbeurtpakket/daf-spreekbeurtpakket.pdf?rev=-1": {
@@ -171,7 +206,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.daf.com/-/media/files/document-library/brochures/dte/daf-transport-efficiency-dbr047-en-lr.pdf?hash=49996C24ECA421C63DADFC61ACBF9F91&rev=96eba211b1e94b898d33bf81f956c2de": {
@@ -180,7 +215,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.daf.com/-/media/files/document-library/brochures/truck-iq/daf-truckiq-en-lr-dbr046.pdf?h=1560&hash=2B7EB47C1932368FCB68CF3E0C72D883&rev=79ca82b6a2cc441ab21cd2b69c787064&w=2772": {
    "title": "Download",
@@ -188,7 +224,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.daf.com/-/media/files/news-and-media/daf-in-action-magazine/2026/daf-in-action-sept-2026-en-lr-def-10093.pdf?h=1560&hash=22BCD924638903A2BC64F79B30A36D28&rev=c5fda3adc6af49148d6c8217494d00ff&w=2772": {
    "title": "Download",
@@ -196,7 +233,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.daf.com/-/media/files/info/daf_brochure_daf-in-2025.pdf?h=900&hash=ADEE90DDA1DD7F6086B03B94C7EDC7FA&rev=846850f8f6e449848590b67508201eac&w=1600": {
    "title": "Download",
@@ -204,7 +242,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.daf.com/-/media/files/document-library/sales-actions/emerald/daf-limited-edition-emerald-brochure-a4-en-9551.pdf?h=756&hash=0A6BC2CAB41A9FBC2DCB8FF7E036E0D7&rev=cb4dbcee3282495eb2965c4a972e61b9&w=620": {
    "title": "Download",
@@ -212,7 +251,8 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.daf.com/-/media/files/document-library/brochures/ngd/daf-car-transporter-a4-en-infosheet.pdf?h=900&hash=459D3152750A1BFF99ABC3FB59B585C0&rev=8a2785c6411148079e07af4b10b666e3&w=1600": {
    "title": "Download",
@@ -329,6 +369,78 @@
   "https://www.daf.com/-/media/files/document-library/brochures/services/daf-services-brochure-dbr044-en.pdf?h=900&hash=8295384F93A8B6C817AB35CB441E4B9C&rev=85e837276a10421398a57452d38daa13&w=1600": {
    "title": "Download",
    "source": "https://www.daf.com/en/news-and-media/daf-document-library",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.daf.com/-/media/files/news-and-media/daf-in-action-magazine/2022-02/daf-in-action-02-2022-en-542830.pdf?rev=c677e0c8548b46c29624168d2ff5a31f": {
+   "title": "02 2022 Download",
+   "source": "https://www.daf.com/en/news-and-media/daf-stories/daf-in-action-magazine",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.daf.com/-/media/files/news-and-media/daf-in-action-magazine/2022-01/daf-in-action-fall-2021-en-536782-daf.pdf?rev=3ee5d264b8bb4a44bebc5d79c3fd37a8": {
+   "title": "01 2022 Download",
+   "source": "https://www.daf.com/en/news-and-media/daf-stories/daf-in-action-magazine",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.daf.com/-/media/files/news-and-media/daf-in-action-magazine/2021-01/daf-in-action-special-ngd-en-534486.pdf?rev=1a61543c408f414595f6966dd340922c": {
+   "title": "01 2021 Download",
+   "source": "https://www.daf.com/en/news-and-media/daf-stories/daf-in-action-magazine",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.daf.com/-/media/files/news-and-media/daf-in-action-magazine/2020-01/daf-dafinaction-2020-en.pdf?rev=f9cd289a43754a65b5d27006c510d177": {
+   "title": "01 2020 Download",
+   "source": "https://www.daf.com/en/news-and-media/daf-stories/daf-in-action-magazine",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.daf.com/-/media/files/news-and-media/daf-in-action-magazine/2019-02/daf-in-action-nov-2019-en-526009.pdf?rev=9f6f5805ed454ea6967f12f224df9214": {
+   "title": "02 2019 Download",
+   "source": "https://www.daf.com/en/news-and-media/daf-stories/daf-in-action-magazine",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.daf.com/-/media/files/news-and-media/daf-in-action-magazine/2019-01/daf-in-action-april-2019-en-spread-523496.pdf?rev=9722ed6d65ea4271965d04647e9898a5": {
+   "title": "01 2019 Download",
+   "source": "https://www.daf.com/en/news-and-media/daf-stories/daf-in-action-magazine",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.daf.com/-/media/files/news-and-media/daf-in-action-magazine/2018-02/daf-in-action-summer-2018-en-71083.pdf?rev=dc6cc490e9834cb9b31c85efb57e4e2c": {
+   "title": "02 2018 Download",
+   "source": "https://www.daf.com/en/news-and-media/daf-stories/daf-in-action-magazine",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.daf.com/-/media/files/news-and-media/daf-in-action-magazine/2018-01/daf-in-action-en-2018-01-70572-def.pdf?rev=762a9ecb768a4a6faa72f4eb520c68de": {
+   "title": "01 2018 Download",
+   "source": "https://www.daf.com/en/news-and-media/daf-stories/daf-in-action-magazine",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.daf.com/-/media/files/news-and-media/daf-in-action-magazine/2017-01/daf-in-action-juni-2017-69896-en.pdf?rev=d55bdfe5b6784bf3b240fe53c36a2338": {
+   "title": "01 2017 Download",
+   "source": "https://www.daf.com/en/news-and-media/daf-stories/daf-in-action-magazine",
    "date": null,
    "first": "2027-01-01",
    "check": "pending",

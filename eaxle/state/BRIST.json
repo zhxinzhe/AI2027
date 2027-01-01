@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "reference_baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Corner Drive e-Axle (eCOR)",
@@ -38,7 +38,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "HTTP_404",
    "attempt": "2027-01-01"
   },
@@ -48,7 +48,7 @@
    "date": "Wed, 06 Sep 2017 07:32:29 +0000",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "eCOR-225 LF : A Game Changer e-Axle for Value Added OEM Differentiation",
@@ -68,7 +68,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Rigid Front Suspension (RFS)",
@@ -95,7 +95,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Independent Front Suspension (IFS)",
@@ -126,7 +126,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Rigid Drive Axles (RDA or BRA)",
@@ -156,7 +156,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Independent Drive Suspension (IDS) | Optionally Steerable",
@@ -178,7 +178,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Electric Transmissions",
@@ -209,7 +209,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://bristaxle.com/wp-content/uploads/2025/12/BRIST_ISO-90012015.pdf": {
@@ -218,7 +218,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://bristaxle.com/wp-content/uploads/2025/12/BRIST_ISO-140012015.pdf": {
@@ -227,7 +227,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://bristaxle.com/wp-content/uploads/2025/12/BRIST_ISO-450012015.pdf": {
@@ -236,7 +236,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://bristaxle.com/independent-suspension-vs-rigid-axle-suspension/": {
@@ -245,7 +245,7 @@
    "date": "Thu, 04 Feb 2021 10:09:56 +0000",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://bristaxle.com/independent-front-suspension-and-independent-drive-axle-for-electric-bus/": {
@@ -254,7 +254,7 @@
    "date": "Wed, 06 Sep 2017 09:52:37 +0000",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://bristaxle.com/independent-front-suspension-and-inverted-portal-axle/": {
@@ -263,7 +263,7 @@
    "date": "Wed, 06 Sep 2017 07:09:06 +0000",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

@@ -1,0 +1,45 @@
+{
+ "name": "开沃汽车",
+ "group": "国内配套",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 1,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.skywellcorp.com/",
+   "render_sparse_or_dynamic"
+  ],
+  [
+   "https://www.skywellcorp.com/",
+   "no_links"
+  ]
+ ],
+ "checks": {
+  "short_body": 1
+ },
+ "day": "2027-01-01",
+ "gap": 1,
+ "last": null,
+ "entries": [
+  "https://www.skywellcorp.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.skywellcorp.com/vehicle",
+   "title": "",
+   "source": "https://www.skywellcorp.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "baseline",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "",
+   "published": null
+  }
+ ]
+}

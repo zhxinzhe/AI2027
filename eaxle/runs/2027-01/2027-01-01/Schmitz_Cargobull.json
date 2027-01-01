@@ -25,13 +25,57 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.cargobull.com/en/press/2026/2026-522-city-logistik",
+   "title": "Read more",
+   "source": "https://www.cargobull.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Schmitz Cargobull expands portfolio for city logistics: efficient vehicle solutions for inner-city distribution",
+   "published": null,
+   "review_tags": [
+    "regen",
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "633202a6582e1d4eee47e04d41da7d6fe11a73084e369ada209bf4ba2c6d624e",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.cargobull.com/en/press/2026/2026---155-cargobull-operating-system-und-ctd",
+   "title": "Read more",
+   "source": "https://www.cargobull.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Cargobull Operating System connects trailers, data, and digital services",
+   "published": null,
+   "review_tags": [
+    "regen",
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "258a48e3d07ceb5a2fb66507e25c1321971be73d8305cc4e489e31bd40f64e8a",
+   "last_success": "2027-01-01"
+  },
+  {
    "url": "https://www.cargobull.com/en/press/2025_/interview-britta-sprey",
    "title": "To the interview",
    "source": "https://www.cargobull.com/",
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "“As a full-service provider, we ensure high trailer uptime.”",
@@ -52,8 +96,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Schmitz Cargobull ausgezeichnet mit dem Deutschen Nachhaltigkeitspreis Unternehmen 2025",
    "published": null,
@@ -73,8 +117,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Schmitz Cargobull expands refurbishment offering for extended trailer use",
    "published": null,
@@ -86,26 +130,6 @@
    "topic": false,
    "digest": "04d8ab7f6ad60cb3387b7b9be8d4a302cf3742a1ba0fb7f2ac38fac7d2bf1afc",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.cargobull.com/en/press/2026/2026-522-city-logistik",
-   "title": "Read more",
-   "source": "https://www.cargobull.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.cargobull.com/en/press/2026/2026---155-cargobull-operating-system-und-ctd",
-   "title": "Read more",
-   "source": "https://www.cargobull.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

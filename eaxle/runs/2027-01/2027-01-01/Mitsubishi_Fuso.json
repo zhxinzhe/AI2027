@@ -5,7 +5,7 @@
  "topic_pages": 0,
  "sections": 1,
  "candidates": 180,
- "parsed": 3,
+ "parsed": 2,
  "issues": [
   [
    "https://www.mitsubishi-fuso.com/en/feed/",
@@ -17,7 +17,8 @@
   ]
  ],
  "checks": {
-  "parsed": 3,
+  "parsed": 2,
+  "external_link": 1,
   "pending": 177
  },
  "day": "2027-01-01",
@@ -34,14 +35,1805 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.mitsubishi-fuso.com/en/news/2024",
+   "title": "2024",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "News & Media | Mitsubishi Fuso Truck and Bus Corporation",
+   "published": "2024-12-03",
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "92a50a7499b43cab41b5ebf380eede8eafc3c6789a3e4c2d3a89c235c03eb664",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news/2023",
+   "title": "2023",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "News & Media | Mitsubishi Fuso Truck and Bus Corporation",
+   "published": "2023-11-07",
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a86d39e742a54544b97c5a3042dfa73649874055842f92181fe4be07a97fb30f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/12/16/1500000-indonesia/",
+   "title": "2026/12/16 Mitsubishi Fuso Reaches 1.5 Million Vehicle Sales Milestone in Indonesia",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "external_link",
+   "attempt": "2027-01-01",
+   "heading": "Press Release | 1.5 Million Vehicle Sales Milestone in Indonesia",
+   "published": null
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/12/09/ai-and-vehicle-data-pilot/",
+   "title": "2026/12/09 Mitsubishi Fuso Launches AI and Vehicle Data Pilot to Support Safer Driving",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-12-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/12/07/archion-common-values/",
+   "title": "2026/12/07 ARCHION Group establishes common values",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-12-07",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/11/26/super-great-30th/",
+   "title": "2026/11/26 Celebrating 30 Years of Super Great with a 90-Unit Limited Edition",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-11-26",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/11/04/iso_45001/",
+   "title": "2026/11/04 Headquarters and Kawasaki Plant Achieves ISO 45001 Certification",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-11-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/10/26/fuso-bus-company/",
+   "title": "2026/10/26 Mitsubishi Fuso and Hon Hai Precision Industry (Foxconn) Announce Day 1 timing for ‘FUSO BUS’",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-10-26",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/09/18/jms2026/",
+   "title": "2026/09/18 Mitsubishi Fuso exhibits at “JAPAN MOBILITY SHOW BIZWEEK 2026”",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-09-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/08/26/integrated-platform-strategy-truck/",
+   "title": "2026/08/26 ARCHION takes first step in its Integrated Platform Strategy with the launch of new medium-duty truck models for Japanese market under both Hino and Mitsubishi Fuso brands",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-08-26",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/08/25/archion-cjpt-asia/",
+   "title": "2026/08/25 ARCHION Joins CJPT-Asia to contribute to solving social issues in Thailand",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-08-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/08/06/giias-2026/",
+   "title": "2026/08/06 New Canter Extra Long Bus Showcased at Indonesia’s GIIAS 2026",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-08-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/07/30/analytics-service/",
+   "title": "2026/07/30 Hino and Mitsubishi Fuso Launch Joint Data Analytics Service Combining Connected Vehicle Data",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-07-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/07/17/carbon-neutrality/",
+   "title": "2026/07/17 Mitsubishi Fuso Achieves Carbon Neutrality at Japanese Production Sites and Continues Carbon Neutral Operations",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-07-17",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/07/10/fuso-academy-dubai/",
+   "title": "2026/07/10 MFTBC Establishes FUSO Academy Dubai Training Center to Strengthen Network Capabilities in Middle East and Africa",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-07-10",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/07/06/mitsubishi-fuso-foxconn-bus/",
+   "title": "2026/07/06 Mitsubishi Fuso and Hon Hai Precision Industry (Foxconn) Overview of the New Bus Company",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-07-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/06/15/archion-cjpt/",
+   "title": "2026/06/15 ARCHION Joins CJPT to Strengthen Initiatives in the CASE Domain",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-06-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/05/15/personnel-changes-may-2026/",
+   "title": "2026/05/15 Personnel changes",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-05-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/04/01/archion-launch/",
+   "title": "2026/04/01 ARCHION Corporation Listed on the Tokyo Stock Exchange Prime Market New ARCHION Group, centered on Hino and Mitsubishi Fuso, launches business",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-04-01",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/04/01/archion-investor-day-archive/",
+   "title": "2026/04/01 ARCHION Investor Day: Presentation materials, Archived videos",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-04-01",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/03/30/personnel-changes-april-2026/",
+   "title": "2026/03/30 Personnel changes",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-03-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/03/27/kih-2026/",
+   "title": "2026/03/27 MFTBC Certified as “KIH Outstanding Organization 2026” for the Second Consecutive Year",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-03-27",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/03/25/archion-investor-day/",
+   "title": "2026/03/25 ARCHION Investor Day: Presentation Material",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-03-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/03/19/daimler-truck-2025-results/",
+   "title": "2026/03/19 Daimler Truck delivers resilient full-year 2025 results",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-03-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/03/12/fuso-tech-centre-india/",
+   "title": "2026/03/12 MFTBC Establishes Fuso Tech Centre India as Global Engineering Hub",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-03-12",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/02/26/jftc-review-results/",
+   "title": "2026/02/26 Regarding the Japan Fair Trade Commission’s Review Results on the Business Integration between Hino Motors and Mitsubishi Fuso",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-02-26",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/02/16/new-canter-launch-japan/",
+   "title": "2026/02/16 Mitsubishi Fuso launches new Canter light-duty truck in Japan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-02-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/01/22/announcement-regarding-bus-business/",
+   "title": "2026/01/22 MFTBC and Hon Hai Technology Group (Foxconn) announce plan to create new Bus OEM in Japan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-01-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/01/21/ecanter-launch-uae/",
+   "title": "2026/01/21 MFTBC Introduces All-Electric eCanter in the United Arab Emirates",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-01-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/01/13/emil-frey-group-appointed-fuso-europe/",
+   "title": "2026/01/13 Swiss “Emil Frey Group” appointed as future General Distributor for FUSO in 21 European markets",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-01-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/12/16/new-super-great-taiwan/",
+   "title": "2025/12/16 MFTBC Launches New ‘Super Great’ in Taiwan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/11/18/mou-ree-automotive/",
+   "title": "2025/11/18 MFTBC signs MoU with REE Automotive to evaluate technologies for smarter and safer commercial vehicles",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-11-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/11/04/archion-group-management/",
+   "title": "2025/11/04 ARCHION Announces Board and Executive Leadership",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-11-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/10/21/two-hydrogen-hdt-jms2025/",
+   "title": "2025/10/22 MFTBC unveils two hydrogen-powered heavy-duty truck concept models at Japan Mobility Show 2025",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-10-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/10/09/integration-mitsubishi-fuso-hino-motors/",
+   "title": "2025/10/09 Updates on the Integration of Mitsubishi Fuso and Hino Motors",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-10-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/09/30/japan-mobility-show-2025-exhibit/",
+   "title": "2025/09/30 MFTBC exhibits at Japan Mobility Show 2025",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-09-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/09/29/import-parts-warehouse-relocation/",
+   "title": "2025/09/29 MFTBC relocates import parts warehouse to Shin-Koyasu Global Logistics Center",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-09-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/09/16/worlds-first-ev-ppe/",
+   "title": "2025/09/16 MFTBC, Midori Anzen and GORE Japan jointly develop world’s first PPE for EV related operations",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-09-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/08/29/personnel_changes/",
+   "title": "2025/08/29 Personnel changes",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-08-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/08/22/mou-zev-bus-fuso-foxconn/",
+   "title": "2025/08/22 MoU to jointly develop ZEV buses and strengthen FUSO bus brand",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-08-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/07/16/hiring-drive/",
+   "title": "2025/07/16 MFTBC conducts largest ever mid-career hiring drive",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-07-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/06/10/integration-of-mitsubishi-fuso-and-hino-motors/",
+   "title": "2025/06/10 Integration of Mitsubishi Fuso and Hino Motors",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-06-10",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/06/06/ev-battery-swapping-in-tokyo/",
+   "title": "2025/06/06 International Consortium Rolls Out Major EV Battery Swapping Initiative in Tokyo",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-06-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/06/03/iso45001/",
+   "title": "2025/06/03 Nakatsu Plant acquires certification of ISO45001, international standard for occupational safety and management systems",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-06-03",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/05/21/iwatani-mou/",
+   "title": "2025/05/21 Mitsubishi Fuso and Iwatani Corporation sign MOU to study subcooled liquid hydrogen (sLH2) refueling technology",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-05-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/05/07/kdwh-relocation/",
+   "title": "2025/05/07 MFTBC relocates KD export parts warehouse to Shin-Koyasu Global Logistics Center",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-05-07",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/04/15/iso50001/",
+   "title": "2025/04/15 MFTBC achieves certification of ISO50001 — international standard for energy management systems",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-04-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/04/08/bauma-2025/",
+   "title": "2025/04/08 FUSO announces new eCanter crane and aerial platform applications at bauma 2025",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-04-08",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/03/31/personnel-changes-3/",
+   "title": "2025/03/31 Personnel changes",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-03-31",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/03/27/2024-carbon-neutrality-achievements/",
+   "title": "2025/03/27 MFTBC announces 2024 achievements for carbon neutrality",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-03-27",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/03/18/dt-group-annual-results/",
+   "title": "2025/03/18 Daimler Truck records solid financial performance in 2024",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-03-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/03/13/kih-certification/",
+   "title": "2025/03/13 MFTBC certified as “KIH Outstanding Organization 2025″",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-03-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/02/03/notice-of-operation-start-of-mitsubishi-fuso-chugoku-area-sales-company/",
+   "title": "2025/02/03 Notice of operation start of Mitsubishi Fuso Chugoku Area Sales Company",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-02-03",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/01/28/mftbc-repurposes-ecanter-batteries-for-energy-storage-systems-with-ev-chargers/",
+   "title": "2025/01/28 MFTBC repurposes eCanter batteries for energy storage systems with EV chargers",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-01-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/01/17/mftbc-majority-shareholder-daimler-truck-2024-sales-460409-units/",
+   "title": "2025/01/17 MFTBC majority shareholder Daimler Truck 2024 sales: 460,409 units",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2025-01-17",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/12/03/mftbc-signs-comprehensive-agreement-with-university-of-yamanashi/",
+   "title": "2024/12/03 MFTBC signs comprehensive agreement with University of Yamanashi",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-12-03",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/10/02/mitsubishi-fuso-to-exhibit-at-japan-mobility-show-bizweek-2024/",
+   "title": "2024/10/02 Mitsubishi Fuso to exhibit at JAPAN MOBILITY SHOW BIZWEEK 2024",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-10-02",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/09/25/all-electric-ecanter-makes-entry-into-singapore/",
+   "title": "2024/09/25 All-electric eCanter makes entry into Singapore",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-09-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/09/10/mftbc-to-build-pilot-facility-for-recovering-materials-from-ev-batteries/",
+   "title": "2024/09/10 MFTBC to build pilot facility for recovering materials from EV batteries",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-09-10",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/08/21/mftbc-improves-inbound-parts-logistics-management-with-digitization/",
+   "title": "2024/08/21 MFTBC improves inbound parts logistics management with digitization",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-08-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/08/09/mftbc-begins-ev-truck-battery-swapping-demonstration-on-public-roads-with-yamato-transport-and-ample/",
+   "title": "2024/08/09 MFTBC begins EV truck battery swapping demonstration on public roads with Yamato Transport and Ample",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-08-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/08/07/mitsubishi-fuso-demonstrates-partially-automated-ev-garbage-truck-with-ministry-of-environment/",
+   "title": "2024/08/07 Mitsubishi Fuso Demonstrates Partially Automated EV Garbage Truck with Ministry of Environment",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-08-07",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/07/22/sales-of-light-duty-electric-ecanter-begin-in-indonesia-first-unit-delivered-to-customer/",
+   "title": "2024/07/22 Sales of light-duty electric eCanter begin in Indonesia; first unit delivered to customer",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-07-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/06/06/mftbc-launches-new-ecanter-in-taiwan-expanding-sales-into-sixth-market/",
+   "title": "2024/06/06 MFTBC Launches New eCanter in Taiwan, Expanding Sales into Sixth Market",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-06-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/05/16/138-fuso-trucks-to-be-delivered-to-sudan-and-the-maldives-under-japanese-government-aid-program-to-assist-local-sanitation-programs/",
+   "title": "2024/05/16 138 FUSO Trucks to be Delivered to Sudan and the Maldives under Japanese Government Aid Program to Assist Local Sanitation Programs",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-05-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/05/02/fuso-ecanters-debut-in-turkey-capping-40-years-in-the-market/",
+   "title": "2024/05/02 FUSO eCanters Debut in Turkey Capping 40 Years in the Market",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-05-02",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/04/04/mftbc-launches-training-program-for-mechanics-based-on-german-vocational-training-program-vt/",
+   "title": "2024/04/04 MFTBC launches training program for mechanics based on German vocational training program (VT)",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-04-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/03/28/fuso-ecanters-operate-in-icy-northern-finland-proving-cold-weather-performance/",
+   "title": "2024/03/28 FUSO eCanters Operate in Icy Northern Finland, Proving Cold-weather Performance",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-03-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/03/19/fuso-tramagal-plant-celebrates-60-years-of-manufacturing-trucks/",
+   "title": "2024/03/19 FUSO Tramagal Plant Celebrates 60 Years of Manufacturing Trucks",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-03-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/03/13/mitsubishi-corporation-mitsubishi-fuso-truck-and-bus-and-mitsubishi-motors-will-jointly-establish-a-new-company-to-run-an-online-platform-providing-comprehensive-ev-related-services/",
+   "title": "2024/03/13 Mitsubishi Corporation, Mitsubishi Fuso Truck and Bus, and Mitsubishi Motors will jointly establish a new company to run an online platform providing comprehensive EV related services",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-03-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/03/04/fuso-shows-strong-performance-daimler-truck-achieves-record-revenues-in-2023/",
+   "title": "2024/03/04 FUSO shows strong performance, Daimler Truck achieves record revenues in 2023",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-03-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/02/29/daimler-truck-mitsubishi-fuso-hino-and-toyota-motor-corporation-report-progress-on-the-collaboration-based-on-the-memorandum-of-understanding/",
+   "title": "2024/02/29 Daimler Truck, Mitsubishi Fuso, Hino and Toyota Motor Corporation report progress on the collaboration based on the Memorandum of Understanding",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-02-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/02/21/mitsubishi-fuso-launches-the-new-light-duty-canter-truck-in-japan/",
+   "title": "2024/02/21 Mitsubishi Fuso launches the new light-duty Canter truck in Japan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-02-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/01/29/mftbc-and-dtfsa-to-partner-with-esr-to-promote-carbon-neutral-logistics/",
+   "title": "2024/01/29 MFTBC and DTFSA to partner with ESR to promote carbon-neutral logistics",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-01-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/01/26/fusos-all-electric-light-duty-ecanter-truck-introduced-in-hong-kong-first-asian-market-launch-outside-japan/",
+   "title": "2024/01/26 FUSO’s all-electric light-duty eCanter truck introduced in Hong Kong; first Asian market launch outside Japan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-01-26",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/01/18/mitsubishi-fuso-majority-shareholder-daimler-truck-increases-group-unit-sales-in-2023/",
+   "title": "2024/01/18 Mitsubishi Fuso majority shareholder Daimler Truck increases Group unit sales in 2023",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2024-01-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/11/07/the-tramagal-plant-prepares-an-emobility-focused-partnership-with-the-polytechnic-institute-of-tomar/",
+   "title": "2023/11/07 The Tramagal Plant prepares an emobility-focused partnership with the Polytechnic Institute of Tomar",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-11-07",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/10/25/mitsubishi-fuso-unveils-the-fully-remodeled-heavy-duty-super-great-truck/",
+   "title": "2023/10/25 Mitsubishi Fuso unveils the fully remodeled heavy-duty Super Great truck",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-10-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/10/13/mitsubishi-fuso-to-exhibit-at-japan-mobility-show-2023/",
+   "title": "2023/10/13 Mitsubishi Fuso to exhibit at JAPAN MOBILITY SHOW 2023",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-10-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/10/02/mitsubishi-fuso-receives-its-first-pre-launch-order-for-the-new-ecanter-truck-in-taiwan/",
+   "title": "2023/10/02 Mitsubishi Fuso receives its first pre-launch order for the new eCanter truck in Taiwan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-10-02",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/09/12/first-delivery-of-newest-model-ecanter-electric-trucksaround-900-units-to-be-introduced-by-yamato-transport/",
+   "title": "2023/09/12 First Delivery of newest model ‘eCanter’ electric trucks:Around 900 units to be introduced by Yamato Transport",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-09-12",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/08/21/fusos-all-electric-light-duty-ecanter-truck-introduced-to-chile-marking-the-first-south-american-market-launch/",
+   "title": "2023/08/21 FUSO’s all-electric light duty eCanter truck introduced to Chile, marking the first South American market launch",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-08-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/08/14/production-sites-in-indonesia-celebrate-50-years-in-operation/",
+   "title": "2023/08/14 Production sites in Indonesia celebrate 50 years in operation",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-08-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/08/14/the-next-generation-ecanter-debuts-in-indonesia-the-fuso-brands-largest-overseas-market/",
+   "title": "2023/08/14 The Next Generation eCanter debuts in Indonesia, the FUSO brand’s largest overseas market",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-08-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/08/14/new-light-duty-and-medium-duty-fuso-models-presented-at-giias-2023-in-jakarta/",
+   "title": "2023/08/14 New light-duty and medium-duty FUSO models presented at GIIAS 2023 in Jakarta",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-08-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/07/26/mitsubishi-fuso-and-ample-to-partner-on-battery-swapping-technology-for-electric-trucks/",
+   "title": "2023/07/26 Mitsubishi Fuso and Ample to partner on battery-swapping technology for electric trucks",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-07-26",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/06/28/mitsubishi-fuso-to-achieve-co2-neutrality-at-all-japanese-production-sites-by-2025/",
+   "title": "2023/06/28 Mitsubishi Fuso to achieve CO2 neutrality at all Japanese production sites by 2025",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-06-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/06/02/logistics-at-mitsubishi-fuso-to-be-renewed-with-relocation-of-parts-center-2/",
+   "title": "2023/06/02 Logistics at Mitsubishi Fuso to be renewed with relocation of Parts Center",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-06-02",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/05/30/daimler-truck-mitsubishi-fuso-hino-and-toyota-motor-corporation-conclude-an-mou-on-accelerating-development-of-advanced-technologies-and-merging-mitsubishi-fuso-and-hino-motors/",
+   "title": "2023/05/30 Daimler Truck, Mitsubishi Fuso, Hino and Toyota Motor Corporation conclude an MoU on accelerating development of Advanced Technologies and merging Mitsubishi Fuso and Hino Motors",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-05-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/05/26/the-new-ecanter-makes-its-first-appearance-in-australia-at-the-brisbane-truck-show/",
+   "title": "2023/05/26 The new eCanter makes its first appearance in Australia at the Brisbane Truck Show",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-05-26",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/05/25/mitsubishi-fuso-truck-europes-plant-in-tramagal-sets-sights-on-becoming-a-climate-positive-facility-from-2040/",
+   "title": "2023/05/25 Mitsubishi Fuso Truck Europe’s plant in Tramagal sets sights on becoming a climate positive facility from 2040",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-05-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/05/23/european-series-production-of-the-remodeled-ecanter-begins-in-tramagal-portugal/",
+   "title": "2023/05/23 European series production of the remodeled eCanter begins in Tramagal, Portugal",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-05-23",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/04/28/daimler-truck-launches-rizon-medium-duty-electric-trucks-in-the-united-states/",
+   "title": "2023/04/28 Daimler Truck launches RIZON medium-duty electric trucks in the United States",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-04-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/03/28/personnel-changes-2/",
+   "title": "2023/03/28 Personnel Changes",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-03-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/03/22/fuso-maintains-top-share-in-key-international-markets-as-daimler-truck-achieves-financial-targets-in-2022/",
+   "title": "2023/03/22 FUSO maintains top share in key international markets as Daimler Truck achieves financial targets in 2022",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-03-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/03/09/mitsubishi-fuso-opens-orders-for-the-new-all-electric-light-duty-ecanter-truck-in-japan/",
+   "title": "2023/03/09 Mitsubishi Fuso opens orders for the new all-electric light-duty eCanter truck in Japan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-03-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/01/31/the-light-duty-canter-truck-celebrates-its-60th-anniversary/",
+   "title": "2023/01/31 The light-duty Canter truck celebrates its 60th anniversary",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2023-01-31",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/12/26/mitsubishi-fuso-undertakes-its-ibl-control-tower-to-digitally-optimize-domestic-parts-supply-to-production-sites/",
+   "title": "2022/12/26 Mitsubishi Fuso undertakes its “IBL Control Tower” to digitally optimize domestic parts supply to production sites",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-12-26",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/12/21/kawasaki-and-nakatsu-plants-shift-all-electricity-supply-to-renewable-electricity/",
+   "title": "2022/12/21 Kawasaki and Nakatsu Plants shift all electricity supply to renewable electricity",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-12-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/12/15/local-assembly-of-light-duty-canter-trucks-begins-in-saudi-arabia-for-the-first-time/",
+   "title": "2022/12/15 Local assembly of light-duty Canter trucks begins in Saudi Arabia for the first time",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-12-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/12/06/mftbc-introduces-the-nomadpro-canter-concept-vehicle-in-response-to-new-remote-work-lifestyles/",
+   "title": "2022/12/06 MFTBC introduces the “NOMADPro CANTER” concept vehicle in response to new remote work lifestyles",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-12-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/11/24/mftbc-conducts-verification-of-autonomous-intelligent-tugger-ait-at-kawasaki-plant/",
+   "title": "2022/11/24 MFTBC conducts verification of Autonomous Intelligent Tugger (AIT) at Kawasaki Plant",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-11-24",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/11/16/ecanter-showcased-at-indonesian-ministry-of-transport-event-at-the-bali-g20-summit/",
+   "title": "2022/11/16 eCanter showcased at Indonesian Ministry of Transport event at the Bali G20 Summit",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-11-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/09/19/next-generation-ecanter-for-european-markets-unveiled-at-iaa-transportation-hanover/",
+   "title": "2022/09/19 Next Generation eCanter for European markets unveiled at IAA Transportation Hanover",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-09-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/09/07/mitsubishi-fuso-unveils-next-generation-of-all-electric-ldt-ecanter/",
+   "title": "2022/09/07 Mitsubishi Fuso unveils next generation of all-electric LDT ‘eCanter’",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-09-07",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/08/30/mftbc-to-exhibit-at-logis-tech-tokyo-2022between-september-13-and-16/",
+   "title": "2022/08/30 MFTBC to exhibit at “Logis-Tech Tokyo 2022”between September 13 and 16",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-08-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/08/01/personnel-announcement-2/",
+   "title": "2022/08/01 Personnel Announcement",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-08-01",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/07/28/mftbc-delivered-the-second-ecanter-ev-garbage-truck-in-japan/",
+   "title": "2022/07/28 MFTBC delivered the second “eCanter” EV garbage truck in Japan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-07-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/07/28/16938/",
+   "title": "2022/07/28 Customer trials of the all-electric eCanter truck to start in Bali",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-07-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/06/16/fuso-achieves-fleet-deal-of-250-trucks-in-zimbabwe/",
+   "title": "2022/06/16 FUSO achieves fleet deal of 250 trucks in Zimbabwe",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-06-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/06/13/daimler-india-commercial-vehicles-exporter-of-fuso-trucks-celebrates-its-10th-anniversary/",
+   "title": "2022/06/13 Daimler India Commercial Vehicles, exporter of FUSO trucks, celebrates its 10th anniversary",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-06-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/05/24/supporting-carbon-emissions-reduction-acceleration-five-automotive-brands-collaborate-to-develop-electrification-ecosystem-demonstration-in-bali/",
+   "title": "2022/05/24 Supporting Carbon Emissions Reduction Acceleration, Five Automotive Brands Collaborate to Develop Electrification Ecosystem Demonstration in Bali",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-05-24",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/05/10/mitsubishi-fuso-launches-a-newly-designed-led-rear-combination-lamp-for-super-great/",
+   "title": "2022/05/10 Mitsubishi Fuso launches a newly designed LED rear combination lamp for Super Great",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-05-10",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/05/09/mitsubishi-fuso-celebrates-the-fuso-brands-90th-anniversary/",
+   "title": "2022/05/09 Mitsubishi Fuso celebrates the FUSO brand’s 90th anniversary",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-05-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/04/19/mftbc-begins-sales-partnership-in-tanzania-with-new-general-distributor-capstone-corporation-ltd/",
+   "title": "2022/04/19 MFTBC begins sales partnership in Tanzania with new general distributor Capstone Corporation Ltd.",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-04-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/03/31/material-lab-attains-iso-iec170252017-certification/",
+   "title": "2022/03/31 Material Lab attains ISO/IEC17025:2017 certification",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-03-31",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/03/30/fuso-introduces-all-new-euro-iv-compliant-lineup-in-indonesia/",
+   "title": "2022/03/30 FUSO introduces all-new Euro IV-compliant lineup in Indonesia",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-03-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/03/28/daimler-truck-significantly-increases-sales-and-achieves-2021-financial-targets-while-fuso-wins-top-share-in-key-international-markets/",
+   "title": "2022/03/28 Daimler Truck significantly increases sales and achieves 2021 financial targets, while FUSO wins top share in key international markets",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-03-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/03/28/personnel-changes/",
+   "title": "2022/03/28 Personnel Changes",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-03-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/03/16/test-vehicle-of-the-next-generation-ecanter-unveiled-for-the-first-time/",
+   "title": "2022/03/16 Test vehicle of the next generation eCanter unveiled for the first time",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-03-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/02/28/fuso-boosts-product-offering-in-gcc-markets-with-the-new-medium-duty-fighter/",
+   "title": "2022/02/28 FUSO boosts product offering in GCC markets with the new medium-duty Fighter",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-02-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/01/21/fuso-launches-the-new-euro-vi-compliant-lineup-for-the-taiwanese-market-achieves-30-consecutive-years-of-market-dominance/",
+   "title": "2022/01/21 FUSO launches the new Euro VI-compliant lineup for the Taiwanese market, achieves 30 consecutive years of market leadership",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-01-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/01/19/mitsubishi-fuso-majority-shareholder-daimler-truck-increases-group-sales-in-2021/",
+   "title": "2022/01/19 Mitsubishi Fuso majority shareholder Daimler Truck increases group sales in 2021",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-01-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/01/07/executive-personnel-change-arne-barden-to-succeed-jorge-rosa-as-president-and-ceo-of-mfte/",
+   "title": "2022/01/07 Executive Personnel Change: Arne Barden to succeed Jorge Rosa as President and CEO of MFTE",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-01-07",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/01/04/executive-personnel-changes-4/",
+   "title": "2022/01/04 Executive Personnel Changes",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2022-01-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/12/27/zero-emission-vehicles-meet-environmentally-friendly-electricity-mftbc-partners-with-orix-to-support-decarbonization-of-logistics-industry/",
+   "title": "2021/12/27 Zero-Emission Vehicles meet Environmentally-Friendly Electricity – MFTBC partners with ORIX to support decarbonization of logistics industry",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-12-27",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/12/24/fuso-distributor-daimler-trucks-asia-taiwan-recognized-with-a-golden-safety-award-from-the-ministry-of-transportation-and-communications/",
+   "title": "2021/12/24 FUSO distributor Daimler Trucks Asia Taiwan recognized with a “Golden Safety Award” from the Ministry of Transportation and Communications",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-12-24",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/12/16/mitsubishi-fuso-to-ship-10-light-duty-canter-trucks-to-support-medical-care-in-tajikistan/",
+   "title": "2021/12/16 Mitsubishi Fuso to ship 10 light-duty Canter trucks to support medical care in Tajikistan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/12/10/mitsubishi-fuso-majority-shareholder-daimler-truck-launched-on-stock-exchange-as-an-independent-company/",
+   "title": "2021/12/10 Mitsubishi Fuso majority shareholder Daimler Truck launched on stock exchange as an independent company",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-12-10",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/12/02/mitsubishi-fuso-strengthens-employee-training-programs-on-e-mobility-with-a-new-learning-facility-in-the-pipeline/",
+   "title": "2021/12/02 Mitsubishi Fuso strengthens employee training programs on e-mobility with a new learning facility in the pipeline",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-12-02",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/11/29/mitsubishi-fuso-focuses-on-digitalization-in-indonesia-marks-1000-units-sold-on-countrys-largest-online-ecommerce-platform/",
+   "title": "2021/11/29 Mitsubishi Fuso focuses on digitalization in Indonesia, marks 1,000 units sold on country’s largest online ecommerce platform",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-11-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/11/18/emobility-customer-experience-center-established-by-mitsubishi-fuso/",
+   "title": "2021/11/18 eMobility “Customer Experience Center” Established by Mitsubishi Fuso",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-11-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/11/15/mitsubishi-fuso-holds-the-sustainable-mobility-forum-records-300-units-of-the-all-electric-ecanter-truck-delivered-globally/",
+   "title": "2021/11/15 Mitsubishi Fuso holds the Sustainable Mobility Forum, records 300 units of the all-electric eCanter truck delivered globally",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-11-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/11/09/mitsubishi-fuso-launches-the-shogun-510-in-australia/",
+   "title": "2021/11/09 Mitsubishi Fuso launches the Shogun 510 in Australia",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-11-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/11/01/mitsubishi-fuso-launches-a-new-manual-transmission-model-of-the-1-5-ton-payload-class-light-duty-canter-truck/",
+   "title": "2021/11/01 Mitsubishi Fuso launches a new manual transmission model of the 1.5-ton payload class light-duty Canter truck",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-11-01",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/10/18/mitsubishi-fuso-focuses-on-e-mobility-at-ceatec-2021-online-and-unveils-its-new-brand-tagline-future-together/",
+   "title": "2021/10/18 Mitsubishi Fuso focuses on e-mobility at CEATEC 2021 Online and unveils its new brand tagline, “Future Together”",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-10-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/10/14/ecanter-on-showcase-for-the-first-time-in-the-uae/",
+   "title": "2021/10/14 eCanter on showcase for the first time in the UAE",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-10-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/10/13/mftbc-launches-the-fuso-greenlab-open-innovation-project-to-develop-mobility-solutions-for-a-sustainable-future/",
+   "title": "2021/10/13 MFTBC launches the “FUSO GreenLab” open innovation project to develop mobility solutions for a sustainable future",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-10-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/09/30/mitsubishi-fuso-launches-a-new-model-of-the-aero-star-city-bus/",
+   "title": "2021/09/30 Mitsubishi Fuso launches a new model of the Aero Star city bus",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-09-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/09/29/fuso-general-distributor-in-jordan-celebrates-opening-of-state-of-the-art-sales-and-service-location/",
+   "title": "2021/09/29 FUSO general distributor in Jordan celebrates opening of state-of-the-art sales and service location",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-09-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/09/17/mitsubishi-fuso-to-deliver-20-ecanter-trucks-to-australia-post/",
+   "title": "2021/09/17 Mitsubishi Fuso to deliver 20 eCanter trucks to Australia Post",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-09-17",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/09/16/executive-personnel-change-karl-deppen-to-succeed-hartmut-schick-as-head-of-daimler-trucks-asia-and-president-and-ceo-of-mftbc/",
+   "title": "2021/09/16 Executive Personnel Change: Karl Deppen to succeed Hartmut Schick as Head of Daimler Trucks Asia and President and CEO of MFTBC",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-09-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/09/14/43-fuso-canters-delivered-to-south-african-logistics-company/",
+   "title": "2021/09/14 43 FUSO Canters delivered to South African logistics company",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-09-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/09/10/mitsubishi-fuso-celebrates-the-handover-of-the-30000th-vehicle-to-customers-in-taiwan/",
+   "title": "2021/09/10 Mitsubishi Fuso celebrates the handover of the 30,000th vehicle to customers in Taiwan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-09-10",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/08/31/mitsubishi-fuso-launches-the-updated-light-duty-rosa-bus/",
+   "title": "2021/08/31 Mitsubishi Fuso launches the updated light-duty Rosa bus",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-08-31",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/08/23/fuso-distributor-donates-126-canter-trucks-to-vietnams-covid-19-vaccination-campaign/",
+   "title": "2021/08/23 FUSO distributor donates 126 Canter trucks to Vietnam’s Covid-19 vaccination campaign",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-08-23",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/08/11/sales-of-the-new-canter-light-duty-truck-to-begin-in-europe/",
+   "title": "2021/08/11 Sales of the new Canter light-duty truck to begin in Europe",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-08-11",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/07/20/fuso-launches-the-all-electric-ecanter-truck-in-new-zealand/",
+   "title": "2021/07/20 FUSO launches the all-electric eCanter truck in New Zealand",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-07-20",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/07/19/mitsubishi-fuso-announces-its-ambitions-for-co2-neutrality-across-its-value-chain/",
+   "title": "2021/07/19 Mitsubishi Fuso announces its ambitions for CO2-neutrality across its value chain",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-07-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/07/15/mitsubishi-fuso-signs-commercial-agreement-with-wise-systems-to-launch-next-generation-ai-and-machine-learning-driven-routing-and-dispatching-solution-in-japan/",
+   "title": "2021/07/15 Mitsubishi Fuso Signs Commercial Agreement with Wise Systems to Launch Next-Generation AI and Machine Learning-Driven Routing and Dispatching Solution in Japan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-07-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/07/14/etruck-ready-app-now-available-for-the-fuso-ecanter-in-key-markets/",
+   "title": "2021/07/14 eTruck Ready App now available for the FUSO eCanter in key markets",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-07-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/07/07/fuso-delivers-50-units-of-the-canter-to-nigerian-breweries/",
+   "title": "2021/07/07 FUSO delivers 50 units of the Canter to Nigerian Breweries",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-07-07",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/06/30/mftbc-and-fuso-financial-launch-fuso-mileage-lease-the-first-pay-as-you-drive-program-in-japan-asia/",
+   "title": "2021/06/30 MFTBC and FUSO Financial launch FUSO Mileage Lease, the first “pay-as-you-drive” program in Japan & Asia",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-06-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/06/23/a-safer-society-with-automated-driving-support-and-mapping-technology-mitsubishi-fuso-starts-joint-research-project-with-woven-alpha/",
+   "title": "2021/06/23 A safer society with automated driving support and mapping technology: Mitsubishi Fuso starts joint research project with Woven Alpha",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-06-23",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/06/21/mitsubishi-fuso-to-establish-the-new-position-of-a-chief-transformation-officer-to-accelerate-emobility-and-sustainability-solutions/",
+   "title": "2021/06/21 Mitsubishi Fuso to establish the new position of a “Chief Transformation Officer” to accelerate eMobility and sustainability solutions",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-06-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/06/09/fuso-strengthens-product-lineup-in-australia-with-its-new-medium-duty-fighter-and-heavy-duty-shogun-models/",
+   "title": "2021/06/09 FUSO strengthens product lineup in Australia with its new medium-duty Fighter and heavy-duty Shogun models",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-06-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/06/04/mitsubishi-fuso-launches-a-new-model-of-the-heavy-duty-super-great/",
+   "title": "2021/06/04 Mitsubishi Fuso launches a new model of the heavy-duty Super Great",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-06-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/05/28/fuso-celebrates-50-years-of-the-canter-in-australia/",
+   "title": "2021/05/28 FUSO celebrates 50 years of the Canter in Australia",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-05-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/04/14/fuso-engine-selected-for-mlit-verification-test-for-river-drainage-pumps/",
+   "title": "2021/04/14 FUSO Engine Selected for MLIT Verification Test for River Drainage Pumps",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-04-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/04/14/crafting-fuso-vehicles-for-today-and-tomorrow-mitsubishi-fuso-reveals-its-design-essentials/",
+   "title": "2021/04/14 Crafting FUSO vehicles for today and tomorrow: Mitsubishi Fuso reveals its Design Essentials",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-04-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/04/08/mitsubishi-fuso-continues-its-international-rollout-of-the-ecanter-with-launches-in-australia-switzerland-and-spain/",
+   "title": "2021/04/08 Mitsubishi Fuso continues its international rollout of the eCanter with launches in Australia, Switzerland, and Spain",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-04-08",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/03/31/mitsubishi-fuso-launches-improved-light-duty-canter-truck/",
+   "title": "2021/03/31 Mitsubishi Fuso launches improved light-duty Canter truck",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-03-31",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/03/23/mitsubishi-fuso-launches-the-new-medium-duty-fighter-truck/",
+   "title": "2021/03/23 Mitsubishi Fuso launches the new medium-duty Fighter truck",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-03-23",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/03/09/mftbc-to-participate-in-the-tokyo-zero-emission-innovation-bay/",
+   "title": "2021/03/09 MFTBC to participate in the Tokyo Zero-emission Innovation Bay",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-03-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/03/08/the-fuso-ecanter-delivers-sustainable-transportation-to-ikea-japan/",
+   "title": "2021/03/08 The FUSO eCanter delivers sustainable transportation to IKEA Japan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-03-08",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/03/05/fuso-new-zealand-awarded-co-funding-by-new-zealands-ministry-of-energy-and-resources-for-ecanter-trials-ahead-of-market-introduction/",
+   "title": "2021/03/05 FUSO New Zealand awarded co-funding by New Zealand’s Ministry of Energy and Resources for eCanter trials ahead of market introduction",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-03-05",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/03/03/fuso-once-again-claims-leadership-in-indonesia-and-taiwan-increases-share-in-key-global-markets/",
+   "title": "2021/03/03 FUSO once again claims leadership in Indonesia and Taiwan, increases share in key global markets",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-03-03",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/02/25/mitsubishi-fuso-accelerates-digitalization-in-workplace-learning-during-the-covid-19-pandemic/",
+   "title": "2021/02/25 Mitsubishi Fuso accelerates digitalization in workplace learning during the COVID-19 pandemic",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-02-25",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/02/19/200-units-of-the-ecanter-delivered-globally/",
+   "title": "2021/02/19 200 Units of the eCanter Delivered Globally",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2021-02-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/12/23/mitsubishi-fuso-launches-the-first-light-duty-euro-v-truck-in-the-uae/",
+   "title": "2020/12/23 Mitsubishi Fuso launches the first light-duty Euro V truck in the UAE",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2020-12-23",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/12/07/mftbc-to-participate-in-the-japan-hydrogen-association/",
+   "title": "2020/12/07 MFTBC to participate in the Japan Hydrogen Association",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2020-12-07",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/11/24/mitsubishi-fuso-to-present-industrial-engine-models-at-bauma-china-2020/",
+   "title": "2020/11/24 Mitsubishi Fuso to present industrial engine models at bauma CHINA 2020",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2020-11-24",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/11/18/mitsubishi-fuso-combines-machine-learning-and-advanced-natural-language-processing-nlp-techniques-to-improve-product-experience/",
+   "title": "2020/11/18 Mitsubishi Fuso combines machine learning and advanced natural language processing (NLP) techniques to improve product experience",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2020-11-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/11/05/mitsubishi-fuso-launches-new-light-duty-rosa-bus-in-australia/",
+   "title": "2020/11/05 Mitsubishi Fuso launches new light-duty Rosa bus in Australia",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2020-11-05",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/10/19/mitsubishi-fuso-premieres-the-new-light-duty-canter-truck-in-japan/",
+   "title": "2020/10/19 Mitsubishi Fuso premieres the new light-duty Canter truck in Japan",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2020-10-19",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/10/05/fuso-distributor-in-indonesia-begins-online-vehicle-sales-to-boost-product-accessibility-amidst-covid-19/",
+   "title": "2020/10/05 FUSO distributor in Indonesia begins online vehicle sales to boost product accessibility amidst COVID-19",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2020-10-05",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/09/28/daimler-trucks-asia-announces-new-leadership-in-operations-and-product-engineering/",
+   "title": "2020/09/28 Daimler Trucks Asia announces new leadership in Operations and Product Engineering",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2020-09-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
    "url": "https://www.mitsubishi-fuso.com/en/news/2027",
    "title": "2027",
    "source": "https://www.mitsubishi-fuso.com/en/news/",
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "News & Media | Mitsubishi Fuso Truck and Bus Corporation",
    "published": null,
@@ -59,8 +1851,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "News & Media | Mitsubishi Fuso Truck and Bus Corporation",
    "published": "2026-12-16",
@@ -78,8 +1870,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "News & Media | Mitsubishi Fuso Truck and Bus Corporation",
    "published": "2025-12-16",
@@ -89,1776 +1881,6 @@
    "topic": false,
    "digest": "babc5dd06f6e5a114931d71c3c0937fe58452451f1975a78b8e9ca39a3b5a160",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news/2024",
-   "title": "2024",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news/2023",
-   "title": "2023",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/12/16/1500000-indonesia/",
-   "title": "2026/12/16 Mitsubishi Fuso Reaches 1.5 Million Vehicle Sales Milestone in Indonesia",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-12-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/12/09/ai-and-vehicle-data-pilot/",
-   "title": "2026/12/09 Mitsubishi Fuso Launches AI and Vehicle Data Pilot to Support Safer Driving",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-12-09",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/12/07/archion-common-values/",
-   "title": "2026/12/07 ARCHION Group establishes common values",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-12-07",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/11/26/super-great-30th/",
-   "title": "2026/11/26 Celebrating 30 Years of Super Great with a 90-Unit Limited Edition",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-11-26",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/11/04/iso_45001/",
-   "title": "2026/11/04 Headquarters and Kawasaki Plant Achieves ISO 45001 Certification",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-11-04",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/10/26/fuso-bus-company/",
-   "title": "2026/10/26 Mitsubishi Fuso and Hon Hai Precision Industry (Foxconn) Announce Day 1 timing for ‘FUSO BUS’",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-10-26",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/09/18/jms2026/",
-   "title": "2026/09/18 Mitsubishi Fuso exhibits at “JAPAN MOBILITY SHOW BIZWEEK 2026”",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-09-18",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/08/26/integrated-platform-strategy-truck/",
-   "title": "2026/08/26 ARCHION takes first step in its Integrated Platform Strategy with the launch of new medium-duty truck models for Japanese market under both Hino and Mitsubishi Fuso brands",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-08-26",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/08/25/archion-cjpt-asia/",
-   "title": "2026/08/25 ARCHION Joins CJPT-Asia to contribute to solving social issues in Thailand",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-08-25",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/08/06/giias-2026/",
-   "title": "2026/08/06 New Canter Extra Long Bus Showcased at Indonesia’s GIIAS 2026",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-08-06",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/07/30/analytics-service/",
-   "title": "2026/07/30 Hino and Mitsubishi Fuso Launch Joint Data Analytics Service Combining Connected Vehicle Data",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-07-30",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/07/17/carbon-neutrality/",
-   "title": "2026/07/17 Mitsubishi Fuso Achieves Carbon Neutrality at Japanese Production Sites and Continues Carbon Neutral Operations",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-07-17",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/07/10/fuso-academy-dubai/",
-   "title": "2026/07/10 MFTBC Establishes FUSO Academy Dubai Training Center to Strengthen Network Capabilities in Middle East and Africa",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-07-10",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/07/06/mitsubishi-fuso-foxconn-bus/",
-   "title": "2026/07/06 Mitsubishi Fuso and Hon Hai Precision Industry (Foxconn) Overview of the New Bus Company",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-07-06",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/06/15/archion-cjpt/",
-   "title": "2026/06/15 ARCHION Joins CJPT to Strengthen Initiatives in the CASE Domain",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-06-15",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/05/15/personnel-changes-may-2026/",
-   "title": "2026/05/15 Personnel changes",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-05-15",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/04/01/archion-launch/",
-   "title": "2026/04/01 ARCHION Corporation Listed on the Tokyo Stock Exchange Prime Market New ARCHION Group, centered on Hino and Mitsubishi Fuso, launches business",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-04-01",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/04/01/archion-investor-day-archive/",
-   "title": "2026/04/01 ARCHION Investor Day: Presentation materials, Archived videos",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-04-01",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/03/30/personnel-changes-april-2026/",
-   "title": "2026/03/30 Personnel changes",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-03-30",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/03/27/kih-2026/",
-   "title": "2026/03/27 MFTBC Certified as “KIH Outstanding Organization 2026” for the Second Consecutive Year",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-03-27",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/03/25/archion-investor-day/",
-   "title": "2026/03/25 ARCHION Investor Day: Presentation Material",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-03-25",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/03/19/daimler-truck-2025-results/",
-   "title": "2026/03/19 Daimler Truck delivers resilient full-year 2025 results",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-03-19",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/03/12/fuso-tech-centre-india/",
-   "title": "2026/03/12 MFTBC Establishes Fuso Tech Centre India as Global Engineering Hub",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-03-12",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/02/26/jftc-review-results/",
-   "title": "2026/02/26 Regarding the Japan Fair Trade Commission’s Review Results on the Business Integration between Hino Motors and Mitsubishi Fuso",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-02-26",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/02/16/new-canter-launch-japan/",
-   "title": "2026/02/16 Mitsubishi Fuso launches new Canter light-duty truck in Japan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-02-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/01/22/announcement-regarding-bus-business/",
-   "title": "2026/01/22 MFTBC and Hon Hai Technology Group (Foxconn) announce plan to create new Bus OEM in Japan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-01-22",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/01/21/ecanter-launch-uae/",
-   "title": "2026/01/21 MFTBC Introduces All-Electric eCanter in the United Arab Emirates",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-01-21",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/01/13/emil-frey-group-appointed-fuso-europe/",
-   "title": "2026/01/13 Swiss “Emil Frey Group” appointed as future General Distributor for FUSO in 21 European markets",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-01-13",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/12/16/new-super-great-taiwan/",
-   "title": "2025/12/16 MFTBC Launches New ‘Super Great’ in Taiwan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-12-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/11/18/mou-ree-automotive/",
-   "title": "2025/11/18 MFTBC signs MoU with REE Automotive to evaluate technologies for smarter and safer commercial vehicles",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-11-18",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/11/04/archion-group-management/",
-   "title": "2025/11/04 ARCHION Announces Board and Executive Leadership",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-11-04",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/10/21/two-hydrogen-hdt-jms2025/",
-   "title": "2025/10/22 MFTBC unveils two hydrogen-powered heavy-duty truck concept models at Japan Mobility Show 2025",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-10-22",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/10/09/integration-mitsubishi-fuso-hino-motors/",
-   "title": "2025/10/09 Updates on the Integration of Mitsubishi Fuso and Hino Motors",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-10-09",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/09/30/japan-mobility-show-2025-exhibit/",
-   "title": "2025/09/30 MFTBC exhibits at Japan Mobility Show 2025",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-09-30",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/09/29/import-parts-warehouse-relocation/",
-   "title": "2025/09/29 MFTBC relocates import parts warehouse to Shin-Koyasu Global Logistics Center",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-09-29",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/09/16/worlds-first-ev-ppe/",
-   "title": "2025/09/16 MFTBC, Midori Anzen and GORE Japan jointly develop world’s first PPE for EV related operations",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-09-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/08/29/personnel_changes/",
-   "title": "2025/08/29 Personnel changes",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-08-29",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/08/22/mou-zev-bus-fuso-foxconn/",
-   "title": "2025/08/22 MoU to jointly develop ZEV buses and strengthen FUSO bus brand",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-08-22",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/07/16/hiring-drive/",
-   "title": "2025/07/16 MFTBC conducts largest ever mid-career hiring drive",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-07-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/06/10/integration-of-mitsubishi-fuso-and-hino-motors/",
-   "title": "2025/06/10 Integration of Mitsubishi Fuso and Hino Motors",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-06-10",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/06/06/ev-battery-swapping-in-tokyo/",
-   "title": "2025/06/06 International Consortium Rolls Out Major EV Battery Swapping Initiative in Tokyo",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-06-06",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/06/03/iso45001/",
-   "title": "2025/06/03 Nakatsu Plant acquires certification of ISO45001, international standard for occupational safety and management systems",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-06-03",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/05/21/iwatani-mou/",
-   "title": "2025/05/21 Mitsubishi Fuso and Iwatani Corporation sign MOU to study subcooled liquid hydrogen (sLH2) refueling technology",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-05-21",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/05/07/kdwh-relocation/",
-   "title": "2025/05/07 MFTBC relocates KD export parts warehouse to Shin-Koyasu Global Logistics Center",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-05-07",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/04/15/iso50001/",
-   "title": "2025/04/15 MFTBC achieves certification of ISO50001 — international standard for energy management systems",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-04-15",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/04/08/bauma-2025/",
-   "title": "2025/04/08 FUSO announces new eCanter crane and aerial platform applications at bauma 2025",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-04-08",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/03/31/personnel-changes-3/",
-   "title": "2025/03/31 Personnel changes",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-03-31",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/03/27/2024-carbon-neutrality-achievements/",
-   "title": "2025/03/27 MFTBC announces 2024 achievements for carbon neutrality",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-03-27",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/03/18/dt-group-annual-results/",
-   "title": "2025/03/18 Daimler Truck records solid financial performance in 2024",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-03-18",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/03/13/kih-certification/",
-   "title": "2025/03/13 MFTBC certified as “KIH Outstanding Organization 2025″",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-03-13",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/02/03/notice-of-operation-start-of-mitsubishi-fuso-chugoku-area-sales-company/",
-   "title": "2025/02/03 Notice of operation start of Mitsubishi Fuso Chugoku Area Sales Company",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-02-03",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/01/28/mftbc-repurposes-ecanter-batteries-for-energy-storage-systems-with-ev-chargers/",
-   "title": "2025/01/28 MFTBC repurposes eCanter batteries for energy storage systems with EV chargers",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-01-28",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2025/01/17/mftbc-majority-shareholder-daimler-truck-2024-sales-460409-units/",
-   "title": "2025/01/17 MFTBC majority shareholder Daimler Truck 2024 sales: 460,409 units",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2025-01-17",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/12/03/mftbc-signs-comprehensive-agreement-with-university-of-yamanashi/",
-   "title": "2024/12/03 MFTBC signs comprehensive agreement with University of Yamanashi",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-12-03",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/10/02/mitsubishi-fuso-to-exhibit-at-japan-mobility-show-bizweek-2024/",
-   "title": "2024/10/02 Mitsubishi Fuso to exhibit at JAPAN MOBILITY SHOW BIZWEEK 2024",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-10-02",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/09/25/all-electric-ecanter-makes-entry-into-singapore/",
-   "title": "2024/09/25 All-electric eCanter makes entry into Singapore",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-09-25",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/09/10/mftbc-to-build-pilot-facility-for-recovering-materials-from-ev-batteries/",
-   "title": "2024/09/10 MFTBC to build pilot facility for recovering materials from EV batteries",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-09-10",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/08/21/mftbc-improves-inbound-parts-logistics-management-with-digitization/",
-   "title": "2024/08/21 MFTBC improves inbound parts logistics management with digitization",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-08-21",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/08/09/mftbc-begins-ev-truck-battery-swapping-demonstration-on-public-roads-with-yamato-transport-and-ample/",
-   "title": "2024/08/09 MFTBC begins EV truck battery swapping demonstration on public roads with Yamato Transport and Ample",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-08-09",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/08/07/mitsubishi-fuso-demonstrates-partially-automated-ev-garbage-truck-with-ministry-of-environment/",
-   "title": "2024/08/07 Mitsubishi Fuso Demonstrates Partially Automated EV Garbage Truck with Ministry of Environment",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-08-07",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/07/22/sales-of-light-duty-electric-ecanter-begin-in-indonesia-first-unit-delivered-to-customer/",
-   "title": "2024/07/22 Sales of light-duty electric eCanter begin in Indonesia; first unit delivered to customer",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-07-22",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/06/06/mftbc-launches-new-ecanter-in-taiwan-expanding-sales-into-sixth-market/",
-   "title": "2024/06/06 MFTBC Launches New eCanter in Taiwan, Expanding Sales into Sixth Market",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-06-06",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/05/16/138-fuso-trucks-to-be-delivered-to-sudan-and-the-maldives-under-japanese-government-aid-program-to-assist-local-sanitation-programs/",
-   "title": "2024/05/16 138 FUSO Trucks to be Delivered to Sudan and the Maldives under Japanese Government Aid Program to Assist Local Sanitation Programs",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-05-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/05/02/fuso-ecanters-debut-in-turkey-capping-40-years-in-the-market/",
-   "title": "2024/05/02 FUSO eCanters Debut in Turkey Capping 40 Years in the Market",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-05-02",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/04/04/mftbc-launches-training-program-for-mechanics-based-on-german-vocational-training-program-vt/",
-   "title": "2024/04/04 MFTBC launches training program for mechanics based on German vocational training program (VT)",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-04-04",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/03/28/fuso-ecanters-operate-in-icy-northern-finland-proving-cold-weather-performance/",
-   "title": "2024/03/28 FUSO eCanters Operate in Icy Northern Finland, Proving Cold-weather Performance",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-03-28",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/03/19/fuso-tramagal-plant-celebrates-60-years-of-manufacturing-trucks/",
-   "title": "2024/03/19 FUSO Tramagal Plant Celebrates 60 Years of Manufacturing Trucks",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-03-19",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/03/13/mitsubishi-corporation-mitsubishi-fuso-truck-and-bus-and-mitsubishi-motors-will-jointly-establish-a-new-company-to-run-an-online-platform-providing-comprehensive-ev-related-services/",
-   "title": "2024/03/13 Mitsubishi Corporation, Mitsubishi Fuso Truck and Bus, and Mitsubishi Motors will jointly establish a new company to run an online platform providing comprehensive EV related services",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-03-13",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/03/04/fuso-shows-strong-performance-daimler-truck-achieves-record-revenues-in-2023/",
-   "title": "2024/03/04 FUSO shows strong performance, Daimler Truck achieves record revenues in 2023",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-03-04",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/02/29/daimler-truck-mitsubishi-fuso-hino-and-toyota-motor-corporation-report-progress-on-the-collaboration-based-on-the-memorandum-of-understanding/",
-   "title": "2024/02/29 Daimler Truck, Mitsubishi Fuso, Hino and Toyota Motor Corporation report progress on the collaboration based on the Memorandum of Understanding",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-02-29",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/02/21/mitsubishi-fuso-launches-the-new-light-duty-canter-truck-in-japan/",
-   "title": "2024/02/21 Mitsubishi Fuso launches the new light-duty Canter truck in Japan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-02-21",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/01/29/mftbc-and-dtfsa-to-partner-with-esr-to-promote-carbon-neutral-logistics/",
-   "title": "2024/01/29 MFTBC and DTFSA to partner with ESR to promote carbon-neutral logistics",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-01-29",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/01/26/fusos-all-electric-light-duty-ecanter-truck-introduced-in-hong-kong-first-asian-market-launch-outside-japan/",
-   "title": "2024/01/26 FUSO’s all-electric light-duty eCanter truck introduced in Hong Kong; first Asian market launch outside Japan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-01-26",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2024/01/18/mitsubishi-fuso-majority-shareholder-daimler-truck-increases-group-unit-sales-in-2023/",
-   "title": "2024/01/18 Mitsubishi Fuso majority shareholder Daimler Truck increases Group unit sales in 2023",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2024-01-18",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/11/07/the-tramagal-plant-prepares-an-emobility-focused-partnership-with-the-polytechnic-institute-of-tomar/",
-   "title": "2023/11/07 The Tramagal Plant prepares an emobility-focused partnership with the Polytechnic Institute of Tomar",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-11-07",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/10/25/mitsubishi-fuso-unveils-the-fully-remodeled-heavy-duty-super-great-truck/",
-   "title": "2023/10/25 Mitsubishi Fuso unveils the fully remodeled heavy-duty Super Great truck",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-10-25",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/10/13/mitsubishi-fuso-to-exhibit-at-japan-mobility-show-2023/",
-   "title": "2023/10/13 Mitsubishi Fuso to exhibit at JAPAN MOBILITY SHOW 2023",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-10-13",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/10/02/mitsubishi-fuso-receives-its-first-pre-launch-order-for-the-new-ecanter-truck-in-taiwan/",
-   "title": "2023/10/02 Mitsubishi Fuso receives its first pre-launch order for the new eCanter truck in Taiwan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-10-02",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/09/12/first-delivery-of-newest-model-ecanter-electric-trucksaround-900-units-to-be-introduced-by-yamato-transport/",
-   "title": "2023/09/12 First Delivery of newest model ‘eCanter’ electric trucks:Around 900 units to be introduced by Yamato Transport",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-09-12",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/08/21/fusos-all-electric-light-duty-ecanter-truck-introduced-to-chile-marking-the-first-south-american-market-launch/",
-   "title": "2023/08/21 FUSO’s all-electric light duty eCanter truck introduced to Chile, marking the first South American market launch",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-08-21",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/08/14/production-sites-in-indonesia-celebrate-50-years-in-operation/",
-   "title": "2023/08/14 Production sites in Indonesia celebrate 50 years in operation",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-08-14",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/08/14/the-next-generation-ecanter-debuts-in-indonesia-the-fuso-brands-largest-overseas-market/",
-   "title": "2023/08/14 The Next Generation eCanter debuts in Indonesia, the FUSO brand’s largest overseas market",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-08-14",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/08/14/new-light-duty-and-medium-duty-fuso-models-presented-at-giias-2023-in-jakarta/",
-   "title": "2023/08/14 New light-duty and medium-duty FUSO models presented at GIIAS 2023 in Jakarta",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-08-14",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/07/26/mitsubishi-fuso-and-ample-to-partner-on-battery-swapping-technology-for-electric-trucks/",
-   "title": "2023/07/26 Mitsubishi Fuso and Ample to partner on battery-swapping technology for electric trucks",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-07-26",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/06/28/mitsubishi-fuso-to-achieve-co2-neutrality-at-all-japanese-production-sites-by-2025/",
-   "title": "2023/06/28 Mitsubishi Fuso to achieve CO2 neutrality at all Japanese production sites by 2025",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-06-28",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/06/02/logistics-at-mitsubishi-fuso-to-be-renewed-with-relocation-of-parts-center-2/",
-   "title": "2023/06/02 Logistics at Mitsubishi Fuso to be renewed with relocation of Parts Center",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-06-02",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/05/30/daimler-truck-mitsubishi-fuso-hino-and-toyota-motor-corporation-conclude-an-mou-on-accelerating-development-of-advanced-technologies-and-merging-mitsubishi-fuso-and-hino-motors/",
-   "title": "2023/05/30 Daimler Truck, Mitsubishi Fuso, Hino and Toyota Motor Corporation conclude an MoU on accelerating development of Advanced Technologies and merging Mitsubishi Fuso and Hino Motors",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-05-30",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/05/26/the-new-ecanter-makes-its-first-appearance-in-australia-at-the-brisbane-truck-show/",
-   "title": "2023/05/26 The new eCanter makes its first appearance in Australia at the Brisbane Truck Show",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-05-26",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/05/25/mitsubishi-fuso-truck-europes-plant-in-tramagal-sets-sights-on-becoming-a-climate-positive-facility-from-2040/",
-   "title": "2023/05/25 Mitsubishi Fuso Truck Europe’s plant in Tramagal sets sights on becoming a climate positive facility from 2040",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-05-25",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/05/23/european-series-production-of-the-remodeled-ecanter-begins-in-tramagal-portugal/",
-   "title": "2023/05/23 European series production of the remodeled eCanter begins in Tramagal, Portugal",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-05-23",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/04/28/daimler-truck-launches-rizon-medium-duty-electric-trucks-in-the-united-states/",
-   "title": "2023/04/28 Daimler Truck launches RIZON medium-duty electric trucks in the United States",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-04-28",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/03/28/personnel-changes-2/",
-   "title": "2023/03/28 Personnel Changes",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-03-28",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/03/22/fuso-maintains-top-share-in-key-international-markets-as-daimler-truck-achieves-financial-targets-in-2022/",
-   "title": "2023/03/22 FUSO maintains top share in key international markets as Daimler Truck achieves financial targets in 2022",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-03-22",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/03/09/mitsubishi-fuso-opens-orders-for-the-new-all-electric-light-duty-ecanter-truck-in-japan/",
-   "title": "2023/03/09 Mitsubishi Fuso opens orders for the new all-electric light-duty eCanter truck in Japan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-03-09",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2023/01/31/the-light-duty-canter-truck-celebrates-its-60th-anniversary/",
-   "title": "2023/01/31 The light-duty Canter truck celebrates its 60th anniversary",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2023-01-31",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/12/26/mitsubishi-fuso-undertakes-its-ibl-control-tower-to-digitally-optimize-domestic-parts-supply-to-production-sites/",
-   "title": "2022/12/26 Mitsubishi Fuso undertakes its “IBL Control Tower” to digitally optimize domestic parts supply to production sites",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-12-26",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/12/21/kawasaki-and-nakatsu-plants-shift-all-electricity-supply-to-renewable-electricity/",
-   "title": "2022/12/21 Kawasaki and Nakatsu Plants shift all electricity supply to renewable electricity",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-12-21",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/12/15/local-assembly-of-light-duty-canter-trucks-begins-in-saudi-arabia-for-the-first-time/",
-   "title": "2022/12/15 Local assembly of light-duty Canter trucks begins in Saudi Arabia for the first time",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-12-15",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/12/06/mftbc-introduces-the-nomadpro-canter-concept-vehicle-in-response-to-new-remote-work-lifestyles/",
-   "title": "2022/12/06 MFTBC introduces the “NOMADPro CANTER” concept vehicle in response to new remote work lifestyles",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-12-06",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/11/24/mftbc-conducts-verification-of-autonomous-intelligent-tugger-ait-at-kawasaki-plant/",
-   "title": "2022/11/24 MFTBC conducts verification of Autonomous Intelligent Tugger (AIT) at Kawasaki Plant",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-11-24",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/11/16/ecanter-showcased-at-indonesian-ministry-of-transport-event-at-the-bali-g20-summit/",
-   "title": "2022/11/16 eCanter showcased at Indonesian Ministry of Transport event at the Bali G20 Summit",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-11-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/09/19/next-generation-ecanter-for-european-markets-unveiled-at-iaa-transportation-hanover/",
-   "title": "2022/09/19 Next Generation eCanter for European markets unveiled at IAA Transportation Hanover",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-09-19",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/09/07/mitsubishi-fuso-unveils-next-generation-of-all-electric-ldt-ecanter/",
-   "title": "2022/09/07 Mitsubishi Fuso unveils next generation of all-electric LDT ‘eCanter’",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-09-07",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/08/30/mftbc-to-exhibit-at-logis-tech-tokyo-2022between-september-13-and-16/",
-   "title": "2022/08/30 MFTBC to exhibit at “Logis-Tech Tokyo 2022”between September 13 and 16",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-08-30",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/08/01/personnel-announcement-2/",
-   "title": "2022/08/01 Personnel Announcement",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-08-01",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/07/28/mftbc-delivered-the-second-ecanter-ev-garbage-truck-in-japan/",
-   "title": "2022/07/28 MFTBC delivered the second “eCanter” EV garbage truck in Japan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-07-28",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/07/28/16938/",
-   "title": "2022/07/28 Customer trials of the all-electric eCanter truck to start in Bali",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-07-28",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/06/16/fuso-achieves-fleet-deal-of-250-trucks-in-zimbabwe/",
-   "title": "2022/06/16 FUSO achieves fleet deal of 250 trucks in Zimbabwe",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-06-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/06/13/daimler-india-commercial-vehicles-exporter-of-fuso-trucks-celebrates-its-10th-anniversary/",
-   "title": "2022/06/13 Daimler India Commercial Vehicles, exporter of FUSO trucks, celebrates its 10th anniversary",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-06-13",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/05/24/supporting-carbon-emissions-reduction-acceleration-five-automotive-brands-collaborate-to-develop-electrification-ecosystem-demonstration-in-bali/",
-   "title": "2022/05/24 Supporting Carbon Emissions Reduction Acceleration, Five Automotive Brands Collaborate to Develop Electrification Ecosystem Demonstration in Bali",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-05-24",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/05/10/mitsubishi-fuso-launches-a-newly-designed-led-rear-combination-lamp-for-super-great/",
-   "title": "2022/05/10 Mitsubishi Fuso launches a newly designed LED rear combination lamp for Super Great",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-05-10",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/05/09/mitsubishi-fuso-celebrates-the-fuso-brands-90th-anniversary/",
-   "title": "2022/05/09 Mitsubishi Fuso celebrates the FUSO brand’s 90th anniversary",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-05-09",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/04/19/mftbc-begins-sales-partnership-in-tanzania-with-new-general-distributor-capstone-corporation-ltd/",
-   "title": "2022/04/19 MFTBC begins sales partnership in Tanzania with new general distributor Capstone Corporation Ltd.",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-04-19",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/03/31/material-lab-attains-iso-iec170252017-certification/",
-   "title": "2022/03/31 Material Lab attains ISO/IEC17025:2017 certification",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-03-31",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/03/30/fuso-introduces-all-new-euro-iv-compliant-lineup-in-indonesia/",
-   "title": "2022/03/30 FUSO introduces all-new Euro IV-compliant lineup in Indonesia",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-03-30",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/03/28/daimler-truck-significantly-increases-sales-and-achieves-2021-financial-targets-while-fuso-wins-top-share-in-key-international-markets/",
-   "title": "2022/03/28 Daimler Truck significantly increases sales and achieves 2021 financial targets, while FUSO wins top share in key international markets",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-03-28",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/03/28/personnel-changes/",
-   "title": "2022/03/28 Personnel Changes",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-03-28",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/03/16/test-vehicle-of-the-next-generation-ecanter-unveiled-for-the-first-time/",
-   "title": "2022/03/16 Test vehicle of the next generation eCanter unveiled for the first time",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-03-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/02/28/fuso-boosts-product-offering-in-gcc-markets-with-the-new-medium-duty-fighter/",
-   "title": "2022/02/28 FUSO boosts product offering in GCC markets with the new medium-duty Fighter",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-02-28",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/01/21/fuso-launches-the-new-euro-vi-compliant-lineup-for-the-taiwanese-market-achieves-30-consecutive-years-of-market-dominance/",
-   "title": "2022/01/21 FUSO launches the new Euro VI-compliant lineup for the Taiwanese market, achieves 30 consecutive years of market leadership",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-01-21",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/01/19/mitsubishi-fuso-majority-shareholder-daimler-truck-increases-group-sales-in-2021/",
-   "title": "2022/01/19 Mitsubishi Fuso majority shareholder Daimler Truck increases group sales in 2021",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-01-19",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/01/07/executive-personnel-change-arne-barden-to-succeed-jorge-rosa-as-president-and-ceo-of-mfte/",
-   "title": "2022/01/07 Executive Personnel Change: Arne Barden to succeed Jorge Rosa as President and CEO of MFTE",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-01-07",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2022/01/04/executive-personnel-changes-4/",
-   "title": "2022/01/04 Executive Personnel Changes",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2022-01-04",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/12/27/zero-emission-vehicles-meet-environmentally-friendly-electricity-mftbc-partners-with-orix-to-support-decarbonization-of-logistics-industry/",
-   "title": "2021/12/27 Zero-Emission Vehicles meet Environmentally-Friendly Electricity – MFTBC partners with ORIX to support decarbonization of logistics industry",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-12-27",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/12/24/fuso-distributor-daimler-trucks-asia-taiwan-recognized-with-a-golden-safety-award-from-the-ministry-of-transportation-and-communications/",
-   "title": "2021/12/24 FUSO distributor Daimler Trucks Asia Taiwan recognized with a “Golden Safety Award” from the Ministry of Transportation and Communications",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-12-24",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/12/16/mitsubishi-fuso-to-ship-10-light-duty-canter-trucks-to-support-medical-care-in-tajikistan/",
-   "title": "2021/12/16 Mitsubishi Fuso to ship 10 light-duty Canter trucks to support medical care in Tajikistan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-12-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/12/10/mitsubishi-fuso-majority-shareholder-daimler-truck-launched-on-stock-exchange-as-an-independent-company/",
-   "title": "2021/12/10 Mitsubishi Fuso majority shareholder Daimler Truck launched on stock exchange as an independent company",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-12-10",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/12/02/mitsubishi-fuso-strengthens-employee-training-programs-on-e-mobility-with-a-new-learning-facility-in-the-pipeline/",
-   "title": "2021/12/02 Mitsubishi Fuso strengthens employee training programs on e-mobility with a new learning facility in the pipeline",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-12-02",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/11/29/mitsubishi-fuso-focuses-on-digitalization-in-indonesia-marks-1000-units-sold-on-countrys-largest-online-ecommerce-platform/",
-   "title": "2021/11/29 Mitsubishi Fuso focuses on digitalization in Indonesia, marks 1,000 units sold on country’s largest online ecommerce platform",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-11-29",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/11/18/emobility-customer-experience-center-established-by-mitsubishi-fuso/",
-   "title": "2021/11/18 eMobility “Customer Experience Center” Established by Mitsubishi Fuso",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-11-18",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/11/15/mitsubishi-fuso-holds-the-sustainable-mobility-forum-records-300-units-of-the-all-electric-ecanter-truck-delivered-globally/",
-   "title": "2021/11/15 Mitsubishi Fuso holds the Sustainable Mobility Forum, records 300 units of the all-electric eCanter truck delivered globally",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-11-15",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/11/09/mitsubishi-fuso-launches-the-shogun-510-in-australia/",
-   "title": "2021/11/09 Mitsubishi Fuso launches the Shogun 510 in Australia",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-11-09",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/11/01/mitsubishi-fuso-launches-a-new-manual-transmission-model-of-the-1-5-ton-payload-class-light-duty-canter-truck/",
-   "title": "2021/11/01 Mitsubishi Fuso launches a new manual transmission model of the 1.5-ton payload class light-duty Canter truck",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-11-01",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/10/18/mitsubishi-fuso-focuses-on-e-mobility-at-ceatec-2021-online-and-unveils-its-new-brand-tagline-future-together/",
-   "title": "2021/10/18 Mitsubishi Fuso focuses on e-mobility at CEATEC 2021 Online and unveils its new brand tagline, “Future Together”",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-10-18",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/10/14/ecanter-on-showcase-for-the-first-time-in-the-uae/",
-   "title": "2021/10/14 eCanter on showcase for the first time in the UAE",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-10-14",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/10/13/mftbc-launches-the-fuso-greenlab-open-innovation-project-to-develop-mobility-solutions-for-a-sustainable-future/",
-   "title": "2021/10/13 MFTBC launches the “FUSO GreenLab” open innovation project to develop mobility solutions for a sustainable future",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-10-13",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/09/30/mitsubishi-fuso-launches-a-new-model-of-the-aero-star-city-bus/",
-   "title": "2021/09/30 Mitsubishi Fuso launches a new model of the Aero Star city bus",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-09-30",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/09/29/fuso-general-distributor-in-jordan-celebrates-opening-of-state-of-the-art-sales-and-service-location/",
-   "title": "2021/09/29 FUSO general distributor in Jordan celebrates opening of state-of-the-art sales and service location",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-09-29",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/09/17/mitsubishi-fuso-to-deliver-20-ecanter-trucks-to-australia-post/",
-   "title": "2021/09/17 Mitsubishi Fuso to deliver 20 eCanter trucks to Australia Post",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-09-17",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/09/16/executive-personnel-change-karl-deppen-to-succeed-hartmut-schick-as-head-of-daimler-trucks-asia-and-president-and-ceo-of-mftbc/",
-   "title": "2021/09/16 Executive Personnel Change: Karl Deppen to succeed Hartmut Schick as Head of Daimler Trucks Asia and President and CEO of MFTBC",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-09-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/09/14/43-fuso-canters-delivered-to-south-african-logistics-company/",
-   "title": "2021/09/14 43 FUSO Canters delivered to South African logistics company",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-09-14",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/09/10/mitsubishi-fuso-celebrates-the-handover-of-the-30000th-vehicle-to-customers-in-taiwan/",
-   "title": "2021/09/10 Mitsubishi Fuso celebrates the handover of the 30,000th vehicle to customers in Taiwan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-09-10",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/08/31/mitsubishi-fuso-launches-the-updated-light-duty-rosa-bus/",
-   "title": "2021/08/31 Mitsubishi Fuso launches the updated light-duty Rosa bus",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-08-31",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/08/23/fuso-distributor-donates-126-canter-trucks-to-vietnams-covid-19-vaccination-campaign/",
-   "title": "2021/08/23 FUSO distributor donates 126 Canter trucks to Vietnam’s Covid-19 vaccination campaign",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-08-23",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/08/11/sales-of-the-new-canter-light-duty-truck-to-begin-in-europe/",
-   "title": "2021/08/11 Sales of the new Canter light-duty truck to begin in Europe",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-08-11",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/07/20/fuso-launches-the-all-electric-ecanter-truck-in-new-zealand/",
-   "title": "2021/07/20 FUSO launches the all-electric eCanter truck in New Zealand",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-07-20",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/07/19/mitsubishi-fuso-announces-its-ambitions-for-co2-neutrality-across-its-value-chain/",
-   "title": "2021/07/19 Mitsubishi Fuso announces its ambitions for CO2-neutrality across its value chain",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-07-19",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/07/15/mitsubishi-fuso-signs-commercial-agreement-with-wise-systems-to-launch-next-generation-ai-and-machine-learning-driven-routing-and-dispatching-solution-in-japan/",
-   "title": "2021/07/15 Mitsubishi Fuso Signs Commercial Agreement with Wise Systems to Launch Next-Generation AI and Machine Learning-Driven Routing and Dispatching Solution in Japan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-07-15",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/07/14/etruck-ready-app-now-available-for-the-fuso-ecanter-in-key-markets/",
-   "title": "2021/07/14 eTruck Ready App now available for the FUSO eCanter in key markets",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-07-14",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/07/07/fuso-delivers-50-units-of-the-canter-to-nigerian-breweries/",
-   "title": "2021/07/07 FUSO delivers 50 units of the Canter to Nigerian Breweries",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-07-07",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/06/30/mftbc-and-fuso-financial-launch-fuso-mileage-lease-the-first-pay-as-you-drive-program-in-japan-asia/",
-   "title": "2021/06/30 MFTBC and FUSO Financial launch FUSO Mileage Lease, the first “pay-as-you-drive” program in Japan & Asia",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-06-30",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/06/23/a-safer-society-with-automated-driving-support-and-mapping-technology-mitsubishi-fuso-starts-joint-research-project-with-woven-alpha/",
-   "title": "2021/06/23 A safer society with automated driving support and mapping technology: Mitsubishi Fuso starts joint research project with Woven Alpha",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-06-23",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/06/21/mitsubishi-fuso-to-establish-the-new-position-of-a-chief-transformation-officer-to-accelerate-emobility-and-sustainability-solutions/",
-   "title": "2021/06/21 Mitsubishi Fuso to establish the new position of a “Chief Transformation Officer” to accelerate eMobility and sustainability solutions",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-06-21",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/06/09/fuso-strengthens-product-lineup-in-australia-with-its-new-medium-duty-fighter-and-heavy-duty-shogun-models/",
-   "title": "2021/06/09 FUSO strengthens product lineup in Australia with its new medium-duty Fighter and heavy-duty Shogun models",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-06-09",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/06/04/mitsubishi-fuso-launches-a-new-model-of-the-heavy-duty-super-great/",
-   "title": "2021/06/04 Mitsubishi Fuso launches a new model of the heavy-duty Super Great",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-06-04",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/05/28/fuso-celebrates-50-years-of-the-canter-in-australia/",
-   "title": "2021/05/28 FUSO celebrates 50 years of the Canter in Australia",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-05-28",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/04/14/fuso-engine-selected-for-mlit-verification-test-for-river-drainage-pumps/",
-   "title": "2021/04/14 FUSO Engine Selected for MLIT Verification Test for River Drainage Pumps",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-04-14",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/04/14/crafting-fuso-vehicles-for-today-and-tomorrow-mitsubishi-fuso-reveals-its-design-essentials/",
-   "title": "2021/04/14 Crafting FUSO vehicles for today and tomorrow: Mitsubishi Fuso reveals its Design Essentials",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-04-14",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/04/08/mitsubishi-fuso-continues-its-international-rollout-of-the-ecanter-with-launches-in-australia-switzerland-and-spain/",
-   "title": "2021/04/08 Mitsubishi Fuso continues its international rollout of the eCanter with launches in Australia, Switzerland, and Spain",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-04-08",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/03/31/mitsubishi-fuso-launches-improved-light-duty-canter-truck/",
-   "title": "2021/03/31 Mitsubishi Fuso launches improved light-duty Canter truck",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-03-31",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/03/23/mitsubishi-fuso-launches-the-new-medium-duty-fighter-truck/",
-   "title": "2021/03/23 Mitsubishi Fuso launches the new medium-duty Fighter truck",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-03-23",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/03/09/mftbc-to-participate-in-the-tokyo-zero-emission-innovation-bay/",
-   "title": "2021/03/09 MFTBC to participate in the Tokyo Zero-emission Innovation Bay",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-03-09",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/03/08/the-fuso-ecanter-delivers-sustainable-transportation-to-ikea-japan/",
-   "title": "2021/03/08 The FUSO eCanter delivers sustainable transportation to IKEA Japan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-03-08",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/03/05/fuso-new-zealand-awarded-co-funding-by-new-zealands-ministry-of-energy-and-resources-for-ecanter-trials-ahead-of-market-introduction/",
-   "title": "2021/03/05 FUSO New Zealand awarded co-funding by New Zealand’s Ministry of Energy and Resources for eCanter trials ahead of market introduction",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-03-05",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/03/03/fuso-once-again-claims-leadership-in-indonesia-and-taiwan-increases-share-in-key-global-markets/",
-   "title": "2021/03/03 FUSO once again claims leadership in Indonesia and Taiwan, increases share in key global markets",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-03-03",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/02/25/mitsubishi-fuso-accelerates-digitalization-in-workplace-learning-during-the-covid-19-pandemic/",
-   "title": "2021/02/25 Mitsubishi Fuso accelerates digitalization in workplace learning during the COVID-19 pandemic",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-02-25",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2021/02/19/200-units-of-the-ecanter-delivered-globally/",
-   "title": "2021/02/19 200 Units of the eCanter Delivered Globally",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2021-02-19",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/12/23/mitsubishi-fuso-launches-the-first-light-duty-euro-v-truck-in-the-uae/",
-   "title": "2020/12/23 Mitsubishi Fuso launches the first light-duty Euro V truck in the UAE",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2020-12-23",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/12/07/mftbc-to-participate-in-the-japan-hydrogen-association/",
-   "title": "2020/12/07 MFTBC to participate in the Japan Hydrogen Association",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2020-12-07",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/11/24/mitsubishi-fuso-to-present-industrial-engine-models-at-bauma-china-2020/",
-   "title": "2020/11/24 Mitsubishi Fuso to present industrial engine models at bauma CHINA 2020",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2020-11-24",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/11/18/mitsubishi-fuso-combines-machine-learning-and-advanced-natural-language-processing-nlp-techniques-to-improve-product-experience/",
-   "title": "2020/11/18 Mitsubishi Fuso combines machine learning and advanced natural language processing (NLP) techniques to improve product experience",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2020-11-18",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/11/05/mitsubishi-fuso-launches-new-light-duty-rosa-bus-in-australia/",
-   "title": "2020/11/05 Mitsubishi Fuso launches new light-duty Rosa bus in Australia",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2020-11-05",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/10/19/mitsubishi-fuso-premieres-the-new-light-duty-canter-truck-in-japan/",
-   "title": "2020/10/19 Mitsubishi Fuso premieres the new light-duty Canter truck in Japan",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2020-10-19",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/10/05/fuso-distributor-in-indonesia-begins-online-vehicle-sales-to-boost-product-accessibility-amidst-covid-19/",
-   "title": "2020/10/05 FUSO distributor in Indonesia begins online vehicle sales to boost product accessibility amidst COVID-19",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2020-10-05",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2020/09/28/daimler-trucks-asia-announces-new-leadership-in-operations-and-product-engineering/",
-   "title": "2020/09/28 Daimler Trucks Asia announces new leadership in Operations and Product Engineering",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2020-09-28",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

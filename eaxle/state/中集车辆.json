@@ -9,8 +9,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "HTTP_500",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01"
   },
   "https://www.cimcvehiclesgroup.com/portal/article/index/id/4298/cid/17.html": {
@@ -19,8 +19,8 @@
    "date": "2026-06-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "中集车辆2026年上半年营收稳健增长  星辰计划启航显韧性 - 中集车辆（集团）股份有限公司",
    "published": "2026-08-25",
@@ -50,8 +50,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "一图看懂中集车辆2026年上半年业绩 - 中集车辆（集团）股份有限公司",
    "published": "2026-08-24",
@@ -76,8 +76,27 @@
    "date": "2024-05-31",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "e329bc318d789be6372d99aa6c9aa74b9058a2d34c868ffa30a2e086f67bd6b3",
+    "pages": 2,
+    "hashes": [
+     "dd6173c5d62b73124a3c087cd286cb37600a88ad37c5eb8dc6174dd637a85d97",
+     "954f21533fc6c9c87e2fe74940c621c4156c2a66be95b2c4d9723c98702f2b01"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "8b7f06c2342c94df9d8a774f3b57a617e4802003f0c62d857e9e00f3bf28780e",
+   "last_success": "2027-01-01"
   },
   "https://www.cimcvehiclesgroup.com/upload/portal/20240531/1405/2024053001061_c.pdf": {
    "title": "2024-05-30 (1) 由UBS代表中集车辆（集团）股份有限公司作出以每股H股7.5港元的价格回购全部已发行H股（中集集团及其一致行动方所持有者除外）的无条件现金要约；(2) H股回购要约的截止及结果；及(3) 中集车辆（集团）股份有限公司H股自香港联合交易所有限公司自愿退市",
@@ -85,8 +104,43 @@
    "date": "2024-05-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "a354c398964b01ec37db5e71d28a07667b5f5a8e22c686d9563c41e925b5ed5c",
+    "pages": 4,
+    "hashes": [
+     "4cf4f25a014c3aac678d5e35a56b4e76e1ffdcd288276cb30175888e47118a49",
+     "91bbc8bcf5c88e7774439af6b7e7f87c2196da7640ab3b5e7d7cfd9938064197",
+     "f4035fd2f89c77b5032ce3534bc0d700e7da76ebfeb2ef50253a566ddbc02423",
+     "233763cb7e00b082a814332f8d95d52e96bdb17e42f4ff7f5fcef6cb927705b3"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "25.443%",
+    "7.111%",
+    "97.760%",
+    "25.187%",
+    "7.040%",
+    "73.98%",
+    "20.68%",
+    "56.28%",
+    "40.55%",
+    "0.26%",
+    "0.07%",
+    "74.24%",
+    "20.75%"
+   ],
+   "topic": false,
+   "digest": "93f0ff9079aaaf7c4dc98986c2ced1bc88763c6c058de71bd07984cc62409f14",
+   "last_success": "2027-01-01"
   },
   "https://www.cimcvehiclesgroup.com/upload/portal/20240529/6043/2024052900308_c.pdf": {
    "title": "2024-05-29 根据《收购守则》规则22作出的交易披露",
@@ -94,8 +148,26 @@
    "date": "2024-05-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "f2441175af5af701e7e449f2e19598701f5c33576dc2c0eefb5c6ea72c91ead6",
+    "pages": 1,
+    "hashes": [
+     "c8db0771b572da532334d16ffe16ee3a942878837f3130c1c98ee9ca77cf462a"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b008905bf97e4c3a8848b8ba94eef83603367dc94709f97de69ec86e7b91969e",
+   "last_success": "2027-01-01"
   },
   "https://www.cimcvehiclesgroup.com/upload/portal/20240529/5143/2024052800515_c.pdf": {
    "title": "2024-05-28 根据《收购守则》规则22作出的交易披露",
@@ -103,7 +175,7 @@
    "date": "2024-05-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.cimcvehiclesgroup.com/upload/portal/20240528/8312/2024052700467_c.pdf": {
@@ -112,7 +184,7 @@
    "date": "2024-05-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.cimcvehiclesgroup.com/upload/portal/20240527/6290/2024052400669_c.pdf": {
@@ -121,7 +193,7 @@
    "date": "2024-05-24",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.cimcvehiclesgroup.com/upload/portal/20240524/7989/2024052300866_c.pdf": {
@@ -130,7 +202,7 @@
    "date": "2024-05-23",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.cimcvehiclesgroup.com/upload/portal/20240523/3617/2024052200526_c.pdf": {
@@ -139,7 +211,7 @@
    "date": "2024-05-22",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.cimcvehiclesgroup.com/upload/portal/20240522/3367/2024052100569_c.pdf": {
@@ -148,7 +220,7 @@
    "date": "2024-05-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.cimcvehiclesgroup.com/upload/portal/20240521/8850/2024052000799_c.pdf": {
@@ -157,7 +229,7 @@
    "date": "2024-05-20",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

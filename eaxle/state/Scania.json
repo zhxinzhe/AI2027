@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "baseline",
+   "event": "known",
    "check": "external_link",
    "attempt": "2027-01-01",
    "heading": "Scania’s three electric machines – a closer look",
@@ -21,8 +21,8 @@
    "date": "2026-12-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Erik Landgren: From Dubai’s desert to Scania’s Commercial leadership team",
    "published": null,
@@ -39,8 +39,8 @@
    "date": "2026-12-22",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "From trainee to Process Engineer: William’s journey at Scania",
    "published": null,
@@ -57,8 +57,8 @@
    "date": "2026-12-17",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Meet the people behind the Scania Super 11 engine",
    "published": null,
@@ -75,8 +75,8 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "From Brazil to South Africa: Scania and Nepomuceno Logistics in growing partnership",
    "published": null,
@@ -93,8 +93,8 @@
    "date": "2026-12-15",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "A smorgasbord for bus- and coach operators in transition",
    "published": null,
@@ -111,8 +111,8 @@
    "date": "2026-12-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "From trainee to Scrum Master: Emelie’s journey at Scania",
    "published": null,
@@ -129,8 +129,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Scania Battery Production wins the 2026 Swedish Lean Award",
    "published": null,
@@ -147,8 +147,17 @@
    "date": "2026-11-17",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "SIP students trusted to contribute from day one",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "54feef707fdf0f753fab98369ef8612ffac90f32de7d6a8591c2b6e1cdfe384a",
+   "last_success": "2027-01-01"
   },
   "https://www.scania.com/group/en/home/newsroom/news/2026/a-better-filtration-system-saves-water-and-reduces-costs.html": {
    "title": "A better filtration system saves water and reduces costs 10 Nov 2026 Discover how Richard Carnoto helped introduce dry filtration at Scania’s paint booth in Brazil, saving water and reducing costs.",
@@ -156,8 +165,17 @@
    "date": "2026-11-10",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "A better filtration system saves water and reduces costs",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "87bbbd53f23b7ec128ffb3781af211e2566fa50036d4a688f35cfdeb82326c28",
+   "last_success": "2027-01-01"
   },
   "https://www.scania.com/group/en/home/newsroom/news/2026/reduce-waste-scania-engine-manufacturing.html": {
    "title": "Small changes reduce waste in Scania’s engine manufacturing 05 Nov 2026 Scania’s engine manufacturing teams are changing how they handle grinding residue, with a new method expected to cut waste by around 240 t",
@@ -165,8 +183,17 @@
    "date": "2026-11-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Small changes reduce waste in Scania’s engine manufacturing",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f3c512efa76209f2023260bbe764ac8be5defba63f2dfb1b1d7bae64952f1d72",
+   "last_success": "2027-01-01"
   },
   "https://www.scania.com/group/en/home/newsroom/image-and-videos.html": {
    "title": "Discover Scania’s image and video libraries Explore Scania’s official image and video libraries with downloadable visuals of trucks, buses, power solutions, R&D, production and historic material.",
@@ -174,8 +201,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Images & videos",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "28205cbd464e391b322241cf180a5e7f6e0f236b29279f8ecb600c6c2eafbb58",
+   "last_success": "2027-01-01"
   },
   "https://www.scania.com/group/en/home/newsroom/press-contacts.html": {
    "title": "Scania press contacts Reach Scania’s press team for media inquiries, interviews, and company information. Find direct contact details for our public relations managers.",
@@ -183,8 +219,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Press contacts",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "026ba99e84c849edae27711eb90c1a1fa04dc715eb09871ae0ef8833c971262a",
+   "last_success": "2027-01-01"
   },
   "https://www.scania.com/group/en/home/newsroom/subscriptions.html": {
    "title": "Subscriptions Sign up for Scania Group press releases and get updates on our products, services, operations and company news by email.",
@@ -192,8 +237,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Press release subscription",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ce508b43f275fae11112b8f455239b0492559266b5833d7d93b3cf1a0f89e9e4",
+   "last_success": "2027-01-01"
   },
   "https://www.scania.com/group/en/home/newsroom/news.html": {
    "title": "News",
@@ -201,8 +255,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Scania news",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "34e54aeb1514f02cd2661743b3d4c9642c3d564bace6eb2d27e5bd2f78bef8fb",
+   "last_success": "2027-01-01"
   },
   "https://www.scania.com/group/en/home/newsroom/press-releases/press-release-detail-page.html/5424923-new-scania-dynamic-strengthens-driver-focus-and-energy-efficiency": {
    "title": "New Scania Dynamic strengthens driver focus and energy efficiency",
@@ -210,7 +273,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.scania.com/group/en/home/newsroom/press-releases/press-release-detail-page.html/5425839-scania-g-series-and-r-series-achieve-five-star-euro-ncap-results": {
@@ -219,7 +282,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.scania.com/group/en/home/newsroom/press-releases/press-release-detail-page.html/5431012-scania-irizar-i6s-efficient-phev-wins-sustainable-bus-award-2027": {
@@ -228,7 +291,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.scania.com/group/en/home/newsroom/press-releases/press-release-detail-page.html/5451740-scania-performance-summary-july---september-2026": {
@@ -237,7 +300,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.scania.com/press-releases.html": {
@@ -246,7 +309,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.scania.com/content/dam/group/investor-relations/financial-reports/performance-summary/2026-q3/scania-performance-summary-q3-2026.pdf": {
@@ -255,7 +318,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.scania.com/content/dam/group/investor-relations/annual-reports/2025/scania-cv-ab-arsredovisning-2025.pdf": {
@@ -264,7 +327,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

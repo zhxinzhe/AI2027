@@ -36,7 +36,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "baseline",
+   "event": "known",
    "check": "host_deferred",
    "attempt": "2027-01-01"
   },
@@ -47,7 +47,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "baseline",
+   "event": "known",
    "check": "host_deferred",
    "attempt": "2027-01-01"
   }

@@ -9,8 +9,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Ashok Leyland Flags Off India’s First 28-Seater Bullet and Blast-Protected Armoured Tactical  Vehicle",
    "published": null,
@@ -27,8 +27,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Further details and clarifications on Press Release dated 1st September 2025 titled ‘Ashok Leyland to Invest in the Battery Ecosystem for a Sustainable India’",
    "published": null,
@@ -45,8 +45,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Ashok Leyland to Invest in the Battery Ecosystem for a Sustainable India",
    "published": null,
@@ -65,8 +65,20 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Ashok Leyland expands its footprint in Odisha, opens a new  dealership in Jajpur",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "110 Nm",
+    "1,120 kg"
+   ],
+   "topic": false,
+   "digest": "9d218bc6c7d73e9c20c93b9c2d00d0b58ecf96d26946895497da29d76374bad3",
+   "last_success": "2027-01-01"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-chhattisgarh-opens-a-new-dealership-in-jagdalpur": {
    "title": "Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership  in Jagdalpur",
@@ -74,8 +86,20 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership  in Jagdalpur",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "110 Nm",
+    "1,120 kg"
+   ],
+   "topic": false,
+   "digest": "5c750d344d13c92ec0bc7a1dec72bff6d2f9ffff8d8a09a27d274cef6a3c60ff",
+   "last_success": "2027-01-01"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-celebrates-milestone-delivery-of-1000-vehicles-to-thriveni-transport-and-logistics": {
    "title": "Ashok Leyland Celebrates Milestone Delivery of 1,000+ Vehicles to Thriveni  Transport and Logistics",
@@ -83,8 +107,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Ashok Leyland Celebrates Milestone Delivery of 1,000+ Vehicles to Thriveni  Transport and Logistics",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "9fc602e680c2516be467eda76e8fd591becc10185ed87cda9b19b6ce102522bc",
+   "last_success": "2027-01-01"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-and-iit-madras-take-battery-electric-truck-awareness-nationwide-with-the-40-city-demonstration-drive": {
    "title": "Ashok Leyland and IIT Madras take Battery Electric Truck awareness nationwide with the 40-city  demonstration drive",
@@ -92,7 +125,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-kerala-grameena-bank-for-providing-vehicle-finance-facilities": {
@@ -101,7 +134,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-karnataka-opens-a-new-dealership-in-raichur": {
@@ -110,7 +143,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-joins-hands-with-government-of-haryana-to-build-next-generation-institute-of-driving-training-research-in-ambala": {
@@ -119,7 +152,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-posts-record-q1-volumes-revenue-profits": {
@@ -128,7 +161,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-drivn-for-providing-financing-solutions-to-ev-customers": {
@@ -137,7 +170,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-uco-bank-for-providing-vehicle-finance-facilities": {
@@ -146,7 +179,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-shriram-automall-to-unlock-new-opportunities-in-indias-used-commercial-vehicle-market": {
@@ -155,7 +188,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-northeast-india-inaugurates-two-dealership-outlets-in-assam": {
@@ -164,7 +197,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-rosmerta-recycling-to-drive-responsible-commercial-vehicle-scrappage": {
@@ -173,7 +206,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-introduces-indias-first-air-suspension-range-of-trucks-with-best-in-class-payload-capability": {
@@ -182,7 +215,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-posts-all-time-high-volumes-and-profits-for-q4-and-fy26": {
@@ -191,7 +224,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-and-vrl-logistics-deepen-decades-long-partnership-with-an-order-for-715-vehicles": {
@@ -200,7 +233,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-odisha-opens-a-new-dealership-in-rourkela": {
@@ -209,7 +242,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-twin-fuel-variants-of-dost-and-dost-xl": {
@@ -218,7 +251,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-breaks-ground-for-battery-pack-manufacturing-facility-in-tamil-nadu": {
@@ -227,7 +260,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-chennai-super-kings-as-official-sponsor": {
@@ -236,7 +269,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-plans-big-expansion-in-western-india-30-new-touchpoints-planned-in-addition-to-the-existing-150-touchpoints-in-the-region": {
@@ -245,7 +278,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-rajasthan-gramin-bank-for-providing-vehicle-finance-facilities": {
@@ -254,7 +287,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-and-pt-pindad-sign-mou-for-joint-development-of-electric-buses-and-defence-vehicles-for-indonesia": {
@@ -263,7 +296,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-reintroduces-iconic-taurus-and-hippo-heavy-duty-trucks": {
@@ -272,7 +305,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/switch-double-decker-bus-to-support-chennais-heritage-tourism-initiative": {
@@ -281,7 +314,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-inaugurates-greenfield-factory-in-lucknow-focused-on-clean-mobility": {
@@ -290,7 +323,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-unveils-next-generation-compact-engine-series-at-excon-2025": {
@@ -299,7 +332,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-famco-qatar-to-strengthen-presence-in-qatari-market": {
@@ -308,7 +341,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-q2-pbt-up-23-at-rs-1083-cr-pat-all-time-high-of-rs-771-cr-ebitda-up-at-12-1-announces-100-interim-dividend-of-rs-1-per-share": {
@@ -317,7 +350,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-signs-mou-with-punjab-national-bank-for-dealer-financing": {
@@ -326,7 +359,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-wins-order-for-1937-buses-from-tamil-nadu-state-transport-undertakings-tnstu": {
@@ -335,7 +368,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-commences-delivery-of-avtr-55t-electric-trucks-to-asat-logistics-pvt-ltd-strategic-logistics-partner-of-shree-cement": {
@@ -344,7 +377,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-punjab-gramin-bank-for-vehicle-financing": {
@@ -353,7 +386,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-kerala-opens-a-new-dealership-in-thiruvananthapuram": {
@@ -362,7 +395,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/gro-digital-platforms-a-joint-venture-of-ashok-leyland-and-hinduja-leyland-finance-joins-hands-with-idfc-first-bank-to-launch-fastag-services-for-seamless-fleet-operations": {
@@ -371,7 +404,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-west-bengal-gramin-bank-for-providing-vehicle-finance-facilities": {
@@ -380,7 +413,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-chhattisgarh-rajya-gramin-bank-to-provide-vehicle-financing-solutions": {
@@ -389,7 +422,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-tamil-nadu-grama-bank-to-strengthen-vehicle-financing-solutions": {
@@ -398,7 +431,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-secures-order-for-250-state-of-the-art-trucks-from-m-s-patanjali-parivahan-private-ltd": {
@@ -407,7 +440,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-delivers-record-profits-for-q4-and-fy25": {
@@ -416,7 +449,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-declares-second-interim-dividend-of-₹4-25-per-share": {
@@ -425,7 +458,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-footprint-in-telangana-opens-new-lcv-dealership-in-nizamabad": {
@@ -434,7 +467,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-indian-bank-for-providing-finance-facilities-to-mandhcv-channel-partners": {
@@ -443,7 +476,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-uttar-pradesh-opens-new-lcv-dealership-at-mirzapur": {
@@ -452,7 +485,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-nagaland-rural-bank-for-providing-vehicle-finance-facilities": {
@@ -461,7 +494,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-defence-business-secures-multiple-orders-worth-₹700-crore-deliveries-set-to-commence-next-financial-year-reinforcing-commitment-to-indian-armed-forces": {
@@ -470,7 +503,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/switch-considers-potential-ceasing-of-uk-manufacturing-operations-will-double-down-on-india-ev-market": {
@@ -479,7 +512,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-inaugurates-new-bus-manufacturing-plant-near-vijayawada-andhra-pradesh": {
@@ -488,7 +521,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-honors-women-achievers-on-international-womens-day-reaffirms-commitment-to-womens-cricket-through-continued-partnership-with-mumbai-indians": {
@@ -497,7 +530,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-wins-prestigious-mother-teresa-award-for-csr-excellence": {
@@ -506,7 +539,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-delivers-strongest-ever-q3-all-time-high-q3-revenue-and-profits-turns-cash-positive-net-profit-up-31-to-rs-762-cr-ebitda-at-12-8": {
@@ -515,7 +548,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-reinforces-esg-commitment-ranked-no-1-globally-in-sustainalytics-ratings": {
@@ -524,7 +557,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-esaf-small-finance-bank-for-providing-vehicle-finance-facilities": {
@@ -533,7 +566,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-unveils-saathi-at-bharat-mobility-global-expo": {
@@ -542,7 +575,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-eastern-india-opens-a-new-lcv-dealership-in-siliguri-west-bengal": {
@@ -551,7 +584,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-madhya-pradesh-gramin-bank-for-providing-vehicle-finance-facilities": {
@@ -560,7 +593,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-inaugurates-future-ready-uptime-solution-center-at-ennore": {
@@ -569,7 +602,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-unveils-garud-15m-bus-chassis-at-prawaas-4-0": {
@@ -578,7 +611,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-kicks-off-mhcv-expo-series-from-bengaluru-showcasing-11-of-its-latest-range-of-products-and-solutions": {
@@ -587,7 +620,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-bags-single-largest-order-of-2104-fully-built-buses-from-maharashtra-state-road-transport-corporation": {
@@ -596,7 +629,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-extends-its-road-to-school-program-in-erode-salem-and-dharmapuri-districts-of-tamil-nadu": {
@@ -605,7 +638,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-signs-mou-with-bajaj-finance-for-vehicle-finance": {
@@ -614,7 +647,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-light-commercial-vehicles-opens-a-new-dealership-in-chhindwara-madhya-pradesh": {
@@ -623,7 +656,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-introduces-sarathi-suraksha-policy-comprehensive-insurance-policy-for-drivers": {
@@ -632,7 +665,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-light-commercial-vehicles-opens-a-new-dealership-in-north-delhi": {
@@ -641,7 +674,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-posts-record-numbers-for-full-year-fy24": {
@@ -650,7 +683,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-announces-appointment-of-mr-k-m-balaji-as-chief-financial-officer-gopal-mahadevan-to-take-over-as-director-strategic-finance-and-ma": {
@@ -659,7 +692,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-northern-india-inaugurates-two-dealerships-in-faridabad-and-one-in-greater-noida": {
@@ -668,7 +701,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-signs-mou-with-south-indian-bank-for-dealer-financing": {
@@ -677,7 +710,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-and-minus-zero-announce-partnership-to-revolutionize-autonomous-trucking": {
@@ -686,7 +719,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-celebrates-3-million-vehicles-production-milestone": {
@@ -695,7 +728,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-lays-foundation-stone-for-greenfield-plant-focused-on-clean-mobility": {
@@ -704,7 +737,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-takes-strides-in-skill-development-agenda-in-uttarakhand": {
@@ -713,7 +746,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-commences-delivery-of-electric-trucks-at-bharat-mobility-global-expo": {
@@ -722,7 +755,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-bags-order-for-1225-buses-from-karnataka-state-transport-undertakings": {
@@ -731,7 +764,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/historic-performance-by-ashok-leyland-in-cy2023": {
@@ -740,7 +773,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/newsroom/circuit-s-an-electric-bus-powered-by-sun-mobilitys-swappable-smart-batterytm-unveiled-at-india-auto-expo-2018": {
@@ -749,7 +782,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/newsroom/50-innovative-products-and-solutions-displayed-at-ashok-leylands-global-conference-2018": {
@@ -758,7 +791,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-wins-order-for-552-buses-from-tamil-nadu-state-transport-corporation": {
@@ -767,7 +800,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-unveils-cutting-edge-al-h6-engine-cev-stage-v-along-with-other-innovative-products-at-excon-2023-2": {
@@ -776,7 +809,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-contributes-rs-3-crores-to-mitigate-impact-of-michaung-cyclone": {
@@ -785,7 +818,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leylands-q2-net-profit-up-2-8-times-to-rs-561-cr-reports-ebitda-of-11-2": {
@@ -794,7 +827,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-delivers-indias-first-lng-powered-haulage-truck-avtr-1922": {
@@ -803,7 +836,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-inaugurates-women-centric-cabin-trim-line-at-pantnagar-plant": {
@@ -812,7 +845,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-bags-order-for-1666-buses-from-tamil-nadu-state-transport-undertakings": {
@@ -821,7 +854,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-ecomet-star-1915-with-18-49t-gvw": {
@@ -830,7 +863,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-bags-orders-for-1282-buses-from-gujarat-state-road-transport-corporation-gsrtc": {
@@ -839,7 +872,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-marks-75th-anniversary-with-innovations-in-sustainable-mobility": {
@@ -848,7 +881,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-to-house-all-future-e-maas-business-under-ohm-to-bring-greater-focus-to-invest-inr-300-cr-as-equity": {
@@ -857,7 +890,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-embarks-on-manzil-ka-safar-stallion-drive-from-kanyakumari-to-leh-to-commemorate-its-75th-year-anniversary": {
@@ -866,7 +899,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-embarks-on-dream-drive-to-mark-75th-anniversary-celebrations": {
@@ -875,7 +908,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leylands-q1-net-profit-jumps-more-than-8-times-revenue-up-13-truck-market-share-up-at-31-7": {
@@ -884,7 +917,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-bags-defence-orders-worth-rs-800-cr": {
@@ -893,7 +926,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-announces-strategic-partnership-with-cholamandalam-for-dealer-financing-solutions": {
@@ -902,7 +935,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-registers-record-q4-full-year-revenue": {
@@ -911,7 +944,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/newsroom/the-200000th-lcv-rolls-out-from-the-hosur-plant": {
@@ -920,7 +953,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-sets-up-an-all-women-production-line-at-hosur": {
@@ -929,7 +962,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-a-campaign-to-drive-equity": {
@@ -938,7 +971,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-mumbai-indians-womens-t20-team": {
@@ -947,7 +980,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ril-ashok-leyland-unveil-indias-first-heavy-duty-truck-with-hydrogen-combustion-engine-technology-2": {
@@ -956,7 +989,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-to-supply-500-buses-to-government-of-sri-lanka": {
@@ -965,7 +998,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-showcases-future-of-commercial-vehicle-industry-at-the-auto-expo-2023": {
@@ -974,7 +1007,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-commits-to-transforming-lives-through-mobility-launches-new-tagline-and-ad-campaign-koi-manzil-door-nahin": {
@@ -983,7 +1016,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/shenu-agarwal-appointed-as-md-ceo-of-ashok-leyland": {
@@ -992,7 +1025,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-announces-the-appointment-of-mr-sanjay-v-jorapur-as-president-hr": {
@@ -1001,7 +1034,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-the-new-icv-platform-partner-super": {
@@ -1010,7 +1043,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leylands-net-profit-up-340-to-rs-199-cr-q2-market-share-jumps-to-32": {
@@ -1019,7 +1052,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-reaches-100000th-avtr-truck-milestone": {
@@ -1028,7 +1061,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-and-iit-madras-researchers-join-forces-to-develop-hybrid-electrical-vehicles-using-turbine-technology": {
@@ -1037,7 +1070,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-bags-mega-order-for-1400-school-buses": {
@@ -1046,7 +1079,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-extends-its-lcv-range-with-the-launch-of-bada-dost-i1-and-i2-launches-a-limited-anniversary-edition": {
@@ -1055,7 +1088,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-announces-financing-tie-up-in-kenya-for-vehicle-financing-as-channel-partner-deluxe-trucks-and-buses-inks-agreement-with-kenya-commercial-bank": {
@@ -1064,7 +1097,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leylands-net-increases-124-revenue-up-nearly-2-5-times-truck-market-share-up-31-1": {
@@ -1073,7 +1106,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-new-avtr-4220-and-avtr-4420-4x2-tractors": {
@@ -1082,7 +1115,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-ecomet-star-1815-with-17-5t-gvw": {
@@ -1091,7 +1124,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-ecomet-star-1115-cng-with-turbocharged-engine": {
@@ -1100,7 +1133,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-industry-first-8-wheel-truck-avtr-2620-first-manufacturer-to-have-full-range-of-trucks-with-lift-axle-technology": {
@@ -1109,7 +1142,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-and-strengthens-its-presence-in-southern-africa": {
@@ -1118,7 +1151,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-turns-to-profit": {
@@ -1127,7 +1160,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-reaches-yet-another-milestone-showcases-cng-engine-h-series-at-excon-2022": {
@@ -1136,7 +1169,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-inaugurates-dealership-in-korba": {
@@ -1145,7 +1178,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-strengthens-its-presence-in-karnataka-opens-4-dealerships-in-the-state": {
@@ -1154,7 +1187,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-in-partnership-with-syncron-to-propel-industrial-iot-transformation-for-predictive-vehicle-maintenance": {
@@ -1163,7 +1196,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-strengthens-its-cng-portfolio-with-the-launch-of-icv-e-comet-star-cng-range": {
@@ -1172,7 +1205,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-avtr-4825-10x2-tipper-with-tandem-dummy-axle": {
@@ -1181,7 +1214,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-indias-first-9-speed-amt-tipper-avtr-2825": {
@@ -1190,7 +1223,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-indias-first-7-cubic-meter-icv-tipper-ecomet-star-1415": {
@@ -1199,7 +1232,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/aidrivers-and-ashok-leyland-combining-expertise-in-the-development-of-clean-greener-autonomous-vehicles": {
@@ -1208,7 +1241,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-ties-up-with-shriram-auto-mall-to-enter-the-used-commercial-vehicles-business": {
@@ -1217,7 +1250,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/chief-minister-of-karnataka-flags-off-buses-by-ashok-leyland-in-bengaluru-565-buses-from-ashok-leyland-will-be-delivered-to-bangalore-metropolitan-transport-corporation": {
@@ -1226,7 +1259,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-dual-tyre-lift-axle-truck-dtla-avtr-3120-first-manufacturer-to-have-full-range-of-dtla-trucks": {
@@ -1235,7 +1268,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-subsidiary-optare-recognised-as-oem-of-the-year-at-evies-awards": {
@@ -1244,7 +1277,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-lcv-portfolio-with-the-launch-of-bada-dost": {
@@ -1253,7 +1286,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-fy-20-revenues-at-rs-17467-cr-ebitda-at-6-7": {
@@ -1262,7 +1295,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/avtr-designed-by-customer-delivered-by-ashok-leyland": {
@@ -1271,7 +1304,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-provides-food-through-their-plant-kitchens-to-support-covid-19-warriors": {
@@ -1280,7 +1313,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-q3-fy-20-revenues-at-rs-4016-cr-ebitda-at-5-6": {
@@ -1289,7 +1322,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-bags-order-for-1750-buses-from-tamil-nadu-state-transport-undertakings": {
@@ -1298,7 +1331,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-axis-bank": {
@@ -1307,7 +1340,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-icici-bank": {
@@ -1316,7 +1349,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-q2-fy-20-revenues-at-rs-3929-crores-ebitda-at-5-8": {
@@ -1325,7 +1358,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-inducts-saugata-gupta-and-vipin-sondhi-to-its-board-of-directors": {
@@ -1334,7 +1367,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-showcases-bs-vi-trucks-and-buses": {
@@ -1343,7 +1376,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-on-track-to-meet-the-2020-emission-norms": {
@@ -1352,7 +1385,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-network-through-a-new-service-facility-of-ifad-autos": {
@@ -1361,7 +1394,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-wins-golden-peacock-award-for-sustainability": {
@@ -1370,7 +1403,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-extends-its-road-to-school-program-to-another-102-schools": {
@@ -1379,7 +1412,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-wins-order-for-200-single-decker-buses-in-bangladesh": {
@@ -1388,7 +1421,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-inaugurates-its-cutting-edge-electric-vehicle-facility-in-ennore": {
@@ -1397,7 +1430,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/statement-from-ashok-leyland-on-price-increase": {
@@ -1406,7 +1439,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/vrl-logistics-places-an-order-for-1200-ashok-leyland-trucks": {
@@ -1415,7 +1448,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-strengthens-its-presence-in-karnataka-to-cater-to-increasing-demand-inaugurates-fully-equipped-3s-dealership-in-bengaluru": {
@@ -1424,7 +1457,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-and-hino-motors-japan-to-renew-partnership-for-euro-vi-engines": {
@@ -1433,7 +1466,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/auto-industry-welcomes-early-availability-of-bs-vi-fuel-in-delhi": {
@@ -1442,7 +1475,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-hosur-unit-ii-conferred-the-2017-deming-prize-for-successful-implementation-of-total-quality-management": {
@@ -1451,7 +1484,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-dengue-fever-awareness-drive-in-thally-and-kodagarai": {
@@ -1460,7 +1493,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-launches-the-dost-with-2-75-ton-gvw-to-address-the-upper-end-of-the-scv-segment": {
@@ -1469,7 +1502,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

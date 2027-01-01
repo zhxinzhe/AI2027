@@ -9,8 +9,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "整车",
    "published": null,
@@ -27,8 +27,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "整车",
    "published": null,
@@ -45,8 +45,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "整车",
    "published": null,
@@ -63,8 +63,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "整车",
    "published": null,
@@ -81,8 +81,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "整车",
    "published": null,
@@ -99,8 +99,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "整车板块",
    "published": null,
@@ -117,8 +117,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "陕西通力",
    "published": null,
@@ -138,8 +138,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "德创未来",
    "published": null,
@@ -158,8 +158,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "后市场板块",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "558629f7e6d96573826478db932a97a03036d776a80d8964847554d71f12d554",
+   "last_success": "2027-01-01"
   },
   "https://www.sxqc.com/product/after-sales-service.htm": {
    "title": "售后服务",
@@ -167,8 +176,11 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "known",
+   "check": "ocr_sparse",
+   "attempt": "2027-01-01",
+   "heading": "售后服务",
+   "published": null
   },
   "https://www.sxqc.com/product/han-de-che-qiao.htm": {
    "title": "零部件板块",
@@ -176,8 +188,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "汉德车桥",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "70%"
+   ],
+   "topic": true,
+   "digest": "baa3192f4c708cc7cbf14b9e604287de96c09cf47d241cbca44a13638100f210",
+   "last_success": "2027-01-01"
   },
   "https://szq.sxqc.com/product/pro-center.htm": {
    "title": "产品中心",
@@ -185,8 +208,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "产品中心-陕汽重型汽车有限公司",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6c45a681188d98e363ac42c4130ffd3ab8efa6d38c2194d9d4e8187b034c36d1",
+   "last_success": "2027-01-01"
   },
   "https://szq.sxqc.com/product/pro-center.htm?catId=112665": {
    "title": "牵引车",
@@ -194,8 +226,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "产品中心-陕汽重型汽车有限公司",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6c45a681188d98e363ac42c4130ffd3ab8efa6d38c2194d9d4e8187b034c36d1",
+   "last_success": "2027-01-01"
   },
   "https://szq.sxqc.com/product/pro-center.htm?catId=112642": {
    "title": "自卸车",
@@ -203,8 +244,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "产品中心-陕汽重型汽车有限公司",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6c45a681188d98e363ac42c4130ffd3ab8efa6d38c2194d9d4e8187b034c36d1",
+   "last_success": "2027-01-01"
   },
   "https://szq.sxqc.com/product/pro-center.htm?catId=112666": {
    "title": "载货车",
@@ -212,8 +262,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "产品中心-陕汽重型汽车有限公司",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6c45a681188d98e363ac42c4130ffd3ab8efa6d38c2194d9d4e8187b034c36d1",
+   "last_success": "2027-01-01"
   },
   "https://szq.sxqc.com/product/pro-center.htm?catId=112643": {
    "title": "专用车",
@@ -221,8 +280,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "产品中心-陕汽重型汽车有限公司",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6c45a681188d98e363ac42c4130ffd3ab8efa6d38c2194d9d4e8187b034c36d1",
+   "last_success": "2027-01-01"
   },
   "https://szq.sxqc.com/product/pro-center.htm?catId=112667": {
    "title": "新能源",
@@ -230,7 +298,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://szq.sxqc.com/product/pro-detail-114775.htm": {
@@ -239,7 +307,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://szq.sxqc.com/product/pro-detail-114303.htm": {
@@ -248,7 +316,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://szq.sxqc.com/product/pro-detail-114751.htm": {
@@ -257,7 +325,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://szq.sxqc.com/product/pro-detail-114537.htm": {
@@ -266,7 +334,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sxqc.com/news/ren-wen-shan-qi.htm": {
@@ -275,7 +343,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "baseline",
+   "event": "known",
    "check": "short_body",
    "attempt": "2027-01-01",
    "heading": "SD154二合一桥驱总成_精进电动科技股份有限公司|精进电动科技股份有限公司在上海证券交易所科创板上市，股票简称“精进电动”，股票代码688280。",
@@ -21,7 +21,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "精进电动祝您新年快乐_精进电动科技股份有限公司|精进电动科技股份有限公司在上海证券交易所科创板上市，股票简称“精进电动”，股票代码688280。",
@@ -41,7 +41,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "精进电动再获技术发明奖_精进电动科技股份有限公司|精进电动科技股份有限公司在上海证券交易所科创板上市，股票简称“精进电动”，股票代码688280。",
@@ -61,8 +61,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "多点开花，精进电动本年度三获行业认可_精进电动科技股份有限公司|精进电动科技股份有限公司在上海证券交易所科创板上市，股票简称“精进电动”，股票代码688280。",
    "published": "2026-12-14",
@@ -172,8 +172,82 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "精进电动诚邀您参加IAA TRANSPORTATION 2026！_精进电动科技股份有限公司|精进电动科技股份有限公司在上海证券交易所科创板上市，股票简称“精进电动”，股票代码688280。",
+   "published": "2026-09-07",
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "18,000Nm",
+    "800V"
+   ],
+   "topic": true,
+   "digest": "90c8ae20913bf10214c9ea0dd6dcd055b83d7406a98b62a8b729f376fbedbb53",
+   "last_success": "2027-01-01"
+  },
+  "https://www.jjeglobal.com/news/1/": {
+   "title": "新闻中心",
+   "source": "https://www.jjeglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "新闻中心_新闻中心_精进电动科技股份有限公司|精进电动科技股份有限公司在上海证券交易所科创板上市，股票简称“精进电动”，股票代码688280。",
+   "published": null
+  },
+  "https://www.jjeglobal.com/news/2/": {
+   "title": "新闻发布",
+   "source": "https://www.jjeglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "新闻发布_新闻中心_精进电动科技股份有限公司|精进电动科技股份有限公司在上海证券交易所科创板上市，股票简称“精进电动”，股票代码688280。",
+   "published": null
+  },
+  "https://www.jjeglobal.com/news/3/": {
+   "title": "会议展览",
+   "source": "https://www.jjeglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "会议展览_新闻中心_精进电动科技股份有限公司|精进电动科技股份有限公司在上海证券交易所科创板上市，股票简称“精进电动”，股票代码688280。",
+   "published": null,
+   "review_tags": [
+    "central"
+   ],
+   "models": [],
+   "values": [
+    "300kW",
+    "6000Nm",
+    "800V"
+   ],
+   "topic": true,
+   "digest": "b7617d2628a705f148d3800fd077a6b2074f27d26eb2f5d67e573ee4432d4d90",
+   "last_success": "2027-01-01"
+  },
+  "https://www.jjeglobal.com/news/4/": {
+   "title": "投资者关系",
+   "source": "https://www.jjeglobal.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "short_body",
+   "attempt": "2027-01-01",
+   "heading": "投资者关系_新闻中心_精进电动科技股份有限公司|精进电动科技股份有限公司在上海证券交易所科创板上市，股票简称“精进电动”，股票代码688280。",
+   "published": null
   }
  }
 }

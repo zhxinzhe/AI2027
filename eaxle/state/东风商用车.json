@@ -9,8 +9,8 @@
    "date": "2026-12-22",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -中共中央政治局常务委员会召开会议",
    "published": null,
@@ -29,8 +29,8 @@
    "date": "2026-12-18",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -中央农村工作会议在京召开",
    "published": null,
@@ -49,8 +49,8 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -习近平对高校思想政治工作作出重要指示",
    "published": null,
@@ -69,8 +69,8 @@
    "date": "2026-12-15",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -习近平：扎扎实实建设现代化产业体系",
    "published": null,
@@ -89,8 +89,8 @@
    "date": "2026-12-22",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -国务院国资委党委传达学习贯彻习近平总书记近期重要文章重要指示精神",
    "published": null,
@@ -109,8 +109,8 @@
    "date": "2026-12-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -国务院国资委党委传达学习贯彻习近平总书记重要指示研究部署12.14会宁地震抗震救灾工作",
    "published": null,
@@ -129,8 +129,8 @@
    "date": "2026-12-12",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -国务院国资委党委传达学习中央经济工作会议精神",
    "published": null,
@@ -149,8 +149,8 @@
    "date": "2026-12-06",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -国务院国资委党委举办理论学习中心组集体学习暨厅局级干部研修班",
    "published": null,
@@ -169,8 +169,19 @@
    "date": "2026-12-03",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -国务院国资委启动“十五五”中央企业创新联合体升级行动",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "3358cfefa176b0c99c7da1e769356e728203b66d743126a6fcc6d6a51b44910d",
+   "last_success": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/30/article_2026123009210890095.html": {
    "title": "东风岚图安全体验馆揭牌 2026.12.30 12月23日，东风岚图安全体验馆在云峰工厂落成。体验馆面积约400平方米，设安全教育区、VR消防体验区、实操训练区、应急救援区四大功能区，配置VR火灾灭火模拟、...",
@@ -178,8 +189,19 @@
    "date": "2026-12-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -东风岚图安全体验馆揭牌",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5c4119281d9326a6fbde36aaec170526060771dc6ed112e6250342bf22232558",
+   "last_success": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/29/article_2026122910095869875.html": {
    "title": "郑州日产批量交付百台新能源皮卡 2026.12.29 12月24日，郑州日产在甘肃庆阳向长庆油田批量交付100台新能源皮卡。这批皮卡由Z9新能源皮卡·悦享版与锐骐纯电皮卡ZNA RICH组成，是郑州日产面向能源行业...",
@@ -187,8 +209,19 @@
    "date": "2026-12-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -郑州日产批量交付百台新能源皮卡",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "3290903420fd4878a3fc6ffec48ed67bd2198e21b0bbff1e1c60c5b905eeb7a2",
+   "last_success": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/29/article_2026122910095618538.html": {
    "title": "东风华神VASOL门店在墨西哥开业 2026.12.29 近日，东风进出口公司在墨西哥恰帕斯州贝里奥萨巴尔市举行东风华神VASOL（VASOL是东风华神产品平台）门店开业仪式，这是东风进出口深化墨西哥东南部市场布局的重...",
@@ -196,8 +229,19 @@
    "date": "2026-12-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -东风华神VASOL门店在墨西哥开业",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "cda8342fc93ecf25af3ffe8fd42b1193ef9de860aad5e818697fb18022962cad",
+   "last_success": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/28/article_2026122809300250054.html": {
    "title": "东风猛士X700首批出口订单产品下线 12月22日，东风猛士X700首批1000台出口订单产品下线仪式在猛士汽车襄阳基地举行。此次出口订单客户来自阿联酋、沙特、卡塔尔、科威特等国，这是东风猛士X70... 2026.12.28",
@@ -205,8 +249,19 @@
    "date": "2026-12-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -东风猛士X700首批出口订单产品下线",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a4116a6bebf15952cd08a8bce272dce6380cdf32805742861b0ddff0c825a9f6",
+   "last_success": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/28/article_2026122809270856030.html": {
    "title": "东风纯电重卡性能“看得见” 新能源重卡在降雨降雪、湿滑路面等极端环境下，还能不能撑得住？电耗、续航会不会大打折扣？近日，“东风纯电，宁聚同行”——东风天龙KH新一代纯电牵引车媒体众测活动举... 2026.12.28",
@@ -214,8 +269,19 @@
    "date": "2026-12-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -东风纯电重卡性能“看得见”",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a65609027c53c7e0154b5ba3a5f7ddb9adf499fd89427aff5c7871206bc10126",
+   "last_success": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/15/article_2026121510361927543.html": {
    "title": "《工人日报》头版报道东风汽车“三核六型”班组建设经验 2026.12.15 【编者按】 班组，是企业管理的“最小细胞”，也是一线职工建功立业、成长成才的重要阵地。近日，《工人日...",
@@ -223,8 +289,23 @@
    "date": "2026-12-15",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -《工人日报》头版报道东风汽车“三核六型”班组建设经验",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "100%",
+    "25%",
+    "10%"
+   ],
+   "topic": false,
+   "digest": "247fc328ad29b60bb4906e3fcff95e3427611b17b865456996d6fcc2d5f7edc2",
+   "last_success": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/14/article_2026121409123160562.html": {
    "title": "岚图人形机器人“小岚”上岗 2026.12.14 两颗黑色螺栓摊开在工程师的手掌上。 工程师问记者：“你看得出有什么区别吗？” 记者凑近看，正面都是圆...",
@@ -232,8 +313,19 @@
    "date": "2026-12-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -岚图人形机器人“小岚”上岗",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f97e28d4d365ef2c03a83a9b84c39d5329e6fc186d8bac23277b1c765080d9f0",
+   "last_success": "2027-01-01"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/08/article_2026120809361173669.html": {
    "title": "一盏马灯，点亮一个国家的汽车梦想 2026.12.08 【编者按】 近日，中共湖北省委政研室《政策》杂志主办的理论学习和思想交流平台“楚鸣”，在《何以长路有...",
@@ -241,7 +333,7 @@
    "date": "2026-12-08",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/04/article_2026120409434682529.html": {
@@ -250,7 +342,7 @@
    "date": "2026-12-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/04/article_2026120410014041184.html": {
@@ -259,7 +351,7 @@
    "date": "2026-12-01",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-10/08/article_2026100814080636036.html": {
@@ -268,7 +360,7 @@
    "date": "2026-08-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-06/23/article_2026062321061943547.html": {
@@ -277,7 +369,7 @@
    "date": "2026-06-09",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-06/23/article_2026062321043351489.html": {
@@ -286,7 +378,7 @@
    "date": "2026-05-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-03/19/article_2026031912100999437.html": {
@@ -295,7 +387,7 @@
    "date": "2026-03-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-03/29/article_0ceb8a166bc04f9fb917facf51c0f9ca.html": {
@@ -304,7 +396,7 @@
    "date": "2026-02-02",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-03/29/article_f44d276aba5148758f59d960bf3d3d59.html": {
@@ -313,7 +405,7 @@
    "date": "2025-05-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312143775473.html": {
@@ -322,7 +414,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312110543567.html": {
@@ -331,7 +423,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910302415585.html": {
@@ -340,7 +432,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910283696294.html": {
@@ -349,7 +441,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/28/article_2026122809242572548.html": {
@@ -358,7 +450,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/25/article_2026122510284854923.html": {
@@ -367,7 +459,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/25/article_2026122510262228303.html": {
@@ -376,7 +468,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  }

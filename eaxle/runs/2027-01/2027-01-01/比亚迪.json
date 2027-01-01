@@ -3,25 +3,20 @@
  "group": "国内配套",
  "priority": "focus",
  "topic_pages": 0,
- "sections": 3,
- "candidates": 9,
- "parsed": 5,
+ "sections": 4,
+ "candidates": 10,
+ "parsed": 6,
  "issues": [
   [
-   "https://en.byd.com/feed/",
-   "ReadTimeout"
-  ],
-  [
    "https://en.byd.com/comments/feed/",
-   "HTTP_500"
+   "no_feed_items"
   ]
  ],
  "checks": {
-  "parsed": 5,
+  "parsed": 6,
   "oversize": 1,
   "short_body": 1,
-  "ReadTimeout": 1,
-  "pending": 1
+  "pending": 2
  },
  "day": "2027-01-01",
  "gap": 0,
@@ -36,10 +31,49 @@
  "checked": [
   "https://en.byd.com/newsroom/",
   "https://www.byd.com/",
+  "https://en.byd.com/feed/",
   "https://en.byd.com/energy/newsroom/"
  ],
  "external": [],
  "items": [
+  {
+   "url": "https://en.byd.com/hello-world/",
+   "title": "Hello world!",
+   "source": "https://en.byd.com/feed/",
+   "date": "Mon, 29 Jun 2020 06:43:12 +0000",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Hello world! - Technological Innovations for a Better Life | BYD USA",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6ec0c62f9fb0b760014df3efd3c6ce840ccaf3f9e7398160ed84fd164035a822",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://en.byd.com/news/byd-offers-information-assistance-with-raise-grants/",
+   "title": "BYD Offers Information Assistance with RAISE Grants",
+   "source": "https://en.byd.com/energy/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "BYD Offers Information Assistance with RAISE Grants - Technological Innovations for a Better Life | BYD USA",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b5c54db6cfcf186d855b039d9fd59dd4f16fb183b0bc4df31ba49592bb698fe1",
+   "last_success": "2027-01-01"
+  },
   {
    "url": "https://en.byd.com/news/ranked-no-1-in-california-byd-energy-storage-offers-high-reliability-to-central-california-energy-storage-project/",
    "title": "Ranked No. 1 in California, BYD Energy Storage Offers High Reliability to  Central California Energy Storage Project",
@@ -47,7 +81,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Ranked No. 1 in California, BYD Energy Storage Offers High Reliability to  Central California Energy Storage Project - Technological Innovations for a Better Life | BYD USA",
@@ -68,7 +102,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "Statement From BYD - Technological Innovations for a Better Life | BYD USA",
@@ -87,7 +121,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "BYD Becomes Official Partner and Official E-Mobility Partner  of UEFA EURO 2024™",
@@ -106,7 +140,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "BYD Showcased the Intelligence Advancement at Dream Day 2024",
@@ -125,7 +159,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "oversize",
    "attempt": "2027-01-01"
   },
@@ -136,7 +170,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "short_body",
    "attempt": "2027-01-01",
    "heading": "",
@@ -149,8 +183,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "HES Solar and Energy Toolbase Project Site in Lakeside, California",
    "published": null,
@@ -170,19 +204,9 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "ReadTimeout",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01"
-  },
-  {
-   "url": "https://en.byd.com/news/byd-offers-information-assistance-with-raise-grants/",
-   "title": "BYD Offers Information Assistance with RAISE Grants",
-   "source": "https://en.byd.com/energy/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
   }
  ]
 }

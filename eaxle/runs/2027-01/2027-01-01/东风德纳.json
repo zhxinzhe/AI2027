@@ -2,7 +2,7 @@
  "name": "东风德纳",
  "group": "核心车桥",
  "priority": "core",
- "topic_pages": 1,
+ "topic_pages": 6,
  "sections": 6,
  "candidates": 59,
  "parsed": 11,
@@ -31,9 +31,7 @@
   "https://www.dfmc.com.cn/dfmc/xwzx47/qyxw/index.html",
   "https://www.dfmc.com.cn/dfmc/xwzx47/zxjj/index.html"
  ],
- "external": [
-  "https://dml.dana.com/assetbank-dana/assetfile/80511.pdf"
- ],
+ "external": [],
  "items": [
   {
    "url": "https://www.dfmc.com.cn/news/company/news_20240109_1017.html",
@@ -42,9 +40,246 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "baseline",
+   "event": "known",
    "check": "HTTP_404",
    "attempt": "2027-01-01"
+  },
+  {
+   "url": "https://www.dana.com/products/light-vehicle/high-performance-vehicle/",
+   "title": "High-Performance Vehicle",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "High-Performance Vehicle",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "27f355fe77ba068709d93421bbdd84a621b2eda32ef6fd100bbba09e40d2522f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dana.com/products/light-vehicle/van/",
+   "title": "Van",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Van",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "48V"
+   ],
+   "topic": false,
+   "digest": "6130c601082263dac605093ea8c69d7c0b56633219ecab8ba966f50dd6d0e6b0",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dana.com/products/light-vehicle/specialty-electric-vehicle/",
+   "title": "Specialty Electric Vehicle",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Specialty Electric Vehicle",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "48V"
+   ],
+   "topic": true,
+   "digest": "a7f7abf2b6ba32b59821a1170c21024c17d8b77f88ccf30cd310f68e95fe64ac",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dana.com/products/light-vehicle/defense/",
+   "title": "Defense",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Defense",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "48V"
+   ],
+   "topic": false,
+   "digest": "667469093ebc67801211a9ffabce324200ae78e77d49bc984bb176544dc7cb9f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dana.com/products/commercial-vehicle/linehaul/",
+   "title": "Linehaul",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Linehaul",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "d8735399f3d7def5a4eabe85b6f2ad0aa90ad78e74893d6828f0917b2b76d36a",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dana.com/products/commercial-vehicle/heavy-haul/",
+   "title": "Heavy-Haul",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Heavy-Haul",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "57fd5709878a5e8d5a88efdfbf8c89649bbc6931948ce0eeb809010ce1193b0c",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dana.com/products/commercial-vehicle/medium-duty/",
+   "title": "Medium-Duty",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Medium-Duty",
+   "published": null,
+   "review_tags": [],
+   "models": [
+    "eS9000r"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "e72d39584a0e60693fc83772e83bbc6c76fa525b8825b711377ec47f9056ef29",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dana.com/products/commercial-vehicle/vocational/",
+   "title": "Vocational",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Vocational",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d87434b07b3868d2f6ab42992f5c6f06995322779202d0a645937e90563f2744",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dana.com/products/commercial-vehicle/defense/",
+   "title": "Defense",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Defense",
+   "published": null,
+   "review_tags": [],
+   "models": [
+    "eS9000r"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "260e771698a954126ff36533b2a3a1b4ced9eab4c0cadf7fc67a81aa4c9e7205",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dana.com/newsroom/events/",
+   "title": "Read All",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Events",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "233d9daf6d14f8d83526208c94e91296d9804fb717e3e908b5adc7b190b2de7c",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dana.com/newsroom/get-news/",
+   "title": "Get News",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "heading": "Get News",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "dc2ebb23dadf9c39d5af82985b6612499ff504be22c981199c48aadee5caaaa3",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dana.com/newsroom/media-contact/",
+   "title": "Contact Us",
+   "source": "https://www.dana.com/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
   },
   {
    "url": "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-third-quarter-results-eaton-mobility-transaction-on-track-increases-share-repurchases/",
@@ -53,8 +288,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -74,8 +309,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -95,8 +330,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -123,8 +358,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -142,8 +377,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Releases",
    "published": null,
@@ -168,8 +403,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Light Vehicle",
    "published": null,
@@ -193,8 +428,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Commercial Vehicle",
    "published": null,
@@ -212,8 +447,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Hydraulics",
    "published": null,
@@ -231,8 +466,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Passenger Car",
    "published": null,
@@ -254,8 +489,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Light Truck",
    "published": null,
@@ -277,8 +512,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "SUV/CUV",
    "published": null,
@@ -294,133 +529,13 @@
    "last_success": "2027-01-01"
   },
   {
-   "url": "https://www.dana.com/products/light-vehicle/high-performance-vehicle/",
-   "title": "High-Performance Vehicle",
-   "source": "https://www.dana.com/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.dana.com/products/light-vehicle/van/",
-   "title": "Van",
-   "source": "https://www.dana.com/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.dana.com/products/light-vehicle/specialty-electric-vehicle/",
-   "title": "Specialty Electric Vehicle",
-   "source": "https://www.dana.com/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.dana.com/products/light-vehicle/defense/",
-   "title": "Defense",
-   "source": "https://www.dana.com/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.dana.com/products/commercial-vehicle/linehaul/",
-   "title": "Linehaul",
-   "source": "https://www.dana.com/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.dana.com/products/commercial-vehicle/heavy-haul/",
-   "title": "Heavy-Haul",
-   "source": "https://www.dana.com/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.dana.com/products/commercial-vehicle/medium-duty/",
-   "title": "Medium-Duty",
-   "source": "https://www.dana.com/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.dana.com/products/commercial-vehicle/vocational/",
-   "title": "Vocational",
-   "source": "https://www.dana.com/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.dana.com/products/commercial-vehicle/defense/",
-   "title": "Defense",
-   "source": "https://www.dana.com/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.dana.com/newsroom/events/",
-   "title": "Read All",
-   "source": "https://www.dana.com/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.dana.com/newsroom/get-news/",
-   "title": "Get News",
-   "source": "https://www.dana.com/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.dana.com/newsroom/media-contact/",
-   "title": "Contact Us",
-   "source": "https://www.dana.com/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "baseline",
-   "check": "pending"
-  },
-  {
    "url": "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312280664661.html",
    "title": "中共中央政治局常务委员会召开会议 2026.12.22 中共中央政治局常务委员会12月22日召开会议，研究部署甘肃会宁抗震救灾工作。中共中央总书记习近平主持...",
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-22",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -430,7 +545,7 @@
    "date": "2026-12-18",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -440,7 +555,7 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -450,7 +565,7 @@
    "date": "2026-12-15",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -460,7 +575,7 @@
    "date": "2026-12-22",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -470,7 +585,7 @@
    "date": "2026-12-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -480,7 +595,7 @@
    "date": "2026-12-12",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -490,7 +605,7 @@
    "date": "2026-12-06",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -500,7 +615,7 @@
    "date": "2026-12-03",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -510,7 +625,7 @@
    "date": "2026-12-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -520,7 +635,7 @@
    "date": "2026-12-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -530,7 +645,7 @@
    "date": "2026-12-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -540,7 +655,7 @@
    "date": "2026-12-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -550,7 +665,7 @@
    "date": "2026-12-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -560,7 +675,7 @@
    "date": "2026-12-15",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -570,7 +685,7 @@
    "date": "2026-12-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -580,7 +695,7 @@
    "date": "2026-12-08",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -590,7 +705,7 @@
    "date": "2026-12-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -600,7 +715,7 @@
    "date": "2026-12-01",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -610,7 +725,7 @@
    "date": "2026-08-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -620,7 +735,7 @@
    "date": "2026-06-09",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -630,7 +745,7 @@
    "date": "2026-05-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -640,7 +755,7 @@
    "date": "2026-03-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -650,7 +765,7 @@
    "date": "2026-02-02",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -660,7 +775,7 @@
    "date": "2025-05-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -670,7 +785,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -680,7 +795,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -690,7 +805,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -700,7 +815,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -710,7 +825,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -720,7 +835,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -730,7 +845,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -740,7 +855,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -750,7 +865,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   },
   {
@@ -760,7 +875,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "pending"
   }
  ]

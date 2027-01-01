@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
    "attempt": "2027-01-01",
    "heading": "法士特集团2027新年献词",
@@ -27,7 +27,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "oversize",
    "attempt": "2027-01-01"
   },
@@ -37,7 +37,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "oversize",
    "attempt": "2027-01-01"
   },
@@ -47,8 +47,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "oversize",
+   "event": "known",
+   "check": "SSLError",
    "attempt": "2027-01-01"
   },
   "https://www.chinafastgear.com/storage/posts/October2023/JvwFOgl6JkreCLb1lllI.pdf": {
@@ -57,7 +57,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "oversize",
    "attempt": "2027-01-01"
   },
@@ -67,7 +67,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "oversize",
    "attempt": "2027-01-01"
   },
@@ -77,7 +77,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "oversize",
    "attempt": "2027-01-01"
   },
@@ -87,8 +87,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "oversize",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01"
   },
   "https://www.chinafastgear.com/storage/posts/May2025/3zFQkRsADEe1jRWuJozN.pdf": {
@@ -97,8 +97,27 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "483c6bd0f213f5d0ef576b1bacd162426c85078af7c42ffeee5c7931e988f3a6",
+    "pages": 2,
+    "hashes": [
+     "99915fda629bc2a16362b757563cb856d2437697d276bcd53e63026c19e9cfe5",
+     "04db8b2541332673058b5fbaf1aba2b0b3a4ddefde2859227d2e51aa294a7c9a"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5efe0667da5f503f28d549fc60373d3c0950bc2791c9926cdf1f072b932ccf4a",
+   "last_success": "2027-01-01"
   }
  }
 }

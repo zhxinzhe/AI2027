@@ -30,7 +30,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "oversize",
    "attempt": "2027-01-01"
   }
