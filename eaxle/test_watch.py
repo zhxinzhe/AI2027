@@ -3,7 +3,11 @@ import tempfile
 from pathlib import Path
 import watch as w
 rows=w.sources()
-assert len(rows)==80
+assert len(rows)==86
+assert len([r for r in rows if r[1]=='核心车桥'])==13
+assert any(r[0]=='零一汽车' and r[1]=='核心车桥' for r in rows)
+assert w.extract('Matrix矩石四合一电驱桥')['topic']
+assert not w.extract('惊蛰雷震子S上市')['topic']
 for phrase in ('集成式电驱桥','electric beam axle','eAxle','e-Achse','電動アクスル','전기구동차축','轮边电驱桥'):
     assert w.extract(phrase)['topic'],phrase
 for phrase in ('中央电机 600 kW','传统车桥','新能源汽车','electric motor 200 kW','inverter'):
@@ -19,4 +23,4 @@ with tempfile.TemporaryDirectory() as d:
             r=w.one(row)
             assert r['parsed']==(12 if row[1]=='核心车桥' else 8 if row[1] in w.FOCUS else 3),row
             assert r['parsed']==r['topic_pages']
-print('80 profiles and topic checks passed')
+print('86 profiles and topic checks passed')
