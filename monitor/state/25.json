@@ -19,7 +19,7 @@
    "https://vsquared.vc/portfolio/?_sft_typification=energy-transition": "Vsquared Ventures"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  },
  "https://dynelectro.com/news": {
   "title": "News - Dynelectro",
@@ -42,7 +42,7 @@
    "https://dynelectro.com/news/dynamic-electrolysis-grid-stabilisation": "20.01.2026 AI-Optimised electrolysers and batteries deliver new value for Denmark’s Power-to-X future"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  },
  "https://dynelectro.com/products": {
   "title": "Reversible SOEC Systems | Industrial Hydrogen | Dynelectro",
@@ -55,7 +55,7 @@
    "https://dynelectro.com/products/250kw-soec-electrolyser": "DEU 0.25 MW Built for pilots, demonstrations and first deployments. 250 kW SOEC / 50 kW SOFC Electrolysis capacity Up to 6.75 kg/h Hydrogen production Expl"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  },
  "https://dynelectro.com/technology": {
   "title": "Technology - Dynelectro SOEC | SOE+ & AC:DC Architecture",
@@ -82,7 +82,7 @@
    "https://dynelectro.com/projects/heat-seeker": "15 Heat Seeker Reducing SOEC system complexity through AC:DC."
   },
   "iframe": false,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  },
  "https://dynelectro.com/projects": {
   "title": "Innovation Through Collaboration - Dynelectro",
@@ -106,6 +106,6 @@
    "https://dynelectro.com/contact": "Contact us"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  }
 }

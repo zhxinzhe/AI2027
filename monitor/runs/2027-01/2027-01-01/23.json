@@ -4,7 +4,7 @@
   {
    "section": "首页或主入口",
    "url": "https://ceres.tech/",
-   "previous_success": "2027-01-01T17:10:46+08:00",
+   "previous_success": "2027-01-01T17:15:31+08:00",
    "title": "Home - Ceres Power Holdings plc",
    "changes": [],
    "iframe": false,
@@ -14,7 +14,7 @@
   {
    "section": "News and insights",
    "url": "https://ceres.tech/newsroom/",
-   "previous_success": "2027-01-01T17:10:46+08:00",
+   "previous_success": "2027-01-01T17:15:31+08:00",
    "title": "Newsroom - Ceres Power Holdings plc",
    "changes": [],
    "iframe": false,
@@ -24,7 +24,7 @@
   {
    "section": "Regulatory news",
    "url": "https://ceres.tech/investors/regulatory-news/",
-   "previous_success": "2027-01-01T17:10:46+08:00",
+   "previous_success": "2027-01-01T17:15:31+08:00",
    "title": "Regulatory news - Ceres Power Holdings plc",
    "changes": [],
    "iframe": true,
@@ -34,7 +34,7 @@
   {
    "section": "Results, reports and presentations",
    "url": "https://ceres.tech/investors/results-reports-and-presentations/",
-   "previous_success": "2027-01-01T17:10:46+08:00",
+   "previous_success": "2027-01-01T17:15:31+08:00",
    "title": "Results, reports and presentations - Ceres Power Holdings plc",
    "changes": [],
    "iframe": false,
@@ -44,7 +44,7 @@
   {
    "section": "Press",
    "url": "https://ceres.tech/press/",
-   "previous_success": "2027-01-01T17:10:46+08:00",
+   "previous_success": "2027-01-01T17:15:31+08:00",
    "title": "Press - Ceres Power Holdings plc",
    "changes": [],
    "iframe": false,
@@ -54,11 +54,11 @@
   {
    "section": "Events",
    "url": "https://ceres.tech/newsroom/events/",
-   "previous_success": "2027-01-01T17:10:46+08:00",
+   "previous_success": "2027-01-01T17:15:31+08:00",
    "title": "Events - Ceres Power Holdings plc",
    "changes": [
     {
-     "url": "https://ceres.tech/newsroom/events/?title=World+Future+Energy+Summit&date=12.01.27&enddate=14.01.27&id=2114796150&desc=&location=",
+     "url": "https://ceres.tech/newsroom/events/?title=World+Future+Energy+Summit&date=12.01.27&enddate=14.01.27&id=-1623716719&desc=&location=",
      "title": "Download Google ICAL",
      "kind": "added",
      "relevant": false
@@ -71,7 +71,7 @@
   {
    "section": "Products",
    "url": "https://ceres.tech/products-and-applications/products/",
-   "previous_success": "2027-01-01T17:10:46+08:00",
+   "previous_success": "2027-01-01T17:15:31+08:00",
    "title": "Products - Ceres Power Holdings plc",
    "changes": [],
    "iframe": false,
@@ -96,6 +96,17 @@
    "changes": [
     {
      "url": "https://ceres.tech/newsroom/events/?title=World+Future+Energy+Summit&date=12.01.27&enddate=14.01.27&id=2114796150&desc=&location=",
+     "title": "Download Google ICAL",
+     "kind": "added",
+     "relevant": false
+    }
+   ]
+  },
+  {
+   "url": "https://ceres.tech/newsroom/events/",
+   "changes": [
+    {
+     "url": "https://ceres.tech/newsroom/events/?title=World+Future+Energy+Summit&date=12.01.27&enddate=14.01.27&id=-1623716719&desc=&location=",
      "title": "Download Google ICAL",
      "kind": "added",
      "relevant": false

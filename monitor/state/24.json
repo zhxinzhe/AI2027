@@ -45,7 +45,7 @@
    "https://www.topsoe.com/careers/available-jobs": "Job opportunities"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  },
  "https://www.topsoe.com/news": {
   "title": "All press & financial releases",
@@ -67,7 +67,7 @@
    "https://www.topsoe.com/our-resources/people/careers/available-jobs": "Job opportunities"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  },
  "https://www.topsoe.com/events": {
   "title": "Events | Topsoe",
@@ -87,7 +87,7 @@
    "https://www.youtube.com/channel/UCKO1xr1-zOqKmZp2ge1c7RQ": "Youtube"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  },
  "https://www.topsoe.com/press-room": {
   "title": "Press room | Topsoe",
@@ -110,7 +110,7 @@
    "https://engage.topsoe.com/brainfuel-sign-up": "Subscribe"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  },
  "https://www.topsoe.com/investors/financial-reports": {
   "title": "Financial reports | Topsoe",
@@ -126,7 +126,7 @@
    "https://www.topsoe.com/investors/financial-reports?page=2": "See more"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  },
  "https://www.topsoe.com/investors/financial-releases": {
   "title": "Financial Releases | Topsoe",
@@ -178,7 +178,7 @@
    "https://www.topsoe.com/our-resources/people/careers/available-jobs": "Job opportunities"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  },
  "https://www.topsoe.com/knowledge-and-insights/technical-articles": {
   "title": "Published technical articles | Topsoe",
@@ -242,6 +242,6 @@
    "https://www.topsoe.com/knowledge-and-insights/technical-articles?podcast=": "You are up to date!"
   },
   "iframe": true,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  }
 }

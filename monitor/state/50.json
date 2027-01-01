@@ -4,14 +4,14 @@
   "sha": "7f02686c184330553e2a52dedd956b71d71d084a361a5bc6ca383945fb6d0a47",
   "links": {},
   "iframe": false,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  },
  "https://www.hd-ksoe.com/kr/media/newsroom/list": {
   "title": "뉴스룸 | HD한국조선해양",
   "sha": "2c7f346fefa3b1adf497c1ba8dd4e12e25262203f7aa63800dab97a88e0f458c",
   "links": {},
   "iframe": true,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  },
  "https://www.hd-ksoe.com/kr/investors/ir-dataroom/monthly-ir/list": {
   "title": "월간 IR뉴스 | HD한국조선해양",
@@ -22,6 +22,6 @@
    "https://www.hd-ksoe.com/kr/investors/ir-dataroom/audit-report/list": "감사보고서"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:15:31+08:00"
+  "asof": "2027-01-01T17:20:08+08:00"
  }
 }
