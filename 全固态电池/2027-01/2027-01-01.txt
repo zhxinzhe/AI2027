@@ -60,3 +60,41 @@ https://www.arrbid.com/biddetail/2026-6F2725A3975D43058C02E94239C5899C.html
 
 2026年12月29日采购结果公告转载全文
 https://www.arrbid.com/biddetail/2026-B05C49F23F094DFCABFB55F4A8016FBF.html
+
+美国重点企业历史基线补录（不计入2027年1月1日新增）
+
+# 新闻：Factorial与全球前十车企签署Solstice全固态电芯联合开发协议
+
+（发布日期：2026年12月1日；来源：Factorial Energy）
+
+美国电池开发商Factorial宣布与一家未具名的全球前十汽车制造商签署联合开发协议。按协议，Factorial将交付Solstice全固态电芯，供车企按汽车性能要求进行测试。双方还将评估电芯集成至电池包的可行性。
+
+本次公告确认项目进入联合开发阶段。下一步需核实电芯实际交样时间、样品规格及车企测试结果。该协议尚不能证明量产定点或批量采购，也不能将其他平台的路测数据归入Solstice。
+
+Factorial Energy，2026年12月1日，核实协议类型、产品平台、后续交样及电池包评估安排。
+https://factorialenergy.com/press-releases/factorial-signs-joint-development-agreement-with-top-10-global-automaker-to-advance-solstice-all-solid-state-battery-technology/
+
+# 新闻：QuantumScape发布Osprey全固态开发平台，披露一个大气压下循环1000次的试验数据
+
+（发布日期：2026年11月11日；来源：QuantumScape）
+
+美国电池企业QuantumScape发布Osprey全固态开发平台，将公司的陶瓷隔膜和无负极锂金属设计与固态正极结合。公司称，采用硫化物基正极的Osprey电芯在一个大气压下完成1000次循环。
+
+低压力循环是评估电池包加压结构需求的重要指标。后续需核查样品容量、倍率、温度、容量保持率及客户验证。上述数据仅归入Osprey，不外推到QSE-5或量产电池包。
+
+QuantumScape，2026年11月11日，核实平台结构、循环次数及压力口径。
+https://www.quantumscape.com/news/quantumscape-expands-commercial-roadmap-with-osprey-the-open-all-solid-state-platform-for-battery-development
+
+# 新闻：Solid Power披露MOBIUS连续式电解质产线已投料，整线调试完成情况待核实
+
+（进展公告：2026年10月26日；后续披露：2026年11月3日；来源：Solid Power）
+
+美国固态电池技术企业Solid Power宣布，MOBIUS连续式电解质制造产线完成主体建设后开始投料调试，主要粉体加工环节已完成现场验收测试。公司在第三季度业绩公告中预计，整线调试将在2026年底前完成。
+
+年末目标已经到期，仍需核查后续验收、稳定运行、合格产品产量及客户供货披露。材料产线投料不能折算为车用全固态电芯产能。
+
+Solid Power，2026年10月26日，核实产线建设、投料及分项测试进度。
+https://solidpowerbattery.com/investor-relations/investor-news/news-details/2026/Solid-Power-Announces-Significant-Advancement-in-Commercial-Pathway-Commissioning-MOBIUS-Continuous-Electrolyte-Manufacturing-Line/default.aspx
+
+Solid Power，2026年11月3日，核实年底整线调试目标，检索词 MOBIUS。
+https://www.solidpowerbattery.com/investor-relations/investor-news/news-details/2026/Solid-Power-Reports-Third-Quarter-2026-Results/default.aspx
