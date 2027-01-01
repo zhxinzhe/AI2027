@@ -1,14 +1,14 @@
 {
  "date": "2027-01-01",
- "started": "2027-01-01T17:08:42+08:00",
- "finished": "2027-01-01T17:10:33+08:00",
+ "started": "2027-01-01T17:10:46+08:00",
+ "finished": "2027-01-01T17:12:36+08:00",
  "companies": [
   {
    "id": "01",
    "name": "潍柴动力",
    "direct": true,
    "counts": {
-    "baseline": 5
+    "same": 5
    },
    "signals": 0,
    "details": "01.json"
@@ -28,7 +28,7 @@
    "name": "壹石通",
    "direct": true,
    "counts": {
-    "baseline": 3
+    "same": 3
    },
    "signals": 0,
    "details": "03.json"
@@ -38,7 +38,7 @@
    "name": "稀陶能源",
    "direct": true,
    "counts": {
-    "baseline": 6
+    "same": 6
    },
    "signals": 0,
    "details": "04.json"
@@ -74,7 +74,7 @@
    "name": "泛氢科技",
    "direct": true,
    "counts": {
-    "baseline": 6
+    "same": 6
    },
    "signals": 0,
    "details": "08.json"
@@ -94,9 +94,9 @@
    "name": "华清京昆",
    "direct": false,
    "counts": {
-    "baseline": 1
+    "changed": 1
    },
-   "signals": 0,
+   "signals": 1,
    "details": "10.json"
   },
   {
@@ -104,7 +104,7 @@
    "name": "台达电子",
    "direct": true,
    "counts": {
-    "baseline": 2,
+    "same": 2,
     "failed": 3
    },
    "signals": 0,
@@ -115,7 +115,7 @@
    "name": "氢邦科技",
    "direct": true,
    "counts": {
-    "baseline": 6
+    "same": 6
    },
    "signals": 0,
    "details": "12.json"
@@ -125,7 +125,7 @@
    "name": "Bloom Energy",
    "direct": true,
    "counts": {
-    "baseline": 8
+    "same": 8
    },
    "signals": 0,
    "details": "13.json"
@@ -135,7 +135,7 @@
    "name": "FuelCell Energy",
    "direct": true,
    "counts": {
-    "baseline": 8,
+    "same": 8,
     "failed": 1
    },
    "signals": 0,
@@ -146,7 +146,7 @@
    "name": "OxEon",
    "direct": true,
    "counts": {
-    "baseline": 3
+    "same": 3
    },
    "signals": 0,
    "details": "15.json"
@@ -156,7 +156,7 @@
    "name": "Nexceris",
    "direct": true,
    "counts": {
-    "baseline": 5
+    "same": 5
    },
    "signals": 0,
    "details": "16.json"
@@ -166,7 +166,7 @@
    "name": "WATT Fuel Cell",
    "direct": true,
    "counts": {
-    "baseline": 5
+    "same": 5
    },
    "signals": 0,
    "details": "17.json"
@@ -176,7 +176,7 @@
    "name": "Baker Hughes",
    "direct": true,
    "counts": {
-    "baseline": 3
+    "same": 3
    },
    "signals": 0,
    "details": "18.json"
@@ -186,7 +186,7 @@
    "name": "AEP",
    "direct": true,
    "counts": {
-    "baseline": 3,
+    "same": 3,
     "failed": 2
    },
    "signals": 0,
@@ -197,7 +197,7 @@
    "name": "Oracle",
    "direct": true,
    "counts": {
-    "baseline": 2,
+    "same": 2,
     "failed": 1
    },
    "signals": 0,
@@ -208,7 +208,7 @@
    "name": "First Ammonia",
    "direct": true,
    "counts": {
-    "baseline": 3
+    "same": 3
    },
    "signals": 0,
    "details": "21.json"
@@ -219,7 +219,7 @@
    "direct": true,
    "counts": {
     "failed": 2,
-    "baseline": 3
+    "same": 3
    },
    "signals": 0,
    "details": "22.json"
@@ -229,9 +229,10 @@
    "name": "Ceres Power",
    "direct": true,
    "counts": {
-    "baseline": 7
+    "same": 6,
+    "changed": 1
    },
-   "signals": 0,
+   "signals": 1,
    "details": "23.json"
   },
   {
@@ -239,7 +240,7 @@
    "name": "Topsoe",
    "direct": true,
    "counts": {
-    "baseline": 7
+    "same": 7
    },
    "signals": 0,
    "details": "24.json"
@@ -249,7 +250,7 @@
    "name": "Dynelectro",
    "direct": true,
    "counts": {
-    "baseline": 5
+    "same": 5
    },
    "signals": 0,
    "details": "25.json"
@@ -259,7 +260,7 @@
    "name": "Sunfire",
    "direct": true,
    "counts": {
-    "baseline": 5
+    "same": 5
    },
    "signals": 0,
    "details": "26.json"
@@ -269,7 +270,7 @@
    "name": "Reverion",
    "direct": true,
    "counts": {
-    "baseline": 5
+    "same": 5
    },
    "signals": 0,
    "details": "27.json"
@@ -289,7 +290,7 @@
    "name": "thyssenkrupp nucera",
    "direct": true,
    "counts": {
-    "baseline": 5,
+    "same": 5,
     "failed": 2
    },
    "signals": 0,
@@ -300,7 +301,7 @@
    "name": "SolydEra",
    "direct": true,
    "counts": {
-    "baseline": 4
+    "same": 4
    },
    "signals": 0,
    "details": "30.json"
@@ -310,7 +311,7 @@
    "name": "Elcogen",
    "direct": true,
    "counts": {
-    "baseline": 5
+    "same": 5
    },
    "signals": 0,
    "details": "31.json"
@@ -320,7 +321,7 @@
    "name": "Convion",
    "direct": true,
    "counts": {
-    "baseline": 4
+    "same": 4
    },
    "signals": 0,
    "details": "32.json"
@@ -330,9 +331,10 @@
    "name": "Genvia",
    "direct": true,
    "counts": {
-    "baseline": 4
+    "same": 3,
+    "changed": 1
    },
-   "signals": 0,
+   "signals": 1,
    "details": "33.json"
   },
   {
@@ -340,7 +342,7 @@
    "name": "Adelan",
    "direct": true,
    "counts": {
-    "baseline": 3
+    "same": 3
    },
    "signals": 0,
    "details": "34.json"
@@ -350,7 +352,7 @@
    "name": "Fiaxell",
    "direct": true,
    "counts": {
-    "baseline": 4
+    "same": 4
    },
    "signals": 0,
    "details": "35.json"
@@ -360,7 +362,7 @@
    "name": "AVL",
    "direct": true,
    "counts": {
-    "baseline": 2
+    "same": 2
    },
    "signals": 0,
    "details": "36.json"
@@ -370,7 +372,7 @@
    "name": "Centrica",
    "direct": true,
    "counts": {
-    "baseline": 3
+    "same": 3
    },
    "signals": 0,
    "details": "37.json"
@@ -400,7 +402,7 @@
    "name": "Inergio",
    "direct": true,
    "counts": {
-    "baseline": 3
+    "same": 3
    },
    "signals": 0,
    "details": "40.json"
@@ -410,7 +412,7 @@
    "name": "Doosan Fuel Cell",
    "direct": true,
    "counts": {
-    "baseline": 9
+    "same": 9
    },
    "signals": 0,
    "details": "41.json"
@@ -420,7 +422,7 @@
    "name": "MiCo Power",
    "direct": true,
    "counts": {
-    "baseline": 4
+    "same": 4
    },
    "signals": 0,
    "details": "42.json"
@@ -441,7 +443,7 @@
    "direct": true,
    "counts": {
     "failed": 1,
-    "baseline": 2
+    "same": 2
    },
    "signals": 0,
    "details": "44.json"
@@ -459,7 +461,7 @@
    "name": "이엔코아",
    "direct": true,
    "counts": {
-    "baseline": 3
+    "same": 3
    },
    "signals": 0,
    "details": "46.json"
@@ -469,7 +471,7 @@
    "name": "Samchully ES",
    "direct": true,
    "counts": {
-    "baseline": 5,
+    "same": 5,
     "failed": 2
    },
    "signals": 0,
@@ -500,7 +502,7 @@
    "name": "HD KSOE",
    "direct": true,
    "counts": {
-    "baseline": 3
+    "same": 3
    },
    "signals": 0,
    "details": "50.json"
@@ -510,7 +512,7 @@
    "name": "Mitsubishi Power",
    "direct": true,
    "counts": {
-    "baseline": 4
+    "same": 4
    },
    "signals": 0,
    "details": "51.json"
@@ -520,7 +522,7 @@
    "name": "京瓷",
    "direct": true,
    "counts": {
-    "baseline": 4
+    "same": 4
    },
    "signals": 0,
    "details": "52.json"
@@ -530,7 +532,7 @@
    "name": "爱信",
    "direct": true,
    "counts": {
-    "baseline": 5
+    "same": 5
    },
    "signals": 0,
    "details": "53.json"
@@ -540,7 +542,7 @@
    "name": "Panasonic",
    "direct": true,
    "counts": {
-    "baseline": 1,
+    "same": 1,
     "failed": 4
    },
    "signals": 0,
@@ -551,7 +553,7 @@
    "name": "Niterra",
    "direct": true,
    "counts": {
-    "baseline": 4,
+    "same": 4,
     "failed": 1
    },
    "signals": 0,
@@ -562,7 +564,7 @@
    "name": "森村SOFC",
    "direct": false,
    "counts": {
-    "baseline": 1
+    "same": 1
    },
    "signals": 0,
    "details": "56.json"
@@ -572,7 +574,7 @@
    "name": "东芝",
    "direct": true,
    "counts": {
-    "baseline": 3
+    "same": 3
    },
    "signals": 0,
    "details": "57.json"
@@ -602,9 +604,10 @@
    "name": "Thermax",
    "direct": true,
    "counts": {
-    "baseline": 4
+    "changed": 1,
+    "same": 3
    },
-   "signals": 0,
+   "signals": 1,
    "details": "60.json"
   },
   {
@@ -612,7 +615,7 @@
    "name": "h2e Power",
    "direct": true,
    "counts": {
-    "baseline": 1
+    "same": 1
    },
    "signals": 0,
    "details": "61.json"

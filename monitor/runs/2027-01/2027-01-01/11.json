@@ -4,22 +4,22 @@
   {
    "section": "首页或主入口",
    "url": "https://www.deltaww.com/en-US/index",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "Delta Electronics Global | Intelligent, Sustainable, Connecting",
    "changes": [],
    "iframe": false,
    "link_count": 12,
-   "status": "baseline"
+   "status": "same"
   },
   {
    "section": "Press",
    "url": "https://www.deltaww.com/en-US/press",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "Press Center - Delta",
    "changes": [],
    "iframe": false,
    "link_count": 3,
-   "status": "baseline"
+   "status": "same"
   },
   {
    "section": "Investors",

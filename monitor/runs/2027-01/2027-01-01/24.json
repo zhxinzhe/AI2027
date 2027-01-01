@@ -4,72 +4,72 @@
   {
    "section": "首页或主入口",
    "url": "https://www.topsoe.com/",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "TOPSOE l Advanced technology and solutions for the energy transition",
    "changes": [],
    "iframe": false,
    "link_count": 40,
-   "status": "baseline"
+   "status": "same"
   },
   {
    "section": "News",
    "url": "https://www.topsoe.com/news",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "All press & financial releases",
    "changes": [],
    "iframe": false,
    "link_count": 14,
-   "status": "baseline"
+   "status": "same"
   },
   {
    "section": "Events",
    "url": "https://www.topsoe.com/events",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "Events | Topsoe",
    "changes": [],
    "iframe": true,
    "link_count": 12,
-   "status": "baseline"
+   "status": "same"
   },
   {
    "section": "Press room",
    "url": "https://www.topsoe.com/press-room",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "Press room | Topsoe",
    "changes": [],
    "iframe": false,
    "link_count": 15,
-   "status": "baseline"
+   "status": "same"
   },
   {
    "section": "Financial reports",
    "url": "https://www.topsoe.com/investors/financial-reports",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "Financial reports | Topsoe",
    "changes": [],
    "iframe": true,
    "link_count": 8,
-   "status": "baseline"
+   "status": "same"
   },
   {
    "section": "Financial releases",
    "url": "https://www.topsoe.com/investors/financial-releases",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "Financial Releases | Topsoe",
    "changes": [],
    "iframe": false,
    "link_count": 44,
-   "status": "baseline"
+   "status": "same"
   },
   {
    "section": "Technical articles",
    "url": "https://www.topsoe.com/knowledge-and-insights/technical-articles",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "Published technical articles | Topsoe",
    "changes": [],
    "iframe": true,
    "link_count": 56,
-   "status": "baseline"
+   "status": "same"
   }
  ],
  "signals": []

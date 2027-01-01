@@ -4,12 +4,12 @@
   {
    "section": "首页或主入口",
    "url": "https://www.h2epower.net",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "Home - H2E Power",
    "changes": [],
    "iframe": false,
    "link_count": 10,
-   "status": "baseline"
+   "status": "same"
   }
  ],
  "signals": []

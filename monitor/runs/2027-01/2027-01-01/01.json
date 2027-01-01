@@ -4,52 +4,52 @@
   {
    "section": "首页或主入口",
    "url": "https://www.weichai.com/",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "潍柴集团官方网站-潍柴集团官方网站",
    "changes": [],
    "iframe": false,
    "link_count": 108,
-   "status": "baseline"
+   "status": "same"
   },
   {
    "section": "新闻与事件",
    "url": "https://www.weichai.com/group/weichai/cn/media-hub/news2/index.html",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "新闻与事件-潍柴集团官方网站",
    "changes": [],
    "iframe": false,
    "link_count": 102,
-   "status": "baseline"
+   "status": "same"
   },
   {
    "section": "固体氧化物燃料电池",
    "url": "https://product.weichai.com/group/product/cn/products/energy-power/sofc/index.html",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "固体氧化物燃料电池-潍柴产品站",
    "changes": [],
    "iframe": false,
    "link_count": 116,
-   "status": "baseline"
+   "status": "same"
   },
   {
    "section": "招标采购",
    "url": "https://www.weichai.com/group/weichai/cn/media-hub/tendering/index.html",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "招标采购-潍柴集团官方网站",
    "changes": [],
    "iframe": false,
    "link_count": 107,
-   "status": "baseline"
+   "status": "same"
   },
   {
    "section": "信息公开",
    "url": "https://www.weichai.com/group/weichai/cn/media-hub/information-disclosure/index.html",
-   "previous_success": null,
+   "previous_success": "2027-01-01T17:08:42+08:00",
    "title": "信息公开-潍柴集团官方网站",
    "changes": [],
    "iframe": false,
    "link_count": 105,
-   "status": "baseline"
+   "status": "same"
   }
  ],
  "signals": []

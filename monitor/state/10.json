@@ -1,7 +1,7 @@
 {
  "https://huatsing.cnpowder.com.cn/": {
   "title": "苏州华清京昆新能源科技有限公司",
-  "sha": "17fe32cbff444a36201f43a58507bc75cbebef6898aace6045a3275f751d9208",
+  "sha": "490337279b323ac9098ed0e92e11d1f07d5751e69f71ab1737b493d177bc237e",
   "links": {
    "https://huatsing.cnpowder.com.cn/index.html": "首页",
    "https://huatsing.cnpowder.com.cn/company_introduction.html": "更多",
@@ -24,15 +24,15 @@
    "https://huatsing.cnpowder.com.cn/product_345217.html": "阳极支撑单电池",
    "https://huatsing.cnpowder.com.cn/product_345218.html": "HS-101型电堆",
    "https://huatsing.cnpowder.com.cn/product_345220.html": "HS-103型电堆",
-   "https://huatsing.cnpowder.com.cn/product_line__c2345.html": "其他",
-   "https://huatsing.cnpowder.com.cn/product_345219.html": "HS-102型电堆",
-   "https://huatsing.cnpowder.com.cn/product_345222.html": "HS-201",
    "https://huatsing.cnpowder.com.cn/product_line__c2008.html": "定制加工件",
    "https://huatsing.cnpowder.com.cn/product_345215.html": "SOFC单电池 电解质片",
    "https://huatsing.cnpowder.com.cn/product_345216.html": "电解质支撑单电池",
    "https://huatsing.cnpowder.com.cn/product_line__c2009.html": "其它辅助设备",
    "https://huatsing.cnpowder.com.cn/product_345221.html": "固体氧化物燃料电池测试系统",
    "https://huatsing.cnpowder.com.cn/product_345223.html": "HS-203型发电系统",
+   "https://huatsing.cnpowder.com.cn/product_line__c2345.html": "其他",
+   "https://huatsing.cnpowder.com.cn/product_345219.html": "HS-102型电堆",
+   "https://huatsing.cnpowder.com.cn/product_345222.html": "HS-201",
    "https://huatsing.cnpowder.com.cn/product_line.html?b=8340": "华清京昆",
    "http://www.cnpowder.com.cn/": "中国粉体网",
    "http://show.cnpowder.com.cn/": "网上粉体展",
@@ -49,6 +49,6 @@
    "https://huatsing.cnpowder.com.cn/message_345214.html": "在线留言"
   },
   "iframe": false,
-  "asof": "2027-01-01T17:08:42+08:00"
+  "asof": "2027-01-01T17:10:46+08:00"
  }
 }
