@@ -9,10 +9,10 @@ from v2 import collect
 from bs4 import BeautifulSoup
 DAY=dt.datetime.now(scan.TZ).date().isoformat()
 BASE=HERE/'runs'/DAY[:7]/DAY
-TOP=re.compile(r'固态|固體|固体電池|全固体|전고체|고체전해질|solid[ -]?state|festkörper|sulfide electrolyte|硫化锂|固体电解质|等静压|dry electrode|QSE[- ]?5|Cobra|Solstice|FEST®?|PowerCo|QuantumScape|Factorial Energy|Solid Power',re.I)
+TOP=re.compile(r'固态|固體|固体電池|全固体|전고체|고체전해질|solid[ -]?state|festkörper|sulfide electrolyte|硫化锂|固体电解质|等静压|dry electrode|MOBIUS|Osprey|QSE[- ]?5|Cobra|Solstice|FEST®?|PowerCo|QuantumScape|Factorial Energy|Solid Power',re.I)
 ALL=re.compile(r'全固态|全固體|全固体|전고체|all[ -]solid[ -]state|vollfestkörper',re.I)
 MIX=re.compile(r'半固态|准固态|含液|固液混合|半固体|semi[ -]?solid|quasi[ -]?solid|hybrid electrolyte|liquid electrolyte|반고체',re.I)
-MODEL=re.compile(r'QSE[- ]?5\w*|Cobra|Raptor|Eagle Line|PowerCo|Solstice|\bFEST\b|A[- ]sample|B[- ]sample|C[- ]sample',re.I)
+MODEL=re.compile(r'MOBIUS|Osprey|QSE[- ]?5\w*|Cobra|Raptor|Eagle Line|PowerCo|Solstice|\bFEST\b|A[- ]sample|B[- ]sample|C[- ]sample',re.I)
 VALUES=re.compile(r'(?<![\d.,])\d+(?:[.,]\d+)?\s*(?:m?Ah|[kMGT]?Wh\s*/\s*(?:kg|L)|[kMGT]Wh|m?S/cm|MPa|°C|℃|μm|%|cycles|次循环|吨/年)(?![a-z])',re.I)
 SECT=re.compile(r'news|press|media|investor|financial|sec-filings|report|technology|新闻|公告|资讯|动态|공시|ニュース|お知らせ|보도자료',re.I)
 DETAIL=re.compile(r'/static-files/|news-release-details|news-details|\.pdf$|/(?:news|press|post|article|media|blog|detail|release|info|content)[^ ]*(?:\d{2,}|[a-z]{3,}-[a-z-]{8,}|\.html)|/20\d\d/|[?&]id=\d+',re.I)
@@ -33,6 +33,8 @@ def extract(s):
 def one(row):
     name,group,seeds=row
     us=group=='US'
+    if name=='Factorial_Energy':
+        seeds=['https://ir.factorialenergy.com/financials-filings/sec-filings' if u=='https://factorialenergy.com/news/' else u for u in seeds]
     file=HERE/'state'/(name+'.json')
     prev=scan.read(file,{})
     old=prev.get('seen',{})
@@ -43,11 +45,14 @@ def one(row):
     queue=list(seeds)
     candidates={};issues=[];checked=[];done=[];external=[]
     def offer(u,t,where,when=None):
-        if not u or u==where or u in seeds:return
+        if not u or u==where or u in seeds or re.search('information-request|email-alert|unsubscribe|privacy|contact-us|request-form',u,re.I):return
         if urlsplit(u).netloc not in allowed:
             if us and (TOP.search(t) or '.pdf' in u) and len(external)<20:external.append(u)
             return
         if u not in candidates and len(candidates)<180:candidates[u]=dict(title=t[:210],source=where,date=when)
+    if name=='Solid_Power':
+        for slug in ('Solid-Power-Reports-Third-Quarter-2026-Results','Solid-Power-Announces-Significant-Advancement-in-Commercial-Pathway-Commissioning-MOBIUS-Continuous-Electrolyte-Manufacturing-Line'):
+            offer('https://www.solidpowerbattery.com/investor-relations/investor-news/news-details/2026/'+slug+'/default.aspx',slug,seeds[1])
     for u in queue:
         try:
             raw=client.get(u)
@@ -59,7 +64,7 @@ def one(row):
                 link=canonical(u,feed.get('href',''))
                 if link and urlsplit(link).netloc in allowed and link not in queue and len(queue)<len(seeds)+3:queue.append(link)
             links=[(canonical(u,a['href']),text(a)[:250]) for a in soup.select('a[href]') if not a['href'].startswith(('#','javascript:'))]
-            if len(links)<3 or us and not any(DETAIL.search(x) for x,_ in links):
+            if len(links)<3 or name=='Solid_Power' and 'investor-news' in u or us and not any(DETAIL.search(x) for x,_ in links):
                 try:links+=list(v4.render(client,u).items())
                 except Exception as e:issues.append([u,'render_'+reason(e)])
             if not links:raise ValueError('no_links')
@@ -103,8 +108,9 @@ def one(row):
                     for n in h.select('script,style,nav,header,footer,aside'):n.decompose()
                     b=h.select_one('article,[itemprop=articleBody],.field--name-body,.module-body,.entry-content') or h.select_one('main') or h.body
                     s=text(b)
+                    if re.search('Information Request Form',text(h.title),re.I):raise ValueError('not_article')
                     title=text(h.select_one('h1')) or text(h.title)
-                    rec['heading']=title[:200]
+                    rec['heading']=text(h.select_one('h2,.field--name-field-nir-news-title'))[:200] if title in ('News & Events','Release Details') else title[:200]
                     d=h.select_one(META+',time,.date,.news-date')
                     rec['published']=date(d.get('content') or d.get('datetime') or text(d)) if d else None
                     if len(s)<70:
