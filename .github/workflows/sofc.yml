@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/sofc.yml', 'monitor/*.py', 'monitor/sources.json']
+    paths: ['.github/workflows/sofc.yml', 'monitor/*.py', 'monitor/v2/*.py', 'monitor/v2/config.json', 'monitor/sources.json']
 permissions:
   contents: write
 concurrency:
@@ -27,6 +27,21 @@ jobs:
       - run: python -m pip install 'requests>=2.32.4,<3' 'beautifulsoup4>=4.13,<5'
       - run: python monitor/test_scan.py
       - run: python monitor/scan.py
+      - name: Install optional document and browser tools
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          python -m pip install 'defusedxml>=0.7.1,<1' 'pymupdf>=1.26.6,<2' 'playwright>=1.52,<2'
+          if ! command -v google-chrome; then python -m playwright install chromium --only-shell; fi
+          sudo apt-get update -qq
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng tesseract-ocr-kor tesseract-ocr-jpn tesseract-ocr-chi-sim
+      - name: Check feeds, dynamic pages and PDFs
+        id: enhanced
+        timeout-minutes: 15
+        continue-on-error: true
+        run: |
+          python monitor/v2/test_collect.py
+          python monitor/v2/collect.py
       - name: Archive public index and snapshots
         env:
           GH_TOKEN: ${{ github.token }}
@@ -45,3 +60,6 @@ jobs:
             sleep 4
           done
           exit 1
+      - name: Flag incomplete extension after saving static results
+        if: steps.enhanced.outcome == 'failure'
+        run: exit 1
