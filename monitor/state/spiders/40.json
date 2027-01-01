@@ -6,21 +6,21 @@
    "listed_at": "https://www.inergio.com/blog",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "Diesel Generators vs Fuel Cells: Which Is Right for Your Remote Power Application?",
-   "published": null,
    "body_sha": "0ac6fadcac9797c003514974b5970f80120096144f903f2dd681e500d32c994f",
-   "chars": 19437,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "backfill": false,
+   "detail_title": "Diesel Generators vs Fuel Cells: Which Is Right for Your Remote Power Application?",
+   "published": null,
+   "chars": 19437,
    "related_match": true,
    "values": [
     "1.8 kW",
     "3.9 kWh",
     "40°C",
     "55°C"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://www.inergio.com/post/from-ions-to-the-field-how-solid-oxide-fuel-cells-turn-chemical-energy-into-reliable-off-grid-power": {
    "title": "",
@@ -144,21 +144,67 @@
    "date": null,
    "listed_at": "https://www.inergio.com/blog",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Reliable decentralized energy: INERGIO’s technology at the core of the Micro Bio CHP project",
+   "published": null,
+   "body_sha": "8884866817ea1ed2ec9abe3a815ff110838c6ff597cfd1da5c3eb31138bea906",
+   "chars": 6247,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "2.5 kW",
+    "19 kW",
+    "15 kW",
+    "44%",
+    "90%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.inergio.com/post/3-reasons-why-propane-is-the-ideal-fuel-for-powering-off-grid-operations": {
    "title": "",
    "date": null,
    "listed_at": "https://www.inergio.com/blog",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "3 reasons why propane is the ideal fuel for powering off-grid operations",
+   "published": null,
+   "body_sha": "3d1bc5a735eee37fbbb00726d7278d65f3c99227736435488335ac698c42d5cc",
+   "chars": 6569,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "3.9 kWh",
+    "1.8 kWh",
+    "59.5 kWh",
+    "31.3 kWh",
+    "40°C",
+    "55°C"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.inergio.com/post/rethinking-fuell-cells-for-off-grid-power": {
    "title": "",
    "date": null,
    "listed_at": "https://www.inergio.com/blog",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Rethinking Fuel Cells for Off-Grid Power",
+   "published": null,
+   "body_sha": "3654e34985296f9275ae67d19058f455059701fff8cce81a0775695182df9775",
+   "chars": 7889,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "40 °C",
+    "55 °C"
+   ],
+   "last_success": "2027-01-01"
   }
  }
 }

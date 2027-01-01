@@ -6,7 +6,16 @@
   "https://www.hd-ksoe.com/kr/media/newsroom/list",
   "https://www.hd-ksoe.com/kr/investors/ir-dataroom/monthly-ir/list"
  ],
- "issues": [],
+ "issues": [
+  [
+   "https://www.hd-ksoe.com/kr/media/newsroom/list",
+   "robots_HTTP_403"
+  ],
+  [
+   "https://www.hd-ksoe.com/kr/investors/ir-dataroom/monthly-ir/list",
+   "robots_HTTP_403"
+  ]
+ ],
  "parsed": 0,
  "candidates": 0,
  "backlog": 0,

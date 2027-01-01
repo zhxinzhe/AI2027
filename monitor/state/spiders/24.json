@@ -203,42 +203,119 @@
    "date": "2026-08-11",
    "listed_at": "https://www.topsoe.com/news",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Topsoe to provide ammonia technology for First Ammonia’s green ammonia project in Texas",
+   "published": "2026-08-11",
+   "body_sha": "aaa067c3404bda5631c9add9bdb48597c35e8a3177049e4388bbdd4e52fa8989",
+   "chars": 6602,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "100 MW",
+    "8.5%",
+    "8.9%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.topsoe.com/news/topsoe-and-sasol-bring-advanced-saf-technology-to-allied-biofuels-landmark-project-in-uzbekistan": {
    "title": "Topsoe and Sasol bring advanced SAF technology to Allied Biofuels' landmark project in Uzbekistan",
    "date": "2026-07-14",
    "listed_at": "https://www.topsoe.com/news/rss.xml",
    "kind": "feed",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Topsoe and Sasol bring advanced SAF technology to Allied Biofuels' landmark project in Uzbekistan",
+   "published": "2026-07-14",
+   "body_sha": "6a3f1e22b444fb5467fe88f94edb54a1fe53c59157b0c3058e822f876e652587",
+   "chars": 10647,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "1.2%",
+    "35%",
+    "100 MW",
+    "8.5%",
+    "8.9%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-a/s-financial-calendar-for-2027": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Topsoe A/S - Financial Calendar for 2027",
+   "published": "2026-12-18",
+   "body_sha": "d540c5466fc13ea2d74ea1bcc9c90b0f17cc8b3b92044c466262ca33baa87dac",
+   "chars": 1207,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.topsoe.com/investors/financial-releases/allan-bødskov-andersen-to-step-down-as-cfo": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Allan Bødskov Andersen to step down as CFO",
+   "published": "2026-11-27",
+   "body_sha": "d3065fc48f191ccec25c71de87a9c105822e047e9891b374b11bc349999a6e99",
+   "chars": 1975,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-2026-half-year-results-impacted-by-challenging-market": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Topsoe 2026 half-year results impacted by challenging market",
+   "published": "2026-08-27",
+   "body_sha": "2646f77debafa981bc0861ac6021237a9f6ff96b4e1c0cf5cbb3b0676fdafde9",
+   "chars": 6932,
+   "files": [
+    "https://www.topsoe.com/hubfs/2024%20New%20Build%20Website%20Assets%20(NB)/H1-statement-2026-Topsoe.pdf",
+    "https://www.topsoe.com/hubfs/Annual%20report%202024/H1-statement-Topsoe-2026.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "22%",
+    "10.0%",
+    "9.0%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-updates-financial-outlook-for-2026": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Topsoe updates financial outlook for 2026",
+   "published": "2026-08-27",
+   "body_sha": "078b5777fc3341b681c16fc1ca9ad56229ec797e9945a6c407ed009f9a53eaa2",
+   "chars": 4648,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.topsoe.com/investors/financial-releases/resolutions-of-the-2026-annual-general-meeting-of-topsoe-a/s": {
    "title": "Read Financial Release",

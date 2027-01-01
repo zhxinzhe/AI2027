@@ -6,16 +6,16 @@
    "listed_at": "https://power.mhi.com/news",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "Mitsubishi Power Breaks Ground on New Houston Service & Training Center to Support Growing Power Generation Fleet | Mitsubishi Power Americas, Inc.",
-   "published": "2026-12-11",
    "body_sha": "b30f1ede526bc2baf649355ac5ff1a8271c6e34c2bd053da97ab4796cee94fdb",
-   "chars": 6593,
    "files": [],
    "topic": false,
-   "related_match": true,
-   "values": [],
    "last_success": "2027-01-01",
-   "backfill": false
+   "backfill": false,
+   "detail_title": "Mitsubishi Power Breaks Ground on New Houston Service & Training Center to Support Growing Power Generation Fleet | Mitsubishi Power Americas, Inc.",
+   "published": "2026-12-11",
+   "chars": 6593,
+   "related_match": true,
+   "values": []
   },
   "https://power.mhi.com/regions/emea/news/261104": {
    "title": "2026-11-04 【Mitsubishi Power EMEA】 Mitsubishi Power to deploy upgraded combustion technology for M701F gas turbines in major upgrade at Saltend Power Station",
@@ -32,15 +32,15 @@
    "kind": "article",
    "backfill": false,
    "attempt": "2027-01-01",
-   "detail_title": "Mitsubishi Power Announces $490 Million Investment in Savannah Facility to Support Rising Power Generation Needs | Mitsubishi Power Americas, Inc.",
-   "published": "2026-10-23",
    "body_sha": "086638cc0045b905e85b2efcc29f3e796c95895c51bd83461f66bb6f8c4564da",
-   "chars": 6216,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-01",
+   "detail_title": "Mitsubishi Power Announces $490 Million Investment in Savannah Facility to Support Rising Power Generation Needs | Mitsubishi Power Americas, Inc.",
+   "published": "2026-10-23",
+   "chars": 6216,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://power.mhi.com/news/261020.html": {
    "title": "2026-10-20 Mitsubishi Power Completes Retrofit of Darajat Geothermal Power Plant in Indonesia -- Power Output Increased by 8 MW, Commercial Operation Commenced --",
@@ -98,7 +98,17 @@
    "date": "2026-05-15",
    "listed_at": "https://power.mhi.com/news",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Tallgrass and Mitsubishi Power Americas Announce Turbine Allocation for Cheyenne Power Hub | Mitsubishi Power Americas, Inc.",
+   "published": "2026-05-15",
+   "body_sha": "d33dfd233da4ede6eaa9c8bb3e88715785530c39fc10dc0e57e4ed0d7f69e290",
+   "chars": 6316,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   }
  }
 }

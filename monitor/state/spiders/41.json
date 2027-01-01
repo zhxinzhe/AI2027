@@ -190,42 +190,117 @@
    "date": "2026-03-26",
    "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "전자공고",
+   "published": null,
+   "chars": 0,
+   "files": [],
+   "image_only": true,
+   "topic": false,
+   "body_sha": "b0bb00abe0b50bf123e5a2676cde0852aea3c7b16ddcc0fc75481548ec752061",
+   "ocr_error": "external_link"
   },
   "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=463": {
    "title": "제7기 사업보고서",
    "date": "2026-03-18",
    "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "전자공고",
+   "published": null,
+   "body_sha": "1f05244bf89ca93dc7a8a8b636aefc1d2280131cad47cd31be4895ac8b59e56b",
+   "chars": 291,
+   "files": [
+    "https://www.doosanfuelcell.com/file/down/irnotice/9dcec914-d6fd-46ce-b57a-b0bdaca8f73f",
+    "https://www.doosanfuelcell.com/file/down/irnotice/ef643942-e061-45e1-aee3-4103eb24399c",
+    "https://www.doosanfuelcell.com/file/down/irnotice/c7aafc4d-2f86-45f0-8eab-6c2e99a41b6d",
+    "https://www.doosanfuelcell.com/file/down/irnotice/ec596c3d-4a92-4009-9675-e9f420835132"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=462": {
    "title": "제7기 감사보고서",
    "date": "2026-03-13",
    "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "전자공고",
+   "published": null,
+   "body_sha": "da9024ff0dc769fef2e4ec415fcfc422178792d58e3f71051ed1c9cf23372fd8",
+   "chars": 197,
+   "files": [
+    "https://www.doosanfuelcell.com/file/down/irnotice/78eb9815-38a5-4337-b7cf-0049dcbd18a5",
+    "https://www.doosanfuelcell.com/file/down/irnotice/73b6ade7-652e-454e-9b4e-d4bd565c8c33"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=461": {
    "title": "제7기 정기주주총회 의결권 대리행사 권유 (참고서류 및 위임장 교부)",
    "date": "2026-03-11",
    "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "전자공고",
+   "published": null,
+   "body_sha": "d3671ccbf3169455e5037f65d66d24fb9988392bda28e5800ce8ed2007a46036",
+   "chars": 547,
+   "files": [
+    "https://www.doosanfuelcell.com/file/down/irnotice/8631d7b8-68d5-4ba5-ba57-8311c188b26c",
+    "https://www.doosanfuelcell.com/file/down/irnotice/0747bf74-2307-4610-b016-8f4fff9f9ed6"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=460": {
    "title": "제7기 정기주주총회 소집공고",
    "date": "2026-03-11",
    "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "전자공고",
+   "published": null,
+   "body_sha": "663e248d6d5abb452effae8ee9d64fea6fc32a87c4ed656f81410a8b9f119add",
+   "chars": 1641,
+   "files": [
+    "https://www.doosanfuelcell.com/file/down/irnotice/89aee06c-c1c9-49a9-9632-faf0f064a1a2",
+    "https://www.doosanfuelcell.com/file/down/irnotice/7984512c-2cd2-47f0-aff3-14b57116ce0a"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=459": {
    "title": "외부감사인 선임 공고",
    "date": "2025-12-24",
    "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "전자공고",
+   "published": null,
+   "body_sha": "77639d174dd756ed5441320d735b5d4972b8e8f418532bea70e0da240cc929a9",
+   "chars": 278,
+   "files": [
+    "https://www.doosanfuelcell.com/file/down/irnotice/f7bdbb5a-f32c-446a-b6e1-d94348b55ce8"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=457": {
    "title": "제6기 결산공고",

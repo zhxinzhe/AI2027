@@ -73,7 +73,19 @@
    "date": "2026-11-24",
    "listed_at": "https://news.panasonic.com/jp/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "窓や壁がエネルギーを生み出す　ガラス型ペロブスカイト太陽電池、本格量産への挑戦",
+   "published": null,
+   "body_sha": "51f89cf1db8900cca8fd93622607a6044ccc185caa23371649fc381c3f0d5238",
+   "chars": 10217,
+   "files": [
+    "https://www.env.go.jp/content/000335877.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://news.panasonic.com/jp/stories/19087": {
    "title": "4 2026年10月26日 企業・経営 Stories 物流を競争力へ――経営基盤を強化するパナソニックグループの物流改革",
@@ -125,7 +137,17 @@
    "date": "2026-12-15",
    "listed_at": "https://news.panasonic.com/jp/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "電設資材・照明器具などの各製品群の価格改定について",
+   "published": "2026-12-15",
+   "body_sha": "016b32510e68c9478f74b79e8b44c7eb97214cf972fea2f0968ae9b8ac2cd2fb",
+   "chars": 3527,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://news.panasonic.com/jp/stories/19081": {
    "title": "2 2026年10月14日 企業・経営 Stories デバイスからシステムまで統合提案――パナソニック エナジーが描く成長戦略とAIインフラへの貢献",
@@ -139,14 +161,38 @@
    "date": "2026-12-14",
    "listed_at": "https://news.panasonic.com/jp/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "パナソニック ホールディングス株式会社 役員・事業会社社長等の人事について",
+   "published": "2026-12-14",
+   "body_sha": "864094af99ef492ea2c7403651fb4ebd8f2dd4bba1127aa1684017a09519dad4",
+   "chars": 2528,
+   "files": [
+    "https://news.panasonic.com/uploads/tmg_block_page_image/file/41974/jn261214-1-1.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://news.panasonic.com/jp/press/jn261203-3": {
    "title": "6 2026年12月3日 企業・経営 プレスリリース パナソニック株式会社 人事異動のお知らせ",
    "date": "2026-12-03",
    "listed_at": "https://news.panasonic.com/jp/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "パナソニック株式会社 人事異動のお知らせ",
+   "published": "2026-12-03",
+   "body_sha": "172f88bcfde290659c70d93b95a009bc4c5a32265ec8060f2f58df041ddcf5ed",
+   "chars": 2441,
+   "files": [
+    "https://news.panasonic.com/uploads/tmg_block_page_image/file/41882/jn261203-3-1.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://news.panasonic.com/jp/stories/19174": {
    "title": "「未来構想」で経営と組織を動かす――経営者が語るパナソニック流デザイン経営 企業・経営 / Stories",

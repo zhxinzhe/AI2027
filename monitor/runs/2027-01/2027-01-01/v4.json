@@ -131,19 +131,19 @@
    "issues": [
     [
      "https://www.hkfcchina.com",
-     "ConnectTimeout"
-    ],
-    [
-     "https://www.hkfcchina.com/xwzx",
-     "ConnectTimeout"
-    ],
-    [
-     "https://www.hkfcchina.com/sofcjs",
-     "ConnectTimeout"
+     "sparse_or_dynamic"
     ],
     [
      "https://www.hkfcchina.com/xwzx",
      "sparse_or_dynamic"
+    ],
+    [
+     "https://www.hkfcchina.com/sofcjs",
+     "sparse_or_dynamic"
+    ],
+    [
+     "https://www.hkfcchina.com/xwzx",
+     "ConnectTimeout"
     ]
    ],
    "error": null,
@@ -197,8 +197,8 @@
    "name": "Bloom Energy",
    "status": "partial",
    "checks": {
-    "short_body": 2,
-    "parsed": 4,
+    "parsed": 5,
+    "short_body": 1,
     "pending": 28
    },
    "issues": [],
@@ -398,8 +398,8 @@
    "name": "Sunfire",
    "status": "partial",
    "checks": {
-    "HTTP_404": 2,
     "parsed": 2,
+    "HTTP_404": 2,
     "pending": 1
    },
    "issues": [],
@@ -537,15 +537,15 @@
    "issues": [
     [
      "https://fiaxell.com/news",
-     "ConnectionError"
+     "sparse_or_dynamic"
     ],
     [
      "https://fiaxell.com/products/auxiliaries/sofc-soec-button-fuel-cell-test-fixture-rig-bench-10x10-stack-system-water-h2o-hydrogen-h2-co2-co-electrolysis-electrolyser-electrolyzer-steam-steamer-sealing-glass-mica-protective-layer-comno4-ceramic-interconnect-crofer-chromium-poisoning-tubular-gold-au-platinum-pt-mesh-gauze-grid-fabric-eis-fra-impedance-spectroscopy-bode-nyquist-plot-h2-generator-inks-paste-slurry-lscf-ysz-nio-gdc-tape-caster",
-     "ConnectionError"
+     "sparse_or_dynamic"
     ],
     [
      "https://fiaxell.com/products/test-set-up-short-stack-and-other-kits/short-stack-setup-cell-test-bench-rig-stand-fixture-station-equipment-manufacturer-interconnect-crofer-protective-coating-sealing-glass-mica-solid-oxide-fuel-button-single-large-cell-testing-sofc-soec-electrolysis-steamer-hydrogen-methane-ammonia-h2-ch4-nh3-h2o-co2-alcohol-steam-reforming-pox-gas-processing-iv-curve-eis-analysis-impedance-fuelcell-material-store-greenlight-fuelcon-probostat",
-     "ConnectionError"
+     "sparse_or_dynamic"
     ]
    ],
    "error": null,
@@ -657,11 +657,9 @@
   {
    "id": "42",
    "name": "MiCo Power",
-   "status": "partial",
+   "status": "sampled",
    "checks": {
-    "parsed": 4,
-    "short_body": 1,
-    "image_only": 1,
+    "parsed": 6,
     "pending": 20
    },
    "issues": [],
@@ -693,7 +691,16 @@
    "name": "HD Hydrogen",
    "status": "no_details",
    "checks": {},
-   "issues": [],
+   "issues": [
+    [
+     "https://hdhydrogen.com/kr/news-room/list",
+     "robots_HTTP_403"
+    ],
+    [
+     "https://hdhydrogen.com/en/news-room/list",
+     "robots_HTTP_403"
+    ]
+   ],
    "error": null,
    "date": "2027-01-01",
    "last_success": null,
@@ -704,7 +711,24 @@
    "name": "STX Energy Solution",
    "status": "no_details",
    "checks": {},
-   "issues": [],
+   "issues": [
+    [
+     "https://www.hd-marineengine.com/page.do?MENU_ID=M05-01-00",
+     "ConnectTimeout"
+    ],
+    [
+     "https://www.hd-marineengine.com/page.do?MENU_ID=M03-09-00",
+     "ConnectTimeout"
+    ],
+    [
+     "https://www.hd-marineengine.com/page.do?MENU_ID=M05-01-00",
+     "ConnectTimeout"
+    ],
+    [
+     "https://www.hd-marineengine.com/page.do?MENU_ID=M03-09-00",
+     "host_deferred"
+    ]
+   ],
    "error": null,
    "date": "2027-01-01",
    "last_success": null,
@@ -799,7 +823,16 @@
    "name": "HD KSOE",
    "status": "no_details",
    "checks": {},
-   "issues": [],
+   "issues": [
+    [
+     "https://www.hd-ksoe.com/kr/media/newsroom/list",
+     "robots_HTTP_403"
+    ],
+    [
+     "https://www.hd-ksoe.com/kr/investors/ir-dataroom/monthly-ir/list",
+     "robots_HTTP_403"
+    ]
+   ],
    "error": null,
    "date": "2027-01-01",
    "last_success": null,
@@ -808,9 +841,10 @@
   {
    "id": "51",
    "name": "Mitsubishi Power",
-   "status": "sampled",
+   "status": "partial",
    "checks": {
-    "parsed": 4,
+    "parsed": 3,
+    "short_body": 1,
     "pending": 3
    },
    "issues": [],

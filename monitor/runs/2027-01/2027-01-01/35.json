@@ -5,28 +5,28 @@
    "section": "首页或主入口",
    "url": "https://fiaxell.com/",
    "previous_success": "2027-01-01T17:40:08+08:00",
-   "reason": "ConnectionError",
+   "reason": "sparse_or_dynamic",
    "status": "failed"
   },
   {
    "section": "News",
    "url": "https://fiaxell.com/news",
    "previous_success": "2027-01-01T17:40:08+08:00",
-   "reason": "ConnectionError",
+   "reason": "sparse_or_dynamic",
    "status": "failed"
   },
   {
    "section": "All SOFC / SOEC Fiaxell Brochures & data sheet",
    "url": "https://fiaxell.com/products/auxiliaries/sofc-soec-button-fuel-cell-test-fixture-rig-bench-10x10-stack-system-water-h2o-hydrogen-h2-co2-co-electrolysis-electrolyser-electrolyzer-steam-steamer-sealing-glass-mica-protective-layer-comno4-ceramic-interconnect-crofer-chromium-poisoning-tubular-gold-au-platinum-pt-mesh-gauze-grid-fabric-eis-fra-impedance-spectroscopy-bode-nyquist-plot-h2-generator-inks-paste-slurry-lscf-ysz-nio-gdc-tape-caster",
    "previous_success": "2027-01-01T17:40:08+08:00",
-   "reason": "ConnectionError",
+   "reason": "sparse_or_dynamic",
    "status": "failed"
   },
   {
    "section": "Short stack kit",
    "url": "https://fiaxell.com/products/test-set-up-short-stack-and-other-kits/short-stack-setup-cell-test-bench-rig-stand-fixture-station-equipment-manufacturer-interconnect-crofer-protective-coating-sealing-glass-mica-solid-oxide-fuel-button-single-large-cell-testing-sofc-soec-electrolysis-steamer-hydrogen-methane-ammonia-h2-ch4-nh3-h2o-co2-alcohol-steam-reforming-pox-gas-processing-iv-curve-eis-analysis-impedance-fuelcell-material-store-greenlight-fuelcon-probostat",
    "previous_success": "2027-01-01T17:40:08+08:00",
-   "reason": "ConnectionError",
+   "reason": "sparse_or_dynamic",
    "status": "failed"
   }
  ],

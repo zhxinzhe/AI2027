@@ -10,19 +10,19 @@
  "issues": [
   [
    "https://www.hkfcchina.com",
-   "ConnectTimeout"
-  ],
-  [
-   "https://www.hkfcchina.com/xwzx",
-   "ConnectTimeout"
-  ],
-  [
-   "https://www.hkfcchina.com/sofcjs",
-   "ConnectTimeout"
+   "sparse_or_dynamic"
   ],
   [
    "https://www.hkfcchina.com/xwzx",
    "sparse_or_dynamic"
+  ],
+  [
+   "https://www.hkfcchina.com/sofcjs",
+   "sparse_or_dynamic"
+  ],
+  [
+   "https://www.hkfcchina.com/xwzx",
+   "ConnectTimeout"
   ]
  ],
  "parsed": 0,

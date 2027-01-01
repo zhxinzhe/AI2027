@@ -5,28 +5,22 @@
    "section": "首页或主入口",
    "url": "https://hdhydrogen.com/",
    "previous_success": null,
-   "reason": "sparse_or_dynamic",
+   "reason": "robots_HTTP_403",
    "status": "failed"
   },
   {
    "section": "kr/news-room/list",
    "url": "https://hdhydrogen.com/kr/news-room/list",
-   "previous_success": "2027-01-01T17:40:08+08:00",
-   "title": "뉴스룸 | HD하이드로젠",
-   "changes": [],
-   "iframe": false,
-   "link_count": 0,
-   "status": "same"
+   "previous_success": "2027-01-01T18:39:43+08:00",
+   "reason": "robots_HTTP_403",
+   "status": "failed"
   },
   {
    "section": "en/news-room/list",
    "url": "https://hdhydrogen.com/en/news-room/list",
-   "previous_success": "2027-01-01T17:40:08+08:00",
-   "title": "Newsroom | HDHYDROGEN",
-   "changes": [],
-   "iframe": false,
-   "link_count": 0,
-   "status": "same"
+   "previous_success": "2027-01-01T18:39:43+08:00",
+   "reason": "robots_HTTP_403",
+   "status": "failed"
   }
  ],
  "signals": []

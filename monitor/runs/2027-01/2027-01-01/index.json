@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
- "started": "2027-01-01T18:39:43+08:00",
- "finished": "2027-01-01T18:41:05+08:00",
+ "started": "2027-01-01T18:44:06+08:00",
+ "finished": "2027-01-01T18:45:06+08:00",
  "companies": [
   {
    "id": "02",
@@ -71,7 +71,7 @@
     "changed": 2,
     "same": 4
    },
-   "signals": 4,
+   "signals": 6,
    "details": "08.json"
   },
   {
@@ -227,7 +227,7 @@
     "same": 6,
     "changed": 1
    },
-   "signals": 6,
+   "signals": 7,
    "details": "23.json"
   },
   {
@@ -326,8 +326,7 @@
    "name": "Genvia",
    "direct": true,
    "counts": {
-    "same": 3,
-    "changed": 1
+    "same": 4
    },
    "signals": 1,
    "details": "33.json"
@@ -437,8 +436,7 @@
    "name": "HD Hydrogen",
    "direct": true,
    "counts": {
-    "failed": 1,
-    "same": 2
+    "failed": 3
    },
    "signals": 0,
    "details": "44.json"
@@ -448,7 +446,7 @@
    "name": "STX Energy Solution",
    "direct": false,
    "counts": {
-    "same": 2
+    "failed": 2
    },
    "signals": 0,
    "details": "45.json"
@@ -499,7 +497,7 @@
    "name": "HD KSOE",
    "direct": true,
    "counts": {
-    "same": 3
+    "failed": 3
    },
    "signals": 0,
    "details": "50.json"

@@ -223,42 +223,121 @@
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Why Ceres' solid oxide electrolyser has the lowest cost potential",
+   "published": "2025-08-11",
+   "body_sha": "33e2b9cafe8625b93369a71eaf8a24038b03e33197a95624f65698f455ef7db9",
+   "chars": 3099,
+   "files": [
+    "https://patentimages.storage.googleapis.com/75/d5/38/7598ed19650d44/EP4135077A1.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "12%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://ceres.tech/newsroom/news-and-insights/doosan-fuel-cell-begins-mass-production-of-fuel-cell-power-systems-using-ceres-technology/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Doosan Fuel Cell begins mass production of fuel cell power systems using Ceres technology",
+   "published": "2025-07-28",
+   "body_sha": "8e1bc0d20a94c4a358f4437c147e16b56185cb32ecef909a8724342e2f359b55",
+   "chars": 2651,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "50MW"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-welcomes-delta-electronics-investment-in-factory-site-for-solid-oxide-hydrogen-energy-solutions/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Ceres welcomes Delta Electronics' investment  in factory site for solid oxide hydrogen energy solutions",
+   "published": "2025-07-08",
+   "body_sha": "0e8c3fd9455d8ce0587782c9dcbe4270ff272c96796b926624fcc578f9789fd4",
+   "chars": 1426,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://ceres.tech/newsroom/news-and-insights/powering-sustainable-growth-electrolyser-integration-in-ammonia-production/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Powering sustainable growth: Electrolyser integration in ammonia production",
+   "published": "2025-07-07",
+   "body_sha": "2b28ea7ddc790ca33b7ad443d4e8dc5aadacdbd39222d94741295bdc7c7fd3b8",
+   "chars": 2247,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "1.8%",
+    "400MW",
+    "30%",
+    "80%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://ceres.tech/newsroom/news-and-insights/shell-ceres-mw-scale-electrolyser-project-produces-first-hydrogen/": {
    "title": "Read news article",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Shell - Ceres MW Scale Electrolyser Project Produces First Hydrogen",
+   "published": "2025-05-20",
+   "body_sha": "34302ec2139ec0b8785abf1ac2bdbf542e47a64335388fcb3cbc9ccb0124e4a9",
+   "chars": 2564,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "37kWh"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://ceres.tech/newsroom/news-and-insights/the-ai-energy-challenge-ceres-sofc-solutions-for-data-centres/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "The AI energy challenge: Ceres SOFC solutions for data centres",
+   "published": "2025-05-06",
+   "body_sha": "2ef1a8e23e06cfceb2dc1ed4f8818c6828bb1d7a8d88d65bebe0186d049315e3",
+   "chars": 3123,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "2%",
+    "4%",
+    "630°C",
+    "60%",
+    "100kW"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://ceres.tech/newsroom/news-and-insights/how-ceres-sofc-can-provide-fuel-flexibility-and-value/": {
    "title": "Read insight",

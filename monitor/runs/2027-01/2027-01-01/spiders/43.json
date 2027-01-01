@@ -20,7 +20,7 @@
   {
    "uid": "732d2c385efc",
    "url": "https://www.hnpower.co.kr/?kboard_content_redirect=4661",
-   "event": "baseline",
+   "event": "known",
    "check": "body_not_located",
    "title": "제3자배정 신주발행 공고",
    "date": null,

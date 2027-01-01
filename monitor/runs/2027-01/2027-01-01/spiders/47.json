@@ -22,142 +22,76 @@
  "changes": [],
  "items": [
   {
-   "uid": "9c1575f93ec4",
-   "url": "https://www.samchullyes.co.kr/board/inner_news/read/416",
-   "event": "known",
-   "check": "HTTP_500",
-   "title": "Viewer 현장에서, 공연장에서! GWP 프로그램으로 활기찬 여름을 보내다 2025.09.02",
-   "date": "2025-09-02",
-   "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
-   "kind": "article",
-   "backfill": false,
-   "attempt": "2027-01-01"
-  },
-  {
-   "uid": "62d059b85c0a",
-   "url": "https://www.samchullyes.co.kr/board/inner_news/read/385",
-   "event": "known",
-   "check": "HTTP_500",
-   "title": "Viewer 삼천리ES 기기사업팀 박종만 부장, 냉난방공조 분야 산업부장관 표창 수상 2024.10.31",
-   "date": "2024-10-31",
-   "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
-   "kind": "article",
-   "backfill": false,
-   "attempt": "2027-01-01"
-  },
-  {
-   "uid": "31a9e3efe12c",
-   "url": "https://www.samchullyes.co.kr/board/common_notice/read/331",
-   "event": "known",
-   "check": "HTTP_500",
-   "title": "제22기 결산공고",
-   "date": "2023-03-29",
-   "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
-   "kind": "article",
-   "backfill": false,
-   "attempt": "2027-01-01"
-  },
-  {
-   "uid": "46aa5d405e84",
-   "url": "https://www.samchullyes.co.kr/board/inner_news/read/312",
-   "event": "known",
-   "check": "HTTP_500",
-   "title": "Viewer 삼천리ES 홈페이지 개편 2022.10.07",
-   "date": "2022-10-07",
-   "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
-   "kind": "article",
-   "backfill": false,
-   "attempt": "2027-01-01"
-  },
-  {
-   "uid": "b3b04b22a60b",
-   "url": "https://www.samchullyes.co.kr/board/common_notice/read/69",
-   "event": "known",
-   "check": "HTTP_500",
-   "title": "제21기 결산공고",
-   "date": "2022-04-04",
-   "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
-   "kind": "article",
-   "backfill": false,
-   "attempt": "2027-01-01"
-  },
-  {
-   "uid": "fc179a584e4b",
-   "url": "https://www.samchullyes.co.kr/board/inner_news/read/208",
-   "event": "known",
-   "check": "HTTP_500",
-   "title": "Viewer 삼천리ES-일본 KHI, ‘수소연료 중소형 터빈발전기 한국 판매 및 사업개발’ 업무협약 체결 2022.02.24",
-   "date": "2022-02-24",
-   "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
-   "kind": "article",
-   "backfill": false,
-   "attempt": "2027-01-01"
-  },
-  {
    "uid": "7905fd7391b7",
    "url": "https://www.samchullyes.co.kr/board/inner_news/read/209",
    "event": "known",
-   "check": "pending",
+   "check": "HTTP_500",
    "title": "Viewer 삼천리ES- 파나시아, 바이오가스 수소 활용 업무협약 체결 2022.02.10",
    "date": "2022-02-10",
    "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   {
    "uid": "d9a97fb15deb",
    "url": "https://www.samchullyes.co.kr/board/inner_news/read/52",
    "event": "known",
-   "check": "pending",
+   "check": "HTTP_500",
    "title": "Viewer GHP AS 고객센터 신규개설안내 2022.01.20",
    "date": "2022-01-20",
    "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   {
    "uid": "8b4a275775f6",
    "url": "https://www.samchullyes.co.kr/board/common_notice/read/68",
    "event": "known",
-   "check": "pending",
+   "check": "HTTP_500",
    "title": "제20기 결산공고",
    "date": "2021-03-25",
    "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   {
    "uid": "948b72e4606d",
    "url": "https://www.samchullyes.co.kr/board/common_notice/read/67",
    "event": "known",
-   "check": "pending",
+   "check": "HTTP_500",
    "title": "제19기 결산공고",
    "date": "2020-03-31",
    "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   {
    "uid": "7a639255140f",
    "url": "https://www.samchullyes.co.kr/board/common_notice/read/66",
    "event": "known",
-   "check": "pending",
+   "check": "HTTP_500",
    "title": "제18기 결산공고",
    "date": "2019-04-01",
    "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   {
    "uid": "7ad804d60cb0",
    "url": "https://www.samchullyes.co.kr/board/inner_news/read/207",
    "event": "known",
-   "check": "pending",
+   "check": "HTTP_500",
    "title": "Viewer 삼천리ES, ‘무선 원격검침 단말기’ 개발, 본격 보급에 나서 2018.04.13",
    "date": "2018-04-13",
    "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   {
    "uid": "fe561a094d17",
@@ -250,6 +184,18 @@
    "backfill": false
   },
   {
+   "uid": "9c1575f93ec4",
+   "url": "https://www.samchullyes.co.kr/board/inner_news/read/416",
+   "event": "known",
+   "check": "pending",
+   "title": "Viewer 현장에서, 공연장에서! GWP 프로그램으로 활기찬 여름을 보내다 2025.09.02",
+   "date": "2025-09-02",
+   "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01"
+  },
+  {
    "uid": "6a36740d532b",
    "url": "https://www.samchullyes.co.kr/board/common_notice/read/403",
    "event": "known",
@@ -262,6 +208,18 @@
    "backfill": false
   },
   {
+   "uid": "62d059b85c0a",
+   "url": "https://www.samchullyes.co.kr/board/inner_news/read/385",
+   "event": "known",
+   "check": "pending",
+   "title": "Viewer 삼천리ES 기기사업팀 박종만 부장, 냉난방공조 분야 산업부장관 표창 수상 2024.10.31",
+   "date": "2024-10-31",
+   "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01"
+  },
+  {
    "uid": "4f7865927f31",
    "url": "https://www.samchullyes.co.kr/board/common_notice/read/353",
    "event": "known",
@@ -272,6 +230,54 @@
    "kind": "article",
    "attempt": "2027-01-01",
    "backfill": false
+  },
+  {
+   "uid": "31a9e3efe12c",
+   "url": "https://www.samchullyes.co.kr/board/common_notice/read/331",
+   "event": "known",
+   "check": "pending",
+   "title": "제22기 결산공고",
+   "date": "2023-03-29",
+   "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01"
+  },
+  {
+   "uid": "46aa5d405e84",
+   "url": "https://www.samchullyes.co.kr/board/inner_news/read/312",
+   "event": "known",
+   "check": "pending",
+   "title": "Viewer 삼천리ES 홈페이지 개편 2022.10.07",
+   "date": "2022-10-07",
+   "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01"
+  },
+  {
+   "uid": "b3b04b22a60b",
+   "url": "https://www.samchullyes.co.kr/board/common_notice/read/69",
+   "event": "known",
+   "check": "pending",
+   "title": "제21기 결산공고",
+   "date": "2022-04-04",
+   "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01"
+  },
+  {
+   "uid": "fc179a584e4b",
+   "url": "https://www.samchullyes.co.kr/board/inner_news/read/208",
+   "event": "known",
+   "check": "pending",
+   "title": "Viewer 삼천리ES-일본 KHI, ‘수소연료 중소형 터빈발전기 한국 판매 및 사업개발’ 업무협약 체결 2022.02.24",
+   "date": "2022-02-24",
+   "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01"
   }
  ]
 }

@@ -53,21 +53,24 @@
    "date": "2021-03-25",
    "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   "https://www.samchullyes.co.kr/board/common_notice/read/67": {
    "title": "제19기 결산공고",
    "date": "2020-03-31",
    "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   "https://www.samchullyes.co.kr/board/common_notice/read/66": {
    "title": "제18기 결산공고",
    "date": "2019-04-01",
    "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   "https://www.samchullyes.co.kr/board/common_notice/read/65": {
    "title": "제17기 결산공고",
@@ -141,21 +144,24 @@
    "date": "2022-02-10",
    "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   "https://www.samchullyes.co.kr/board/inner_news/read/52": {
    "title": "Viewer GHP AS 고객센터 신규개설안내 2022.01.20",
    "date": "2022-01-20",
    "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   "https://www.samchullyes.co.kr/board/inner_news/read/207": {
    "title": "Viewer 삼천리ES, ‘무선 원격검침 단말기’ 개발, 본격 보급에 나서 2018.04.13",
    "date": "2018-04-13",
    "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   "https://www.samchullyes.co.kr/board/inner_news/read/206": {
    "title": "Viewer 삼천리ES, 日 니폰조키社와 슬러지 탄화사업 협력 MOU 체결 2016.05.31",

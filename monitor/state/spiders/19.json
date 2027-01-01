@@ -41,17 +41,17 @@
    "kind": "article",
    "backfill": false,
    "attempt": "2027-01-01",
-   "detail_title": "Kentucky Power Files Plans to Deliver Customer Savings and Advance Kentucky’s Economic Future",
-   "published": "2026-11-13",
    "body_sha": "17aafb571fffbbd99f4a38ccd710435c9cc2248b828dda23a3ee2aa57fc2d491",
-   "chars": 4095,
    "files": [
     "https://psc.ky.gov/tariffs/Electric/Kentucky%20Power%20Company/Tariff.pdf"
    ],
    "topic": false,
+   "last_success": "2027-01-01",
+   "detail_title": "Kentucky Power Files Plans to Deliver Customer Savings and Advance Kentucky’s Economic Future",
+   "published": "2026-11-13",
+   "chars": 4095,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://www.aep.com/news/stories/view/12361/": {
    "title": "AEP Creates Infrastructure Business Unit to Support Growing Energy Demand",
@@ -60,15 +60,15 @@
    "kind": "article",
    "backfill": false,
    "attempt": "2027-01-01",
-   "detail_title": "AEP Creates Infrastructure Business Unit to Support Growing Energy Demand",
-   "published": "2026-11-03",
    "body_sha": "cf8435a98ea13152a9e222c20003bed2ddefc96815ddf46a6f260ccf2cf1c8fd",
-   "chars": 3468,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "detail_title": "AEP Creates Infrastructure Business Unit to Support Growing Energy Demand",
+   "published": "2026-11-03",
+   "chars": 3468,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   }
  }
 }

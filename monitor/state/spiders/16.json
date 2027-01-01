@@ -77,28 +77,70 @@
    "date": "2025-07-15",
    "listed_at": "https://nexceris.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Nexceris sells Li-ion Tamer® lithium-ion battery monitoring products to Honeywell",
+   "published": "2025-07-15",
+   "body_sha": "5f99cccdd385b23b110de8f0e393e40a3df7815bf739ff8ce6f876c3de7247e7",
+   "chars": 2464,
+   "files": [
+    "https://nexceris.com/wp-content/uploads/2026/03/Nexceris_Li-ion-Tamer-Sale_Honeywell_Press_Release.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://nexceris.com/newsroom/nexceris-honored-to-make-2024-fast-50-list/": {
    "title": "October 21, 2024 Nexceris Honored to Make 2024 Fast 50 List",
    "date": "2024-10-21",
    "listed_at": "https://nexceris.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Nexceris Honored to Make 2024 Fast 50 List",
+   "published": "2024-10-21",
+   "body_sha": "f322195f6ffd6bdc6a47bf04bc047ec7985ce10511f2a67e193146c91dc0145f",
+   "chars": 908,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://nexceris.com/newsroom/heatpath-solutions-awarded-part-of-does-41-million-investment-in-renewables-to-liquids-technology/": {
    "title": "August 1, 2024 HeatPath Solutions Awarded Part of DOE’s $41 Million Investment in Renewables-to-Liquids Technology!",
    "date": "2024-08-01",
    "listed_at": "https://nexceris.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "HeatPath Solutions Awarded Part of DOE’s $41 Million Investment in Renewables-to-Liquids Technology!",
+   "published": "2024-08-01",
+   "body_sha": "fab97ca277a19bf4f907c570faa0f9d898399c16108f35bd1bda636bcfea7dd6",
+   "chars": 2722,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://nexceris.com/newsroom/lewis-center-firm-receives-transformative-30m-in-doe-clean-energy-funding/": {
    "title": "March 18, 2024 Lewis Center Firm Receives Transformative $30M In DOE Clean Energy Funding",
    "date": "2024-03-18",
    "listed_at": "https://nexceris.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Lewis Center Firm Receives Transformative $30M In DOE Clean Energy Funding",
+   "published": "2024-03-18",
+   "body_sha": "52ad0056de233ee898a82d11d75cf37dc7b5e1ece17ba99c9aaa012f4e7eedda",
+   "chars": 3857,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://nexceris.com/newsroom/heatpath-solutions-receives-doe-funded-support-to-accelerate-clean-energy-technology-to-market/": {
    "title": "January 25, 2024 HeatPath Solutions receives DOE-funded support to accelerate clean energy technology to market",

@@ -99,15 +99,15 @@
    "kind": "article",
    "backfill": false,
    "attempt": "2027-01-01",
-   "detail_title": "Delta Electronics’ Consolidated Sales Revenues\r\nfor November 2026 Totaled NT$71,959 Million",
-   "published": null,
    "body_sha": "c186738cdaaa12ef753826226f21fc5cebe26861a9646cab51f3cae458f7bf10",
-   "chars": 687,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-01",
+   "detail_title": "Delta Electronics’ Consolidated Sales Revenues\r\nfor November 2026 Totaled NT$71,959 Million",
+   "published": null,
+   "chars": 687,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://www.deltaww.com/en-US/press/41230": {
    "title": "Corporate | ESG | 11/09/2026 Delta Participates in COP31 and CBD COP17 Supporting Electrification and Biodiversity Conservation",
@@ -116,15 +116,15 @@
    "kind": "article",
    "backfill": false,
    "attempt": "2027-01-01",
-   "detail_title": "Delta Participates in COP31 and CBD COP17\r\nSupporting Electrification and Biodiversity Conservation",
-   "published": null,
    "body_sha": "fc375615870a20864701109a0dbdb847c5f53b9341dc2591124c956c97348e0e",
-   "chars": 4201,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-01",
+   "detail_title": "Delta Participates in COP31 and CBD COP17\r\nSupporting Electrification and Biodiversity Conservation",
+   "published": null,
+   "chars": 4201,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   }
  }
 }

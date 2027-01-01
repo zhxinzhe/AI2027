@@ -230,28 +230,100 @@
    "date": "2026-11-26",
    "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
    "kind": "pdf",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "1b42bc266c4be7d010b699f7511e8a1e1dc03f4ca7aa871c9cf338314fc5cc63",
+   "pdf": {
+    "file_sha": "1b42bc266c4be7d010b699f7511e8a1e1dc03f4ca7aa871c9cf338314fc5cc63",
+    "pages": 1,
+    "hashes": [
+     "d45952e267199f7c598419573ad52509732b897c13c2a80b238710b75c234a52"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-12/SEIntimationinvestorsmeet.pdf"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.thermaxglobal.com/sites/default/files/2026-11/SeintimationKFinCorporateofficeshifting.pdf": {
    "title": "",
    "date": "2026-11-13",
    "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
    "kind": "pdf",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "f172bed6f0f4a2c953ef8a8e9b09a6d8f18afd660c80ead0802f504df247c15d",
+   "pdf": {
+    "file_sha": "f172bed6f0f4a2c953ef8a8e9b09a6d8f18afd660c80ead0802f504df247c15d",
+    "pages": 1,
+    "hashes": [
+     "a9eb8083fe5abb687ebe76d9c6e5d69ba5634bc18fd01abb96fffc0ade71ed51"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-11/SeintimationKFinCorporateofficeshifting.pdf"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.thermaxglobal.com/sites/default/files/2026-11/SEIntimationInvestors%20Meet.pdf": {
    "title": "",
    "date": "2026-11-13",
    "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
    "kind": "pdf",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "3e9eeab76bcce29f003bd526b5fdef18da081d77a90ce646be061ddb39035278",
+   "pdf": {
+    "file_sha": "3e9eeab76bcce29f003bd526b5fdef18da081d77a90ce646be061ddb39035278",
+    "pages": 1,
+    "hashes": [
+     "cfbc6deee5519887caac1d093428b7c31d9c1c213255886101a634f01f9dc191"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-11/SEIntimationInvestors%20Meet.pdf"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.thermaxglobal.com/sites/default/files/2026-11/SEIntimationaudiorecordingsigned_Q2.pdf": {
    "title": "",
    "date": "2026-11-06",
    "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
    "kind": "pdf",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "505bbac6e053fd744fc2f1f915baade6e893746fbb86168717101f0dca32b519",
+   "pdf": {
+    "file_sha": "505bbac6e053fd744fc2f1f915baade6e893746fbb86168717101f0dca32b519",
+    "pages": 1,
+    "hashes": [
+     "f83b9127ebed675663f199e557a72cc86ed3b3e17fb94707a1a3cb6914300d7f"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-11/SEIntimationaudiorecordingsigned_Q2.pdf"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.thermaxglobal.com/sites/default/files/2026-12/Thermax-Shareholders-FAQs.pdf": {
    "title": "FAQ's for Shareholders",

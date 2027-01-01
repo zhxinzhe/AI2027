@@ -4,32 +4,23 @@
   {
    "section": "首页或主入口",
    "url": "https://www.hd-ksoe.com/",
-   "previous_success": "2027-01-01T17:40:08+08:00",
-   "title": "사이트맵 | HD한국조선해양",
-   "changes": [],
-   "iframe": false,
-   "link_count": 0,
-   "status": "same"
+   "previous_success": "2027-01-01T18:39:43+08:00",
+   "reason": "robots_HTTP_403",
+   "status": "failed"
   },
   {
    "section": "뉴스룸",
    "url": "https://www.hd-ksoe.com/kr/media/newsroom/list",
-   "previous_success": "2027-01-01T17:40:08+08:00",
-   "title": "뉴스룸 | HD한국조선해양",
-   "changes": [],
-   "iframe": true,
-   "link_count": 0,
-   "status": "same"
+   "previous_success": "2027-01-01T18:39:43+08:00",
+   "reason": "robots_HTTP_403",
+   "status": "failed"
   },
   {
    "section": "월간 IR뉴스",
    "url": "https://www.hd-ksoe.com/kr/investors/ir-dataroom/monthly-ir/list",
-   "previous_success": "2027-01-01T17:40:08+08:00",
-   "title": "월간 IR뉴스 | HD한국조선해양",
-   "changes": [],
-   "iframe": false,
-   "link_count": 3,
-   "status": "same"
+   "previous_success": "2027-01-01T18:39:43+08:00",
+   "reason": "robots_HTTP_403",
+   "status": "failed"
   }
  ],
  "signals": []

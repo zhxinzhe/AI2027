@@ -41,15 +41,15 @@
    "kind": "article",
    "backfill": false,
    "attempt": "2027-01-01",
-   "detail_title": "A Minister of Reginal SMEs and Startups visited E&KOA > news - 홈페이지",
-   "published": null,
    "body_sha": "4b50bdafb80283883d100fabae9e98040fabad14826b3c3ab4496e41be06829a",
-   "chars": 590,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-01",
+   "detail_title": "A Minister of Reginal SMEs and Startups visited E&KOA > news - 홈페이지",
+   "published": null,
+   "chars": 590,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://www.enkoa.co.kr/post/6": {
    "title": "E&KOA selected by DIPS 1000+",
@@ -58,15 +58,15 @@
    "kind": "article",
    "backfill": false,
    "attempt": "2027-01-01",
-   "detail_title": "E&KOA selected by DIPS 1000+ > news - 홈페이지",
-   "published": null,
    "body_sha": "652f3ea6d2848f1b7f36a1af66fd47f64897807c14a6fc6d18af9ab1681eb20c",
-   "chars": 857,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "detail_title": "E&KOA selected by DIPS 1000+ > news - 홈페이지",
+   "published": null,
+   "chars": 857,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   }
  }
 }

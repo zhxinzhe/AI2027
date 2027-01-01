@@ -114,28 +114,70 @@
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Powering the Future of Data Centers: SolydEra Joins the Sustainability Debate at DCD Connect MENA 2026",
+   "published": null,
+   "body_sha": "48d1ecbfd9e3032a8859735196a38ef8c73afc0e7b7112fce56e4cd37c34245f",
+   "chars": 4777,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.solydera.com/en/solydera-invest-in-young-talent-to-drive-innovation-in-the-energy-sector/": {
    "title": "Press Release SolydEra featured in Il T: Investing in young people to build the energy of the future Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "SolydEra invest in young talent to drive innovation in the energy sector",
+   "published": null,
+   "body_sha": "be9a5813ce3d35f9d6c3f02363cebc1de1ad77e3746889128f4769142954f904",
+   "chars": 2117,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.solydera.com/en/hydrogen-europe-features-solydera-ceo-dr-alexander-liberov-and-names-the-company-sme-of-the-month/": {
    "title": "Press Release Hydrogen Europe features SolydEra CEO Dr. Alexander Liberov and names the company SME of the Month Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Hydrogen Europe features SolydEra CEO Dr. Alexander Liberov and names the company SME of the Month",
+   "published": null,
+   "body_sha": "421dee7e220528ab66b98f433aa462996cb6d536a9196a23e5a367a648f7a064",
+   "chars": 2308,
+   "files": [
+    "https://hydrogeneurope.eu/wp-content/uploads/2026/03/SolydEra-website-article-March-2026-1.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.solydera.com/en/solydera-featured-in-confindustria-trento-technologies-driving-the-energy-transition/": {
    "title": "Press Release SolydEra Featured in Confindustria: Technologies Driving the Energy Transition Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "SolydEra featured in Confindustria Trento: Technologies Driving the Energy Transition",
+   "published": null,
+   "body_sha": "8bd517da80f599064fa472f75da99e2670c0eb65a76481f63fce1708ecd1d980",
+   "chars": 2016,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.solydera.com/en/solydera-and-hnpower-celebrating-five-years-of-successful-cooperation-press/": {
    "title": "Press release SolydEra and HnPower: Celebrating five years of successful cooperation Read more",

@@ -126,28 +126,73 @@
    "date": "2021-03-11",
    "listed_at": "https://convion.fi/news/page/2/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Fuel Cells In Reverse – Convion aims for industrial-scale hydrogen production through high-temperature electrolysis",
+   "published": "2021-03-11",
+   "body_sha": "1929132b0060936290ea60d41c0e54e1cde543c8f00f39e9da376884d0742907",
+   "chars": 3484,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "80%",
+    "30%",
+    "90%",
+    "800°C"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://convion.fi/convion-efcf-2026-soc-scaling-implementation/": {
    "title": "Continue reading “Convion at EFCF 2026: Advancing Innovation Into Implementation” →",
    "date": "2026-06-30",
    "listed_at": "https://convion.fi/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Convion at EFCF 2026: Advancing Innovation Into Implementation",
+   "published": "2026-06-30",
+   "body_sha": "e9021b1ffbb7d327e311f9e3939e5d2ec275bf9abb7230d25c4ce042b49d88ff",
+   "chars": 2413,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://convion.fi/meet-us-at-the-world-hydrogen-summit-exhibition-2026/": {
    "title": "Continue reading “Meet us at the World Hydrogen Summit & Exhibition 2026” →",
    "date": "2026-05-19",
    "listed_at": "https://convion.fi/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Meet us at the World Hydrogen Summit & Exhibition 2026",
+   "published": "2026-05-19",
+   "body_sha": "e6d5f41249a062f12a7136e50d3b986d00f357f74ff6120b69d9d720fbf5e7bb",
+   "chars": 753,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://convion.fi/convion-welcomes-eero-paunonen-as-chief-commercial-officer-to-accelerate-growth/": {
    "title": "Continue reading “Convion Welcomes Eero Paunonen as Chief Commercial Officer to Accelerate Growth” →",
    "date": "2025-12-19",
    "listed_at": "https://convion.fi/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Convion Welcomes Eero Paunonen as Chief Commercial Officer to Accelerate Growth",
+   "published": "2025-12-19",
+   "body_sha": "351d33882643c70721c373fee394e938c61674d9be8079ca43155cb72637c9d7",
+   "chars": 1575,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://convion.fi/convion-moves-to-new-larger-premises/": {
    "title": "Continue reading “Convion moves to new, larger premises” →",

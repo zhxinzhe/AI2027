@@ -109,7 +109,7 @@
    "company": "HD Hydrogen",
    "url": "https://hdhydrogen.com/kr/news-room/list",
    "status": "failed",
-   "reason": "render_no_links"
+   "reason": "HTTP_403"
   },
   {
    "kind": "render",

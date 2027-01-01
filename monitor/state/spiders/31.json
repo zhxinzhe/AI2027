@@ -6,16 +6,16 @@
    "listed_at": "https://elcogen.com/newsinsights",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "Elcogen signs MoU with Hygreen Energy to integrate solid oxide stack technology into its electrolyser portfolio for global markets",
-   "published": "2026-11-02",
    "body_sha": "9d789dea57822372b502a6d4121fbdbbf98d23375c535d716113234a5358ebf3",
-   "chars": 4703,
    "files": [],
    "topic": true,
-   "related_match": true,
-   "values": [],
    "last_success": "2027-01-01",
-   "backfill": false
+   "backfill": false,
+   "detail_title": "Elcogen signs MoU with Hygreen Energy to integrate solid oxide stack technology into its electrolyser portfolio for global markets",
+   "published": "2026-11-02",
+   "chars": 4703,
+   "related_match": true,
+   "values": []
   },
   "https://elcogen.com/the-case-for-solid-oxide-electrolysis-technology/": {
    "title": "The Case for Solid Oxide Electrolysis Technology New whitepaper from Elcogen explains the potential of high-efficiency SOEC technology for affordable green",
@@ -23,18 +23,18 @@
    "listed_at": "https://elcogen.com/newsinsights",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "The Case for Solid Oxide Electrolysis Technology",
-   "published": "2026-09-23",
    "body_sha": "f15403eb56818ea5b96731aed0b1aa54fc9a1b3b238a14d4985de8e98a64e88e",
-   "chars": 1483,
    "files": [
     "https://elcogen.com/wp-content/uploads/2026/09/Elcogen-SOEC-Whitepaper-0926.pdf"
    ],
    "topic": true,
-   "related_match": true,
-   "values": [],
    "last_success": "2027-01-01",
-   "backfill": false
+   "backfill": false,
+   "detail_title": "The Case for Solid Oxide Electrolysis Technology",
+   "published": "2026-09-23",
+   "chars": 1483,
+   "related_match": true,
+   "values": []
   },
   "https://elcogen.com/elcogen-and-metrosert-enter-multi-year-cooperation-to-strengthen-solid-oxide-technology-testing/": {
    "title": "Elcogen and Metrosert enter multi-year cooperation to strengthen solid oxide technology testing The agreement marks the beginning of a multi-year cooperati",
@@ -42,16 +42,16 @@
    "listed_at": "https://elcogen.com/newsinsights",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "Elcogen and Metrosert enter multi-year cooperation to strengthen solid oxide technology testing",
-   "published": "2026-09-21",
    "body_sha": "03a4cd23ca0a5d23c15446dc4a71a067c175ec372429d3fcc1d8e70f45508fc0",
-   "chars": 4918,
    "files": [],
    "topic": true,
-   "related_match": true,
-   "values": [],
    "last_success": "2027-01-01",
-   "backfill": false
+   "backfill": false,
+   "detail_title": "Elcogen and Metrosert enter multi-year cooperation to strengthen solid oxide technology testing",
+   "published": "2026-09-21",
+   "chars": 4918,
+   "related_match": true,
+   "values": []
   },
   "https://elcogen.com/elcogen-and-shanghai-hyenergy-advance-collaboration-on-commercial-deployment-of-solid-oxide-cell-technologies-in-china/": {
    "title": "Elcogen and Shanghai HyEnergy advance collaboration on commercial deployment of solid oxide cell technologies in China Under the agreement, Shanghai HyEner",
@@ -59,18 +59,18 @@
    "listed_at": "https://elcogen.com/newsinsights",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "Elcogen and Shanghai HyEnergy advance collaboration on commercial deployment of solid oxide cell technologies in China",
-   "published": "2026-09-15",
    "body_sha": "1e35aa732a7afa45f124cf53e778fac9126ccb19c01c488aa37f26c357bfd7cd",
-   "chars": 6691,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "backfill": false,
+   "detail_title": "Elcogen and Shanghai HyEnergy advance collaboration on commercial deployment of solid oxide cell technologies in China",
+   "published": "2026-09-15",
+   "chars": 6691,
    "related_match": true,
    "values": [
     "200 kW"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://elcogen.com/could-one-fuel-cell-system-power-shippings-multi-fuel-future-join-fuelsome-project-seminar-on-october-7th/": {
    "title": "Could one fuel cell system power shipping’s multi-fuel future? Join Fuelsome project seminar on October 7th! The industry is facing a future in which there",
@@ -79,21 +79,21 @@
    "kind": "article",
    "backfill": false,
    "attempt": "2027-01-01",
-   "detail_title": "Could one fuel cell system power shipping’s multi-fuel future? Join Fuelsome project seminar on October 7th!",
-   "published": "2026-09-08",
    "body_sha": "4b48cae3db41532c896e1e861c01e5e5de8c166cf4a1d86981fceedc282a1074",
-   "chars": 7696,
    "files": [
     "https://elcogen.com/Invitation%20to%20the%20FuelSOME%20project%20workshop%20and%20training%20day.pdf"
    ],
    "topic": true,
+   "last_success": "2027-01-01",
+   "detail_title": "Could one fuel cell system power shipping’s multi-fuel future? Join Fuelsome project seminar on October 7th!",
+   "published": "2026-09-08",
+   "chars": 7696,
    "related_match": true,
    "values": [
     "55%",
     "61%",
     "60.2%"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://elcogen.com/elcogen-and-china-southern-power-grid-group-company-sign-mou-on-solid-oxide-technology/": {
    "title": "Elcogen and China Southern Power Grid group company sign MoU on solid oxide technology The MoU was signed in Paris, France, on Monday August 24, 2026, by E",
@@ -102,15 +102,15 @@
    "kind": "article",
    "backfill": false,
    "attempt": "2027-01-01",
-   "detail_title": "Elcogen and China Southern Power Grid group company sign MoU on solid oxide technology",
-   "published": "2026-08-31",
    "body_sha": "213928449cee32d707205972e3e2629b1a2ebba10acd5d0c6e717ca824a99d18",
-   "chars": 4612,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "detail_title": "Elcogen and China Southern Power Grid group company sign MoU on solid oxide technology",
+   "published": "2026-08-31",
+   "chars": 4612,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://elcogen.com/what-could-electrification-mean-for-the-chemical-industry/": {
    "title": "What could electrification mean for the chemical industry? Elcogen has been a partner in ECOLEFINS, an EU/UK-funded research project exploring new ways to",

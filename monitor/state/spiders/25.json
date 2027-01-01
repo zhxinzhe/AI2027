@@ -146,21 +146,51 @@
    "date": "2026-08-24",
    "listed_at": "https://dynelectro.com/news",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Thyge Boserup appointed as new Chairman of the Dynelectro Board",
+   "published": "2026-08-24",
+   "body_sha": "0762fe090367c4a54de2c4537fcd74ebf00562b3a90f2f78fda82d91544fb2b6",
+   "chars": 2930,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://dynelectro.com/news/dynelectro-named-ey-entrepreneur-of-the-year-2025-finalist": {
    "title": "12.12.2025 Dynelectro finalist for EY Entrepreneur Of The Year 2025",
    "date": "2025-12-12",
    "listed_at": "https://dynelectro.com/news",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Dynelectro finalist for EY Entrepreneur Of The Year 2025",
+   "published": "2025-12-12",
+   "body_sha": "96afdf9a85f863569774b5dca34703402cc215a32d4e93bac4ab80f038cc2467",
+   "chars": 2181,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://dynelectro.com/news/frank-zimmermann-joins-dynelectro-board-of-directors": {
    "title": "29.09.2025 Frank Zimmermann Joins Dynelectro Board of Directors",
    "date": "2025-09-29",
    "listed_at": "https://dynelectro.com/news",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Frank Zimmermann Joins Dynelectro Board of Directors",
+   "published": "2025-09-29",
+   "body_sha": "5cf54311a446b70a2e25c09768970a13048a29f680525cd25a9abd929d18b5ca",
+   "chars": 1265,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://dynelectro.com/news/revolutionising-hydrogen-production": {
    "title": "26.01.2025 H2UB Innovation Pavilion – Revolutionising hydrogen production",
@@ -174,7 +204,21 @@
    "date": "2026-11-13",
    "listed_at": "https://dynelectro.com/news",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Dynelectro wins Best Poster Award at EFCF 2026",
+   "published": "2026-11-13",
+   "body_sha": "828721ede0716d91228e9370a9ff3b9f815174ccaf31fc8cd3f8426265e09139",
+   "chars": 4298,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "250 kW",
+    "0 kW",
+    "1 MW"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://dynelectro.com/news/hysprint-kickoff": {
    "title": "5.02.2026 HySPRINT Project Kickoff",

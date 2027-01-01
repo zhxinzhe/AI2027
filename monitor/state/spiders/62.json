@@ -111,28 +111,72 @@
    "date": "2026-05-18",
    "listed_at": "https://www.miuraz.co.jp/news/newsrelease/index.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "新着情報",
+   "published": null,
+   "body_sha": "7d90bca5095d00e24dd892b72d9a280f407c7c6abfa2c5d5e0ee4ce471a65e9d",
+   "chars": 1554,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.miuraz.co.jp/news/newsrelease/2026/1946.php": {
    "title": "2026/04/23 ニュースリリース 三浦工業のグループ会社「MIURA PHILIPPINES CORPORATION」設立のお知らせ",
    "date": "2026-04-23",
    "listed_at": "https://www.miuraz.co.jp/news/newsrelease/index.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "新着情報",
+   "published": null,
+   "body_sha": "cb1c7680a91c69788f7de2b3d46ee0bc1220f28de1ecdd9b5aa2f05ccf31dcf8",
+   "chars": 1287,
+   "files": [
+    "https://www.miuraz.co.jp/news/2026/04/7c8bb759edcd9568ae4b2896c8f096866f2b8cce.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.miuraz.co.jp/news/newsrelease/2026/1941.php": {
    "title": "2026/04/21 ニュースリリース 岐阜大学キャンパス内に、アンモニア・水素を利用した 国内トップレベルのゼロカーボンエネルギー実証拠点を開設",
    "date": "2026-04-21",
    "listed_at": "https://www.miuraz.co.jp/news/newsrelease/index.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "新着情報",
+   "published": null,
+   "body_sha": "6ab2ff4627898d5474f0f1f66155d2655761525a50a76c0ec0716bd43b592e77",
+   "chars": 2098,
+   "files": [
+    "https://www.miuraz.co.jp/news/2026/04/ae81bb239262c2cd20bbaad949363c4139aa400c.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.miuraz.co.jp/news/newsrelease/2026/1932.php": {
    "title": "2026/03/30 ニュースリリース 電気式小型貫流蒸気ボイラ「AE-900A」をラインアップに追加～グリーン電力活用で蒸気のカーボンニュートラルに貢献～",
    "date": "2026-03-30",
    "listed_at": "https://www.miuraz.co.jp/news/newsrelease/index_2.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "新着情報",
+   "published": null,
+   "body_sha": "27bdb4fd5f2b1b8d367896345b5e915e6dfcd718482e66a4b991c5d4de76efce",
+   "chars": 2099,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.miuraz.co.jp/news/newsrelease/2026/1928.php": {
    "title": "2026/03/24 ニュースリリース 水銀フリー「UV-LED水殺菌装置」 業界最大処理水量25㎥/hモデルの受注を開始！",

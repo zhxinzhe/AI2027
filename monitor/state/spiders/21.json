@@ -6,20 +6,20 @@
    "listed_at": "https://firstammonia.com/news/",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "First Ammonia’s Texas plant reaches another milestone with the launch of the fabrication of the first 100 MW of Topsoe solid oxide electrolyzers",
-   "published": "2024-10-30",
    "body_sha": "3221da4f3f154ff5c404c354120c5490c2d81c03f224f4c587c5b097436a50c2",
-   "chars": 5437,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "backfill": false,
+   "detail_title": "First Ammonia’s Texas plant reaches another milestone with the launch of the fabrication of the first 100 MW of Topsoe solid oxide electrolyzers",
+   "published": "2024-10-30",
+   "chars": 5437,
    "related_match": true,
    "values": [
     "100 MW",
     "500 MW",
     "5GW"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://firstammonia.com/haldor-topsoe-and-aquamarine-enter-into-a-memorandum-of-understanding-with-the-purpose-of-building-a-green-ammonia-facility-based-on-soec-electrolysis/": {
    "title": "Haldor Topsoe and Aquamarine enter into a Memorandum of Understanding with the purpose of building a green ammonia facility based on SOEC electrolysis",
@@ -27,16 +27,16 @@
    "listed_at": "https://firstammonia.com/news/",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "Haldor Topsoe and Aquamarine enter into a Memorandum of Understanding with the purpose of building a green ammonia facility based on SOEC electrolysis",
-   "published": "2021-03-18",
    "body_sha": "6ec4c85ac9208b08816911ac0c51cff57cc4774d28600c46cf60584bbca8d873",
-   "chars": 2530,
    "files": [],
    "topic": true,
-   "related_match": true,
-   "values": [],
    "last_success": "2027-01-01",
-   "backfill": false
+   "backfill": false,
+   "detail_title": "Haldor Topsoe and Aquamarine enter into a Memorandum of Understanding with the purpose of building a green ammonia facility based on SOEC electrolysis",
+   "published": "2021-03-18",
+   "chars": 2530,
+   "related_match": true,
+   "values": []
   },
   "https://firstammonia.com/first-ammonia-is-proud-to-partner-with-cox-group-usa/": {
    "title": "First Ammonia is proud to partner with Cox Group USA",
@@ -116,14 +116,48 @@
    "date": "2024-09-09",
    "listed_at": "https://firstammonia.com/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "First Ammonia Series B advances its flagship facility in Victoria, Texas and establishes ties to Asia",
+   "published": "2024-09-09",
+   "body_sha": "c39d134371669595d4e8d6e4cf68a02c48d40acfe2e54b6e805cd7a9108b68c2",
+   "chars": 10004,
+   "files": [
+    "https://www.uniper.energy/system/files/2024-04/Annual%20Report%202023.pdf",
+    "https://www.uniper.energy/system/files/2024-04/2023%20Sustainability%20Report%20EN.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "5GW",
+    "100MW",
+    "80%",
+    "500 MW"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://firstammonia.com/first-ammonia-and-uniper-announced-cooperation-on-green-ammonia-project-in-texas/": {
    "title": "First Ammonia and Uniper announced cooperation on green ammonia project in Texas",
    "date": "2023-10-31",
    "listed_at": "https://firstammonia.com/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "First Ammonia and Uniper announced cooperation on green ammonia project in Texas",
+   "published": "2023-10-31",
+   "body_sha": "56239e705b0eee33bca21c30770bd4eac3c0e1031c4809db8d6c25d07ec0a531",
+   "chars": 5368,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "30%",
+    "100MW",
+    "100%",
+    "5GW",
+    "80%"
+   ],
+   "last_success": "2027-01-01"
   }
  }
 }

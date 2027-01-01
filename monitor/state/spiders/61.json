@@ -68,15 +68,15 @@
    "kind": "product",
    "backfill": false,
    "attempt": "2027-01-01",
-   "detail_title": "Home - H2E Power",
-   "published": null,
    "body_sha": "dc05760f70ea1ce8e14d0141acbf55fa732a931be71473fc1e0872e0d861b9a0",
-   "chars": 2398,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "detail_title": "Home - H2E Power",
+   "published": null,
+   "chars": 2398,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   }
  }
 }

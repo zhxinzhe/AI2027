@@ -115,28 +115,70 @@
    "date": "2025-07-24",
    "listed_at": "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Why Choose thyssenkrupp nucera for Green Hydrogen Service Solutions?",
+   "published": null,
+   "body_sha": "fdc697321baf98276cdf79498ce0822b3894e9f03c5173870cd1ec28ec86cfd3",
+   "chars": 2034,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases/indian-caustic-soda-major-tgv-sraac-selects-thyssenkrupp-nucera-for-new-expansion-contract": {
    "title": "Press Release 23.07.2025 Indian caustic soda major TGV SRAAC selects thyssenkrupp nucera for new expansion contract TGV SRAAC Ltd. has selected thyssenkrupp nucera’s eBiTAC® v7 electrolysis technology to boost ",
    "date": "2025-07-23",
    "listed_at": "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Indian caustic soda major TGV SRAAC selects thyssenkrupp nucera for new expansion contract",
+   "published": null,
+   "body_sha": "de71d542a7cd503a504db5a2332b03bf48b42e1e69349c8811983460e230a4a8",
+   "chars": 3306,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.thyssenkrupp-nucera.com/newsroom/blog/green-hydrogen-after-hype-accepting-the-million-megawatt-challenge": {
    "title": "22.06.2025 Green Hydrogen After-Hype: Accepting the Million-Megawatt Challenge Explore how the green hydrogen industry is moving from hype to execution - addressing the 1,000 GW+ electrolyzer challenge with sca",
    "date": "2025-06-22",
    "listed_at": "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Green Hydrogen After-Hype: Accepting the Million-Megawatt Challenge",
+   "published": null,
+   "body_sha": "23005c8d6ec7a88faa1706ef5fb7ee7f5b3b6264942b8d79c395b3f55cddc55d",
+   "chars": 2809,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "2 GW"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases/kumho-mitsui-chemicals-begins-operation-of-chlor-alkali-plant-using-thyssenkrupp-nucera-technology": {
    "title": "Press Release 16.06.2025 Kumho Mitsui Chemicals Begins Operation of Chlor-Alkali Plant Using thyssenkrupp nucera Technology thyssenkrupp nucera delivers its e-BiTAC v7 electrolyzer for a 60 kt/y chlor-alkali pl",
    "date": "2025-06-16",
    "listed_at": "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Kumho Mitsui Chemicals Begins Operation of Chlor-Alkali Plant Using thyssenkrupp nucera Technology",
+   "published": null,
+   "body_sha": "70269e2e54cab0c787492f374d0973f4c0c75051b87f28c429c8df714040b267",
+   "chars": 2691,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases/thyssenkrupp-nucera-and-fraunhofer-ikts-open-first-soec-pilot-production-plant-for-stacks-for-the-production-of-green-hydrogen": {
    "title": "Press Release 27.05.2025 thyssenkrupp nucera and Fraunhofer IKTS open First SOEC Pilot Production Plant for Stacks for the Production of Green Hydrogen thyssenkrupp nucera and Fraunhofer IKTS inaugurate the fir",

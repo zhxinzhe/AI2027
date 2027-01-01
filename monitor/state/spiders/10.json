@@ -109,28 +109,70 @@
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "阴极粉体LSCF",
+   "published": null,
+   "body_sha": "fea8f31c21b91fed3072ce11e7e5bb9550f0a15fcd195b6e7e3ca11d6fd23bdb",
+   "chars": 1000,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://huatsing.cnpowder.com.cn/product_345214.html": {
    "title": "阳极粉体NiO",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "阳极粉体NiO",
+   "published": null,
+   "body_sha": "6acbcdbaeb0b63724348f320aef3cbe14daf5b1c70411221ab86b1f0ee758317",
+   "chars": 982,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://huatsing.cnpowder.com.cn/product_345217.html": {
    "title": "阳极支撑单电池",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "阳极支撑单电池",
+   "published": null,
+   "body_sha": "58a24ab6f252f9d78f73669587552a496f8a92e72dcc3eed9b2498d871c5d050",
+   "chars": 1158,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://huatsing.cnpowder.com.cn/product_345218.html": {
    "title": "HS-101型电堆",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "HS-101型电堆",
+   "published": null,
+   "body_sha": "76acef8aa37af9402980d559e9c6028627c864fda37cb4c3f93fc95add70f6f4",
+   "chars": 980,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "750℃"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://huatsing.cnpowder.com.cn/product_345220.html": {
    "title": "HS-103型电堆",

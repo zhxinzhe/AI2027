@@ -18,7 +18,7 @@
    "parsed": 4,
    "candidates": 19,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -88,7 +88,7 @@
    "parsed": 4,
    "candidates": 15,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -108,17 +108,17 @@
    "parsed": 4,
    "candidates": 8,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 6,
    "issues": 0
   },
   {
    "id": "13",
    "name": "Bloom Energy",
    "scope": "news",
-   "parsed": 4,
+   "parsed": 5,
    "candidates": 34,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 9,
    "issues": 0
   },
   {
@@ -128,7 +128,7 @@
    "parsed": 6,
    "candidates": 11,
    "pdf_links": 0,
-   "changes": 6,
+   "changes": 7,
    "issues": 1
   },
   {
@@ -138,7 +138,7 @@
    "parsed": 4,
    "candidates": 20,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -148,7 +148,7 @@
    "parsed": 4,
    "candidates": 24,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -168,7 +168,7 @@
    "parsed": 4,
    "candidates": 9,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 7,
    "issues": 0
   },
   {
@@ -198,7 +198,7 @@
    "parsed": 4,
    "candidates": 8,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 6,
    "issues": 0
   },
   {
@@ -218,7 +218,7 @@
    "parsed": 6,
    "candidates": 199,
    "pdf_links": 29,
-   "changes": 6,
+   "changes": 12,
    "issues": 0
   },
   {
@@ -228,7 +228,7 @@
    "parsed": 6,
    "candidates": 49,
    "pdf_links": 0,
-   "changes": 6,
+   "changes": 12,
    "issues": 0
   },
   {
@@ -238,7 +238,7 @@
    "parsed": 4,
    "candidates": 12,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -258,7 +258,7 @@
    "parsed": 4,
    "candidates": 13,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -278,7 +278,7 @@
    "parsed": 4,
    "candidates": 159,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -288,7 +288,7 @@
    "parsed": 4,
    "candidates": 16,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -308,7 +308,7 @@
    "parsed": 4,
    "candidates": 20,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -318,7 +318,7 @@
    "parsed": 4,
    "candidates": 18,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -348,7 +348,7 @@
    "parsed": 4,
    "candidates": 8,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 6,
    "issues": 0
   },
   {
@@ -358,7 +358,7 @@
    "parsed": 4,
    "candidates": 16,
    "pdf_links": 0,
-   "changes": 0,
+   "changes": 4,
    "issues": 0
   },
   {
@@ -388,7 +388,7 @@
    "parsed": 4,
    "candidates": 9,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 7,
    "issues": 0
   },
   {
@@ -398,17 +398,17 @@
    "parsed": 5,
    "candidates": 20,
    "pdf_links": 0,
-   "changes": 5,
+   "changes": 10,
    "issues": 0
   },
   {
    "id": "42",
    "name": "MiCo Power",
    "scope": "news",
-   "parsed": 4,
+   "parsed": 6,
    "candidates": 26,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 10,
    "issues": 0
   },
   {
@@ -429,7 +429,7 @@
    "candidates": 0,
    "pdf_links": 0,
    "changes": 0,
-   "issues": 0
+   "issues": 2
   },
   {
    "id": "45",
@@ -439,7 +439,7 @@
    "candidates": 0,
    "pdf_links": 0,
    "changes": 0,
-   "issues": 0
+   "issues": 4
   },
   {
    "id": "46",
@@ -489,16 +489,16 @@
    "candidates": 0,
    "pdf_links": 0,
    "changes": 0,
-   "issues": 0
+   "issues": 2
   },
   {
    "id": "51",
    "name": "Mitsubishi Power",
    "scope": "news",
-   "parsed": 4,
+   "parsed": 3,
    "candidates": 7,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 5,
    "issues": 0
   },
   {
@@ -508,7 +508,7 @@
    "parsed": 4,
    "candidates": 14,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -518,7 +518,7 @@
    "parsed": 4,
    "candidates": 53,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -528,7 +528,7 @@
    "parsed": 4,
    "candidates": 15,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 2
   },
   {
@@ -558,7 +558,7 @@
    "parsed": 4,
    "candidates": 19,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -588,7 +588,7 @@
    "parsed": 4,
    "candidates": 25,
    "pdf_links": 25,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   },
   {
@@ -608,7 +608,7 @@
    "parsed": 4,
    "candidates": 16,
    "pdf_links": 0,
-   "changes": 4,
+   "changes": 8,
    "issues": 0
   }
  ]

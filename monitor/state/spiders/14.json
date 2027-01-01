@@ -6,18 +6,18 @@
    "listed_at": "https://www.fuelcellenergy.com/",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "Fuel cells: community-friendly data center power",
-   "published": null,
    "body_sha": "19db4457c6bd8fa64a9b945b867aaad0a0bd56e7b1c21fa851d3386a298596cc",
-   "chars": 5619,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "backfill": false,
+   "detail_title": "Fuel cells: community-friendly data center power",
+   "published": null,
+   "chars": 5619,
    "related_match": true,
    "values": [
     "1.4 MW"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://www.fuelcellenergy.com/blog/combustion-free-fuel-cells-accelerate-time-to-power": {
    "title": "See How about Fast deployment",
@@ -25,18 +25,18 @@
    "listed_at": "https://www.fuelcellenergy.com/",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "Combustion-free Fuel Cells Accelerate Time to Power",
-   "published": null,
    "body_sha": "b0bbd113927901ea5f3c6cc0d6bc61f111fb0e5b5caf92c86790ce8361fd59a2",
-   "chars": 4310,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "backfill": false,
+   "detail_title": "Combustion-free Fuel Cells Accelerate Time to Power",
+   "published": null,
+   "chars": 4310,
    "related_match": true,
    "values": [
     "450 MW"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://www.fuelcellenergy.com/blog/fuel-cells-the-quiet-data-center-power-solution": {
    "title": "See How about Quiet operation",
@@ -44,18 +44,18 @@
    "listed_at": "https://www.fuelcellenergy.com/",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "Fuel cells: the quiet data center power solution",
-   "published": null,
    "body_sha": "b7ec98616ba5c83edc31ac9aa76e2f5de98ba1e6cc0cb60f97828c2ff556c816",
-   "chars": 5097,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "backfill": false,
+   "detail_title": "Fuel cells: the quiet data center power solution",
+   "published": null,
+   "chars": 5097,
    "related_match": true,
    "values": [
     "2.5 MW"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://www.fuelcellenergy.com/blog/data-center-cooling-optimization": {
    "title": "See How about Energy efficient",
@@ -63,12 +63,14 @@
    "listed_at": "https://www.fuelcellenergy.com/",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "How fuel cell technology can improve data center cooling",
-   "published": null,
    "body_sha": "b0ffe820ffb8e83b9478cb4a4feef53236ac2324f85b0f15b1855306be2ae666",
-   "chars": 4804,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "backfill": false,
+   "detail_title": "How fuel cell technology can improve data center cooling",
+   "published": null,
+   "chars": 4804,
    "related_match": true,
    "values": [
     "80%",
@@ -78,9 +80,7 @@
     "7.7 MW",
     "58.8 MW",
     "30 MW"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://www.fuelcellenergy.com/blog/fuel-cell-scalability": {
    "title": "See How about Scalable design",
@@ -89,12 +89,13 @@
    "kind": "article",
    "backfill": false,
    "attempt": "2027-01-01",
-   "detail_title": "Repeatable Blocks: Scalability Advantages of Fuel Cells",
-   "published": null,
    "body_sha": "4daa08baee973538504b98225582b2476e62a85b395a83c5e896a6ad8e9b7df1",
-   "chars": 4778,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "detail_title": "Repeatable Blocks: Scalability Advantages of Fuel Cells",
+   "published": null,
+   "chars": 4778,
    "related_match": true,
    "values": [
     "1.25 MW",
@@ -105,8 +106,7 @@
     "50 MW",
     "20 MW",
     "58 MW"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://www.fuelcellenergy.com/blog/how-does-a-fuel-cell-work/": {
    "title": "Blog Post How does a fuel cell work? Read Story",
@@ -225,7 +225,17 @@
    "date": null,
    "listed_at": "https://investor.fce.com/Investors/default.aspx",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "FuelCell Energy to Host National Laboratory-Supported AI Data Center Power Testbed in Connecticut Manufacturing Facility",
+   "published": "2026-11-10",
+   "body_sha": "377b837451da803def3b2823e11790d7c688dff214fd625ad8981f2de4bd377c",
+   "chars": 5265,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   }
  }
 }

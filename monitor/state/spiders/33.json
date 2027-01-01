@@ -111,28 +111,79 @@
    "date": null,
    "listed_at": "https://www.genvia.com/news-press/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Genvia and Airbus Partnership for eSAF - Genvia",
+   "published": "2024-01-24",
+   "body_sha": "fbc476a208974c843554aadc40840cd013d93cfca72d1c5975c72b4daa069828",
+   "chars": 2981,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "80%",
+    "50%",
+    "100%",
+    "20%",
+    "70%",
+    "35%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.genvia.com/genvia-stack-pilot-line-up-and-running/": {
    "title": "Press Release 8-Jun-2023 Genvia stack pilot line up and running. Read more >",
    "date": null,
    "listed_at": "https://www.genvia.com/news-press/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Genvia stack pilot line up and running. - Genvia",
+   "published": "2023-06-08",
+   "body_sha": "7bd5aa73e29f289378ef06b24e870ef620f0c9abbccf5faf00f6bfb00c7478aa",
+   "chars": 3015,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "35%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.genvia.com/genvia-hydrogen-technology-funding-confirmed/": {
    "title": "Press Release 28-Oct-2022 Genvia hydrogen technology funding confirmed Read more >",
    "date": null,
    "listed_at": "https://www.genvia.com/news-press/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Genvia hydrogen technology funding confirmed - Genvia",
+   "published": "2022-10-28",
+   "body_sha": "68ed88c7f735ed20656aee53347c1807330dc3ee4e5df9c9ede9066105ac629a",
+   "chars": 2200,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.genvia.com/eden-communique-de-presse/": {
    "title": "Press Release 30-Sep-2022 EDEN, un écosystème à part entière Read more >",
    "date": null,
    "listed_at": "https://www.genvia.com/news-press/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "EDEN, un écosystème à part entière - Genvia",
+   "published": "2022-09-30",
+   "body_sha": "a0bcdef4fbd91cfc44c2b757d3c18ce7ab21a227d9fccd3c90efab4f819c03f3",
+   "chars": 1062,
+   "files": [
+    "https://www.genvia.com/wp-content/uploads/2022/11/EDEN_DossierPresse_300922.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.genvia.com/genvia-is-one-of-the-35-hydrogen-technology-companies-that-form-part-of-the-hy2tech-ipcei/": {
    "title": "News 28-Jul-2022 Genvia is one of the 35 Hydrogen Technology companies that form part of the Hy2Tech IPCEI Read more >",

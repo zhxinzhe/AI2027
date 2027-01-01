@@ -120,28 +120,73 @@
    "date": null,
    "listed_at": "https://www.aisin.com/jp/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "量子コンピュータを活用した材料開発基盤構築の研究を6社で開始 「量子技術を用いた革新的な材料開発基盤構築の研究開発」がNEDOに採択 量子コンピュータとAI技術を統合し、ユースケース創出に向けた実証を実施 | 株式会社アイシン　公式企業サイト",
+   "published": "2026-10-28",
+   "body_sha": "52a8eb5eefd1dbf696fa62cd6b3a1fabddc7d414ec941ae210f4d1ed2b066aaf",
+   "chars": 2595,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.aisin.com/jp/news/2026/010729.html": {
    "title": "2026.10.22 その他 外部サービス「Studio」への不正アクセスに伴う個人情報漏えいの可能性について",
    "date": null,
    "listed_at": "https://www.aisin.com/jp/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "外部サービス「Studio」への不正アクセスに伴う個人情報漏えいの可能性について | 株式会社アイシン　公式企業サイト",
+   "published": "2026-10-22",
+   "body_sha": "72d07f3f38ff97102b29b4d702d0df033de181c9617a45c800d39ab9adb3de1c",
+   "chars": 800,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.aisin.com/jp/news/2026/010723.html": {
    "title": "2026.10.16 サステナビリティ 東京都「グリーン水素率先利用事業者認証制度」の認証を取得 ～液体にエネルギーを貯める新技術－グリーン水素の製造・貯蔵・輸送・利用に関する実証実験が評価～",
    "date": null,
    "listed_at": "https://www.aisin.com/jp/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "東京都「グリーン水素率先利用事業者認証制度」の認証を取得 ～液体にエネルギーを貯める新技術－グリーン水素の製造・貯蔵・輸送・利用に関する実証実験が評価～ | 株式会社アイシン　公式企業サイト",
+   "published": "2026-10-16",
+   "body_sha": "aaa1d0a3453c160fb55854f067c7a53530f573cf0afb3367af87fef032c5a1bb",
+   "chars": 1776,
+   "files": [
+    "https://armtechnologies.jp/wp-content/uploads/2026/06/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B92606.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "23%",
+    "64%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.aisin.com/jp/news/2026/010722.html": {
    "title": "2026.10.15 技術情報 アイシン、「2026年度グッドデザイン賞」を2つのテーマで受賞 ～ 2つのテーマが「グッドデザイン・ベスト100」に選出 ～",
    "date": null,
    "listed_at": "https://www.aisin.com/jp/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "アイシン、「2026年度グッドデザイン賞」を2つのテーマで受賞 ～　2つのテーマが「グッドデザイン・ベスト100」に選出　～ | 株式会社アイシン　公式企業サイト",
+   "published": "2026-10-15",
+   "body_sha": "09af6032b2c2bd855742e9b5e471f9455cbb901a3969abb0538bd266bf1fc3be",
+   "chars": 1505,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.aisin.com/jp/news/2026/010718.html": {
    "title": "2026.10.09 サステナビリティ 地域でのe-メタンの製造・供給やCO₂の固定化に関する実証事業を開始 〜環境省の令和8年度「民間事業者を主体とした地域での炭素循環事業モデル実証補助事業」に採択〜 ※東邦ガス株式会社、東洋建設株式会社、株式会社三井住友銀行との共同リリースです",

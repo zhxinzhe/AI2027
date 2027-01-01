@@ -44,17 +44,17 @@
    "kind": "article",
    "backfill": false,
    "attempt": "2027-01-01",
-   "detail_title": "Nordic Ren-Gas Announces Partnership Agreement with Sunfire",
-   "published": null,
    "body_sha": "d01da6dab08044929dea25172e15fdc0e1cc8a956a23f31745d562685cb03820",
-   "chars": 2854,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-01",
+   "detail_title": "Nordic Ren-Gas Announces Partnership Agreement with Sunfire",
+   "published": null,
+   "chars": 2854,
    "related_match": true,
    "values": [
     "50 MW"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://sunfire.de/en/cases/ramping-up-the-first-industrial-scale-green-hydrogen-plant/": {
    "title": "View case",

@@ -6,7 +6,16 @@
   "https://hdhydrogen.com/kr/news-room/list",
   "https://hdhydrogen.com/en/news-room/list"
  ],
- "issues": [],
+ "issues": [
+  [
+   "https://hdhydrogen.com/kr/news-room/list",
+   "robots_HTTP_403"
+  ],
+  [
+   "https://hdhydrogen.com/en/news-room/list",
+   "robots_HTTP_403"
+  ]
+ ],
  "parsed": 0,
  "candidates": 0,
  "backlog": 0,

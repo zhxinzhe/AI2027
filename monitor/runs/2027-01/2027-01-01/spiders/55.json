@@ -21,35 +21,6 @@
  ],
  "items": [
   {
-   "uid": "7c0ebc046f5a",
-   "url": "https://www.niterragroup.com/news/upload/b44a72ad9802fd45156ce2aff96f6829.pdf",
-   "event": "detail_backfill",
-   "check": "parsed",
-   "title": "2026年09月30日 企業情報 人事異動について 89.7KB",
-   "date": "2026-09-30",
-   "listed_at": "https://www.niterragroup.com/news/",
-   "kind": "pdf",
-   "backfill": false,
-   "attempt": "2027-01-01",
-   "body_sha": "cf1253d47c6b7163a528f0035063e3c4f1177793146e2c647b8dfceb8081977d",
-   "pdf": {
-    "file_sha": "cf1253d47c6b7163a528f0035063e3c4f1177793146e2c647b8dfceb8081977d",
-    "pages": 1,
-    "hashes": [
-     "e8301227f0224693933c3e75fa02f3dc3e29ad37dc13d9dbb046d02dd5d2c859"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "topic": false,
-   "files": [
-    "https://www.niterragroup.com/news/upload/b44a72ad9802fd45156ce2aff96f6829.pdf"
-   ],
-   "last_success": "2027-01-01"
-  },
-  {
    "uid": "9face6a9c807",
    "url": "https://www.niterragroup.com/news/upload/fe8b6aa506128195ba8954f9a8907499.pdf",
    "event": "known",
@@ -106,6 +77,35 @@
     "pages": 1,
     "hashes": [
      "75bf26a35c4282f65b0ad56642687553227eaaf489a8065b11d4618ab7a19fc2"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   }
+  },
+  {
+   "uid": "7c0ebc046f5a",
+   "url": "https://www.niterragroup.com/news/upload/b44a72ad9802fd45156ce2aff96f6829.pdf",
+   "event": "known",
+   "check": "parsed",
+   "title": "2026年09月30日 企業情報 人事異動について 89.7KB",
+   "date": "2026-09-30",
+   "listed_at": "https://www.niterragroup.com/news/",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "cf1253d47c6b7163a528f0035063e3c4f1177793146e2c647b8dfceb8081977d",
+   "topic": false,
+   "files": [
+    "https://www.niterragroup.com/news/upload/b44a72ad9802fd45156ce2aff96f6829.pdf"
+   ],
+   "last_success": "2027-01-01",
+   "pdf": {
+    "file_sha": "cf1253d47c6b7163a528f0035063e3c4f1177793146e2c647b8dfceb8081977d",
+    "pages": 1,
+    "hashes": [
+     "e8301227f0224693933c3e75fa02f3dc3e29ad37dc13d9dbb046d02dd5d2c859"
     ],
     "ocr": [],
     "unreadable": [],

@@ -6,18 +6,18 @@
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
    "kind": "article",
    "attempt": "2027-01-01",
-   "detail_title": "News Details",
-   "published": null,
    "body_sha": "e5313d68a90a2635f42d50c7eff132574ecfe3d1b50d491b7cb002630b2c9c10",
-   "chars": 1381,
    "files": [
     "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-Announces-Dates-for-Fourth-quarter-and-Full-year-2026-Earnings-Release-and-Webcast-2026.pdf"
    ],
    "topic": false,
-   "related_match": true,
-   "values": [],
    "last_success": "2027-01-01",
-   "backfill": false
+   "backfill": false,
+   "detail_title": "News Details",
+   "published": null,
+   "chars": 1381,
+   "related_match": true,
+   "values": []
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-secures-significant-longterm-lifecycle-services-agreement-supporting-nextdecades-rio": {
    "title": "Press Release December 21, 2026 Baker Hughes Secures Significant Long-Term Lifecycle Services Agreement Supporting…",
@@ -119,21 +119,55 @@
    "date": "2026-11-03",
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Baker Hughes Launches Global Mature Assets Solutions Hub Network to Help Customers Maximize Value from Existing Assets",
+   "published": null,
+   "body_sha": "c7ea2ef694cbb10c1f44bedb6db734e4edcc6b2127613ef2d1e8b0d3899d9b84",
+   "chars": 3893,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-closes-sale-waygate-technologies-hexagon": {
    "title": "Press Release November 2, 2026 Baker Hughes Closes Sale of Waygate Technologies to Hexagon",
    "date": "2026-11-02",
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "News Details",
+   "published": null,
+   "body_sha": "2bedc7efa873813f4dc91d306f571592a04d1e14cfbfedf96b5891ca71674dad",
+   "chars": 1648,
+   "files": [
+    "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-Closes-Sale-of-Waygate-Technologies-to-Hexagon-2026.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-wins-significant-subsea-production-systems-and-services-award-enis-cronos": {
    "title": "Press Release October 28, 2026 Baker Hughes Wins Significant Subsea Production Systems and Services Award for Eni’s…",
    "date": "2026-10-28",
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "News Details",
+   "published": null,
+   "body_sha": "b9ae7d83d45d5750b093a29e1e013e3802e5233a3339abe4a9a68ccd6f3f00db",
+   "chars": 2880,
+   "files": [
+    "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-Wins-Significant-Subsea-Production-Systems-and-Services-Award-for-Enis-Cronos-Gas-Development-2026.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   }
  }
 }

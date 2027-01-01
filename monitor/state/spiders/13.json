@@ -155,35 +155,90 @@
    "date": "2026-10-09",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Bloom Energy Honors Gainesville Firefighters Who Prepare for the Moments That Matter",
+   "published": "2026-10-09",
+   "body_sha": "69b392c672f87fbcb917a57edc45fc9f76d31d0dbe98b654b2e098191f4cf57a",
+   "chars": 4936,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bloomenergy.com/news/philadelphia-76ers-and-bloom-energy-announce-multi-year-partnership-and-patch-deal/": {
    "title": "Philadelphia 76ers and Bloom Energy Announce Multi-Year Partnership and Patch Deal",
    "date": "2026-09-28",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Philadelphia 76ers and Bloom Energy Announce Multi-Year Partnership and Patch Deal",
+   "published": "2026-09-28",
+   "body_sha": "a0193bbf713165ade3c3fef09bd177f002324ef8150564de8c990ecc90d7c539",
+   "chars": 4442,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bloomenergy.com/news/powering-community-resilience-bloom-energy-supports-first-responders-in-state-college-during-espn-college-campus-tour/": {
    "title": "Powering Community Resilience, Bloom Energy Supports First Responders in State College during ESPN College Campus Tour",
    "date": "2026-09-25",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Powering Community Resilience, Bloom Energy Supports First Responders in State College during ESPN College Campus Tour",
+   "published": "2026-09-25",
+   "body_sha": "2417f0012f02d3fd76729d659c4e008565166af2f877035b9b3084761d3587fe",
+   "chars": 5058,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bloomenergy.com/news/bloom-energy-honors-louisville-first-responders-during-espn-college-football-campus-tour/": {
    "title": "Bloom Energy Honors Louisville First Responders During ESPN College Football Campus Tour",
    "date": "2026-09-18",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Bloom Energy Honors Louisville First Responders During ESPN College Football Campus Tour",
+   "published": "2026-09-18",
+   "body_sha": "957596f017981bb6cff307e2f1d939616cfd351c059906cd8ff54490b7a6f194",
+   "chars": 4589,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-01"
   },
   "https://www.bloomenergy.com/news/the-new-rules-of-ai-power-report/": {
    "title": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers",
    "date": "2026-09-16",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "detail_title": "Bloom Energy’s 800V DC-Native Power Can Cut Billions from AI Data Center Costs, Reduce Power Use, and Eliminate Need for Transformers",
+   "published": "2026-09-16",
+   "body_sha": "3e1e0a5152c3b29df5626295395b7547fa350166655f9fc06468a3f833514c7a",
+   "chars": 8330,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "1 GW",
+    "27%",
+    "9%",
+    "58%"
+   ],
+   "last_success": "2027-01-01"
   },
   "https://www.bloomenergy.com/news/bloom-energy-hits-the-road-with-espn-college-football-campus-tour-to-bring-the-power-conversation-to-communities-nationwide/": {
    "title": "Bloom Energy Hits the Road with ESPN College Football Campus Tour to Bring the Power Conversation to Communities Nationwide",
@@ -255,7 +310,8 @@
    "date": "2026-09-24",
    "listed_at": "https://www.bloomenergy.com/feed/",
    "kind": "feed",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-01"
   },
   "https://www.bloomenergy.com/blog/why-power-now-leads-the-manufacturing-growth-plan/": {
    "title": "Why Power Now Leads the Manufacturing Growth Plan",
