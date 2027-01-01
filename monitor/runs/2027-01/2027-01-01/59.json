@@ -1,0 +1,27 @@
+{
+ "name": "大阪燃气",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.osakagas.co.jp",
+   "previous_success": null,
+   "reason": "robots_HTTP_403",
+   "status": "failed"
+  },
+  {
+   "section": "company/press/",
+   "url": "https://www.osakagas.co.jp/company/press/",
+   "previous_success": null,
+   "reason": "robots_HTTP_403",
+   "status": "failed"
+  },
+  {
+   "section": "en/whatsnew/list.html",
+   "url": "https://www.osakagas.co.jp/en/whatsnew/list.html",
+   "previous_success": null,
+   "reason": "robots_HTTP_403",
+   "status": "failed"
+  }
+ ],
+ "signals": []
+}

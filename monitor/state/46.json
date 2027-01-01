@@ -1,0 +1,28 @@
+{
+ "https://www.enkoa.co.kr/": {
+  "title": "홈페이지",
+  "sha": "2d6d52f1c19eeaf73f84c31e8ba2028829f84a12223fb1adc1e93b11a32cea84",
+  "links": {},
+  "iframe": false,
+  "asof": "2027-01-01T17:08:42+08:00"
+ },
+ "https://www.enkoa.co.kr/board/news": {
+  "title": "news - 홈페이지",
+  "sha": "1f0225712cc96e0150b4484249a456afc9136b6badc9b57597a0c058ec04b561",
+  "links": {
+   "https://www.enkoa.co.kr/post/25": "Collaboration Development with DLR(German Aerospace Center)",
+   "https://www.enkoa.co.kr/post/23": "E&KOA and TNB Research signed MOU",
+   "https://www.enkoa.co.kr/post/13": "A Minister of Reginal SMEs and Startups visited E&KOA",
+   "https://www.enkoa.co.kr/post/6": "E&KOA selected by DIPS 1000+"
+  },
+  "iframe": false,
+  "asof": "2027-01-01T17:08:42+08:00"
+ },
+ "https://www.enkoa.co.kr/page/product": {
+  "title": "홈페이지",
+  "sha": "b90324525b52165697c2504085f608d1ee138bc6d7ef72cfc7b895b28344251d",
+  "links": {},
+  "iframe": false,
+  "asof": "2027-01-01T17:08:42+08:00"
+ }
+}

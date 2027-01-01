@@ -1,0 +1,70 @@
+{
+ "name": "Samchully ES",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.samchullyes.co.kr/",
+   "previous_success": null,
+   "title": "삼천리ES",
+   "changes": [],
+   "iframe": false,
+   "link_count": 10,
+   "status": "baseline"
+  },
+  {
+   "section": "뉴스센터",
+   "url": "https://www.samchullyes.co.kr/news/news_iframe",
+   "previous_success": null,
+   "reason": "iframe_or_dynamic",
+   "status": "failed"
+  },
+  {
+   "section": "栏目",
+   "url": "https://www.samchullyes.co.kr/business/generatingCeil",
+   "previous_success": null,
+   "title": "삼천리ES",
+   "changes": [],
+   "iframe": false,
+   "link_count": 0,
+   "status": "baseline"
+  },
+  {
+   "section": "주요연혁",
+   "url": "https://www.samchullyes.co.kr/introduce/history",
+   "previous_success": null,
+   "title": "삼천리ES",
+   "changes": [],
+   "iframe": false,
+   "link_count": 0,
+   "status": "baseline"
+  },
+  {
+   "section": "홍보자료",
+   "url": "https://www.samchullyes.co.kr/board/finance_notice",
+   "previous_success": null,
+   "reason": "sparse_or_dynamic",
+   "status": "failed"
+  },
+  {
+   "section": "브로슈어",
+   "url": "https://www.samchullyes.co.kr/board/brochure/list",
+   "previous_success": null,
+   "title": "삼천리ES",
+   "changes": [],
+   "iframe": false,
+   "link_count": 11,
+   "status": "baseline"
+  },
+  {
+   "section": "电子公告",
+   "url": "https://www.samchullyes.co.kr/board/common_notice/list",
+   "previous_success": null,
+   "title": "삼천리ES",
+   "changes": [],
+   "iframe": false,
+   "link_count": 12,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

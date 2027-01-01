@@ -1,0 +1,26 @@
+{
+ "name": "AVL",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.avl.com/en",
+   "previous_success": null,
+   "title": "AVL Home | AVL",
+   "changes": [],
+   "iframe": false,
+   "link_count": 61,
+   "status": "baseline"
+  },
+  {
+   "section": "en/press/press-releases",
+   "url": "https://www.avl.com/en/press/press-releases",
+   "previous_success": null,
+   "title": "Press Releases | AVL",
+   "changes": [],
+   "iframe": false,
+   "link_count": 31,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

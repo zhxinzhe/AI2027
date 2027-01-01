@@ -1,0 +1,66 @@
+{
+ "name": "泛氢科技",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.phpowers.com/",
+   "previous_success": null,
+   "title": "泛氢科技",
+   "changes": [],
+   "iframe": false,
+   "link_count": 11,
+   "status": "baseline"
+  },
+  {
+   "section": "公司新闻",
+   "url": "https://www.phpowers.com/gongsixinwen.html",
+   "previous_success": null,
+   "title": "公司新闻-泛氢科技",
+   "changes": [],
+   "iframe": false,
+   "link_count": 1,
+   "status": "baseline"
+  },
+  {
+   "section": "SOFC发电系统",
+   "url": "https://www.phpowers.com/Genset.html",
+   "previous_success": null,
+   "title": "SOFC发电系统-泛氢科技",
+   "changes": [],
+   "iframe": false,
+   "link_count": 1,
+   "status": "baseline"
+  },
+  {
+   "section": "SOEC电解系统",
+   "url": "https://www.phpowers.com/SOECdianjiechi.html",
+   "previous_success": null,
+   "title": "SOEC电解系统-泛氢科技",
+   "changes": [],
+   "iframe": false,
+   "link_count": 1,
+   "status": "baseline"
+  },
+  {
+   "section": "电堆",
+   "url": "https://www.phpowers.com/chanpinxilie2.html",
+   "previous_success": null,
+   "title": "电堆-泛氢科技",
+   "changes": [],
+   "iframe": false,
+   "link_count": 1,
+   "status": "baseline"
+  },
+  {
+   "section": "单电池",
+   "url": "https://www.phpowers.com/chanpinxilie1.html",
+   "previous_success": null,
+   "title": "单电池-泛氢科技",
+   "changes": [],
+   "iframe": false,
+   "link_count": 1,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

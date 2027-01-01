@@ -1,0 +1,46 @@
+{
+ "name": "Genvia",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.genvia.com/",
+   "previous_success": null,
+   "title": "Genvia - Unlock cost efficient clean hydrogen",
+   "changes": [],
+   "iframe": true,
+   "link_count": 13,
+   "status": "baseline"
+  },
+  {
+   "section": "News",
+   "url": "https://www.genvia.com/news-press/",
+   "previous_success": null,
+   "title": "In the news - Genvia",
+   "changes": [],
+   "iframe": true,
+   "link_count": 26,
+   "status": "baseline"
+  },
+  {
+   "section": "Publications",
+   "url": "https://www.genvia.com/publications/",
+   "previous_success": null,
+   "title": "Our published work on SOEC, stacks, cells, modules and systems",
+   "changes": [],
+   "iframe": true,
+   "link_count": 11,
+   "status": "baseline"
+  },
+  {
+   "section": "EU Collaborations",
+   "url": "https://www.genvia.com/eu-collaborations/",
+   "previous_success": null,
+   "title": "Our Clean Hydrogen Partnership projects",
+   "changes": [],
+   "iframe": true,
+   "link_count": 15,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

@@ -1,0 +1,66 @@
+{
+ "name": "氢邦科技",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.h2-bank.com",
+   "previous_success": null,
+   "title": "浙江氢邦科技有限公司-一家具有自主电堆的系统供应商",
+   "changes": [],
+   "iframe": false,
+   "link_count": 45,
+   "status": "baseline"
+  },
+  {
+   "section": "gongsixinwen.html",
+   "url": "https://www.h2-bank.com/gongsixinwen.html",
+   "previous_success": null,
+   "title": "公司新闻_浙江氢邦科技有限公司",
+   "changes": [],
+   "iframe": false,
+   "link_count": 17,
+   "status": "baseline"
+  },
+  {
+   "section": "xinwenzixun.html",
+   "url": "https://www.h2-bank.com/xinwenzixun.html",
+   "previous_success": null,
+   "title": "新闻资讯_浙江氢邦科技有限公司",
+   "changes": [],
+   "iframe": false,
+   "link_count": 20,
+   "status": "baseline"
+  },
+  {
+   "section": "Product_detail/pingguanxingdianchi.html",
+   "url": "https://www.h2-bank.com/Product_detail/pingguanxingdianchi.html",
+   "previous_success": null,
+   "title": "浙江氢邦科技有限公司",
+   "changes": [],
+   "iframe": false,
+   "link_count": 15,
+   "status": "baseline"
+  },
+  {
+   "section": "Product_detail/pingbanxingdianchi.html",
+   "url": "https://www.h2-bank.com/Product_detail/pingbanxingdianchi.html",
+   "previous_success": null,
+   "title": "浙江氢邦科技有限公司",
+   "changes": [],
+   "iframe": false,
+   "link_count": 15,
+   "status": "baseline"
+  },
+  {
+   "section": "Product_detail/gutiyanghuawuranliaodianchifadianxitong-SOFC-.html",
+   "url": "https://www.h2-bank.com/Product_detail/gutiyanghuawuranliaodianchifadianxitong-SOFC-.html",
+   "previous_success": null,
+   "title": "浙江氢邦科技有限公司",
+   "changes": [],
+   "iframe": false,
+   "link_count": 14,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

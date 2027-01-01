@@ -1,0 +1,46 @@
+{
+ "name": "Mitsubishi Power",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://power.mhi.com/",
+   "previous_success": null,
+   "title": "Mitsubishi Power",
+   "changes": [],
+   "iframe": true,
+   "link_count": 25,
+   "status": "baseline"
+  },
+  {
+   "section": "Latest News",
+   "url": "https://power.mhi.com/news",
+   "previous_success": null,
+   "title": "NEWS | Mitsubishi Power",
+   "changes": [],
+   "iframe": true,
+   "link_count": 25,
+   "status": "baseline"
+  },
+  {
+   "section": "Fuel Cells",
+   "url": "https://power.mhi.com/products/sofc",
+   "previous_success": null,
+   "title": "Fuel Cells | Mitsubishi Power",
+   "changes": [],
+   "iframe": true,
+   "link_count": 87,
+   "status": "baseline"
+  },
+  {
+   "section": "Technical Information",
+   "url": "https://power.mhi.com/products/gasturbines/technology",
+   "previous_success": null,
+   "title": "Technical Information | Mitsubishi Power",
+   "changes": [],
+   "iframe": true,
+   "link_count": 87,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

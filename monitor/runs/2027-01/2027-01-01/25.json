@@ -1,0 +1,56 @@
+{
+ "name": "Dynelectro",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://dynelectro.com/",
+   "previous_success": null,
+   "title": "Reversible SOEC electrolyser OEM - Industrial Hydrogen Production - Dynelectro",
+   "changes": [],
+   "iframe": false,
+   "link_count": 14,
+   "status": "baseline"
+  },
+  {
+   "section": "All news",
+   "url": "https://dynelectro.com/news",
+   "previous_success": null,
+   "title": "News - Dynelectro",
+   "changes": [],
+   "iframe": false,
+   "link_count": 15,
+   "status": "baseline"
+  },
+  {
+   "section": "Products",
+   "url": "https://dynelectro.com/products",
+   "previous_success": null,
+   "title": "Reversible SOEC Systems | Industrial Hydrogen | Dynelectro",
+   "changes": [],
+   "iframe": false,
+   "link_count": 5,
+   "status": "baseline"
+  },
+  {
+   "section": "Technology",
+   "url": "https://dynelectro.com/technology",
+   "previous_success": null,
+   "title": "Technology - Dynelectro SOEC | SOE+ & AC:DC Architecture",
+   "changes": [],
+   "iframe": false,
+   "link_count": 19,
+   "status": "baseline"
+  },
+  {
+   "section": "Projects",
+   "url": "https://dynelectro.com/projects",
+   "previous_success": null,
+   "title": "Innovation Through Collaboration - Dynelectro",
+   "changes": [],
+   "iframe": false,
+   "link_count": 16,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

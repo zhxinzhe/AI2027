@@ -1,0 +1,46 @@
+{
+ "name": "Thermax",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.thermaxglobal.com",
+   "previous_success": null,
+   "title": "Thermax | Trusted Partner in Energy Transition",
+   "changes": [],
+   "iframe": true,
+   "link_count": 35,
+   "status": "baseline"
+  },
+  {
+   "section": "press-releases",
+   "url": "https://www.thermaxglobal.com/press-releases",
+   "previous_success": null,
+   "title": "Press Releases & Announcements | Thermax",
+   "changes": [],
+   "iframe": true,
+   "link_count": 19,
+   "status": "baseline"
+  },
+  {
+   "section": "in-the-news",
+   "url": "https://www.thermaxglobal.com/in-the-news",
+   "previous_success": null,
+   "title": "Thermax in the News | Thermax",
+   "changes": [],
+   "iframe": true,
+   "link_count": 15,
+   "status": "baseline"
+  },
+  {
+   "section": "investors/stock-exchange-intimations",
+   "url": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
+   "previous_success": null,
+   "title": "Stock Exchange Intimations | Thermax",
+   "changes": [],
+   "iframe": true,
+   "link_count": 12,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

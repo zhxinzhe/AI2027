@@ -1,0 +1,86 @@
+{
+ "name": "Bloom Energy",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.bloomenergy.com/",
+   "previous_success": null,
+   "title": "Bloom Energy | Fast, Reliable, Scalable Onsite Power",
+   "changes": [],
+   "iframe": true,
+   "link_count": 15,
+   "status": "baseline"
+  },
+  {
+   "section": "Newsroom",
+   "url": "https://www.bloomenergy.com/newsroom/",
+   "previous_success": null,
+   "title": "Newsroom | Press Releases, Articles, and Events - Bloom Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 28,
+   "status": "baseline"
+  },
+  {
+   "section": "Investors",
+   "url": "https://investor.bloomenergy.com/overview/default.aspx",
+   "previous_success": null,
+   "title": "Bloom Energy - Investors",
+   "changes": [],
+   "iframe": true,
+   "link_count": 8,
+   "status": "baseline"
+  },
+  {
+   "section": "Technology",
+   "url": "https://www.bloomenergy.com/technology/",
+   "previous_success": null,
+   "title": "Technology - Bloom Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 4,
+   "status": "baseline"
+  },
+  {
+   "section": "Events",
+   "url": "https://www.bloomenergy.com/events/",
+   "previous_success": null,
+   "title": "Events - Bloom Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 30,
+   "status": "baseline"
+  },
+  {
+   "section": "Data Centers",
+   "url": "https://www.bloomenergy.com/industries/data-center-power/",
+   "previous_success": null,
+   "title": "Reliable Data Center Power Solutions - Bloom Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 5,
+   "status": "baseline"
+  },
+  {
+   "section": "Reports",
+   "url": "https://www.bloomenergy.com/resources",
+   "previous_success": null,
+   "title": "Bloom Energy Server Resources - Bloom Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 84,
+   "status": "baseline"
+  },
+  {
+   "section": "financials-and-filings/sec-filings/default.aspx",
+   "url": "https://investor.bloomenergy.com/financials-and-filings/sec-filings/default.aspx",
+   "previous_success": null,
+   "title": "Bloom Energy - Financials & Filings - SEC Filings",
+   "changes": [],
+   "iframe": true,
+   "link_count": 7,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

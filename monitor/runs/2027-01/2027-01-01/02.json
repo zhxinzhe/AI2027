@@ -1,0 +1,20 @@
+{
+ "name": "潮州三环",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.cctc.cc/",
+   "previous_success": null,
+   "reason": "blocked_or_maintenance",
+   "status": "failed"
+  },
+  {
+   "section": "news_en.html",
+   "url": "https://www.cctc.cc/news_en.html",
+   "previous_success": null,
+   "reason": "HTTP_404",
+   "status": "failed"
+  }
+ ],
+ "signals": []
+}

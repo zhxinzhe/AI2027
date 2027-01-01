@@ -1,0 +1,63 @@
+{
+ "https://sunfire.de/en/": {
+  "title": "Sunfire ▶ Green Hydrogen Solutions & Electrolyzers",
+  "sha": "0c4ccdab2ba4412d3b8356aa85f03d4dcb484a38f0f93cac11966081ad37b4f4",
+  "links": {
+   "https://sunfire.de/en/products/hylink-alkaline-23/": "Pressurized Alkaline Electrolyzer NEW: HyLink® Alkaline 23",
+   "https://sunfire.de/en/alkaline-technology/": "AEL electrolyzers",
+   "https://sunfire.de/en/products/sunfire-hylink-soec/": "SOEC Electrolyzer HyLink® SOEC",
+   "https://sunfire.de/en/career/culture/": "Working at Sunfire",
+   "https://sunfire.de/en/newsroom/": "Sunfire News",
+   "https://sunfire.de/en/cases/": "Electrolyzers at Our Customers References",
+   "https://sunfire.de/en/about/": "Free the World from Fossil Fuels Sunfire story",
+   "https://sunfire.de/en/contact/": "Get in touch",
+   "https://sunfire.de/en/newsroom/events/": "Sunfire at events",
+   "https://sunfire.de/en/career/": "Together for Our Vision Join the team"
+  },
+  "iframe": false,
+  "asof": "2027-01-01T17:08:42+08:00"
+ },
+ "https://sunfire.de/en/newsroom/": {
+  "title": "Sunfire Newsroom ▶ Latest Updates on Green Hydrogen",
+  "sha": "286c4f2a8d62121897a83016422d24b04b9c44acbc9c5b865291a7b14a0162e2",
+  "links": {},
+  "iframe": false,
+  "asof": "2027-01-01T17:08:42+08:00"
+ },
+ "https://sunfire.de/en/newsroom/media-center/": {
+  "title": "Sunfire Media Center ▶ Green Hydrogen Resources",
+  "sha": "2b279f7618cc93b96820d9cc240bebc9ca18aedaf428578c80bb55b7617624f7",
+  "links": {
+   "https://sunfire.de/en/downloads/management/": "To overview",
+   "https://sunfire.de/en/downloads/technology/": "To overview",
+   "https://sunfire.de/en/downloads/brand/": "To overview",
+   "https://sunfire.de/en/downloads/sites/": "To overview",
+   "https://sunfire.de/en/privacy/": "Privacy policy and terms of data processing"
+  },
+  "iframe": false,
+  "asof": "2027-01-01T17:08:42+08:00"
+ },
+ "https://sunfire.de/en/newsroom/events/": {
+  "title": "Sunfire Events ▶ Latest Green Hydrogen Events & Updates",
+  "sha": "6f3ccbee9edc4528d6e2200160aceecfa08ed41a68c69fc7d1a3884c03eca6aa",
+  "links": {
+   "https://sunfire.de/en/privacy/": "Privacy policy and terms of data processing"
+  },
+  "iframe": false,
+  "asof": "2027-01-01T17:08:42+08:00"
+ },
+ "https://sunfire.de/en/products/sunfire-hylink-soec/": {
+  "title": "Sunfire HyLink SOEC ▶ High-Temperature Electrolyzer",
+  "sha": "df74980b608935ebfae7abf357ec88bbec8701f41abcff4773979d76848537d0",
+  "links": {
+   "http://backend.sunfire.de/wp-content/uploads/2024/10/Sunfire_Fact-Sheet_SOEC_EN_digital.pdf": "Product sheet",
+   "https://sunfire.de/en/contact/": "Get in touch",
+   "https://sunfire.de/en/cases/ramping-up-the-first-industrial-scale-green-hydrogen-plant/": "View case",
+   "https://sunfire.de/en/cases/e-co2-met-sunfires-soec-technology-for-total-energies-first-hydrogen-activity/": "View case",
+   "https://sunfire.de/en/cases/grinhy3-0-validation-of-sunfires-soec-gen-3-technology-for-industrial-use/": "View case",
+   "https://sunfire.de/en/privacy/": "Privacy policy and terms of data processing"
+  },
+  "iframe": false,
+  "asof": "2027-01-01T17:08:42+08:00"
+ }
+}

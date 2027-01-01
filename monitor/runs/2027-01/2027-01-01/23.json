@@ -1,0 +1,76 @@
+{
+ "name": "Ceres Power",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://ceres.tech/",
+   "previous_success": null,
+   "title": "Home - Ceres Power Holdings plc",
+   "changes": [],
+   "iframe": false,
+   "link_count": 17,
+   "status": "baseline"
+  },
+  {
+   "section": "News and insights",
+   "url": "https://ceres.tech/newsroom/",
+   "previous_success": null,
+   "title": "Newsroom - Ceres Power Holdings plc",
+   "changes": [],
+   "iframe": false,
+   "link_count": 19,
+   "status": "baseline"
+  },
+  {
+   "section": "Regulatory news",
+   "url": "https://ceres.tech/investors/regulatory-news/",
+   "previous_success": null,
+   "title": "Regulatory news - Ceres Power Holdings plc",
+   "changes": [],
+   "iframe": true,
+   "link_count": 7,
+   "status": "baseline"
+  },
+  {
+   "section": "Results, reports and presentations",
+   "url": "https://ceres.tech/investors/results-reports-and-presentations/",
+   "previous_success": null,
+   "title": "Results, reports and presentations - Ceres Power Holdings plc",
+   "changes": [],
+   "iframe": false,
+   "link_count": 139,
+   "status": "baseline"
+  },
+  {
+   "section": "Press",
+   "url": "https://ceres.tech/press/",
+   "previous_success": null,
+   "title": "Press - Ceres Power Holdings plc",
+   "changes": [],
+   "iframe": false,
+   "link_count": 7,
+   "status": "baseline"
+  },
+  {
+   "section": "Events",
+   "url": "https://ceres.tech/newsroom/events/",
+   "previous_success": null,
+   "title": "Events - Ceres Power Holdings plc",
+   "changes": [],
+   "iframe": false,
+   "link_count": 113,
+   "status": "baseline"
+  },
+  {
+   "section": "Products",
+   "url": "https://ceres.tech/products-and-applications/products/",
+   "previous_success": null,
+   "title": "Products - Ceres Power Holdings plc",
+   "changes": [],
+   "iframe": false,
+   "link_count": 16,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

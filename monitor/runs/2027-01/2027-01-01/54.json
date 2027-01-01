@@ -1,0 +1,44 @@
+{
+ "name": "Panasonic",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://news.panasonic.com/jp/",
+   "previous_success": null,
+   "title": "Panasonic Newsroom Japan : パナソニック ニュースルーム ジャパン",
+   "changes": [],
+   "iframe": true,
+   "link_count": 18,
+   "status": "baseline"
+  },
+  {
+   "section": "IR関連リリース",
+   "url": "https://holdings.panasonic/jp/corporate/investors/relevant.html",
+   "previous_success": null,
+   "reason": "robots_HTTP_403",
+   "status": "failed"
+  },
+  {
+   "section": "IR資料室",
+   "url": "https://holdings.panasonic/jp/corporate/investors/library.html",
+   "previous_success": null,
+   "reason": "robots_HTTP_403",
+   "status": "failed"
+  },
+  {
+   "section": "技術・研究開発",
+   "url": "https://news.panasonic.com/jp/articles/search/category/tech-rd/recent",
+   "previous_success": null,
+   "reason": "iframe_or_dynamic",
+   "status": "failed"
+  },
+  {
+   "section": "企業・経営",
+   "url": "https://news.panasonic.com/jp/articles/search/category/company/recent",
+   "previous_success": null,
+   "reason": "iframe_or_dynamic",
+   "status": "failed"
+  }
+ ],
+ "signals": []
+}

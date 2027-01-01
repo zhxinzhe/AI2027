@@ -1,0 +1,36 @@
+{
+ "name": "壹石通",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.estonegroup.com/",
+   "previous_success": null,
+   "title": "安徽壹石通材料科技股份有限公司",
+   "changes": [],
+   "iframe": false,
+   "link_count": 49,
+   "status": "baseline"
+  },
+  {
+   "section": "企业新闻",
+   "url": "https://www.estonegroup.com/info.php?class_id=103101",
+   "previous_success": null,
+   "title": "企业新闻 - 资讯 - 安徽壹石通材料科技股份有限公司",
+   "changes": [],
+   "iframe": false,
+   "link_count": 45,
+   "status": "baseline"
+  },
+  {
+   "section": "投资者关系",
+   "url": "https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688733",
+   "previous_success": null,
+   "title": "公司公告  | 上海证券交易所",
+   "changes": [],
+   "iframe": true,
+   "link_count": 88,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

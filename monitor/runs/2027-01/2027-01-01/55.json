@@ -1,0 +1,53 @@
+{
+ "name": "Niterra",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.niterragroup.com/",
+   "previous_success": null,
+   "title": "日本特殊陶業株式会社 - IGNITE YOUR SPIRIT",
+   "changes": [],
+   "iframe": true,
+   "link_count": 12,
+   "status": "baseline"
+  },
+  {
+   "section": "ニュース",
+   "url": "https://www.niterragroup.com/news/",
+   "previous_success": null,
+   "title": "ニュース | 日本特殊陶業株式会社",
+   "changes": [],
+   "iframe": true,
+   "link_count": 32,
+   "status": "baseline"
+  },
+  {
+   "section": "IRニュース",
+   "url": "https://www.niterragroup.com/ir/news/",
+   "previous_success": null,
+   "reason": "iframe_or_dynamic",
+   "status": "failed"
+  },
+  {
+   "section": "Integrated Report 統合 報告書 統合報告書",
+   "url": "https://www.niterragroup.com/ir/library/integration_report.html",
+   "previous_success": null,
+   "title": "統合報告書 | IRライブラリ | 株主・投資家情報 | 日本特殊陶業株式会社",
+   "changes": [],
+   "iframe": true,
+   "link_count": 51,
+   "status": "baseline"
+  },
+  {
+   "section": "電子公告",
+   "url": "https://www.niterragroup.com/ir/public_notice/",
+   "previous_success": null,
+   "title": "電子公告 | 株主・投資家情報 | 日本特殊陶業株式会社",
+   "changes": [],
+   "iframe": true,
+   "link_count": 0,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

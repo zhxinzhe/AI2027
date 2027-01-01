@@ -1,0 +1,56 @@
+{
+ "name": "Reverion",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://reverion.com/",
+   "previous_success": null,
+   "title": "Reversible Kraftwerke von Reverion | Bis zu 80 % Effizienz",
+   "changes": [],
+   "iframe": false,
+   "link_count": 18,
+   "status": "baseline"
+  },
+  {
+   "section": "News",
+   "url": "https://reverion.com/news/",
+   "previous_success": null,
+   "title": "Reverion News | Aktuelles rund um Reverion",
+   "changes": [],
+   "iframe": false,
+   "link_count": 16,
+   "status": "baseline"
+  },
+  {
+   "section": "Projekte",
+   "url": "https://reverion.com/projekte/",
+   "previous_success": null,
+   "title": "Projekte Archiv - Reverion",
+   "changes": [],
+   "iframe": false,
+   "link_count": 6,
+   "status": "baseline"
+  },
+  {
+   "section": "Technologie",
+   "url": "https://reverion.com/technologie/",
+   "previous_success": null,
+   "title": "Reverion-Technologie | reversibel, CO₂-negativ & effizient",
+   "changes": [],
+   "iframe": false,
+   "link_count": 2,
+   "status": "baseline"
+  },
+  {
+   "section": "Alle Veranstaltungen",
+   "url": "https://reverion.com/category/veranstaltungen/",
+   "previous_success": null,
+   "title": "Veranstaltungen - Reverion",
+   "changes": [],
+   "iframe": false,
+   "link_count": 16,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

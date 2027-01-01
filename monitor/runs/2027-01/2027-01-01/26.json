@@ -1,0 +1,56 @@
+{
+ "name": "Sunfire",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://sunfire.de/en/",
+   "previous_success": null,
+   "title": "Sunfire ▶ Green Hydrogen Solutions & Electrolyzers",
+   "changes": [],
+   "iframe": false,
+   "link_count": 10,
+   "status": "baseline"
+  },
+  {
+   "section": "News",
+   "url": "https://sunfire.de/en/newsroom/",
+   "previous_success": null,
+   "title": "Sunfire Newsroom ▶ Latest Updates on Green Hydrogen",
+   "changes": [],
+   "iframe": false,
+   "link_count": 0,
+   "status": "baseline"
+  },
+  {
+   "section": "Media Center",
+   "url": "https://sunfire.de/en/newsroom/media-center/",
+   "previous_success": null,
+   "title": "Sunfire Media Center ▶ Green Hydrogen Resources",
+   "changes": [],
+   "iframe": false,
+   "link_count": 5,
+   "status": "baseline"
+  },
+  {
+   "section": "Events",
+   "url": "https://sunfire.de/en/newsroom/events/",
+   "previous_success": null,
+   "title": "Sunfire Events ▶ Latest Green Hydrogen Events & Updates",
+   "changes": [],
+   "iframe": false,
+   "link_count": 1,
+   "status": "baseline"
+  },
+  {
+   "section": "Sunfire-HyLink SOEC",
+   "url": "https://sunfire.de/en/products/sunfire-hylink-soec/",
+   "previous_success": null,
+   "title": "Sunfire HyLink SOEC ▶ High-Temperature Electrolyzer",
+   "changes": [],
+   "iframe": false,
+   "link_count": 6,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

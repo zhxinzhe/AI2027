@@ -1,0 +1,59 @@
+{
+ "https://www.inergio.com/": {
+  "title": "Reliable Off-grid Power for Remote Operations | INERGIO",
+  "sha": "168849d8bb711106a936cd3b5735a268916ddcd953d2b495f073554ac60a9431",
+  "links": {
+   "https://www.inergio.com/off-grid-power-calculator": "CALCULATE MY ROI →",
+   "https://www.inergio.com/post/understanding-co2-emissions-in-off-grid-energy-systems": "READ THE CO₂ ANALYSIS",
+   "https://www.inergio.com/product": "DISCOVER THE PRODUCT",
+   "https://www.inergio.com/contact-us": "Let´s make it happen",
+   "https://www.inergio.com/industries/off-grid-power-for-surveillance": "LEARN MORE",
+   "https://www.inergio.com/industries/off-grid-power-for-traffic-management": "LEARN MORE",
+   "https://www.inergio.com/industries/off-grid-power-for-oil-and-gas": "LEARN MORE"
+  },
+  "iframe": true,
+  "asof": "2027-01-01T17:08:42+08:00"
+ },
+ "https://www.inergio.com/blog": {
+  "title": "Off-grid Power Insights and Industry Knowledge | INERGIO",
+  "sha": "7e1e6b6e875fc802f744a788e28fb19a17bdc3e22c2f7e09c1813e724a114450",
+  "links": {
+   "https://www.inergio.com/off-grid-power-calculator": "CALCULATE MY ROI →",
+   "https://www.inergio.com/post/diesel-generators-vs-fuel-cells-which-is-right-for-your-remote-power-application": "LEARN MORE",
+   "https://www.inergio.com/post/off-grid-power-explained-16-essential-concepts-for-remote-energy-systems": "LEARN MORE",
+   "https://www.inergio.com/post/from-ions-to-the-field-how-solid-oxide-fuel-cells-turn-chemical-energy-into-reliable-off-grid-power": "LEARN MORE",
+   "https://www.inergio.com/post/how-big-is-the-off-grid-power-market-a-2026-data-backed-breakdown": "LEARN MORE",
+   "https://www.inergio.com/post/solar-and-off-grid-power-why-hybrid-systems-need-more-than-batteries": "LEARN MORE",
+   "https://www.inergio.com/post/understanding-co2-emissions-in-off-grid-energy-systems": "LEARN MORE",
+   "https://www.inergio.com/post/reliable-decentralized-energy-inergios-technology-at-the-core-of-the-micro-bio-chp-project": "LEARN MORE",
+   "https://www.inergio.com/post/3-reasons-why-propane-is-the-ideal-fuel-for-powering-off-grid-operations": "LEARN MORE",
+   "https://www.inergio.com/post/rethinking-fuell-cells-for-off-grid-power": "LEARN MORE"
+  },
+  "iframe": true,
+  "asof": "2027-01-01T17:08:42+08:00"
+ },
+ "https://www.inergio.com/product": {
+  "title": "Propane Fuel Cell Generators 140W - 2.5kW | INERGIO",
+  "sha": "7e40a942e9797efc713205aba94f7372d434ea1870698e77bcfb40da7bff6e69",
+  "links": {
+   "https://www.inergio.com/off-grid-power-calculator": "CALCULATE MY ROI →",
+   "https://www.inergio.com/contact-us": "talk to our experts",
+   "https://www.inergio.com/privacy-policy": "Privacy Policy",
+   "https://www.inergio.com/industries/off-grid-power-for-surveillance": "LEARN MORE",
+   "https://www.inergio.com/industries/off-grid-power-for-traffic-management": "LEARN MORE",
+   "https://www.inergio.com/industries/off-grid-power-for-oil-and-gas": "LEARN MORE",
+   "https://www.inergio.com/post/3-reasons-why-propane-is-the-ideal-fuel-for-powering-off-grid-operations": "LEARN MORE",
+   "https://cdn.prod.website-files.com/68a31065392317e5244eb629/6a9c875567d4de6475f4f1f7_INERGIO%20Technical%20Datasheet_2%20-%20US.pdf": "Download the US version",
+   "https://cdn.prod.website-files.com/68a31065392317e5244eb629/6a9c8754a141c5c7fe59985a_INERGIO%20Technical%20Datasheet_2%20-%20EU.pdf": "Download the EU version",
+   "https://www.youtube.com/watch?v=E_NSaMYb9qU": "WATCH THE VIDEO",
+   "https://cdn.prod.website-files.com/68a31065392317e5244eb629/6a2825d0c072e39ce2b3bd78_INERGIO%20Quick%20Installation%20Guide%20EU.pdf": "QUICK INSTALLATION GUIDE - EU",
+   "https://cdn.prod.website-files.com/68a31065392317e5244eb629/6a2825d132773d9c3a8782d5_INERGIO%20Quick%20Installation%20Guide%20US.pdf": "QUICK INSTALLATION GUIDE - US",
+   "https://www.inergio.com/post/understanding-co2-emissions-in-off-grid-energy-systems": "LEARN MORE",
+   "https://cdn.prod.website-files.com/68a31065392317e5244eb629/6a9c8fc39e715ca7732e36c3_INERGIO%20Comparisons_2-%20EU.pdf": "INERGIO Comparisons - EU version",
+   "https://cdn.prod.website-files.com/68a31065392317e5244eb629/6a9c8fc36650cc5e783437c7_INERGIO%20Comparisons_2%20-%20US.pdf": "INERGIO Comparisons - US version",
+   "https://www.inergio.com/post/solar-and-off-grid-power-why-hybrid-systems-need-more-than-batteries": "LEARN MORE"
+  },
+  "iframe": true,
+  "asof": "2027-01-01T17:08:42+08:00"
+ }
+}

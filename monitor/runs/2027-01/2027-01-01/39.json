@@ -1,0 +1,13 @@
+{
+ "name": "Plansee",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.plansee.com/en/",
+   "previous_success": null,
+   "reason": "robots_HTTP_403",
+   "status": "failed"
+  }
+ ],
+ "signals": []
+}

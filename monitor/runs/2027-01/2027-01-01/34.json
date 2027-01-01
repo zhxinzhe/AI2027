@@ -1,0 +1,36 @@
+{
+ "name": "Adelan",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://adelan.co.uk/",
+   "previous_success": null,
+   "title": "Adelan | UK Hydrogen Technology",
+   "changes": [],
+   "iframe": false,
+   "link_count": 6,
+   "status": "baseline"
+  },
+  {
+   "section": "Archived Media",
+   "url": "https://adelan.co.uk/media",
+   "previous_success": null,
+   "title": "Adelan |   Media",
+   "changes": [],
+   "iframe": false,
+   "link_count": 2,
+   "status": "baseline"
+  },
+  {
+   "section": "NewGenSOFC New Generation Solid Oxide Fuel Cells (NewGenSOFC) was a ",
+   "url": "https://adelan.co.uk/newgensofc/",
+   "previous_success": null,
+   "title": "Adelan |   NewGenSOFC",
+   "changes": [],
+   "iframe": false,
+   "link_count": 0,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

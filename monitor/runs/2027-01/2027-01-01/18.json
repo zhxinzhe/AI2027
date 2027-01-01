@@ -1,0 +1,36 @@
+{
+ "name": "Baker Hughes",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.bakerhughes.com/",
+   "previous_success": null,
+   "title": "Baker Hughes | Rewriting The Energy Equation™",
+   "changes": [],
+   "iframe": true,
+   "link_count": 28,
+   "status": "baseline"
+  },
+  {
+   "section": "Newsroom",
+   "url": "https://www.bakerhughes.com/company/newsroom",
+   "previous_success": null,
+   "title": "Company News | Baker Hughes",
+   "changes": [],
+   "iframe": true,
+   "link_count": 17,
+   "status": "baseline"
+  },
+  {
+   "section": "Investors",
+   "url": "https://investors.bakerhughes.com/",
+   "previous_success": null,
+   "title": "Overview | Baker Hughes",
+   "changes": [],
+   "iframe": true,
+   "link_count": 4,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

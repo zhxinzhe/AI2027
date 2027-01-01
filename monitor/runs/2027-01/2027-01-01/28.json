@@ -1,0 +1,34 @@
+{
+ "name": "Bosch",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.bosch-presse.de/pressportal/de/en/news/",
+   "previous_success": null,
+   "reason": "robots_redirect",
+   "status": "failed"
+  },
+  {
+   "section": "Press Releases",
+   "url": "https://www.bosch-presse.de/pressportal/de/en/overview/pressemeldungen.html",
+   "previous_success": null,
+   "reason": "robots_redirect",
+   "status": "failed"
+  },
+  {
+   "section": "Events",
+   "url": "https://www.bosch-presse.de/pressportal/de/en/overview/events.html",
+   "previous_success": null,
+   "reason": "robots_redirect",
+   "status": "failed"
+  },
+  {
+   "section": "Energy and Building Technology",
+   "url": "https://www.bosch-presse.de/pressportal/de/en/news/energy-and-building-technology/",
+   "previous_success": null,
+   "reason": "robots_redirect",
+   "status": "failed"
+  }
+ ],
+ "signals": []
+}

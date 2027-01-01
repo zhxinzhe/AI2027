@@ -1,0 +1,16 @@
+{
+ "https://hdhydrogen.com/kr/news-room/list": {
+  "title": "뉴스룸 | HD하이드로젠",
+  "sha": "44ecaa4b070a29a5e073fc5103267a3fa70424c2780efd5af340c10a804daac7",
+  "links": {},
+  "iframe": false,
+  "asof": "2027-01-01T17:08:42+08:00"
+ },
+ "https://hdhydrogen.com/en/news-room/list": {
+  "title": "Newsroom | HDHYDROGEN",
+  "sha": "f56b434f481c1a28f7c3a50a68c503dd0a51e6056746cd10b1ed57211be409e1",
+  "links": {},
+  "iframe": false,
+  "asof": "2027-01-01T17:08:42+08:00"
+ }
+}

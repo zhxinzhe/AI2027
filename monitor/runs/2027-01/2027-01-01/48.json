@@ -1,0 +1,34 @@
+{
+ "name": "Samchully",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.samchully.co.kr/en/",
+   "previous_success": null,
+   "reason": "robots_redirect",
+   "status": "failed"
+  },
+  {
+   "section": "IR자료실",
+   "url": "https://www.samchully.co.kr/en/invest/pds/result-list.do",
+   "previous_success": null,
+   "reason": "robots_redirect",
+   "status": "failed"
+  },
+  {
+   "section": "뉴스센터",
+   "url": "https://www.samchully.co.kr/en/pr/news-center/annual-report.do",
+   "previous_success": null,
+   "reason": "robots_redirect",
+   "status": "failed"
+  },
+  {
+   "section": "R&D",
+   "url": "https://www.samchully.co.kr/en/company/rnd/overview.do",
+   "previous_success": null,
+   "reason": "robots_redirect",
+   "status": "failed"
+  }
+ ],
+ "signals": []
+}

@@ -1,0 +1,13 @@
+{
+ "name": "HnPower",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.hnpower.co.kr",
+   "previous_success": null,
+   "reason": "sparse_or_dynamic",
+   "status": "failed"
+  }
+ ],
+ "signals": []
+}

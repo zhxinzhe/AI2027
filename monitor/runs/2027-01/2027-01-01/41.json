@@ -1,0 +1,96 @@
+{
+ "name": "Doosan Fuel Cell",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.doosanfuelcell.com/kr/",
+   "previous_success": null,
+   "title": "두산퓨얼셀(주)",
+   "changes": [],
+   "iframe": false,
+   "link_count": 165,
+   "status": "baseline"
+  },
+  {
+   "section": "뉴스",
+   "url": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
+   "previous_success": null,
+   "title": "미디어센터 - 뉴스",
+   "changes": [],
+   "iframe": false,
+   "link_count": 85,
+   "status": "baseline"
+  },
+  {
+   "section": "IR자료",
+   "url": "https://www.doosanfuelcell.com/kr/ir/inve-0101/",
+   "previous_success": null,
+   "title": "투자정보 - IR자료",
+   "changes": [],
+   "iframe": false,
+   "link_count": 77,
+   "status": "baseline"
+  },
+  {
+   "section": "공시",
+   "url": "https://www.doosanfuelcell.com/kr/ir/inve-0401/",
+   "previous_success": null,
+   "title": "투자정보 - 공시",
+   "changes": [],
+   "iframe": true,
+   "link_count": 64,
+   "status": "baseline"
+  },
+  {
+   "section": "전자공고",
+   "url": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
+   "previous_success": null,
+   "title": "투자정보 - 전자공고",
+   "changes": [],
+   "iframe": false,
+   "link_count": 77,
+   "status": "baseline"
+  },
+  {
+   "section": "SOFC",
+   "url": "https://www.doosanfuelcell.com/kr/prod/prod-0201/",
+   "previous_success": null,
+   "title": "기술·제품 - PureCellⓇ Model 400 - M400 NG",
+   "changes": [],
+   "iframe": false,
+   "link_count": 64,
+   "status": "baseline"
+  },
+  {
+   "section": "PAFC",
+   "url": "https://www.doosanfuelcell.com/kr/prod/prod-0101/",
+   "previous_success": null,
+   "title": "기술·제품 - PureCellⓇ Model 400 - M400 NG",
+   "changes": [],
+   "iframe": false,
+   "link_count": 65,
+   "status": "baseline"
+  },
+  {
+   "section": "카탈로그 & 영상",
+   "url": "https://www.doosanfuelcell.com/kr/media-center/medi-0201/",
+   "previous_success": null,
+   "title": "미디어센터 - 카탈로그 & 영상",
+   "changes": [],
+   "iframe": false,
+   "link_count": 68,
+   "status": "baseline"
+  },
+  {
+   "section": "SOFC Stack",
+   "url": "https://www.doosanfuelcell.com/kr/prod/prod-0202/",
+   "previous_success": null,
+   "title": "기술·제품 - PureCellⓇ Model 400 - M400 NG",
+   "changes": [],
+   "iframe": false,
+   "link_count": 64,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

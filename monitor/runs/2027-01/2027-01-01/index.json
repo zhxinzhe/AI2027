@@ -1,0 +1,621 @@
+{
+ "date": "2027-01-01",
+ "started": "2027-01-01T17:08:42+08:00",
+ "finished": "2027-01-01T17:10:33+08:00",
+ "companies": [
+  {
+   "id": "01",
+   "name": "潍柴动力",
+   "direct": true,
+   "counts": {
+    "baseline": 5
+   },
+   "signals": 0,
+   "details": "01.json"
+  },
+  {
+   "id": "02",
+   "name": "潮州三环",
+   "direct": true,
+   "counts": {
+    "failed": 2
+   },
+   "signals": 0,
+   "details": "02.json"
+  },
+  {
+   "id": "03",
+   "name": "壹石通",
+   "direct": true,
+   "counts": {
+    "baseline": 3
+   },
+   "signals": 0,
+   "details": "03.json"
+  },
+  {
+   "id": "04",
+   "name": "稀陶能源",
+   "direct": true,
+   "counts": {
+    "baseline": 6
+   },
+   "signals": 0,
+   "details": "04.json"
+  },
+  {
+   "id": "05",
+   "name": "宁波索福人",
+   "direct": true,
+   "counts": {
+    "failed": 2
+   },
+   "signals": 0,
+   "details": "05.json"
+  },
+  {
+   "id": "06",
+   "name": "陕西氢能超燃动力",
+   "direct": false,
+   "counts": {},
+   "signals": 0,
+   "details": "06.json"
+  },
+  {
+   "id": "07",
+   "name": "浙江臻泰能源",
+   "direct": false,
+   "counts": {},
+   "signals": 0,
+   "details": "07.json"
+  },
+  {
+   "id": "08",
+   "name": "泛氢科技",
+   "direct": true,
+   "counts": {
+    "baseline": 6
+   },
+   "signals": 0,
+   "details": "08.json"
+  },
+  {
+   "id": "09",
+   "name": "武汉华科福赛",
+   "direct": true,
+   "counts": {
+    "failed": 4
+   },
+   "signals": 0,
+   "details": "09.json"
+  },
+  {
+   "id": "10",
+   "name": "华清京昆",
+   "direct": false,
+   "counts": {
+    "baseline": 1
+   },
+   "signals": 0,
+   "details": "10.json"
+  },
+  {
+   "id": "11",
+   "name": "台达电子",
+   "direct": true,
+   "counts": {
+    "baseline": 2,
+    "failed": 3
+   },
+   "signals": 0,
+   "details": "11.json"
+  },
+  {
+   "id": "12",
+   "name": "氢邦科技",
+   "direct": true,
+   "counts": {
+    "baseline": 6
+   },
+   "signals": 0,
+   "details": "12.json"
+  },
+  {
+   "id": "13",
+   "name": "Bloom Energy",
+   "direct": true,
+   "counts": {
+    "baseline": 8
+   },
+   "signals": 0,
+   "details": "13.json"
+  },
+  {
+   "id": "14",
+   "name": "FuelCell Energy",
+   "direct": true,
+   "counts": {
+    "baseline": 8,
+    "failed": 1
+   },
+   "signals": 0,
+   "details": "14.json"
+  },
+  {
+   "id": "15",
+   "name": "OxEon",
+   "direct": true,
+   "counts": {
+    "baseline": 3
+   },
+   "signals": 0,
+   "details": "15.json"
+  },
+  {
+   "id": "16",
+   "name": "Nexceris",
+   "direct": true,
+   "counts": {
+    "baseline": 5
+   },
+   "signals": 0,
+   "details": "16.json"
+  },
+  {
+   "id": "17",
+   "name": "WATT Fuel Cell",
+   "direct": true,
+   "counts": {
+    "baseline": 5
+   },
+   "signals": 0,
+   "details": "17.json"
+  },
+  {
+   "id": "18",
+   "name": "Baker Hughes",
+   "direct": true,
+   "counts": {
+    "baseline": 3
+   },
+   "signals": 0,
+   "details": "18.json"
+  },
+  {
+   "id": "19",
+   "name": "AEP",
+   "direct": true,
+   "counts": {
+    "baseline": 3,
+    "failed": 2
+   },
+   "signals": 0,
+   "details": "19.json"
+  },
+  {
+   "id": "20",
+   "name": "Oracle",
+   "direct": true,
+   "counts": {
+    "baseline": 2,
+    "failed": 1
+   },
+   "signals": 0,
+   "details": "20.json"
+  },
+  {
+   "id": "21",
+   "name": "First Ammonia",
+   "direct": true,
+   "counts": {
+    "baseline": 3
+   },
+   "signals": 0,
+   "details": "21.json"
+  },
+  {
+   "id": "22",
+   "name": "Equinix",
+   "direct": true,
+   "counts": {
+    "failed": 2,
+    "baseline": 3
+   },
+   "signals": 0,
+   "details": "22.json"
+  },
+  {
+   "id": "23",
+   "name": "Ceres Power",
+   "direct": true,
+   "counts": {
+    "baseline": 7
+   },
+   "signals": 0,
+   "details": "23.json"
+  },
+  {
+   "id": "24",
+   "name": "Topsoe",
+   "direct": true,
+   "counts": {
+    "baseline": 7
+   },
+   "signals": 0,
+   "details": "24.json"
+  },
+  {
+   "id": "25",
+   "name": "Dynelectro",
+   "direct": true,
+   "counts": {
+    "baseline": 5
+   },
+   "signals": 0,
+   "details": "25.json"
+  },
+  {
+   "id": "26",
+   "name": "Sunfire",
+   "direct": true,
+   "counts": {
+    "baseline": 5
+   },
+   "signals": 0,
+   "details": "26.json"
+  },
+  {
+   "id": "27",
+   "name": "Reverion",
+   "direct": true,
+   "counts": {
+    "baseline": 5
+   },
+   "signals": 0,
+   "details": "27.json"
+  },
+  {
+   "id": "28",
+   "name": "Bosch",
+   "direct": true,
+   "counts": {
+    "failed": 4
+   },
+   "signals": 0,
+   "details": "28.json"
+  },
+  {
+   "id": "29",
+   "name": "thyssenkrupp nucera",
+   "direct": true,
+   "counts": {
+    "baseline": 5,
+    "failed": 2
+   },
+   "signals": 0,
+   "details": "29.json"
+  },
+  {
+   "id": "30",
+   "name": "SolydEra",
+   "direct": true,
+   "counts": {
+    "baseline": 4
+   },
+   "signals": 0,
+   "details": "30.json"
+  },
+  {
+   "id": "31",
+   "name": "Elcogen",
+   "direct": true,
+   "counts": {
+    "baseline": 5
+   },
+   "signals": 0,
+   "details": "31.json"
+  },
+  {
+   "id": "32",
+   "name": "Convion",
+   "direct": true,
+   "counts": {
+    "baseline": 4
+   },
+   "signals": 0,
+   "details": "32.json"
+  },
+  {
+   "id": "33",
+   "name": "Genvia",
+   "direct": true,
+   "counts": {
+    "baseline": 4
+   },
+   "signals": 0,
+   "details": "33.json"
+  },
+  {
+   "id": "34",
+   "name": "Adelan",
+   "direct": true,
+   "counts": {
+    "baseline": 3
+   },
+   "signals": 0,
+   "details": "34.json"
+  },
+  {
+   "id": "35",
+   "name": "Fiaxell",
+   "direct": true,
+   "counts": {
+    "baseline": 4
+   },
+   "signals": 0,
+   "details": "35.json"
+  },
+  {
+   "id": "36",
+   "name": "AVL",
+   "direct": true,
+   "counts": {
+    "baseline": 2
+   },
+   "signals": 0,
+   "details": "36.json"
+  },
+  {
+   "id": "37",
+   "name": "Centrica",
+   "direct": true,
+   "counts": {
+    "baseline": 3
+   },
+   "signals": 0,
+   "details": "37.json"
+  },
+  {
+   "id": "38",
+   "name": "Shell",
+   "direct": true,
+   "counts": {
+    "failed": 4
+   },
+   "signals": 0,
+   "details": "38.json"
+  },
+  {
+   "id": "39",
+   "name": "Plansee",
+   "direct": true,
+   "counts": {
+    "failed": 1
+   },
+   "signals": 0,
+   "details": "39.json"
+  },
+  {
+   "id": "40",
+   "name": "Inergio",
+   "direct": true,
+   "counts": {
+    "baseline": 3
+   },
+   "signals": 0,
+   "details": "40.json"
+  },
+  {
+   "id": "41",
+   "name": "Doosan Fuel Cell",
+   "direct": true,
+   "counts": {
+    "baseline": 9
+   },
+   "signals": 0,
+   "details": "41.json"
+  },
+  {
+   "id": "42",
+   "name": "MiCo Power",
+   "direct": true,
+   "counts": {
+    "baseline": 4
+   },
+   "signals": 0,
+   "details": "42.json"
+  },
+  {
+   "id": "43",
+   "name": "HnPower",
+   "direct": true,
+   "counts": {
+    "failed": 1
+   },
+   "signals": 0,
+   "details": "43.json"
+  },
+  {
+   "id": "44",
+   "name": "HD Hydrogen",
+   "direct": true,
+   "counts": {
+    "failed": 1,
+    "baseline": 2
+   },
+   "signals": 0,
+   "details": "44.json"
+  },
+  {
+   "id": "45",
+   "name": "STX Energy Solution",
+   "direct": false,
+   "counts": {},
+   "signals": 0,
+   "details": "45.json"
+  },
+  {
+   "id": "46",
+   "name": "이엔코아",
+   "direct": true,
+   "counts": {
+    "baseline": 3
+   },
+   "signals": 0,
+   "details": "46.json"
+  },
+  {
+   "id": "47",
+   "name": "Samchully ES",
+   "direct": true,
+   "counts": {
+    "baseline": 5,
+    "failed": 2
+   },
+   "signals": 0,
+   "details": "47.json"
+  },
+  {
+   "id": "48",
+   "name": "Samchully",
+   "direct": true,
+   "counts": {
+    "failed": 4
+   },
+   "signals": 0,
+   "details": "48.json"
+  },
+  {
+   "id": "49",
+   "name": "Youngkwang",
+   "direct": true,
+   "counts": {
+    "failed": 1
+   },
+   "signals": 0,
+   "details": "49.json"
+  },
+  {
+   "id": "50",
+   "name": "HD KSOE",
+   "direct": true,
+   "counts": {
+    "baseline": 3
+   },
+   "signals": 0,
+   "details": "50.json"
+  },
+  {
+   "id": "51",
+   "name": "Mitsubishi Power",
+   "direct": true,
+   "counts": {
+    "baseline": 4
+   },
+   "signals": 0,
+   "details": "51.json"
+  },
+  {
+   "id": "52",
+   "name": "京瓷",
+   "direct": true,
+   "counts": {
+    "baseline": 4
+   },
+   "signals": 0,
+   "details": "52.json"
+  },
+  {
+   "id": "53",
+   "name": "爱信",
+   "direct": true,
+   "counts": {
+    "baseline": 5
+   },
+   "signals": 0,
+   "details": "53.json"
+  },
+  {
+   "id": "54",
+   "name": "Panasonic",
+   "direct": true,
+   "counts": {
+    "baseline": 1,
+    "failed": 4
+   },
+   "signals": 0,
+   "details": "54.json"
+  },
+  {
+   "id": "55",
+   "name": "Niterra",
+   "direct": true,
+   "counts": {
+    "baseline": 4,
+    "failed": 1
+   },
+   "signals": 0,
+   "details": "55.json"
+  },
+  {
+   "id": "56",
+   "name": "森村SOFC",
+   "direct": false,
+   "counts": {
+    "baseline": 1
+   },
+   "signals": 0,
+   "details": "56.json"
+  },
+  {
+   "id": "57",
+   "name": "东芝",
+   "direct": true,
+   "counts": {
+    "baseline": 3
+   },
+   "signals": 0,
+   "details": "57.json"
+  },
+  {
+   "id": "58",
+   "name": "DENSO",
+   "direct": true,
+   "counts": {
+    "failed": 4
+   },
+   "signals": 0,
+   "details": "58.json"
+  },
+  {
+   "id": "59",
+   "name": "大阪燃气",
+   "direct": true,
+   "counts": {
+    "failed": 3
+   },
+   "signals": 0,
+   "details": "59.json"
+  },
+  {
+   "id": "60",
+   "name": "Thermax",
+   "direct": true,
+   "counts": {
+    "baseline": 4
+   },
+   "signals": 0,
+   "details": "60.json"
+  },
+  {
+   "id": "61",
+   "name": "h2e Power",
+   "direct": true,
+   "counts": {
+    "baseline": 1
+   },
+   "signals": 0,
+   "details": "61.json"
+  }
+ ]
+}

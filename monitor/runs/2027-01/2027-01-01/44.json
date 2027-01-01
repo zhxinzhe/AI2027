@@ -1,0 +1,33 @@
+{
+ "name": "HD Hydrogen",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://hdhydrogen.com/",
+   "previous_success": null,
+   "reason": "sparse_or_dynamic",
+   "status": "failed"
+  },
+  {
+   "section": "kr/news-room/list",
+   "url": "https://hdhydrogen.com/kr/news-room/list",
+   "previous_success": null,
+   "title": "뉴스룸 | HD하이드로젠",
+   "changes": [],
+   "iframe": false,
+   "link_count": 0,
+   "status": "baseline"
+  },
+  {
+   "section": "en/news-room/list",
+   "url": "https://hdhydrogen.com/en/news-room/list",
+   "previous_success": null,
+   "title": "Newsroom | HDHYDROGEN",
+   "changes": [],
+   "iframe": false,
+   "link_count": 0,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

@@ -1,0 +1,36 @@
+{
+ "name": "First Ammonia",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://firstammonia.com/",
+   "previous_success": null,
+   "title": "Home - First Ammonia",
+   "changes": [],
+   "iframe": false,
+   "link_count": 7,
+   "status": "baseline"
+  },
+  {
+   "section": "News & Updates",
+   "url": "https://firstammonia.com/news/",
+   "previous_success": null,
+   "title": "News - First Ammonia",
+   "changes": [],
+   "iframe": false,
+   "link_count": 26,
+   "status": "baseline"
+  },
+  {
+   "section": "Projects",
+   "url": "https://firstammonia.com/projects/",
+   "previous_success": null,
+   "title": "Victoria Project - First Ammonia",
+   "changes": [],
+   "iframe": true,
+   "link_count": 1,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

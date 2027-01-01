@@ -1,0 +1,33 @@
+{
+ "https://www.deltaww.com/en-US/index": {
+  "title": "Delta Electronics Global | Intelligent, Sustainable, Connecting",
+  "sha": "5b06396a05076fa65172fa020787db50096bd99ff051232feab32c34ea56887d",
+  "links": {
+   "https://www.deltaww.com/en-US/press/62406": "In Loving Memory of Bruce Cheng, Founder of Delta Group, 1935-2026",
+   "https://www.deltaww.com/en-US/company/our-businesses": "Discover More",
+   "https://www.deltaww.com/en-US/company/insights-stories": "View All",
+   "https://www.deltaww.com/en-US/company/insights-stories/insights/41216": "Liquid Cooling for Data Centers | Part 1 Planning AI Data Center Cooling as Compute Demand Grows",
+   "https://www.deltaww.com/en-US/company/insights-stories/insights/41217": "Liquid Cooling for Data Centers | Part 2 Choosing Between LTA and LTL for AI Data Center Cooling",
+   "https://www.deltaww.com/en-US/company/insights-stories/insights/41101": "When AI Compute Outpaces the Grid: Why Microgrids Matter for AI Data Centers",
+   "https://www.deltaww.com/en-US/company/about-delta": "About Delta",
+   "https://www.deltaww.com/en-US/company/executives": "Executives",
+   "https://www.deltaww.com/en-US/company/innovation": "Innovation",
+   "https://www.deltaww.com/en-US/sustainability/strategy/delta-sustainable-philosophy": "ESG Aligned with Delta's mission & operations, ESG facilitates sustainable growth",
+   "https://esg-consulting.deltaww.com/en/": "Consulting Services Consulting, Digital, and Decarbonization services driving sustainable growth",
+   "https://foundation.deltaww.com/en": "Global Philanthropy Advancing talent cultivation, climate adaptation, and biodiversity enhancement"
+  },
+  "iframe": false,
+  "asof": "2027-01-01T17:08:42+08:00"
+ },
+ "https://www.deltaww.com/en-US/press": {
+  "title": "Press Center - Delta",
+  "sha": "d07219bd144bb2e209bcb7bec532b0c1870f9f559fd0887602cc6276878e28ea",
+  "links": {
+   "https://www.deltaww.com/en-US/press/62406": "Learn More",
+   "https://www.deltaww.com/en-US/press/40339": "Learn More",
+   "https://www.deltaww.com/en-US/press/40271": "Learn More"
+  },
+  "iframe": false,
+  "asof": "2027-01-01T17:08:42+08:00"
+ }
+}

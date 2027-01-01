@@ -1,0 +1,56 @@
+{
+ "name": "Elcogen",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://elcogen.com/",
+   "previous_success": null,
+   "title": "Elcogen | Solid Oxide Fuel Cells & Electrolysers (SOFC/SOEC)",
+   "changes": [],
+   "iframe": true,
+   "link_count": 18,
+   "status": "baseline"
+  },
+  {
+   "section": "News & Insights",
+   "url": "https://elcogen.com/newsinsights",
+   "previous_success": null,
+   "title": "News&Insights - Elcogen",
+   "changes": [],
+   "iframe": true,
+   "link_count": 14,
+   "status": "baseline"
+  },
+  {
+   "section": "View products",
+   "url": "https://elcogen.com/products-overview",
+   "previous_success": null,
+   "title": "Products overview - Elcogen",
+   "changes": [],
+   "iframe": true,
+   "link_count": 3,
+   "status": "baseline"
+  },
+  {
+   "section": "Technology",
+   "url": "https://elcogen.com/technology",
+   "previous_success": null,
+   "title": "Technology - Solid Oxide Fuel Cell Technology | SOFC & SOEC | Elcogen - Elcogen",
+   "changes": [],
+   "iframe": true,
+   "link_count": 3,
+   "status": "baseline"
+  },
+  {
+   "section": "Reports & Updates",
+   "url": "https://elcogen.com/reports-updates/",
+   "previous_success": null,
+   "title": "Reports & Updates - Elcogen",
+   "changes": [],
+   "iframe": true,
+   "link_count": 1,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}

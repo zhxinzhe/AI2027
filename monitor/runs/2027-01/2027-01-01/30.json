@@ -1,0 +1,46 @@
+{
+ "name": "SolydEra",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.solydera.com/",
+   "previous_success": null,
+   "title": "SolydEra enables energy transition",
+   "changes": [],
+   "iframe": true,
+   "link_count": 12,
+   "status": "baseline"
+  },
+  {
+   "section": "News & Events",
+   "url": "https://www.solydera.com/en/the-company/news-events/",
+   "previous_success": null,
+   "title": "SolydEra | News and Events",
+   "changes": [],
+   "iframe": true,
+   "link_count": 15,
+   "status": "baseline"
+  },
+  {
+   "section": "Media",
+   "url": "https://www.solydera.com/en/the-company/press-area/",
+   "previous_success": null,
+   "title": "SolydEra | Media centre",
+   "changes": [],
+   "iframe": true,
+   "link_count": 18,
+   "status": "baseline"
+  },
+  {
+   "section": "Business Areas & Solutions",
+   "url": "https://www.solydera.com/en/business-areas-solutions/",
+   "previous_success": null,
+   "title": "SolydEra | Business Areas and Solutions",
+   "changes": [],
+   "iframe": true,
+   "link_count": 6,
+   "status": "baseline"
+  }
+ ],
+ "signals": []
+}
