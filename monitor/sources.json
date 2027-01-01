@@ -68,7 +68,9 @@
   "region": "中国",
   "role": "技术及制造跟踪",
   "priority": "A",
-  "pages": {}
+  "pages": {
+   "https://www.sxqn.cn/": "陕西氢能集团关联入口，非独立官网"
+  }
  },
  {
   "id": 7,
@@ -76,7 +78,10 @@
   "region": "中国",
   "role": "技术及制造跟踪",
   "priority": "A",
-  "pages": {}
+  "pages": {
+   "https://www.xizice.com/": "历史投资方西子洁能，非独立官网",
+   "https://www.xizice.com/news1/": "西子洁能新闻（关联）"
+  }
  },
  {
   "id": 8,
@@ -580,9 +585,13 @@
   "id": 45,
   "name": "STX Energy Solution",
   "region": "韩国",
-  "role": "技术及制造跟踪",
+  "role": "历史｜2024-07-12清算，跟踪原母公司披露",
   "priority": "A",
-  "pages": {}
+  "pages": {
+   "https://www.hd-marineengine.com/page.do?MENU_ID=M05-01-00": "原母公司新闻",
+   "https://www.hd-marineengine.com/page.do?MENU_ID=M03-09-00": "原母公司IR"
+  },
+  "evidence": "https://kind.krx.co.kr/external/2026/03/16/002135/20260316006113/11011.htm"
  },
  {
   "id": 46,
@@ -783,6 +792,17 @@
   "priority": "A",
   "pages": {
    "https://www.h2epower.net": "首页或主入口"
+  }
+ },
+ {
+  "id": 62,
+  "name": "三浦工業 Miura",
+  "region": "日本",
+  "priority": "A",
+  "role": "技术及制造跟踪",
+  "pages": {
+   "https://www.miuraz.co.jp/product/thermoelectric/sofc.html": "燃料电池产品",
+   "https://www.miuraz.co.jp/news/newsrelease/index.php": "新闻稿"
   }
  }
 ]
