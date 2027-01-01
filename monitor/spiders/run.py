@@ -1,6 +1,7 @@
 """Site-aware bulletin collector. Do not publish article bodies or raw HTML."""
 from shared import ROOT,spool,scan
 from profiles import SITES
+from upgrade import v4
 import datetime as dt
 from urllib.parse import urlsplit,parse_qsl,urlunsplit,urlencode
 import concurrent.futures as cf
@@ -61,7 +62,7 @@ def listing(key,url,raw):
         href=node['href']
         if not href or href.startswith(('#','javascript:', 'mailto:')):continue
         u=canonical(url,href)
-        if not u or not SITES[key].match(u.split(urlsplit(u).netloc,1)[-1]):continue
+        if not u or not v4.matches(key,u,SITES[key]):continue
         title=text(node) or node.get('title','') or node.get('aria-label','')
         card=node.find_parent(['li','tr','article']) or node.parent
         if key==7:title=text(node.select_one('.news-item-title')) or title
@@ -94,12 +95,18 @@ def extract(key,url,raw):
         if when:break
     blocks=h.select(p.body)
     if not blocks:blocks=h.select('article,main,[itemprop=articleBody],.entry-content')
+    if not blocks and key in (4,7,47):
+        blocks=[x for x in h.select('div,section') if len(text(x))>=100 and len(x.select('a'))<8
+                and (scan.KEY.search(text(x)) or x.find('p'))]
+        if blocks:blocks=[min(blocks,key=lambda x:abs(len(text(x))-1200))]
     if not blocks:raise ValueError('body_not_located')
     section=max(blocks,key=lambda b:len(text(b)))
     if key in (14,22,23,26,51,53,56) and head:title=head.get('content') or title
     title=re.sub('<[^>]+>',' ',title).strip()
-    if key==41 and len(text(section))<60 and section.find('img'):
-        return dict(detail_title=title[:220],published=when,chars=0,files=[],image_only=True,
+    if len(text(section))<60 and section.find('img'):
+        img=section.find('img')
+        src=img.get('data-src') or img.get('src','')
+        return dict(detail_title=title[:220],published=when,chars=0,files=[],image_only=True,_src=src,
                     topic=bool(scan.KEY.search(title)),body_sha=hashlib.sha256(str(section).encode()).hexdigest())
     body=text(section)
     if len(body)<60:raise ValueError('image_or_short_body' if section.find('img') else 'short_body')
@@ -131,6 +138,12 @@ class Client:
             if host not in self.rules:
                 self.stop.add(host)
                 raw=scan.request(self.s,'https://'+host+'/robots.txt',True)
+                for hop in range(3):
+                    if isinstance(raw,bytes):break
+                    target=urlsplit(raw[1])
+                    if target.scheme!='https' or target.netloc!=host or not target.path.endswith('/robots.txt'):
+                        raise ValueError('robots_redirect')
+                    raw=scan.request(self.s,raw[1],True)
                 if not isinstance(raw,bytes):raise ValueError('robots_redirect')
                 rp=RobotFileParser()
                 rp.parse(raw.decode('utf8','replace').splitlines())
@@ -162,13 +175,18 @@ def run_one(source):
     issues=[]
     pages=list(source['pages'])
     urls=[u for u in pages if re.search(p.sections,path(u),re.I)]+list(p.extra)
+    urls=list(dict.fromkeys(urls+v4.EXTRA.get(i,[])))
     allowed={urlsplit(u).netloc for u in pages+list(p.extra)}
     client=Client(allowed)
     static=scan.read(ROOT/'state'/(k+'.json'),{})
     checks={a['url']:a for a in scan.read(BASE/(k+'.json'),{}).get('pages',[])}
     def offer(u,t,d,where,kind='article'):
         u=canonical(where,u)
-        if not u or urlsplit(u).netloc not in allowed:return
+        if not u:return
+        host=urlsplit(u).netloc
+        if host not in allowed:
+            if 'www.'+host not in allowed and not (host.startswith('www.') and host[4:] in allowed):return
+            allowed.add(host)
         if path(u).lower().endswith('.pdf'):kind='pdf'
         if not t or GENERIC.fullmatch(t):t=''
         t=' '.join(t.split())[:210]
@@ -187,7 +205,7 @@ def run_one(source):
                 raise ValueError('static_failed')
             elif u in static and u in checks:
                 for link,t in static[u]['links'].items():
-                    if p.match(link.split(urlsplit(link).netloc,1)[-1]):offer(link,t,None,u)
+                    if v4.matches(i,link,p):offer(link,t,None,u)
                 continue
             else:raw=client.get(u)
             found,nxt=listing(i,u,raw)
@@ -202,19 +220,45 @@ def run_one(source):
         meta=scan.read(ROOT/'state'/'enhanced.json',{}).get(row['url'],{})
         for link,t in meta.get('links',{}).items():
             if row['kind']=='rss':offer(link,t['title'],date(t['date'] or ''),row['url'],'feed')
-            elif p.match(link.split(urlsplit(link).netloc,1)[-1]):offer(link,t,None,row['url'])
+            elif v4.matches(i,link,p):offer(link,t,None,row['url'])
+    if not entries:
+        for where,meta in static.items():
+            if where not in checks or checks[where].get('status')=='failed':continue
+            for link,t in meta.get('links',{}).items():
+                if v4.matches(i,link,p):offer(link,t,None,where)
+    if not entries and i in v4.DYNAMIC:
+        for where in urls[:2]:
+            if checks.get(where,{}).get('reason','').startswith(('robots_HTTP','HTTP_403','HTTP_429')):continue
+            if where==urls[0] and len(urls)>1 and path(where)=='/':continue
+            try:
+                for link,t in v4.render(client,where).items():
+                    if v4.matches(i,link,p):offer(link,t,None,where)
+                if entries:break
+            except Exception as e:issues.append([where,reason(e)])
+    live=len(entries)
+    backlog=0
+    for u,old in reversed(list(seen.items())):
+        if backlog>=3:break
+        if urlsplit(u).netloc not in allowed:continue
+        if u in entries or old.get('last_success') or old.get('kind')=='pdf':continue
+        if old.get('attempt') and old['attempt']<(dt.date.fromisoformat(DAY)-dt.timedelta(days=14)).isoformat():continue
+        offer(u,old['title'],old.get('date'),old['listed_at'],old['kind'])
+        if u in entries:entries[u]['backfill']=True;backlog+=1
     prior=scan.read(BASE/'spiders'/(k+'.json'),{})
     changes=prior.get('changes',[])
     def rank(u):
         x=entries[u]
         old=seen.get(u,{})
         return (bool(old) and old.get('title')==x['title'],old.get('attempt',''),
-                not bool(scan.KEY.search(u+' '+x['title'])),not bool(x['date']))
+                not bool(scan.KEY.search(u+' '+x['title'])),not bool(x['date']),-int((x.get('date') or '0').replace('-','')))
     budget=4 if source['priority']=='S' else 2
+    if live>budget:budget+=2
+    budget+=min(backlog,1)
     results=[]
     for u in sorted(entries,key=rank):
         x=entries[u]; old=seen.get(u,{})
         now=dict(old,**x)
+        now['backfill']=bool(x.get('backfill'))
         event='new_candidate' if not old and state else 'baseline' if not old else 'retitled' if x['title']!=old.get('title') else 'known'
         check='pending'
         if x['kind']=='pdf':check='pdf_link'
@@ -230,20 +274,36 @@ def run_one(source):
                     import collect
                     doc=collect.pdf(raw)
                     body=dict(body_sha=doc['file_sha'],pdf=doc,topic=bool(doc['keyword_pages']),files=[u])
-                else:body=extract(i,u,raw)
+                else:
+                    try:body=extract(i,u,raw)
+                    except ValueError as exc:
+                        if i not in (4,7,47) or str(exc) not in ('body_not_located','short_body'):raise
+                        body=extract(i,u,v4.render(client,u,True))
+                if body.get('image_only'):
+                    src=body.pop('_src')
+                    try:
+                        if not src:raise ValueError('missing_image')
+                        img,txt=v4.image(client,u,src)
+                        body.update(ocr=True,image_url=img,chars=len(txt),topic=bool(scan.KEY.search(txt) or body['topic']),
+                                    body_sha=hashlib.sha256(txt.encode()).hexdigest(),values=list(dict.fromkeys(PARAM.findall(txt)))[:20])
+                    except Exception as e:body['ocr_error']=reason(e)
+                diff=v4.delta(old,body)
+                if diff:now.update(delta=diff,delta_day=DAY)
+                for field in ('image_only','ocr','ocr_error','image_url','values','published','related_match','detail_title','pdf','chars'):
+                    now.pop(field,None)
                 if old.get('body_sha') and old['body_sha']!=body['body_sha']:event='body_changed'
                 now.update(body,last_success=DAY)
                 check='image_only' if body.get('image_only') else 'parsed'
             except Exception as e:check=reason(e)
         if i in RELATED and not now.get('related_match') and not re.search(RELATED[i],x['title'],re.I):
             event='unmatched_affiliate'
-        if old and not old.get('body_sha') and check=='parsed' and event=='known':event='detail_backfill'
+        if old and (not old.get('body_sha') or now['backfill']) and check=='parsed' and event=='known':event='detail_backfill'
         if event in ('detail_backfill','new_candidate','retitled','body_changed') and u not in changes:changes.append(u)
         seen[u]=now
         results.append(dict(uid=scan.marker(k,u),url=u,event=event,check=check,**now))
     if entries:scan.write(statefile,dict(seen=seen))
     report=dict(id=k,name=source['name'],scope=p.mode,sections=urls,issues=issues,
-                parsed=sum(r['check']=='parsed' for r in results),candidates=len(entries),
+                parsed=sum(r['check']=='parsed' for r in results),candidates=live,backlog=backlog,
                 pdf_links=sum(r['kind']=='pdf' for r in results),changes=changes)
     scan.write(BASE/'spiders'/(k+'.json'),dict(report,items=results))
     return {key:report[key] for key in ('id','name','scope','parsed','candidates','pdf_links')}|dict(changes=len(changes),issues=len(issues))
@@ -258,3 +318,4 @@ if __name__=='__main__':
     scan.write(BASE/'spiders'/'index.json',dict(date=DAY,companies=rows))
     print('Profiles',len(rows),'lists',sum(bool(r.get('candidates')) for r in rows),
           'detail sources',sum(bool(r.get('parsed')) for r in rows),'errors',sum('error' in r for r in rows))
+    v4.report(ROOT,BASE,DAY,rows,v4.filings(Client,reason,DAY))
