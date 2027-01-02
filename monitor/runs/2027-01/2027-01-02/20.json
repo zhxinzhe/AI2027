@@ -1,0 +1,33 @@
+{
+ "name": "Oracle",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.oracle.com/news/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "News and Press Releases | Oracle News",
+   "changes": [],
+   "iframe": false,
+   "link_count": 45,
+   "status": "same"
+  },
+  {
+   "section": "press",
+   "url": "https://search.oracle.com/press",
+   "previous_success": null,
+   "reason": "sparse_or_dynamic",
+   "status": "failed"
+  },
+  {
+   "section": "corporate/rss/",
+   "url": "https://www.oracle.com/corporate/rss/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "RSS Feeds | Oracle",
+   "changes": [],
+   "iframe": false,
+   "link_count": 14,
+   "status": "same"
+  }
+ ],
+ "signals": []
+}

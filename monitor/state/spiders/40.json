@@ -5,11 +5,11 @@
    "date": null,
    "listed_at": "https://www.inergio.com/blog",
    "kind": "article",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "body_sha": "0ac6fadcac9797c003514974b5970f80120096144f903f2dd681e500d32c994f",
    "files": [],
    "topic": true,
-   "last_success": "2027-01-01",
+   "last_success": "2027-01-02",
    "backfill": false,
    "detail_title": "Diesel Generators vs Fuel Cells: Which Is Right for Your Remote Power Application?",
    "published": null,
@@ -27,20 +27,20 @@
    "date": null,
    "listed_at": "https://www.inergio.com/blog",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "From Ions to the Field: How Solid Oxide Fuel Cells Turn Chemical Energy into Reliable Off-Grid Power",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "dc7ec1003afc8ec71bd6b1bcfa5e8e8632afdd6fd2664a88039a2761ef8fabd3",
-   "chars": 14167,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "From Ions to the Field: How Solid Oxide Fuel Cells Turn Chemical Energy into Reliable Off-Grid Power",
+   "published": null,
+   "chars": 14167,
    "related_match": true,
    "values": [
     "500 °C",
     "97%"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://www.inergio.com/post/off-grid-power-explained-16-essential-concepts-for-remote-energy-systems": {
    "title": "",
@@ -48,13 +48,14 @@
    "listed_at": "https://www.inergio.com/blog",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "Off-Grid Power Explained: 16 Essential Concepts for Remote Energy Systems",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "a11522a8a540b772096c4b2521307444d10a4ff13d3e205a4475c42518354773",
-   "chars": 25494,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "Off-Grid Power Explained: 16 Essential Concepts for Remote Energy Systems",
+   "published": null,
+   "chars": 25494,
    "related_match": true,
    "values": [
     "3.9 kWh",
@@ -63,8 +64,7 @@
     "55 °C",
     "30%",
     "16%"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://www.inergio.com/post/how-big-is-the-off-grid-power-market-a-2026-data-backed-breakdown": {
    "title": "",
@@ -72,19 +72,19 @@
    "listed_at": "https://www.inergio.com/blog",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "How Big Is the Off-Grid Power Market? A 2026 Data-Backed Breakdown",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "be2185da7ae467782ba954f8b9a2000d522417479f047937483af81534161549",
-   "chars": 15180,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "How Big Is the Off-Grid Power Market? A 2026 Data-Backed Breakdown",
+   "published": null,
+   "chars": 15180,
    "related_match": true,
    "values": [
     "40 °C",
     "55 °C"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://www.inergio.com/post/solar-and-off-grid-power-why-hybrid-systems-need-more-than-batteries": {
    "title": "",

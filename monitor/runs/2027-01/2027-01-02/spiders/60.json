@@ -1,0 +1,558 @@
+{
+ "id": "60",
+ "name": "Thermax",
+ "scope": "filing",
+ "sections": [
+  "https://www.thermaxglobal.com/press-releases",
+  "https://www.thermaxglobal.com/investors/stock-exchange-intimations"
+ ],
+ "issues": [],
+ "parsed": 4,
+ "candidates": 25,
+ "backlog": 0,
+ "pdf_links": 25,
+ "changes": [
+  "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Roadshow-in-Raipur-July-12-2024.pdf",
+  "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q4-and-Annual-Results-FY-2022-23_May-17-2023.pdf",
+  "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q4-FY-2023-24.pdf",
+  "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q2-FY-2023-24.pdf"
+ ],
+ "items": [
+  {
+   "uid": "f05a401e690a",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Roadshow-in-Raipur-July-12-2024.pdf",
+   "event": "detail_backfill",
+   "check": "parsed",
+   "title": "Pune July 12, 2024 Thermax demonstrates its suite of green energy solutions at its REDISCOVER roadshow to enable environmental, economic, and social benefits in Chhattisgarh",
+   "date": "2024-07-12",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "6b1fc8eac60c07960b3abd47599f8db782d29519cb034e35f8b2f8907e0b5a95",
+   "pdf": {
+    "file_sha": "6b1fc8eac60c07960b3abd47599f8db782d29519cb034e35f8b2f8907e0b5a95",
+    "pages": 2,
+    "hashes": [
+     "a822fdf287a7122fdbb3f84de10182fec325324b34851ff10ae126aada492f97",
+     "24cb5b30bba893226def0e036b304d7c295b4853d15b9032960344947bb8e521"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Roadshow-in-Raipur-July-12-2024.pdf"
+   ],
+   "last_success": "2027-01-02"
+  },
+  {
+   "uid": "1ace17bae409",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q4-and-Annual-Results-FY-2022-23_May-17-2023.pdf",
+   "event": "detail_backfill",
+   "check": "parsed",
+   "title": "Pune May 17, 2024 Thermax Group posts quarterly and annual PAT growth of 51% & 45% YoY respectively",
+   "date": "2024-05-17",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "6ccbb1329b6776e0d349ac7fbf4e6d2fbed7cfcefb9102b858bf53f1e4dd2adc",
+   "pdf": {
+    "file_sha": "6ccbb1329b6776e0d349ac7fbf4e6d2fbed7cfcefb9102b858bf53f1e4dd2adc",
+    "pages": 2,
+    "hashes": [
+     "cda04427ced2db8aa9b7e3da4637a823ad26d71b4c439fa0ca5ed8b434580943",
+     "781777fa245caa40810cd5e6fc2a3761598fe5ace5980816608e5df1f8678a79"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q4-and-Annual-Results-FY-2022-23_May-17-2023.pdf"
+   ],
+   "last_success": "2027-01-02"
+  },
+  {
+   "uid": "5d4a4e4c13b3",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q4-FY-2023-24.pdf",
+   "event": "detail_backfill",
+   "check": "parsed",
+   "title": "Pune May 10, 2024 Thermax Group posts consistent quarterly and annual growth in revenue and net profit – FY ‘24",
+   "date": "2024-05-10",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "1efb7a1b8ef009d237e9e648c068da94a762f4b060e04a62e90734cf59f07abc",
+   "pdf": {
+    "file_sha": "1efb7a1b8ef009d237e9e648c068da94a762f4b060e04a62e90734cf59f07abc",
+    "pages": 2,
+    "hashes": [
+     "8dca4017083cc4e4011384d81da1f36b8984775986414a88db1f4d7d9ca1039a",
+     "f5b93a5b3aa08d9fc28fe3278b02c48223b7b376da165ba805d98e45d2079cf4"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q4-FY-2023-24.pdf"
+   ],
+   "last_success": "2027-01-02"
+  },
+  {
+   "uid": "ed36e737b0be",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q2-FY-2023-24.pdf",
+   "event": "detail_backfill",
+   "check": "parsed",
+   "title": "Pune November 03, 2023 Thermax Group posts net profit growth of 46%",
+   "date": "2023-11-03",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "fa4eaa8941f1ecd1838ad1346e27f6a6d7c959943a9c807199772fd25a9b45ec",
+   "pdf": {
+    "file_sha": "fa4eaa8941f1ecd1838ad1346e27f6a6d7c959943a9c807199772fd25a9b45ec",
+    "pages": 2,
+    "hashes": [
+     "99605edb2af6fbf7b337cde6605437556546598496e3f7efa2589b42aec97fcb",
+     "3d0d2b3b3290c9e1599cc743274b7fcb03937e5163a5361c40b6fc20c367dd9f"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q2-FY-2023-24.pdf"
+   ],
+   "last_success": "2027-01-02"
+  },
+  {
+   "uid": "18b371179540",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited_Q1-FY-2023-24.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Pune August 01, 2023 Thermax Group posts revenue growth of 17%",
+   "date": "2023-08-01",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false
+  },
+  {
+   "uid": "04ef9d78306e",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release_Thermax-subsidiary-First-Energy-Private-Limited-commissions-wind-solar-hybrid-captive-power-plant-in-Gujarat.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Pune June 22, 2023 Thermax subsidiary First Energy Private Limited commissions windsolar hybrid captive power plant in Gujarat",
+   "date": "2023-06-22",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false
+  },
+  {
+   "uid": "be69e93deed9",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-release_Thermax-respositions-itself-as-a-trusted-partner-in-energy-transition-1.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Pune June 19, 2023 Thermax positions itself for energy transition play",
+   "date": "2023-06-19",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false
+  },
+  {
+   "uid": "094f4b04b515",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-wins-order-for-MBoP-from-oil-gas-major.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Pune April 28, 2023 Thermax wins Rs. 271.50 crore order from India’s biggest refinery for mechanical balance of plant",
+   "date": "2023-04-28",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false
+  },
+  {
+   "uid": "3de7ecdf5c73",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-signs-MOU-with-FFI_10.03.23.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Pune March 10, 2023 Thermax enters the green hydrogen market in partnership with Fortescue Future Industries",
+   "date": "2023-03-10",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false
+  },
+  {
+   "uid": "2f0ad3103365",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q3-FY2022-23_February-20232516%20%281%29.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Pune February 10, 2023 Thermax wins Rs. 251.7 crore order to renovate and modernise ESPs for an Indian public sector power company",
+   "date": "2023-02-10",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false
+  },
+  {
+   "uid": "7b962b8b28e3",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-12/Thermax-Shareholders-FAQs.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "FAQ's for Shareholders",
+   "date": null,
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false
+  },
+  {
+   "uid": "6aa45d2bcb62",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-07/Thermax-Annual-Report-2025-26.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Download our latest annual report",
+   "date": null,
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false
+  },
+  {
+   "uid": "d2de2ce31916",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-11/Thermax-Limited_Financial-Results_Q2-FY-2026-27.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "View the quarterly financial results",
+   "date": null,
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false
+  },
+  {
+   "uid": "17267c5e5659",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-11/SEintimationtranscriptQ2.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "",
+   "date": null,
+   "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
+   "kind": "pdf",
+   "backfill": false
+  },
+  {
+   "uid": "dc04f7228781",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-11/SEIntimation_HCM%20Cessation.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "",
+   "date": null,
+   "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
+   "kind": "pdf",
+   "backfill": false
+  },
+  {
+   "uid": "d86b8674c3d2",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-12/SEIntimationFSGEsigned_0.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "",
+   "date": "2026-12-24",
+   "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "02f75a4033679bd7cc09eead741d19e17b93d63d8dacf1b8e602a05c0851d7cd",
+   "pdf": {
+    "file_sha": "02f75a4033679bd7cc09eead741d19e17b93d63d8dacf1b8e602a05c0851d7cd",
+    "pages": 1,
+    "hashes": [
+     "f3fbc07386d0900370a89982ad4c282cada555493717b501bbfc94b7ffbf4c8c"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-12/SEIntimationFSGEsigned_0.pdf"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "d5a662aff311",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-12/SEIntimationTWCsigned.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "",
+   "date": "2026-12-23",
+   "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "2d8f2889b16973e7d625abe85fc194de41e6b7468a3e29f816f64132616fadc1",
+   "pdf": {
+    "file_sha": "2d8f2889b16973e7d625abe85fc194de41e6b7468a3e29f816f64132616fadc1",
+    "pages": 1,
+    "hashes": [
+     "d6a0c6b1c4a57166d2c5e75472ad347d86ac1a627b125cface862c53812fd2e6"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-12/SEIntimationTWCsigned.pdf"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "d30746d22703",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-12/SEIntimationIEPFNPsigned.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "",
+   "date": "2026-12-22",
+   "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "0dfb8a22332da326d29a97539b53e79b03ad10c1bce9d4edd0e09f431d056435",
+   "pdf": {
+    "file_sha": "0dfb8a22332da326d29a97539b53e79b03ad10c1bce9d4edd0e09f431d056435",
+    "pages": 3,
+    "hashes": [
+     "fe115399ca8bd63966fad50f2526c278d03d3637bbd5972c10b868b2fdf3c695",
+     "f532e25e8a440948b221ba30916febd25ae420533b43bb81190999a1fb5ce53b",
+     "a4e689098f0e6a7d404a36fb387779b8d87671c6bc33e4cfead767d28bc3f08d"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-12/SEIntimationIEPFNPsigned.pdf"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "16d071f67017",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-12/SEIntimationFSGEsigned.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "",
+   "date": "2026-12-22",
+   "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "8de8c0ae6b8fb2f4486d61bb101daf5769fd965ab43c764b0b54fcbdbf2f21e8",
+   "pdf": {
+    "file_sha": "8de8c0ae6b8fb2f4486d61bb101daf5769fd965ab43c764b0b54fcbdbf2f21e8",
+    "pages": 3,
+    "hashes": [
+     "6e4e76b12f172a9c8341b976fe3faade7ab5ef45b37e929cba1066be7516e83b",
+     "61b275e054aa41042665d36330f3ef64d47424bc0ff73a4e4cb5cc28d4664b44",
+     "2175ed482f9a017bd9a42a84253780837a9651b413fa1dac1a754213239e30d0"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-12/SEIntimationFSGEsigned.pdf"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "77b967532c41",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-12/SEIntimationinvestorsmeet.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "",
+   "date": "2026-11-26",
+   "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "1b42bc266c4be7d010b699f7511e8a1e1dc03f4ca7aa871c9cf338314fc5cc63",
+   "pdf": {
+    "file_sha": "1b42bc266c4be7d010b699f7511e8a1e1dc03f4ca7aa871c9cf338314fc5cc63",
+    "pages": 1,
+    "hashes": [
+     "d45952e267199f7c598419573ad52509732b897c13c2a80b238710b75c234a52"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-12/SEIntimationinvestorsmeet.pdf"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "4b313e199811",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-11/SeintimationKFinCorporateofficeshifting.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "",
+   "date": "2026-11-13",
+   "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "f172bed6f0f4a2c953ef8a8e9b09a6d8f18afd660c80ead0802f504df247c15d",
+   "pdf": {
+    "file_sha": "f172bed6f0f4a2c953ef8a8e9b09a6d8f18afd660c80ead0802f504df247c15d",
+    "pages": 1,
+    "hashes": [
+     "a9eb8083fe5abb687ebe76d9c6e5d69ba5634bc18fd01abb96fffc0ade71ed51"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-11/SeintimationKFinCorporateofficeshifting.pdf"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "bde8336cf38e",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-11/SEIntimationInvestors%20Meet.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "",
+   "date": "2026-11-13",
+   "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "3e9eeab76bcce29f003bd526b5fdef18da081d77a90ce646be061ddb39035278",
+   "pdf": {
+    "file_sha": "3e9eeab76bcce29f003bd526b5fdef18da081d77a90ce646be061ddb39035278",
+    "pages": 1,
+    "hashes": [
+     "cfbc6deee5519887caac1d093428b7c31d9c1c213255886101a634f01f9dc191"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-11/SEIntimationInvestors%20Meet.pdf"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "dc743f347813",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-11/SEIntimationaudiorecordingsigned_Q2.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "",
+   "date": "2026-11-06",
+   "listed_at": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-01",
+   "body_sha": "505bbac6e053fd744fc2f1f915baade6e893746fbb86168717101f0dca32b519",
+   "pdf": {
+    "file_sha": "505bbac6e053fd744fc2f1f915baade6e893746fbb86168717101f0dca32b519",
+    "pages": 1,
+    "hashes": [
+     "f83b9127ebed675663f199e557a72cc86ed3b3e17fb94707a1a3cb6914300d7f"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-11/SEIntimationaudiorecordingsigned_Q2.pdf"
+   ],
+   "last_success": "2027-01-01"
+  },
+  {
+   "uid": "d4f73b97c70c",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-release-Thermaxs-key-announcements-aligned-to-energy-transition%20%281%29.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Pune December 12, 2023 Thermax to bridge the gap between energy availability and sustainability with green and efficient solutions",
+   "date": "2023-12-12",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "attempt": "2027-01-01",
+   "body_sha": "b8f06b06b6aaa6338cda6a9bb92f31cf34f24bfc3d1768fc0cbd5177b5b3a42b",
+   "pdf": {
+    "file_sha": "b8f06b06b6aaa6338cda6a9bb92f31cf34f24bfc3d1768fc0cbd5177b5b3a42b",
+    "pages": 2,
+    "hashes": [
+     "3c560c6e3677462361815af6c9078468e4964963865243c50ea3cb6c1cfb4198",
+     "a6bd6485ea8ecf4295e8434a62faeb7ebf6c3fbda8b82144655452ee9d8522c6"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-release-Thermaxs-key-announcements-aligned-to-energy-transition%20%281%29.pdf"
+   ],
+   "last_success": "2027-01-01",
+   "backfill": false
+  },
+  {
+   "uid": "7469a1d00389",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q3-FY2022-23_February-20232516.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Pune February 07, 2023 Thermax Group records growth in revenue and profits in the third quarter",
+   "date": "2023-02-07",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "attempt": "2027-01-01",
+   "body_sha": "f8f4e2a7d99aaa31550dafc1f6f7842585b6c4bdf3338c929071c2dc7203909d",
+   "pdf": {
+    "file_sha": "f8f4e2a7d99aaa31550dafc1f6f7842585b6c4bdf3338c929071c2dc7203909d",
+    "pages": 1,
+    "hashes": [
+     "5f4f41e8b33a02e7640350d8c48cae8ac34fb35ec3518fdfae78f35238120379"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q3-FY2022-23_February-20232516.pdf"
+   ],
+   "last_success": "2027-01-01",
+   "backfill": false
+  }
+ ]
+}

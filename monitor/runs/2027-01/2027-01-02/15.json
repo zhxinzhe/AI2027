@@ -1,0 +1,36 @@
+{
+ "name": "OxEon",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.oxeonenergy.com/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "OxEon Energy | Industrial Clean Fuel Production Systems",
+   "changes": [],
+   "iframe": false,
+   "link_count": 2,
+   "status": "same"
+  },
+  {
+   "section": "News",
+   "url": "https://www.oxeonenergy.com/projects",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "OxEon Energy | Projects",
+   "changes": [],
+   "iframe": false,
+   "link_count": 12,
+   "status": "same"
+  },
+  {
+   "section": "Technology",
+   "url": "https://www.oxeonenergy.com/technology",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "OxEon Energy | Solid Oxide Technology",
+   "changes": [],
+   "iframe": false,
+   "link_count": 0,
+   "status": "same"
+  }
+ ],
+ "signals": []
+}

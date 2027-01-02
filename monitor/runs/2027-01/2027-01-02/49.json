@@ -1,0 +1,13 @@
+{
+ "name": "Youngkwang",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://ykmc.com/",
+   "previous_success": null,
+   "reason": "robots_redirect",
+   "status": "failed"
+  }
+ ],
+ "signals": []
+}

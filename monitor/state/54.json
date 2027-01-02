@@ -1,12 +1,12 @@
 {
  "https://news.panasonic.com/jp/": {
   "title": "Panasonic Newsroom Japan : パナソニック ニュースルーム ジャパン",
-  "sha": "652e0dd3efccb8960fcb5cf98518d13a3d3294838de08fcad46b544faef57c14",
+  "sha": "aca0bbfc6f823e7cf27f188e54ab6a120f476b76cdf107220fec18424b67387f",
   "links": {
    "https://news.panasonic.com/jp/stories/19273": "6 2026年12月24日 技術・研究開発 Stories パナソニックが描くフィジカルAIの未来—— モノづくり×AIで、ひと・現場の力を引き出し社会・産業を変えていく",
    "https://news.panasonic.com/jp/stories/19266": "5 2026年12月17日 企業・経営 Stories 変化を人と組織の力に――パナソニックグループのレジリエンスプログラム",
-   "https://news.panasonic.com/jp/press/jn261222-1": "5 2026年12月22日 製品・サービス プレスリリース マンション入居者専用の電動アシスト自転車シェアサービスの実証実験を開始",
-   "https://news.panasonic.com/jp/press/jn261221-1": "6 2026年12月21日 企業・経営 プレスリリース 小城市とパナソニックが連携協定を締結 食洗機を活用し家事シェアと子育て支援の推進に向けた実証実験を実施",
+   "https://news.panasonic.com/jp/press/jn261222-1": "4 2026年12月22日 製品・サービス プレスリリース マンション入居者専用の電動アシスト自転車シェアサービスの実証実験を開始",
+   "https://news.panasonic.com/jp/press/jn261221-1": "5 2026年12月21日 企業・経営 プレスリリース 小城市とパナソニックが連携協定を締結 食洗機を活用し家事シェアと子育て支援の推進に向けた実証実験を実施",
    "https://news.panasonic.com/jp/stories/19174": "「未来構想」で経営と組織を動かす――経営者が語るパナソニック流デザイン経営 企業・経営 / Stories",
    "https://news.panasonic.com/jp/stories/19179": "3 2026年11月24日 製品・サービス Stories 窓や壁がエネルギーを生み出す ガラス型ペロブスカイト太陽電池、本格量産への挑戦",
    "https://holdings.panasonic/jp/corporate/investors/presentations.html": "第2回 Panasonic Group Investor Day 2026 説明会",
@@ -18,11 +18,12 @@
    "https://news.panasonic.com/jp/press/jn261218-1": "1 2026年12月18日 製品・サービス プレスリリース 冷蔵庫の自動製氷用給水ポンプ部品における食品衛生法材質規格の不適合について",
    "https://news.panasonic.com/jp/press/jn261218-4": "2 2026年12月18日 製品・サービス プレスリリース 冷蔵庫の自動製氷機用給水ポンプ部品における食品衛生法材質規格の不適合について",
    "https://news.panasonic.com/jp/press/jn261215-1": "3 2026年12月15日 製品・サービス プレスリリース 電設資材・照明器具などの各製品群の価格改定について",
+   "https://news.panasonic.com/jp/topics/207001": "6 2026年12月8日 企業・経営 トピックス パナソニック HVAC & CCの3製品が、2026年度 省エネ大賞の「省エネルギーセンター会長賞」を受賞",
    "https://news.panasonic.com/jp/stories/19081": "2 2026年10月14日 企業・経営 Stories デバイスからシステムまで統合提案――パナソニック エナジーが描く成長戦略とAIインフラへの貢献",
    "https://news.panasonic.com/jp/press/jn261214-1": "5 2026年12月14日 企業・経営 プレスリリース パナソニック ホールディングス株式会社 役員・事業会社社長等の人事について",
    "https://news.panasonic.com/jp/press/jn261203-3": "6 2026年12月3日 企業・経営 プレスリリース パナソニック株式会社 人事異動のお知らせ"
   },
   "iframe": true,
-  "asof": "2027-01-01T18:44:06+08:00"
+  "asof": "2027-01-02T09:13:13+08:00"
  }
 }

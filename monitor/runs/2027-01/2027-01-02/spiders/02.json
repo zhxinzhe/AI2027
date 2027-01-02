@@ -1,0 +1,33 @@
+{
+ "id": "02",
+ "name": "潮州三环",
+ "scope": "news",
+ "sections": [
+  "https://www.cctc.cc/news_en.html",
+  "https://www.cctc.cc/"
+ ],
+ "issues": [
+  [
+   "https://www.cctc.cc/news_en.html",
+   "HTTP_404"
+  ],
+  [
+   "https://www.cctc.cc/",
+   "blocked_or_maintenance"
+  ],
+  [
+   "https://www.cctc.cc/news_en.html",
+   "HTTP_404"
+  ],
+  [
+   "https://www.cctc.cc/",
+   "blocked_or_maintenance"
+  ]
+ ],
+ "parsed": 0,
+ "candidates": 0,
+ "backlog": 0,
+ "pdf_links": 0,
+ "changes": [],
+ "items": []
+}

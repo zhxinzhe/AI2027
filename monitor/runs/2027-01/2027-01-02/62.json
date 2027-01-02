@@ -1,0 +1,23 @@
+{
+ "name": "三浦工業 Miura",
+ "pages": [
+  {
+   "section": "燃料电池产品",
+   "url": "https://www.miuraz.co.jp/product/thermoelectric/sofc.html",
+   "previous_success": null,
+   "reason": "blocked_or_maintenance",
+   "status": "failed"
+  },
+  {
+   "section": "新闻稿",
+   "url": "https://www.miuraz.co.jp/news/newsrelease/index.php",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "ニュースリリース｜新着情報｜三浦工業",
+   "changes": [],
+   "iframe": true,
+   "link_count": 30,
+   "status": "same"
+  }
+ ],
+ "signals": []
+}

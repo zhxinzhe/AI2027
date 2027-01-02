@@ -1,0 +1,95 @@
+{
+ "name": "Bloom Energy",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.bloomenergy.com/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Bloom Energy | Fast, Reliable, Scalable Onsite Power",
+   "changes": [],
+   "iframe": true,
+   "link_count": 15,
+   "status": "changed"
+  },
+  {
+   "section": "Newsroom",
+   "url": "https://www.bloomenergy.com/newsroom/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Newsroom | Press Releases, Articles, and Events - Bloom Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 28,
+   "status": "same"
+  },
+  {
+   "section": "Investors",
+   "url": "https://investor.bloomenergy.com/overview/default.aspx",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Bloom Energy - Investors",
+   "changes": [],
+   "iframe": true,
+   "link_count": 8,
+   "status": "same"
+  },
+  {
+   "section": "Technology",
+   "url": "https://www.bloomenergy.com/technology/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Technology - Bloom Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 4,
+   "status": "changed"
+  },
+  {
+   "section": "Events",
+   "url": "https://www.bloomenergy.com/events/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Events - Bloom Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 30,
+   "status": "same"
+  },
+  {
+   "section": "Data Centers",
+   "url": "https://www.bloomenergy.com/industries/data-center-power/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Reliable Data Center Power Solutions - Bloom Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 5,
+   "status": "same"
+  },
+  {
+   "section": "Reports",
+   "url": "https://www.bloomenergy.com/resources",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Bloom Energy Server Resources - Bloom Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 84,
+   "status": "same"
+  },
+  {
+   "section": "financials-and-filings/sec-filings/default.aspx",
+   "url": "https://investor.bloomenergy.com/financials-and-filings/sec-filings/default.aspx",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Bloom Energy - Financials & Filings - SEC Filings",
+   "changes": [],
+   "iframe": true,
+   "link_count": 7,
+   "status": "same"
+  }
+ ],
+ "signals": [
+  {
+   "url": "https://www.bloomenergy.com/",
+   "changes": []
+  },
+  {
+   "url": "https://www.bloomenergy.com/technology/",
+   "changes": []
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "id": "26",
+ "name": "Sunfire",
+ "scope": "news",
+ "sections": [
+  "https://sunfire.de/en/newsroom/",
+  "https://sunfire.de/en/products/sunfire-hylink-soec/"
+ ],
+ "issues": [],
+ "parsed": 2,
+ "candidates": 5,
+ "backlog": 0,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "830bbd6c9ff1",
+   "url": "https://sunfire.de/en/news/sunfire-secures-200-mw-electrolyzer-orders-in-spain/",
+   "event": "known",
+   "check": "parsed",
+   "title": "Sunfire Secures 200 MW Electrolyzer Orders in Spain",
+   "date": null,
+   "listed_at": "https://sunfire.de/en/newsroom/",
+   "kind": "article",
+   "attempt": "2027-01-02",
+   "body_sha": "d0d8e63e6283531fc2bb3567f102bac57df5b5b18d5e71f2174157b1830d6f79",
+   "files": [],
+   "topic": true,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "Sunfire Secures 200 MW Electrolyzer Orders in Spain",
+   "published": null,
+   "chars": 1693,
+   "related_match": true,
+   "values": [
+    "100 MW",
+    "10 MW",
+    "200 MW"
+   ]
+  },
+  {
+   "uid": "7d087a52fc8f",
+   "url": "https://sunfire.de/en/cases/e-co2-met-sunfires-soec-technology-for-total-energies-first-hydrogen-activity/",
+   "event": "known",
+   "check": "HTTP_404",
+   "title": "View case",
+   "date": null,
+   "listed_at": "https://sunfire.de/en/products/sunfire-hylink-soec/",
+   "kind": "article",
+   "attempt": "2027-01-02",
+   "backfill": false
+  },
+  {
+   "uid": "b80ac20cc61d",
+   "url": "https://sunfire.de/en/cases/grinhy3-0-validation-of-sunfires-soec-gen-3-technology-for-industrial-use/",
+   "event": "known",
+   "check": "HTTP_404",
+   "title": "View case",
+   "date": null,
+   "listed_at": "https://sunfire.de/en/products/sunfire-hylink-soec/",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-02"
+  },
+  {
+   "uid": "1f8f089fd105",
+   "url": "https://sunfire.de/en/news/nordic-ren-gas-announces-partnership-agreement-with-sunfire/",
+   "event": "known",
+   "check": "parsed",
+   "title": "Nordic Ren-Gas Announces Partnership Agreement with Sunfire",
+   "date": null,
+   "listed_at": "https://sunfire.de/en/newsroom/",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "d01da6dab08044929dea25172e15fdc0e1cc8a956a23f31745d562685cb03820",
+   "files": [],
+   "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "Nordic Ren-Gas Announces Partnership Agreement with Sunfire",
+   "published": null,
+   "chars": 2854,
+   "related_match": true,
+   "values": [
+    "50 MW"
+   ]
+  },
+  {
+   "uid": "09cc706cdfd2",
+   "url": "https://sunfire.de/en/cases/ramping-up-the-first-industrial-scale-green-hydrogen-plant/",
+   "event": "known",
+   "check": "pending",
+   "title": "View case",
+   "date": null,
+   "listed_at": "https://sunfire.de/en/products/sunfire-hylink-soec/",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-01"
+  }
+ ]
+}

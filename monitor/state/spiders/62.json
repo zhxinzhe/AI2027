@@ -183,28 +183,76 @@
    "date": "2026-03-24",
    "listed_at": "https://www.miuraz.co.jp/news/newsrelease/index_2.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "新着情報",
+   "published": null,
+   "body_sha": "52c4e79dad3de1e4cb5cc503a072973a90a05184fcef8f15e9ec9c3cae3d4a02",
+   "chars": 1472,
+   "files": [
+    "https://www.miuraz.co.jp/news/2026/03/28331e47d5efbe5ef0529f2f038f34f8e39d40d5.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.miuraz.co.jp/news/newsrelease/2026/1907.php": {
    "title": "2026/01/19 ニュースリリース 学校給食向け真空冷却機「CMJ-20QRC」新発売",
    "date": "2026-01-19",
    "listed_at": "https://www.miuraz.co.jp/news/newsrelease/index_2.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "新着情報",
+   "published": null,
+   "body_sha": "23ebaadde6c33dcb809642e6532caa320039939a157378c23ec54cf5adcb31e2",
+   "chars": 998,
+   "files": [
+    "https://www.miuraz.co.jp/news/2026/01/35370c12ff287403c997b07c886d871178460fd3.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.miuraz.co.jp/news/newsrelease/2025/1883.php": {
    "title": "2025/10/28 ニュースリリース 水銀フリー「UV-LED水殺菌装置」 業界最大処理水量25㎥/hを実現",
    "date": "2025-10-28",
    "listed_at": "https://www.miuraz.co.jp/news/newsrelease/index_2.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "新着情報",
+   "published": null,
+   "body_sha": "b820e887fed7c7754ef1d111f083692dca37f70a423a6a40d235bebab352ab8d",
+   "chars": 1670,
+   "files": [
+    "https://www.miuraz.co.jp/news/2025/10/988aff1cc645742e834cf5cdf86dcbb561a566f0.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.miuraz.co.jp/news/newsrelease/2025/1879.php": {
    "title": "2025/10/11 ニュースリリース サントリー天然水 南アルプス白州工場及びサントリー白州蒸溜所へのグリーン水素導入に向けた日本最大のP2Gシステムによるエネルギー需要転換実証を開始",
    "date": "2025-10-11",
    "listed_at": "https://www.miuraz.co.jp/news/newsrelease/index_2.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "新着情報",
+   "published": null,
+   "body_sha": "603d0d196628b851fe9aa4cfacdd295d2ed2ffdd5835ff5c3f679887b6ba70ae",
+   "chars": 1765,
+   "files": [
+    "https://www.miuraz.co.jp/news/2025/10/news1879.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.miuraz.co.jp/news/newsrelease/2025/1875.php": {
    "title": "2025/10/07 ニュースリリース 愛媛県今治市における地域産業と観光業による水素サプライチェーン構築及び付加価値創出に関する調査を開始します [環境省事業に採択されました]",

@@ -179,28 +179,70 @@
    "date": null,
    "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "ニュースリリース",
+   "published": null,
+   "body_sha": "fdc1bc04362feda5a618232c6d4fe536bed13b3b6ae2e740215c6878359cb14b",
+   "chars": 1051,
+   "files": [
+    "https://www.global.toshiba/content/dam/toshiba/jp/technology/corporate/review/2026/06/f03.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.global.toshiba/jp/news/digitalsolution/2026/12/news-20261207-01.html": {
    "title": "人材育成ソリューション「Generalist®/CM」に「AIスキルマップ」機能を追加 ～AIがスキルマップ作成を支援し、スキルベース人材育成の立ち上げを加速～",
    "date": null,
    "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "ニュースリリース",
+   "published": null,
+   "body_sha": "251f569e7086e674b91b29c225be48c30859d9e732bae7a9d6ef71087a8d085e",
+   "chars": 2968,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.global.toshiba/jp/news/energy/2026/12/news-20261207-01.html": {
    "title": "エアバスと将来の水素航空機に向けた超電導技術の協力拡大に関する覚書を締結",
    "date": null,
    "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "ニュースリリース",
+   "published": null,
+   "body_sha": "9ca0914008b56e636fe38b3fc868eb48adac8f87a5d4e8f037002b9077a76e62",
+   "chars": 1198,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.global.toshiba/jp/news/digitalsolution/2026/12/news-20261204-01.html": {
    "title": "納品伝票のデジタル授受による物流現場の効率化に向け、実証参加企業を募集 ～デジタル帳票の真正性と受け渡しの証跡を記録する仕組みの有効性を検証～",
    "date": null,
    "listed_at": "https://www.global.toshiba/jp/news/corporate.html",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "ニュースリリース",
+   "published": null,
+   "body_sha": "7b3e40f51068a7fd5062754b66c77e6b5c2f3fac1c925f75a7e0c8bf54e0f73c",
+   "chars": 2394,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.global.toshiba/jp/news/infrastructure/2026/12/news-20261202-01.html": {
    "title": "「第40回 電波技術協会賞」を受賞",

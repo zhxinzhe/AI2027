@@ -107,21 +107,51 @@
    "date": "2025-07-09",
    "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "当社委託先における不正アクセス発生および情報漏洩の可能性について",
+   "published": "2025-07-09",
+   "body_sha": "66875dbc46cf43e31d19564e48343d068e0fc603a8755525f9294dfe7f0b6567",
+   "chars": 1318,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.kyocera.co.jp/newsroom/information/2025/002714.html": {
    "title": "当社を騙る不審な勧誘電話にご注意ください",
    "date": "2025-04-10",
    "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "当社を騙る不審な勧誘電話にご注意ください",
+   "published": "2025-04-10",
+   "body_sha": "a8886be57f9fdcd14a6d1d40d71352fcf5f7e4f88c6e77f32a5bafa34b3294d5",
+   "chars": 421,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.kyocera.co.jp/newsroom/information/2025/001740.html": {
    "title": "当社公式アカウントになりすました、SNSアカウントにご注意ください（2025年1月16日更新）",
    "date": "2025-01-16",
    "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "当社公式アカウントになりすました、SNSアカウントにご注意ください（2025年1月16日更新）",
+   "published": "2025-01-16",
+   "body_sha": "030bb9b970ab3799f3116467043afa67ce545bf4e65858e04dd15493a1b00063",
+   "chars": 1878,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.kyocera.co.jp/newsroom/topics/2026/003101.html": {
    "title": "トピックス 2026年12月25日 京セラ社員 清水 大智が「京都市スポーツ賞」を受賞",
@@ -196,7 +226,17 @@
    "date": null,
    "listed_at": "https://www.kyocera.co.jp/newsroom/index.html",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "住宅向けソーラー発電システム用パワーコンディショナ「エコノライン® 550」の使用中止および回収のお願い",
+   "published": "2024-09-26",
+   "body_sha": "4ee2c896aaa8eeb1c72f38b520aca90b188bdf050231c41df464ad0bf161f2c9",
+   "chars": 987,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   }
  }
 }

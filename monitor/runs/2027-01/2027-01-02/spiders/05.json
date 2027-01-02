@@ -1,0 +1,29 @@
+{
+ "id": "05",
+ "name": "宁波索福人",
+ "scope": "news",
+ "sections": [
+  "https://www.sofc.com.cn",
+  "https://www.sofc.com.cn/fzlc"
+ ],
+ "issues": [
+  [
+   "https://www.sofc.com.cn",
+   "ConnectTimeout"
+  ],
+  [
+   "https://www.sofc.com.cn/fzlc",
+   "ConnectTimeout"
+  ],
+  [
+   "https://www.sofc.com.cn/fzlc",
+   "sparse_or_dynamic"
+  ]
+ ],
+ "parsed": 0,
+ "candidates": 0,
+ "backlog": 0,
+ "pdf_links": 0,
+ "changes": [],
+ "items": []
+}

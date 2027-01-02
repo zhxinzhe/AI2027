@@ -245,28 +245,73 @@
    "date": "2026-09-11",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Bloom Energy Hits the Road with ESPN College Football Campus Tour to Bring the Power Conversation to Communities Nationwide",
+   "published": "2026-09-11",
+   "body_sha": "46d3915b02e17e836393812b5aa78d577fd13e114832503453e0990afc097218",
+   "chars": 5629,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.bloomenergy.com/news/newsweek-names-bloom-energy-to-worlds-most-trustworthy-companies-list-in-2026/": {
    "title": "Newsweek Names Bloom Energy to World’s Most Trustworthy Companies List in 2026",
    "date": "2026-09-10",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Newsweek Names Bloom Energy to World’s Most Trustworthy Companies List in 2026",
+   "published": "2026-09-10",
+   "body_sha": "53d326b2b0fe5c100cd2c3e3d723d0b2d9ddb5455ddc3a203c6cf0589fe9dd97",
+   "chars": 2264,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.bloomenergy.com/news/oracle-and-bloom-energy-announce-400000-in-support-for-roadrunner-food-bank-to-expand-food-access-in-santa-teresa-and-sunland-park/": {
    "title": "Oracle and Bloom Energy Announce $400,000 in Support for Roadrunner Food Bank to Expand Food Access in Santa Teresa and Sunland Park",
    "date": "2026-09-03",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Oracle and Bloom Energy Announce $400,000 in Support for Roadrunner Food Bank to Expand Food Access in Santa Teresa and Sunland Park",
+   "published": "2026-09-03",
+   "body_sha": "40511f78c62da2005fe09a874d86c6aa815522a3bedd84ec87433c4b4d05bad4",
+   "chars": 6092,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "21%",
+    "25%"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.bloomenergy.com/news/bloom-energy-introduces-power-connect/": {
    "title": "Bloom Energy Introduces Power Connect, Cutting Onsite Power Installation Time by Over 40%",
    "date": "2026-08-19",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Bloom Energy Introduces Power Connect, Cutting Onsite Power Installation Time by Over 40%",
+   "published": "2026-08-19",
+   "body_sha": "42879d78082dd7f82b9e85e66934c28c37e406fa70755169a16a113d66b46777",
+   "chars": 4958,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "40%"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.bloomenergy.com/news/bloom-energy-continues-to-set-the-standard-for-ai-onsite-power-with-expanded-mitac-partnership/": {
    "title": "Bloom Energy Continues to Set the Standard for AI Onsite Power with Expanded MiTAC Partnership",
@@ -318,14 +363,16 @@
    "date": "2026-09-01",
    "listed_at": "https://www.bloomenergy.com/feed/",
    "kind": "feed",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02"
   },
   "https://www.bloomenergy.com/blog/grid-prices-are-rising-and-reliability-is-falling-for-power-intensive-industries-theres-a-better-way/": {
    "title": "Grid Prices Are Rising and Reliability Is Falling. For Power-Intensive Industries, There’s a Better Way",
    "date": "2026-08-27",
    "listed_at": "https://www.bloomenergy.com/feed/",
    "kind": "feed",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02"
   },
   "https://www.bloomenergy.com/blog/why-data-centers-are-turning-to-onsite-power/": {
    "title": "Why data centers are turning to onsite power",

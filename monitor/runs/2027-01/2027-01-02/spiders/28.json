@@ -1,0 +1,30 @@
+{
+ "id": "28",
+ "name": "Bosch",
+ "scope": "news",
+ "sections": [
+  "https://www.bosch-presse.de/pressportal/de/en/news/",
+  "https://www.bosch-presse.de/pressportal/de/en/overview/pressemeldungen.html",
+  "https://www.bosch-presse.de/pressportal/de/en/news/energy-and-building-technology/"
+ ],
+ "issues": [
+  [
+   "https://www.bosch-presse.de/pressportal/de/en/news/",
+   "robots_redirect"
+  ],
+  [
+   "https://www.bosch-presse.de/pressportal/de/en/overview/pressemeldungen.html",
+   "robots_redirect"
+  ],
+  [
+   "https://www.bosch-presse.de/pressportal/de/en/news/energy-and-building-technology/",
+   "robots_redirect"
+  ]
+ ],
+ "parsed": 0,
+ "candidates": 0,
+ "backlog": 0,
+ "pdf_links": 0,
+ "changes": [],
+ "items": []
+}

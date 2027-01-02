@@ -1,0 +1,115 @@
+{
+ "id": "55",
+ "name": "Niterra",
+ "scope": "news",
+ "sections": [
+  "https://www.niterragroup.com/news/",
+  "https://www.niterragroup.com/ir/news/"
+ ],
+ "issues": [
+  [
+   "https://www.niterragroup.com/ir/news/",
+   "iframe_or_dynamic"
+  ]
+ ],
+ "parsed": 3,
+ "candidates": 3,
+ "backlog": 0,
+ "pdf_links": 3,
+ "changes": [],
+ "items": [
+  {
+   "uid": "9face6a9c807",
+   "url": "https://www.niterragroup.com/news/upload/fe8b6aa506128195ba8954f9a8907499.pdf",
+   "event": "known",
+   "check": "parsed",
+   "title": "2026年11月09日 その他 【森村SOFCテクノロジー株式会社】韓国サムスン重工業とSOFC システムの開発および将来的な商業化に向けた協業に合意 ～2028 年の陸上・洋上データセンターおよび船舶向けシステム販売を目指す～ 3,899.8KB",
+   "date": "2026-11-09",
+   "listed_at": "https://www.niterragroup.com/news/",
+   "kind": "pdf",
+   "attempt": "2027-01-02",
+   "body_sha": "ff84f3c294ebf6f81c4f426d60d5cc7b10494a34c1f25aa4a3fdbf0feaebaaa8",
+   "topic": true,
+   "files": [
+    "https://www.niterragroup.com/news/upload/fe8b6aa506128195ba8954f9a8907499.pdf"
+   ],
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "pdf": {
+    "file_sha": "ff84f3c294ebf6f81c4f426d60d5cc7b10494a34c1f25aa4a3fdbf0feaebaaa8",
+    "pages": 3,
+    "hashes": [
+     "55b64cf18c448225f442d72e745031f3ac7cb21fb477470d0c387dc4803f38cc",
+     "b9900104c75ad38036b21774288b21e9121a90f22262caf7b7ee8bd55e4bcf62",
+     "1ce930c5ea96dafcaedc7e7fd62d1bb35e4c3ba37072b873d2c5a88cb2bafa33"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "uid": "44cd7f58fd5f",
+   "url": "https://www.niterragroup.com/news/upload/105f4b44588793c6e38ece88b56fb643.pdf",
+   "event": "known",
+   "check": "parsed",
+   "title": "2026年10月30日 企業情報 役員所管業務変更ならびに人事異動について 101.6KB",
+   "date": "2026-10-30",
+   "listed_at": "https://www.niterragroup.com/news/",
+   "kind": "pdf",
+   "attempt": "2027-01-02",
+   "body_sha": "9b0926573ee179095b2ad958b160a128a99829d1a24221cefb6e764d2610ce2e",
+   "topic": false,
+   "files": [
+    "https://www.niterragroup.com/news/upload/105f4b44588793c6e38ece88b56fb643.pdf"
+   ],
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "pdf": {
+    "file_sha": "9b0926573ee179095b2ad958b160a128a99829d1a24221cefb6e764d2610ce2e",
+    "pages": 1,
+    "hashes": [
+     "75bf26a35c4282f65b0ad56642687553227eaaf489a8065b11d4618ab7a19fc2"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   }
+  },
+  {
+   "uid": "7c0ebc046f5a",
+   "url": "https://www.niterragroup.com/news/upload/b44a72ad9802fd45156ce2aff96f6829.pdf",
+   "event": "known",
+   "check": "parsed",
+   "title": "2026年09月30日 企業情報 人事異動について 89.7KB",
+   "date": "2026-09-30",
+   "listed_at": "https://www.niterragroup.com/news/",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "cf1253d47c6b7163a528f0035063e3c4f1177793146e2c647b8dfceb8081977d",
+   "topic": false,
+   "files": [
+    "https://www.niterragroup.com/news/upload/b44a72ad9802fd45156ce2aff96f6829.pdf"
+   ],
+   "last_success": "2027-01-02",
+   "pdf": {
+    "file_sha": "cf1253d47c6b7163a528f0035063e3c4f1177793146e2c647b8dfceb8081977d",
+    "pages": 1,
+    "hashes": [
+     "e8301227f0224693933c3e75fa02f3dc3e29ad37dc13d9dbb046d02dd5d2c859"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   }
+  }
+ ]
+}

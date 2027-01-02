@@ -1,0 +1,46 @@
+{
+ "name": "京瓷",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.kyocera.co.jp/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "京セラ株式会社",
+   "changes": [],
+   "iframe": false,
+   "link_count": 28,
+   "status": "same"
+  },
+  {
+   "section": "一覧を見る",
+   "url": "https://www.kyocera.co.jp/newsroom/index.html",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "ニュースルーム | 京セラ",
+   "changes": [],
+   "iframe": false,
+   "link_count": 52,
+   "status": "same"
+  },
+  {
+   "section": "株主・投資家の 皆様へ",
+   "url": "https://www.kyocera.co.jp/ir/index.html",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "株主・投資家の皆様へ | 京セラ",
+   "changes": [],
+   "iframe": true,
+   "link_count": 68,
+   "status": "same"
+  },
+  {
+   "section": "電子公告",
+   "url": "https://www.kyocera.co.jp/ir/announcement.html",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "電子公告 | 株主・投資家の皆様へ | 京セラ",
+   "changes": [],
+   "iframe": false,
+   "link_count": 60,
+   "status": "same"
+  }
+ ],
+ "signals": []
+}

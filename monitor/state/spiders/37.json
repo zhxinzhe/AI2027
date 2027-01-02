@@ -143,28 +143,70 @@
    "date": null,
    "listed_at": "https://www.centrica.com",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "British Gas Business customers set for six weeks of half-price electricity this Spring",
+   "published": "2026-02-16",
+   "body_sha": "c4179048f5f44a8942259a1183b2f6b50821c3655d0c83db59fbad41aeed8e4d",
+   "chars": 3985,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.centrica.com/media-centre/news/2026/more-than-1-000-000-provided-to-households-this-winter-as-british-gas-energy-support-fund-remains-open/": {
    "title": "16 February 2026 More than £1m provided to households this winter Customers Cost of Living",
    "date": null,
    "listed_at": "https://www.centrica.com",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "More than £1m provided to households this winter",
+   "published": "2026-02-16",
+   "body_sha": "fdf450a003f4a566489cf0b750420ec06b1974c58418bf7734ffa84e4547ece1",
+   "chars": 6973,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.centrica.com/media-centre/news/2026/completion-of-cygnus-greater-markham-area-and-southern-north-sea-interests-sale/": {
    "title": "1 October 2026 Completion of Cygnus, Greater Markham Area and Southern North Sea interests sale Infrastructure",
    "date": null,
    "listed_at": "https://www.centrica.com/investors",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Completion of Cygnus, Greater Markham Area and Southern North Sea interests sale",
+   "published": "2026-10-01",
+   "body_sha": "60414bcadf95f700d227375f0637755454223952d9299d55b39a8c28cf8c3719",
+   "chars": 1706,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.centrica.com/media-centre/news/2026/interim-results-for-the-period-ended-30-june-2026/": {
    "title": "23 July 2026 Interim results for the period ended 30 June 2026",
    "date": null,
    "listed_at": "https://www.centrica.com/investors",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Interim results for the period ended 30 June 2026",
+   "published": "2026-07-23",
+   "body_sha": "308e0ec2c8bda869690af925a6217792c21ce6aa7b712e52c0c5bac9827fc622",
+   "chars": 8823,
+   "files": [
+    "https://www.centrica.com/media/5ynb1icj/centrica-plc-2026-interim-results-announcement.pdf"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.centrica.com/media-centre/news/2026/further-life-extensions-for-nuclear-power-stations/": {
    "title": "22 July 2026 Further life extensions for nuclear power stations Infrastructure",

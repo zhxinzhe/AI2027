@@ -5,13 +5,13 @@
    "date": "2026-12-28",
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
    "kind": "article",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "body_sha": "e5313d68a90a2635f42d50c7eff132574ecfe3d1b50d491b7cb002630b2c9c10",
    "files": [
     "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-Announces-Dates-for-Fourth-quarter-and-Full-year-2026-Earnings-Release-and-Webcast-2026.pdf"
    ],
    "topic": false,
-   "last_success": "2027-01-01",
+   "last_success": "2027-01-02",
    "backfill": false,
    "detail_title": "News Details",
    "published": null,
@@ -24,19 +24,19 @@
    "date": "2026-12-21",
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "News Details",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "6bce93b019204a57fd4fd642f6b2faeae606ee3c98ae8bba8c5298794252c4b4",
-   "chars": 3108,
    "files": [
     "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-Secures-Significant-Long-Term-Lifecycle-Services-Agreement-Supporting-NextDecades-Rio-Grande-LNG-Operations-2026.pdf"
    ],
    "topic": false,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "News Details",
+   "published": null,
+   "chars": 3108,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01",
-   "backfill": false
+   "values": []
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-advances-portfolio-transformation-35-billion-agreement-sell-subsea-surface-pressure": {
    "title": "Press Release December 13, 2026 Baker Hughes Advances Portfolio Transformation with $3.5 Billion Agreement to Sell…",
@@ -44,18 +44,18 @@
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "News Details",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "b89a8a621879b7acfc538f40893a701ae7ea509e7ba9f1e3acfada17bdd0e920",
-   "chars": 10838,
    "files": [
     "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-Advances-Portfolio-Transformation-with-3-5-Billion-Agreement-to-Sell-Subsea--Surface-Pressure-Systems-Business-to-Expro-2026.pdf"
    ],
    "topic": false,
+   "last_success": "2027-01-02",
+   "detail_title": "News Details",
+   "published": null,
+   "chars": 10838,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-supply-modular-scalable-lng-solution-lng-canada-phase-2-expansion": {
    "title": "Press Release November 30, 2026 Baker Hughes to Supply Modular, Scalable LNG Solution for LNG Canada Phase 2…",
@@ -63,18 +63,18 @@
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "News Details",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "cfee0cbbaa3f30cfbecbd9149e1bbc9b2d48d0d3cadf20e0b8e4363a1cdee211",
-   "chars": 2463,
    "files": [
     "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-to-Supply-Modular-Scalable-LNG-Solution-for-LNG-Canada-Phase-2-Expansion-Supporting-Global-Energy-Continuity-2026.pdf"
    ],
    "topic": false,
+   "last_success": "2027-01-02",
+   "detail_title": "News Details",
+   "published": null,
+   "chars": 2463,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://www.bakerhughes.com/company/news/inpex-awards-mcdermottbaker-hughes-consortium-contract-ichthys-lng-development": {
    "title": "Press Release November 19, 2026 INPEX Awards McDermott-Baker Hughes Consortium Contract for Ichthys LNG Development",

@@ -5,11 +5,11 @@
    "date": null,
    "listed_at": "https://sunfire.de/en/newsroom/",
    "kind": "article",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "body_sha": "d0d8e63e6283531fc2bb3567f102bac57df5b5b18d5e71f2174157b1830d6f79",
    "files": [],
    "topic": true,
-   "last_success": "2027-01-01",
+   "last_success": "2027-01-02",
    "backfill": false,
    "detail_title": "Sunfire Secures 200 MW Electrolyzer Orders in Spain",
    "published": null,
@@ -26,7 +26,7 @@
    "date": null,
    "listed_at": "https://sunfire.de/en/products/sunfire-hylink-soec/",
    "kind": "article",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "backfill": false
   },
   "https://sunfire.de/en/cases/grinhy3-0-validation-of-sunfires-soec-gen-3-technology-for-industrial-use/": {
@@ -35,7 +35,7 @@
    "listed_at": "https://sunfire.de/en/products/sunfire-hylink-soec/",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://sunfire.de/en/news/nordic-ren-gas-announces-partnership-agreement-with-sunfire/": {
    "title": "Nordic Ren-Gas Announces Partnership Agreement with Sunfire",
@@ -43,11 +43,11 @@
    "listed_at": "https://sunfire.de/en/newsroom/",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "body_sha": "d01da6dab08044929dea25172e15fdc0e1cc8a956a23f31745d562685cb03820",
    "files": [],
    "topic": true,
-   "last_success": "2027-01-01",
+   "last_success": "2027-01-02",
    "detail_title": "Nordic Ren-Gas Announces Partnership Agreement with Sunfire",
    "published": null,
    "chars": 2854,

@@ -1,0 +1,115 @@
+{
+ "name": "泛氢科技",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.phpowers.com/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "泛氢科技",
+   "changes": [
+    {
+     "url": "https://www.phpowers.com/gongsixinwen/359.html",
+     "title": "泛氢科技与华丰动力举行SOFC行业应用专题研讨会并签署投资合作协议 2026-03-01 11:40:58 699 近日，泛氢科技与华丰动力在上海举行“SOFC行业应用专题研讨会暨投资合作协议签约仪式”，双方围绕固体氧化物燃料电池（SO... MORE",
+     "kind": "retitled",
+     "relevant": true
+    },
+    {
+     "url": "https://www.phpowers.com/hangyezixun/test2.html",
+     "title": "【转载】托普索Topsoe：斩获南非绿氢850MW SOEC电解槽大单 2026-05-01 11:40:58 906 南非开发商 Hive Hydrogen 宣布，已选定丹麦电解槽制造商 Topsoe，为其位于南非的 Coega 绿色氢气... MORE",
+     "kind": "retitled",
+     "relevant": true
+    }
+   ],
+   "iframe": false,
+   "link_count": 11,
+   "status": "changed"
+  },
+  {
+   "section": "公司新闻",
+   "url": "https://www.phpowers.com/gongsixinwen.html",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "公司新闻-泛氢科技",
+   "changes": [
+    {
+     "url": "https://www.phpowers.com/gongsixinwen/359.html",
+     "title": "泛氢科技与华丰动力举行SOFC行业应用专题研讨会并签署投资合作协议 2026-03-01 11:40:58 699 近日，泛氢科技与华丰动力在上海举行“SOFC行业应用专题研讨会暨投资合作协议签约仪式”，双方围绕固体氧化物燃料电池（SO... MORE",
+     "kind": "retitled",
+     "relevant": true
+    }
+   ],
+   "iframe": false,
+   "link_count": 1,
+   "status": "changed"
+  },
+  {
+   "section": "SOFC发电系统",
+   "url": "https://www.phpowers.com/Genset.html",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "SOFC发电系统-泛氢科技",
+   "changes": [],
+   "iframe": false,
+   "link_count": 1,
+   "status": "same"
+  },
+  {
+   "section": "SOEC电解系统",
+   "url": "https://www.phpowers.com/SOECdianjiechi.html",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "SOEC电解系统-泛氢科技",
+   "changes": [],
+   "iframe": false,
+   "link_count": 1,
+   "status": "same"
+  },
+  {
+   "section": "电堆",
+   "url": "https://www.phpowers.com/chanpinxilie2.html",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "电堆-泛氢科技",
+   "changes": [],
+   "iframe": false,
+   "link_count": 1,
+   "status": "same"
+  },
+  {
+   "section": "单电池",
+   "url": "https://www.phpowers.com/chanpinxilie1.html",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "单电池-泛氢科技",
+   "changes": [],
+   "iframe": false,
+   "link_count": 1,
+   "status": "same"
+  }
+ ],
+ "signals": [
+  {
+   "url": "https://www.phpowers.com/",
+   "changes": [
+    {
+     "url": "https://www.phpowers.com/gongsixinwen/359.html",
+     "title": "泛氢科技与华丰动力举行SOFC行业应用专题研讨会并签署投资合作协议 2026-03-01 11:40:58 699 近日，泛氢科技与华丰动力在上海举行“SOFC行业应用专题研讨会暨投资合作协议签约仪式”，双方围绕固体氧化物燃料电池（SO... MORE",
+     "kind": "retitled",
+     "relevant": true
+    },
+    {
+     "url": "https://www.phpowers.com/hangyezixun/test2.html",
+     "title": "【转载】托普索Topsoe：斩获南非绿氢850MW SOEC电解槽大单 2026-05-01 11:40:58 906 南非开发商 Hive Hydrogen 宣布，已选定丹麦电解槽制造商 Topsoe，为其位于南非的 Coega 绿色氢气... MORE",
+     "kind": "retitled",
+     "relevant": true
+    }
+   ]
+  },
+  {
+   "url": "https://www.phpowers.com/gongsixinwen.html",
+   "changes": [
+    {
+     "url": "https://www.phpowers.com/gongsixinwen/359.html",
+     "title": "泛氢科技与华丰动力举行SOFC行业应用专题研讨会并签署投资合作协议 2026-03-01 11:40:58 699 近日，泛氢科技与华丰动力在上海举行“SOFC行业应用专题研讨会暨投资合作协议签约仪式”，双方围绕固体氧化物燃料电池（SO... MORE",
+     "kind": "retitled",
+     "relevant": true
+    }
+   ]
+  }
+ ]
+}

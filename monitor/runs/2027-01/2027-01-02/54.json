@@ -1,0 +1,87 @@
+{
+ "name": "Panasonic",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://news.panasonic.com/jp/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Panasonic Newsroom Japan : パナソニック ニュースルーム ジャパン",
+   "changes": [
+    {
+     "url": "https://news.panasonic.com/jp/press/jn261222-1",
+     "title": "4 2026年12月22日 製品・サービス プレスリリース マンション入居者専用の電動アシスト自転車シェアサービスの実証実験を開始",
+     "kind": "retitled",
+     "relevant": false
+    },
+    {
+     "url": "https://news.panasonic.com/jp/press/jn261221-1",
+     "title": "5 2026年12月21日 企業・経営 プレスリリース 小城市とパナソニックが連携協定を締結 食洗機を活用し家事シェアと子育て支援の推進に向けた実証実験を実施",
+     "kind": "retitled",
+     "relevant": false
+    },
+    {
+     "url": "https://news.panasonic.com/jp/topics/207001",
+     "title": "6 2026年12月8日 企業・経営 トピックス パナソニック HVAC & CCの3製品が、2026年度 省エネ大賞の「省エネルギーセンター会長賞」を受賞",
+     "kind": "added",
+     "relevant": false
+    }
+   ],
+   "iframe": true,
+   "link_count": 19,
+   "status": "changed"
+  },
+  {
+   "section": "IR関連リリース",
+   "url": "https://holdings.panasonic/jp/corporate/investors/relevant.html",
+   "previous_success": null,
+   "reason": "robots_HTTP_403",
+   "status": "failed"
+  },
+  {
+   "section": "IR資料室",
+   "url": "https://holdings.panasonic/jp/corporate/investors/library.html",
+   "previous_success": null,
+   "reason": "robots_HTTP_403",
+   "status": "failed"
+  },
+  {
+   "section": "技術・研究開発",
+   "url": "https://news.panasonic.com/jp/articles/search/category/tech-rd/recent",
+   "previous_success": null,
+   "reason": "iframe_or_dynamic",
+   "status": "failed"
+  },
+  {
+   "section": "企業・経営",
+   "url": "https://news.panasonic.com/jp/articles/search/category/company/recent",
+   "previous_success": null,
+   "reason": "iframe_or_dynamic",
+   "status": "failed"
+  }
+ ],
+ "signals": [
+  {
+   "url": "https://news.panasonic.com/jp/",
+   "changes": [
+    {
+     "url": "https://news.panasonic.com/jp/press/jn261222-1",
+     "title": "4 2026年12月22日 製品・サービス プレスリリース マンション入居者専用の電動アシスト自転車シェアサービスの実証実験を開始",
+     "kind": "retitled",
+     "relevant": false
+    },
+    {
+     "url": "https://news.panasonic.com/jp/press/jn261221-1",
+     "title": "5 2026年12月21日 企業・経営 プレスリリース 小城市とパナソニックが連携協定を締結 食洗機を活用し家事シェアと子育て支援の推進に向けた実証実験を実施",
+     "kind": "retitled",
+     "relevant": false
+    },
+    {
+     "url": "https://news.panasonic.com/jp/topics/207001",
+     "title": "6 2026年12月8日 企業・経営 トピックス パナソニック HVAC & CCの3製品が、2026年度 省エネ大賞の「省エネルギーセンター会長賞」を受賞",
+     "kind": "added",
+     "relevant": false
+    }
+   ]
+  }
+ ]
+}

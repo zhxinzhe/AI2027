@@ -187,28 +187,59 @@
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "A Tribute to Moxie",
+   "published": null,
+   "body_sha": "99f91cc2105d6bfec6ffa21b5965fa75e5560607bfeeff51cd36fa37011cb8f9",
+   "chars": 381,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.oxeonenergy.com/post/nasas-perseverance-mars-rover-extracts-first-oxygen-from-red-planet": {
    "title": "News NASA’s Perseverance Mars Rover Extracts First Oxygen from Red Planet NASA's Perseverance rover achieved another historic first on Mars using the MOXIE experiment—a toaster-sized instrument that successfull",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "NASA’s Perseverance Mars Rover Extracts First Oxygen from Red Planet",
+   "published": null,
+   "body_sha": "ffe455e557ae28201416fc9f3069ebe3207f3c4b6a9a79442a5dce2c9c3177bd",
+   "chars": 469,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.oxeonenergy.com/post/interplanetary-first-utah-companys-device-extracts-oxygen-on-mars": {
    "title": "News Interplanetary First!: Utah company’s device extracts oxygen on Mars NASA's MOXIE experiment achieved a historic first: extracting oxygen on another planet using Utah's OxEon Energy technology. The SOXE de",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects?562bf1c2_page=2",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Interplanetary First!: Utah company’s device extracts oxygen on Mars",
+   "published": null,
+   "body_sha": "e2e2de4085395b33a44df7ba10d12db7988b87b4c76123e8bc679ea792835629",
+   "chars": 936,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.oxeonenergy.com/post/utah-company-celebrates-major-achievement-on-mars": {
    "title": "News Utah Company Celebrates Major Achievement On Mars OxEon marks Earth Day with an eye on Mars after producing a critical component on the Perseverance rover. Read more",
    "date": null,
    "listed_at": "https://www.oxeonenergy.com/projects?562bf1c2_page=2",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02"
   },
   "https://www.oxeonenergy.com/post/perseverance-rover-has-successfully-landed-on-mars-and-sent-back-its-first-images": {
    "title": "News Perseverance rover has successfully landed on Mars and sent back its first images NASA's Perseverance rover successfully landed on Mars after a 292.5 million-mile journey, touching down flawlessly in Jezer",

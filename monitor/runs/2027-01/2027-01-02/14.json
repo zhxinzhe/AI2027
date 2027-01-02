@@ -1,0 +1,93 @@
+{
+ "name": "FuelCell Energy",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.fuelcellenergy.com/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "An Energy Platform Based on Fuel Cell Technology | FuelCell Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 18,
+   "status": "same"
+  },
+  {
+   "section": "Press & Media",
+   "url": "https://www.fuelcellenergy.com/coverage",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Coverage | Press and Media | FuelCell Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 17,
+   "status": "same"
+  },
+  {
+   "section": "Events",
+   "url": "https://www.fuelcellenergy.com/events",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Events | FuelCell Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 22,
+   "status": "same"
+  },
+  {
+   "section": "Investors",
+   "url": "https://investor.fce.com/Investors/default.aspx",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "FuelCell Energy, Inc. - Investors",
+   "changes": [],
+   "iframe": true,
+   "link_count": 9,
+   "status": "same"
+  },
+  {
+   "section": "Financial Information",
+   "url": "https://investor.fce.com/Financial-Information/default.aspx",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "FuelCell Energy, Inc. - Financial Information",
+   "changes": [],
+   "iframe": true,
+   "link_count": 1,
+   "status": "same"
+  },
+  {
+   "section": "Electrolysis",
+   "url": "https://www.fuelcellenergy.com/applications/solid-oxide-electrolysis",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Solid Oxide Electrolysis | FuelCell Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 4,
+   "status": "same"
+  },
+  {
+   "section": "Data Centers",
+   "url": "https://www.fuelcellenergy.com/industries/data-centers",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Fuel cells for data centers | FuelCell Energy",
+   "changes": [],
+   "iframe": true,
+   "link_count": 12,
+   "status": "same"
+  },
+  {
+   "section": "press-releases/default.aspx",
+   "url": "https://investor.fce.com/press-releases/default.aspx",
+   "previous_success": null,
+   "reason": "iframe_or_dynamic",
+   "status": "failed"
+  },
+  {
+   "section": "Financial-Information/Quarterly-Results/default.aspx",
+   "url": "https://investor.fce.com/Financial-Information/Quarterly-Results/default.aspx",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "FuelCell Energy, Inc. - Financial Information - Quarterly Results",
+   "changes": [],
+   "iframe": true,
+   "link_count": 2,
+   "status": "same"
+  }
+ ],
+ "signals": []
+}

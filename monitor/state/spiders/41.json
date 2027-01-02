@@ -5,35 +5,36 @@
    "date": "2026-12-18",
    "listed_at": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "두산퓨얼셀 | 기후에너지환경부 수소문 방방곡곡",
-   "published": "2026-12-18",
-   "chars": 0,
+   "attempt": "2027-01-02",
    "files": [],
-   "image_only": true,
    "topic": false,
    "body_sha": "30752e676446f294668a9588c51df2921f137f6aa8f4d41b902b079d6a0c4839",
    "last_success": "2027-01-01",
-   "backfill": false
+   "backfill": false,
+   "detail_title": "두산퓨얼셀 | 기후에너지환경부 수소문 방방곡곡",
+   "published": "2026-12-18",
+   "chars": 0,
+   "image_only": true,
+   "ocr_error": "external_link"
   },
   "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=202": {
    "title": "두산퓨얼셀, HyAxiom과 PAFC 연료전지 CSA 공급계약 체결",
    "date": "2026-12-14",
    "listed_at": "https://www.doosanfuelcell.com/kr/media-center/medi-0101/",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "두산퓨얼셀, HyAxiom과 PAFC 연료전지 CSA 공급계약 체결",
-   "published": "2026-12-14",
+   "attempt": "2027-01-02",
    "body_sha": "f6797e0ad97586037fadae32d9de526c39b5029871060d3d960bcae3c51a108c",
-   "chars": 274,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "두산퓨얼셀, HyAxiom과 PAFC 연료전지 CSA 공급계약 체결",
+   "published": "2026-12-14",
+   "chars": 274,
    "related_match": true,
    "values": [
     "9.41%"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://www.doosanfuelcell.com/kr/media-center/medi-0101_view/?id=199": {
    "title": "왜 AI 데이터센터는 연료전지(PAFC)를 선택했을까? 두산의 북미 연료전지(PAFC) 공급 확장",
@@ -307,28 +308,78 @@
    "date": "2025-03-26",
    "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "전자공고",
+   "published": null,
+   "chars": 0,
+   "files": [],
+   "image_only": true,
+   "topic": false,
+   "body_sha": "d89315c92be34788aa628db43de02d39174a3dc1ea973a38eb137c8d6a269362",
+   "ocr_error": "external_link"
   },
   "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=456": {
    "title": "제6기 사업보고서",
    "date": "2025-03-18",
    "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "전자공고",
+   "published": null,
+   "body_sha": "afa1dd03b9fd6f9e141e25db6f732c0b7400e0c912027efd91f843f438cdf50c",
+   "chars": 291,
+   "files": [
+    "https://www.doosanfuelcell.com/file/down/irnotice/ca9bcbac-f0ee-4dab-9914-e40bc435a4af",
+    "https://www.doosanfuelcell.com/file/down/irnotice/29420af6-05ad-44e2-a193-653a941bb3a2",
+    "https://www.doosanfuelcell.com/file/down/irnotice/0ec2f093-1411-4f84-866a-3eaa5bf03817",
+    "https://www.doosanfuelcell.com/file/down/irnotice/cf94b2ff-7af5-4dba-97c7-fad07f063cc2"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=455": {
    "title": "제6기 감사보고서",
    "date": "2025-03-14",
    "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "전자공고",
+   "published": null,
+   "body_sha": "b52d598f52484fe9de41ad67885cfd120d800ce113271113f33fe1051265aec2",
+   "chars": 197,
+   "files": [
+    "https://www.doosanfuelcell.com/file/down/irnotice/455702fb-4ee2-41df-b7b3-c21ec9c3eedf",
+    "https://www.doosanfuelcell.com/file/down/irnotice/af171fc8-4855-4c5d-accf-e97a34dc6a20"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.doosanfuelcell.com/kr/ir/inve-0501_view?id=454": {
    "title": "제6기 정기주주총회 의결권 대리행사 권유 (참고서류 및 위임장 교부)",
    "date": "2025-03-04",
    "listed_at": "https://www.doosanfuelcell.com/kr/ir/inve-0501/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "전자공고",
+   "published": null,
+   "body_sha": "01fd39f03866d6a61a346a9c6b2acc483bf810d90def55c0975bc91c0392dbaf",
+   "chars": 544,
+   "files": [
+    "https://www.doosanfuelcell.com/file/down/irnotice/bd07fc4e-5b7f-4304-a3bb-743938ce9980",
+    "https://www.doosanfuelcell.com/file/down/irnotice/079bebaa-6920-44d6-a5bd-51ce9fb133f6"
+   ],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   }
  }
 }

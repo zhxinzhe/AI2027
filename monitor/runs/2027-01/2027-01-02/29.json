@@ -1,0 +1,70 @@
+{
+ "name": "thyssenkrupp nucera",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.thyssenkrupp-nucera.com/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "thyssenkrupp nucera: thyssenkrupp nucera",
+   "changes": [],
+   "iframe": true,
+   "link_count": 16,
+   "status": "same"
+  },
+  {
+   "section": "News & Press Releases",
+   "url": "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "thyssenkrupp nucera: News & Press Releases",
+   "changes": [],
+   "iframe": true,
+   "link_count": 163,
+   "status": "same"
+  },
+  {
+   "section": "SOEC Test Facility",
+   "url": "https://www.thyssenkrupp-nucera.com/technologies/future-solutions/soec-test-facility",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "thyssenkrupp nucera: SOEC Test Facility",
+   "changes": [],
+   "iframe": true,
+   "link_count": 3,
+   "status": "same"
+  },
+  {
+   "section": "Publications & Media",
+   "url": "https://www.thyssenkrupp-nucera.com/newsroom/publications-media",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "thyssenkrupp nucera: Publications & Media",
+   "changes": [],
+   "iframe": true,
+   "link_count": 11,
+   "status": "same"
+  },
+  {
+   "section": "Events",
+   "url": "https://www.thyssenkrupp-nucera.com/newsroom/events",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "thyssenkrupp nucera: Events",
+   "changes": [],
+   "iframe": true,
+   "link_count": 8,
+   "status": "same"
+  },
+  {
+   "section": "Publications",
+   "url": "https://investors.thyssenkrupp-nucera.com/investors/publications",
+   "previous_success": null,
+   "reason": "iframe_or_dynamic",
+   "status": "failed"
+  },
+  {
+   "section": "Financial news",
+   "url": "https://investors.thyssenkrupp-nucera.com/investors/financial-news",
+   "previous_success": null,
+   "reason": "iframe_or_dynamic",
+   "status": "failed"
+  }
+ ],
+ "signals": []
+}

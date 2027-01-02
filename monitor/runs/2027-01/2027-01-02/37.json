@@ -1,0 +1,36 @@
+{
+ "name": "Centrica",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.centrica.com",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Centrica | Home",
+   "changes": [],
+   "iframe": true,
+   "link_count": 24,
+   "status": "same"
+  },
+  {
+   "section": "media-centre/news",
+   "url": "https://www.centrica.com/media-centre/news",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "News",
+   "changes": [],
+   "iframe": true,
+   "link_count": 7,
+   "status": "same"
+  },
+  {
+   "section": "investors",
+   "url": "https://www.centrica.com/investors",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Investors",
+   "changes": [],
+   "iframe": true,
+   "link_count": 13,
+   "status": "same"
+  }
+ ],
+ "signals": []
+}

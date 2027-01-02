@@ -70,7 +70,26 @@
    "date": "2023-11-03",
    "listed_at": "https://www.thermaxglobal.com/press-releases",
    "kind": "pdf",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "fa4eaa8941f1ecd1838ad1346e27f6a6d7c959943a9c807199772fd25a9b45ec",
+   "pdf": {
+    "file_sha": "fa4eaa8941f1ecd1838ad1346e27f6a6d7c959943a9c807199772fd25a9b45ec",
+    "pages": 2,
+    "hashes": [
+     "99605edb2af6fbf7b337cde6605437556546598496e3f7efa2589b42aec97fcb",
+     "3d0d2b3b3290c9e1599cc743274b7fcb03937e5163a5361c40b6fc20c367dd9f"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q2-FY-2023-24.pdf"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q3-FY2022-23_February-20232516%20%281%29.pdf": {
    "title": "Pune February 10, 2023 Thermax wins Rs. 251.7 crore order to renovate and modernise ESPs for an Indian public sector power company",
@@ -91,7 +110,26 @@
    "date": "2024-05-17",
    "listed_at": "https://www.thermaxglobal.com/press-releases",
    "kind": "pdf",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "6ccbb1329b6776e0d349ac7fbf4e6d2fbed7cfcefb9102b858bf53f1e4dd2adc",
+   "pdf": {
+    "file_sha": "6ccbb1329b6776e0d349ac7fbf4e6d2fbed7cfcefb9102b858bf53f1e4dd2adc",
+    "pages": 2,
+    "hashes": [
+     "cda04427ced2db8aa9b7e3da4637a823ad26d71b4c439fa0ca5ed8b434580943",
+     "781777fa245caa40810cd5e6fc2a3761598fe5ace5980816608e5df1f8678a79"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q4-and-Annual-Results-FY-2022-23_May-17-2023.pdf"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release_Thermax-subsidiary-First-Energy-Private-Limited-commissions-wind-solar-hybrid-captive-power-plant-in-Gujarat.pdf": {
    "title": "Pune June 22, 2023 Thermax subsidiary First Energy Private Limited commissions windsolar hybrid captive power plant in Gujarat",
@@ -112,14 +150,52 @@
    "date": "2024-07-12",
    "listed_at": "https://www.thermaxglobal.com/press-releases",
    "kind": "pdf",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "6b1fc8eac60c07960b3abd47599f8db782d29519cb034e35f8b2f8907e0b5a95",
+   "pdf": {
+    "file_sha": "6b1fc8eac60c07960b3abd47599f8db782d29519cb034e35f8b2f8907e0b5a95",
+    "pages": 2,
+    "hashes": [
+     "a822fdf287a7122fdbb3f84de10182fec325324b34851ff10ae126aada492f97",
+     "24cb5b30bba893226def0e036b304d7c295b4853d15b9032960344947bb8e521"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Roadshow-in-Raipur-July-12-2024.pdf"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q4-FY-2023-24.pdf": {
    "title": "Pune May 10, 2024 Thermax Group posts consistent quarterly and annual growth in revenue and net profit – FY ‘24",
    "date": "2024-05-10",
    "listed_at": "https://www.thermaxglobal.com/press-releases",
    "kind": "pdf",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "1efb7a1b8ef009d237e9e648c068da94a762f4b060e04a62e90734cf59f07abc",
+   "pdf": {
+    "file_sha": "1efb7a1b8ef009d237e9e648c068da94a762f4b060e04a62e90734cf59f07abc",
+    "pages": 2,
+    "hashes": [
+     "8dca4017083cc4e4011384d81da1f36b8984775986414a88db1f4d7d9ca1039a",
+     "f5b93a5b3aa08d9fc28fe3278b02c48223b7b376da165ba805d98e45d2079cf4"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q4-FY-2023-24.pdf"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.thermaxglobal.com/sites/default/files/2026-12/SEIntimationFSGEsigned_0.pdf": {
    "title": "",

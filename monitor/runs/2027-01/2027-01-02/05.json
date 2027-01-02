@@ -1,0 +1,20 @@
+{
+ "name": "宁波索福人",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.sofc.com.cn",
+   "previous_success": null,
+   "reason": "ConnectTimeout",
+   "status": "failed"
+  },
+  {
+   "section": "fzlc",
+   "url": "https://www.sofc.com.cn/fzlc",
+   "previous_success": null,
+   "reason": "ConnectTimeout",
+   "status": "failed"
+  }
+ ],
+ "signals": []
+}

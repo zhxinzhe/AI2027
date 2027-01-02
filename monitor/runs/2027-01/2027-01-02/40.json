@@ -1,0 +1,36 @@
+{
+ "name": "Inergio",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.inergio.com/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Reliable Off-grid Power for Remote Operations | INERGIO",
+   "changes": [],
+   "iframe": true,
+   "link_count": 7,
+   "status": "same"
+  },
+  {
+   "section": "Blog",
+   "url": "https://www.inergio.com/blog",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Off-grid Power Insights and Industry Knowledge | INERGIO",
+   "changes": [],
+   "iframe": true,
+   "link_count": 10,
+   "status": "same"
+  },
+  {
+   "section": "Product",
+   "url": "https://www.inergio.com/product",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "Propane Fuel Cell Generators 140W - 2.5kW | INERGIO",
+   "changes": [],
+   "iframe": true,
+   "link_count": 16,
+   "status": "same"
+  }
+ ],
+ "signals": []
+}

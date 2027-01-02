@@ -1,0 +1,66 @@
+{
+ "name": "稀陶能源",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.xtalenergy.com/",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "稀陶能源 -  SOFC 固体氧化物燃料电池 SOEC 固体氧化物电解池 全产业链零碳能源解决方案",
+   "changes": [],
+   "iframe": false,
+   "link_count": 25,
+   "status": "same"
+  },
+  {
+   "section": "SOFC发电系统",
+   "url": "https://www.xtalenergy.com/zh-cn/SOFC_System",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "稀陶能源 - SOFC发电系统 - 稀陶能源产品中心",
+   "changes": [],
+   "iframe": false,
+   "link_count": 24,
+   "status": "same"
+  },
+  {
+   "section": "SOC电堆",
+   "url": "https://www.xtalenergy.com/zh-cn/SOC_Stack",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "稀陶能源 - SOC电堆 - 稀陶能源产品中心",
+   "changes": [],
+   "iframe": false,
+   "link_count": 23,
+   "status": "same"
+  },
+  {
+   "section": "电池片",
+   "url": "https://www.xtalenergy.com/zh-cn/SOC_Cell",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "稀陶能源 - 电池片- 稀陶能源产品中心",
+   "changes": [],
+   "iframe": false,
+   "link_count": 23,
+   "status": "same"
+  },
+  {
+   "section": "电解制氢",
+   "url": "https://www.xtalenergy.com/zh-cn/hydrogen_production",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "稀陶能源 - 电解制氢 - 稀陶能源 -   全产业链零碳能源解决方案",
+   "changes": [],
+   "iframe": false,
+   "link_count": 23,
+   "status": "same"
+  },
+  {
+   "section": "稀陶技术",
+   "url": "https://www.xtalenergy.com/zh-cn/Technical",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "稀陶能源 - 稀陶技术 - SOC技术平台 - SOFC/SOEC高性能核心材料、电池、电堆及系统研发SOC技术平台- SOFC/SOEC高性能核心材料、电池、电堆及系统研发",
+   "changes": [],
+   "iframe": false,
+   "link_count": 25,
+   "status": "same"
+  }
+ ],
+ "signals": []
+}

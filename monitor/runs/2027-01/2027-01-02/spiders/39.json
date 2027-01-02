@@ -1,0 +1,20 @@
+{
+ "id": "39",
+ "name": "Plansee",
+ "scope": "news",
+ "sections": [
+  "https://www.plansee.com/en/"
+ ],
+ "issues": [
+  [
+   "https://www.plansee.com/en/",
+   "robots_HTTP_403"
+  ]
+ ],
+ "parsed": 0,
+ "candidates": 0,
+ "backlog": 0,
+ "pdf_links": 0,
+ "changes": [],
+ "items": []
+}

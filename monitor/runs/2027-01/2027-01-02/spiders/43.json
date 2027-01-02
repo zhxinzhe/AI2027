@@ -1,0 +1,33 @@
+{
+ "id": "43",
+ "name": "HnPower",
+ "scope": "news",
+ "sections": [
+  "https://www.hnpower.co.kr"
+ ],
+ "issues": [
+  [
+   "https://www.hnpower.co.kr",
+   "sparse_or_dynamic"
+  ]
+ ],
+ "parsed": 0,
+ "candidates": 1,
+ "backlog": 0,
+ "pdf_links": 0,
+ "changes": [],
+ "items": [
+  {
+   "uid": "732d2c385efc",
+   "url": "https://www.hnpower.co.kr/?kboard_content_redirect=4661",
+   "event": "known",
+   "check": "body_not_located",
+   "title": "제3자배정 신주발행 공고",
+   "date": null,
+   "listed_at": "https://www.hnpower.co.kr",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-02"
+  }
+ ]
+}

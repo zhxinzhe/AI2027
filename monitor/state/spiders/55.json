@@ -5,13 +5,13 @@
    "date": "2026-11-09",
    "listed_at": "https://www.niterragroup.com/news/",
    "kind": "pdf",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "body_sha": "ff84f3c294ebf6f81c4f426d60d5cc7b10494a34c1f25aa4a3fdbf0feaebaaa8",
    "topic": true,
    "files": [
     "https://www.niterragroup.com/news/upload/fe8b6aa506128195ba8954f9a8907499.pdf"
    ],
-   "last_success": "2027-01-01",
+   "last_success": "2027-01-02",
    "backfill": false,
    "pdf": {
     "file_sha": "ff84f3c294ebf6f81c4f426d60d5cc7b10494a34c1f25aa4a3fdbf0feaebaaa8",
@@ -36,13 +36,13 @@
    "date": "2026-10-30",
    "listed_at": "https://www.niterragroup.com/news/",
    "kind": "pdf",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "body_sha": "9b0926573ee179095b2ad958b160a128a99829d1a24221cefb6e764d2610ce2e",
    "topic": false,
    "files": [
     "https://www.niterragroup.com/news/upload/105f4b44588793c6e38ece88b56fb643.pdf"
    ],
-   "last_success": "2027-01-01",
+   "last_success": "2027-01-02",
    "backfill": false,
    "pdf": {
     "file_sha": "9b0926573ee179095b2ad958b160a128a99829d1a24221cefb6e764d2610ce2e",
@@ -62,13 +62,13 @@
    "listed_at": "https://www.niterragroup.com/news/",
    "kind": "pdf",
    "backfill": false,
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "body_sha": "cf1253d47c6b7163a528f0035063e3c4f1177793146e2c647b8dfceb8081977d",
    "topic": false,
    "files": [
     "https://www.niterragroup.com/news/upload/b44a72ad9802fd45156ce2aff96f6829.pdf"
    ],
-   "last_success": "2027-01-01",
+   "last_success": "2027-01-02",
    "pdf": {
     "file_sha": "cf1253d47c6b7163a528f0035063e3c4f1177793146e2c647b8dfceb8081977d",
     "pages": 1,

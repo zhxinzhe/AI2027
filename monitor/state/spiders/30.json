@@ -184,28 +184,88 @@
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "SolydEra and HnPower: Celebrating five years of successful cooperation – Press",
+   "published": null,
+   "body_sha": "f01efae75ccda873cf44ffc7671700b5147e1ef01d771b6e25bb490f76f55d61",
+   "chars": 3528,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "3kW",
+    "10kW"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.solydera.com/en/nautilus-and-solydera-achieve-milestone/": {
    "title": "Press Release NAUTILUS and Solydera achieve Milestone Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "NAUTILUS and SolydEra achieve Milestone with Successful Installation of 40 kW SOFC System in Finland",
+   "published": null,
+   "body_sha": "79c308ef5f66c31459592ebe64253fb14251afa615570a4d09b66955a60b6c94",
+   "chars": 3195,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "40 kW",
+    "7 kW",
+    "3kW",
+    "10.5 kW",
+    "4.5 kW",
+    "60kW",
+    "20°C",
+    "40°C",
+    "0%",
+    "100%",
+    "60%",
+    "84%",
+    "40kW",
+    "60 kW"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.solydera.com/en/acdc-rocking-the-world-of-green-tech/": {
    "title": "Press Release AC:DC rocks durability and performance of SEO green tech Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "AC:DC rocks durability and performance of SOE green tech",
+   "published": null,
+   "body_sha": "30f7730285810e2ca418075a9ec838b61310f172e78ea844a61cd5294d0833e3",
+   "chars": 3851,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "4.5 kW"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.solydera.com/en/solydera-joins-the-swiss-green-energy-hub/": {
    "title": "Press Release From Waste to Value - SolydEra joins the Swiss \"Green Energy Hub\" Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "From Waste to Value – SolydEra joins the Swiss “Green Energy Hub” – Press",
+   "published": null,
+   "body_sha": "cff090d6f483685de842d88aa9c987568d9c6698e1717a6494c7368872a3a990",
+   "chars": 3088,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.solydera.com/en/energy-globe-award-2023/": {
    "title": "Press Release The European SWITCH project, in which SolydEra is a Major partner, wins the Energy Globe Award 2023 for Italy Read more",

@@ -5,19 +5,19 @@
    "date": "2026-08-11",
    "listed_at": "https://reverion.com/news/",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "Reverion und Doosan Fuel Cell: Partnerschaft für großvolumige Brennstoffzellenlieferung",
-   "published": "2026-08-11",
+   "attempt": "2027-01-02",
    "body_sha": "097cd213e53dbbc229a98596297ab62b7ca3517dcaf9c9576958a9cf246b3fe7",
-   "chars": 904,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "Reverion und Doosan Fuel Cell: Partnerschaft für großvolumige Brennstoffzellenlieferung",
+   "published": "2026-08-11",
+   "chars": 904,
    "related_match": true,
    "values": [
     "74 %"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://reverion.com/reverion-schliesst-zweites-closing-der-series-b-ab-aviva-investors-rwe-generation-und-de-hoge-dennen-steigen-ein/": {
    "title": "Reverion vervollständigt Series B: Aviva Investors, RWE Generation und De Hoge Dennen steigen ein",
@@ -177,21 +177,53 @@
    "date": null,
    "listed_at": "https://reverion.com/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Reversible Kraftwerke von Reverion | Bis zu 80 % Effizienz",
+   "published": "2026-11-10",
+   "body_sha": "1ed159950ffe7f904c8ba6a5fef6d2c036c8706c33ee1a9d408f875a9b29c42c",
+   "chars": 4383,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "75 %"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://reverion.com/datenschutzerklaerung/": {
    "title": "Datenschutzerklärung",
    "date": null,
    "listed_at": "https://reverion.com/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Reverion Datenschutz | Personenbezogene Daten & DSGVO",
+   "published": null,
+   "body_sha": "d4f53af6f79e4e866ad70ff77d4c48fbfa75f9249e136726d6cd1226884ec8c5",
+   "chars": 6703,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://reverion.com/reverion-impressum/": {
    "title": "Impressum",
    "date": null,
    "listed_at": "https://reverion.com/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Reverion Impressum | Anbieterkennzeichnung gemäß § 5 TMG",
+   "published": null,
+   "body_sha": "c07e75367705b0f8e18ce852a721f15d70133a3d3c14d05d0e993d3abc7a3888",
+   "chars": 2328,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   }
  }
 }

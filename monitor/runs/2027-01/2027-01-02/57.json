@@ -1,0 +1,36 @@
+{
+ "name": "东芝",
+ "pages": [
+  {
+   "section": "首页或主入口",
+   "url": "https://www.global.toshiba/jp/news/corporate.html",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "ニュース | 東芝",
+   "changes": [],
+   "iframe": true,
+   "link_count": 34,
+   "status": "same"
+  },
+  {
+   "section": "トピックス・お知らせ一覧 トピックス・お知らせ一覧",
+   "url": "https://www.global.toshiba/jp/news/corporate/other-announcements.html",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "トピックス・お知らせ | ニュース | 東芝",
+   "changes": [],
+   "iframe": true,
+   "link_count": 23,
+   "status": "same"
+  },
+  {
+   "section": "研究開発・技術",
+   "url": "https://www.global.toshiba/jp/technology/corporate.html",
+   "previous_success": "2027-01-01T18:44:06+08:00",
+   "title": "研究開発・技術 | 東芝",
+   "changes": [],
+   "iframe": true,
+   "link_count": 23,
+   "status": "same"
+  }
+ ],
+ "signals": []
+}
