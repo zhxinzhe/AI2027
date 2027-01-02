@@ -174,5 +174,7 @@ def main():
             if x['check']=='parsed':dup[x['digest']].append([name,x['url']])
     scan.write(BASE/'index.json',dict(day=DAY,sources=rows,duplicates=[v for v in dup.values() if len(v)>1]))
     (BASE/'health.md').write_text('\n'.join(lines)+'\n')
+    import review_queue
+    review_queue.publish(BASE, DAY, rows, False)
     print('Sources',len(rows),'with parsed details',sum(bool(r['parsed']) for r in rows))
 if __name__=='__main__':main()

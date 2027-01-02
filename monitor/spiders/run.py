@@ -319,4 +319,6 @@ if __name__=='__main__':
     scan.write(BASE/'spiders'/'index.json',dict(date=DAY,companies=rows))
     print('Profiles',len(rows),'lists',sum(bool(r.get('candidates')) for r in rows),
           'detail sources',sum(bool(r.get('parsed')) for r in rows),'errors',sum('error' in r for r in rows))
+    import review_queue
+    review_queue.publish(BASE, DAY, rows, True)
     v4.report(ROOT,BASE,DAY,rows,v4.filings(Client,reason,DAY))
