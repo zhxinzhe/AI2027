@@ -109,7 +109,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Pressure- or flow-activated direct electric shift control",
    "published": null,
@@ -129,7 +129,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Pressure- or flow-activated direct electric shift control",
    "published": null,
@@ -149,8 +149,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Cockpit integration platform",
    "published": null,
    "review_tags": [],
@@ -158,7 +158,7 @@
    "values": [],
    "topic": false,
    "digest": "a0f3e3ce775e1cbd8739ea113d362429870d72e607066a2c9ddae9d9f553de0b",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bosch-mobility.com/en/solutions/infotainment/cockpit-integration-platform-cv/": {
    "title": "Cockpit integration platform for commercial vehicles",
@@ -167,8 +167,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Cockpit integration platform for commercial vehicles",
    "published": null,
    "review_tags": [],
@@ -176,7 +176,7 @@
    "values": [],
    "topic": false,
    "digest": "f86105c4c835d9f1fc59aeef08aaa0194db00c27868d1b16f2abe02566f0795f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bosch-mobility.com/en/solutions/infotainment/infotainment-systems-coach/": {
    "title": "Infotainment systems (Coach)",
@@ -185,8 +185,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Coach infotainment systems",
    "published": null,
    "review_tags": [],
@@ -194,7 +194,7 @@
    "values": [],
    "topic": false,
    "digest": "d0cbba1d705192bc3373a94ddef3bb4e591c10375c9328d945bcbe19de849731",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bosch-mobility.com/en/solutions/sensors/pressure-tube-sensor/": {
    "title": "Pressure tube sensor",
@@ -203,8 +203,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Pressure tube sensor",
    "published": null,
    "review_tags": [],
@@ -214,7 +214,7 @@
    ],
    "topic": false,
    "digest": "a438d157121726a8a820782b4398fed2370fde798170bfc8d6d2100f49405d11",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bosch-mobility.com/en/solutions/sensors/pressure-based-air-flow-meter/": {
    "title": "Pressure-based air-flow meter",
@@ -270,8 +270,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "7b999941c10304fd091d3f9a5315275ee2288dd411335068cf149b939dd7630d",

@@ -48,76 +48,23 @@
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://www.aisin.com/en/news/uploads/20261204_1610_en.pdf",
-   "title": "Dec. 4, 2026 IR Notice Concerning the Status of Stock Repurchases",
-   "source": "https://www.aisin.com/en/news/",
-   "date": "2026-12-04",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "pdf": {
-    "file_sha": "d8d137185212b93d4551b27db964612e7bde76d4070bb9933305edc0661f346c",
-    "pages": 2,
-    "hashes": [
-     "6de614b1cc7e883437238b29bd724299f880c0d2863770cf7a5ac2e0d910f50e",
-     "2545197dc8c10b66be0ce9c194e0be0ebeb3555fd324fe015fd9a6150e0dbe8b"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "9.0%"
-   ],
-   "topic": false,
-   "digest": "682a47e0546eb3e76346183344f0ac5653ddf69f05ce9c88212d0eec174b510e",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.aisin.com/en/news/uploads/20261105_1610_en.pdf",
-   "title": "Nov. 5, 2026 IR Notice Concerning the Status of Stock Repurchases",
-   "source": "https://www.aisin.com/en/news/",
-   "date": "2026-11-05",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "pdf": {
-    "file_sha": "49018b6c886260ab1c3a368e1e9830baa87ef0c59c69a3843126c9df46ecddaa",
-    "pages": 2,
-    "hashes": [
-     "3663fa07f54ac904de32dcc476bcc202ccc81aa671af3384d7188f141e47d69a",
-     "5c87429e5a913084c9b48a9bfd98efa4d18b33c940d45e72552c856dbf3eed16"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "9.0%"
-   ],
-   "topic": false,
-   "digest": "1853b115bd21d35dd656d655ccc341644e2541f7d3490d6de380917d7310ab5c",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.aisin.com/en/news/2026/010734.html",
    "title": "Oct. 28, 2026 News Release Six Companies Launch Joint R&D to Build a Quantum-Computing-Based Materials Development Platform",
    "source": "https://www.aisin.com/en/news/",
    "date": "2026-10-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": "2026-10-28",
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f94fad30cd1dc3e3c59c3938421ea30e0151346840cf76c476d97efbd636fe8b",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.aisin.com/en/news/2026/010732.html",
@@ -126,8 +73,17 @@
    "date": "2026-10-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": "2026-10-27",
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0643eb661928986b2fbed41e158cfff9bbe6fd3dea745aefd1f7c9576e213e82",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.aisin.com/en/news/uploads/20261006_1610_en.pdf",
@@ -614,6 +570,68 @@
    "topic": false,
    "digest": "2a14465718b81b8f5da1eb76cc88c960d9db00c9a50373fa7a68533cdb574fe7",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.aisin.com/en/news/uploads/20261204_1610_en.pdf",
+   "title": "Dec. 4, 2026 IR Notice Concerning the Status of Stock Repurchases",
+   "source": "https://www.aisin.com/en/news/",
+   "date": "2026-12-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "d8d137185212b93d4551b27db964612e7bde76d4070bb9933305edc0661f346c",
+    "pages": 2,
+    "hashes": [
+     "6de614b1cc7e883437238b29bd724299f880c0d2863770cf7a5ac2e0d910f50e",
+     "2545197dc8c10b66be0ce9c194e0be0ebeb3555fd324fe015fd9a6150e0dbe8b"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "9.0%"
+   ],
+   "topic": false,
+   "digest": "682a47e0546eb3e76346183344f0ac5653ddf69f05ce9c88212d0eec174b510e",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.aisin.com/en/news/uploads/20261105_1610_en.pdf",
+   "title": "Nov. 5, 2026 IR Notice Concerning the Status of Stock Repurchases",
+   "source": "https://www.aisin.com/en/news/",
+   "date": "2026-11-05",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "49018b6c886260ab1c3a368e1e9830baa87ef0c59c69a3843126c9df46ecddaa",
+    "pages": 2,
+    "hashes": [
+     "3663fa07f54ac904de32dcc476bcc202ccc81aa671af3384d7188f141e47d69a",
+     "5c87429e5a913084c9b48a9bfd98efa4d18b33c940d45e72552c856dbf3eed16"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "9.0%"
+   ],
+   "topic": false,
+   "digest": "1853b115bd21d35dd656d655ccc341644e2541f7d3490d6de380917d7310ab5c",
+   "last_success": "2027-01-02"
   }
  ]
 }

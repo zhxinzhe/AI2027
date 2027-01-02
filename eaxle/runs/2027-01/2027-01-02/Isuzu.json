@@ -5,10 +5,11 @@
  "topic_pages": 0,
  "sections": 1,
  "candidates": 21,
- "parsed": 8,
+ "parsed": 7,
  "issues": [],
  "checks": {
-  "parsed": 8,
+  "parsed": 7,
+  "oversize": 1,
   "pending": 18
  },
  "day": "2027-01-02",
@@ -49,8 +50,19 @@
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20210712_01.pdf",
-   "title": "洗車時の注意事項について [PDF:406.2 KB]",
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20190726_01.pdf",
+   "title": "CNG車ガス容器くず化マニュアル [PDF:6.6 MB]",
+   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "oversize",
+   "event": "known",
+   "reference": false,
+   "attempt": "2027-01-02"
+  },
+  {
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20181115_01.pdf",
+   "title": "「トラックのシャシ（部品）、バスの床下（部品）の防錆メンテナンス実施」のお願い （改定版） [PDF:1.4 MB]",
    "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
    "date": null,
    "first": "2027-01-01",
@@ -59,11 +71,29 @@
    "reference": false,
    "attempt": "2027-01-02",
    "pdf": {
-    "file_sha": "a54941db0f9e6278aab939370d526f24489a6f794943a1024d5a9ac7cb6d4e6a",
-    "pages": 2,
+    "file_sha": "7fcdd00b94f5a362dcea57c5ce65bc40c78594f32ae4bae3388db44eeec3a5d9",
+    "pages": 20,
     "hashes": [
-     "1b9ee69dabc453504c7ffc97ce889a832aaeaf7bdc3def35f3e4f9206f42e750",
-     "074f2a16626db54af3fee40d5a4fb3d13d2fb6313e732189a477101357756c3c"
+     "b2062b9eba9b7bbe68283293f1c2c730e352d4dbff4db2e06f87b42a4949da1e",
+     "7b0a6ebfdc82f29dd3d87086f166df51e8fc032779cb75abc52a59d044845178",
+     "84a38715208c92d7bf574ac4e70167d44ddfc4438dec8a29c8836a59e7f594d4",
+     "70ff7043e697cd90689c7b889a528e80d0ba947686eda0ab404e337c14cc9059",
+     "bd3849e3b7d83828344b032e7dc4d454197b51a9386cbf649b8353688e0bcdcc",
+     "9d2fd42598998ad1925fc42ac765e26dd601089b5d677ba286f97f2f483b84f5",
+     "d565607663b418d7e1d27c20d9a12bc2cd274f5cde242b06e23cb7165cb0b725",
+     "3266194726c80f167e053b9b5b9fcead18881f72c5406b80581bb7a9f3184256",
+     "e59bf388bdc373fef8c9ce64b20a9f70d9f7f93525e91ce9c5b0173860f62bea",
+     "06cb85a24c7659cb3cd4049fef507b6f8a92cc4c92a7e5af7566bf37581da309",
+     "00a24ed3ab4dc38b700736f6c5108e9e5c315659b7030783e204e98b9e292742",
+     "e688043df234ef8b6be10eba6d0d598f8c1260c8f41ab341cb2a68df50cfa036",
+     "5d0f92377710c52067cfec00ee783bf62ca454325094e5775ff8fddb8b82cdf4",
+     "1730d345e6e4fc2e8e8cf2ab212136ee66111a15fe50ccb375547642e6488ea2",
+     "b36987b39ec946bbf6cbaecab4ab716e731c49daa765459d24855a6d01ac9e71",
+     "c7a0fa7c2942af1b8687c513cfb5d53e741dbcaaa7ac8a3cdb277e64a31bb999",
+     "b1146bd0194211d6e00c9b6a36942487dfeec7cc5616496550fbe8ee841bcf33",
+     "f5c16ba5560d79ab6c9b311aeb21a5a717e287b5cf441660ad670f08323644dc",
+     "fd5b8e8e1545708a9065cf492b466762e0ead6075e0d794c4b4db178273c8803",
+     "387d5f8f25c9d5716dfe2394657cf7b16729262d36bc2713c0172df0a75238d1"
     ],
     "ocr": [],
     "unreadable": [],
@@ -74,12 +104,12 @@
    "models": [],
    "values": [],
    "topic": false,
-   "digest": "4bf3d4299769210c953ffa4335b23997b63d82cb6ff8dd042eaf99861381264c",
+   "digest": "c5357ebebd1db0cd37ebc36729752a6ab3113cde8158162778b38425ffc92663",
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20210226_01.pdf",
-   "title": "ブレーキロック機構搭載車(エアオイル複合式ブレーキ車)走行中にブレーキロック表示灯(赤)点灯時の取り扱いについて [PDF:580.7 KB]",
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20181108_01.pdf",
+   "title": "エンジン関連の日常点検について [PDF:238.1 KB]",
    "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
    "date": null,
    "first": "2027-01-01",
@@ -88,11 +118,11 @@
    "reference": false,
    "attempt": "2027-01-02",
    "pdf": {
-    "file_sha": "2fe2503e28bf57b76067cdc3239e410d51378d21950f301db3a7ae57585ee0ef",
+    "file_sha": "4d67bb64e8666cd14ec3c4947d6d586e080ae1ce78286f8daa142129fba3d885",
     "pages": 2,
     "hashes": [
-     "bff9b733b5d982666952c8704fe416ca0112b63301ac21f570a1cdee13994a0b",
-     "6d5e5744ee9059171662b2e5c4ad2fa9b5a2f6e3e83a3b6eff767fb13973ec77"
+     "8aa04bc6afe56f65e186ffcee1d04adc0cae4dc923e7b69dde90d749901ce774",
+     "efa48a4290f7373f08ab1c24d4762976907dc702e9212fe94f187ac19da3ad94"
     ],
     "ocr": [],
     "unreadable": [],
@@ -103,12 +133,12 @@
    "models": [],
    "values": [],
    "topic": false,
-   "digest": "78a4c23e21ca61c4366f73456ee099ca44d0f39336ff89bbe3389aaa00b25f77",
+   "digest": "8821a30280244bed217a284f2aa99953b74268c37ed0875c94827954fb0b4acc",
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20201001_01.pdf",
-   "title": "リコールステッカー貼付廃止のお知らせ [PDF:147.0 KB]",
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20180906_01.pdf",
+   "title": "被水・冠水した恐れのある車両の取扱いについて [PDF:329.3 KB]",
    "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
    "date": null,
    "first": "2027-01-01",
@@ -117,10 +147,10 @@
    "reference": false,
    "attempt": "2027-01-02",
    "pdf": {
-    "file_sha": "e327f44f2dda6d2266a6e69ea73f9cc4000158219545b0d704ac67770f53b170",
+    "file_sha": "98a6b3fdc4101247f35d07be401147ab2d8f2bdf2ce34d32f70ec680214d9ef7",
     "pages": 1,
     "hashes": [
-     "952ff0c0a510593d83c8ad4a78ba782131bdaa53fb97e6a80f8aad5ff2646b96"
+     "cc26158f91baf99e997d01a73f255bc28d7bc6e1a8aa164da1f96fe04beec070"
     ],
     "ocr": [],
     "unreadable": [],
@@ -131,12 +161,12 @@
    "models": [],
    "values": [],
    "topic": false,
-   "digest": "b18e56eb02574e7b7d486cbef15e24f7b9ca7320f3361d4a6655e597e882dd75",
+   "digest": "8f9fee4c9e69ab0799378b23d1d59e8255e9e983724854df6757867e80fb60e5",
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20200924_01.pdf",
-   "title": "長期間使用車の樹脂製グリップ使用上の注意について [PDF:1.5 MB]",
+   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20180903_01.pdf",
+   "title": "旧スプリアス規格に基づいて製造されたETC車載器について [PDF:311.7 KB]",
    "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
    "date": null,
    "first": "2027-01-01",
@@ -145,10 +175,10 @@
    "reference": false,
    "attempt": "2027-01-02",
    "pdf": {
-    "file_sha": "33d8832b09436b1149122be458f660627b23b9a0d618c3063976a927ff59cc06",
+    "file_sha": "2933d0788cfd4af30fde262e0ddec9e6049cb737809315aa50716e9ad11a570d",
     "pages": 1,
     "hashes": [
-     "beb65dc1921fa766aea0f9db886d32fb7c6f621f6f2f568703162bb372778ee6"
+     "89af5ef3d4c37ebf61db533c86502a18409076fd30be7def5dcb8faa21396496"
     ],
     "ocr": [],
     "unreadable": [],
@@ -159,74 +189,7 @@
    "models": [],
    "values": [],
    "topic": false,
-   "digest": "2a43e1e0b571ae628f047ee3dcd7c13848365d535834453c201ae71c03737f91",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.isuzu.co.jp/newsroom/assets/pdf/20200226_01.pdf",
-   "title": "アクスルシャフト/ファイナルドライブに過大な力を与えないために [PDF:443.5 KB]",
-   "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "parsed",
-   "event": "backfill",
-   "reference": false,
-   "attempt": "2027-01-02",
-   "pdf": {
-    "file_sha": "8dcda1fc6581da20020716c8487e263e5899e5ed9766ab3d273b8f8b8c329595",
-    "pages": 2,
-    "hashes": [
-     "1299181c7c37429c9ef28ba09624a35b5808d98056d12144185e8f5c5143f87e",
-     "bb40bf2cb09fe1371ae12bb2bc21c51f037b91efdd7a8a421f600c45f9894b64"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "af39e5f5d5c5cb1b0bec1c3c548bd984c2362d954b4a3afaeb941e991efbf568",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.isuzu.co.jp/product/bus/erga_fcv/",
-   "title": "ERGA FCV （大型路線FCVバス）",
-   "source": "https://www.isuzu.co.jp/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "ISUZU：ERGA FCV",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "cbf2be552afcd63657a5a242b8f511908bd56ff010bf17dc6813955ac4a19300",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.isuzu.co.jp/product/bus/erga_rt/",
-   "title": "ERGA （大型路線・送迎バス）",
-   "source": "https://www.isuzu.co.jp/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "この進化は、笑顔を守る。ERGA",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "68e233c663a0d94e6f63d4b7025204236088393d1a6d425c19a1c55bccebfcd3",
+   "digest": "3aedb48960695db0104cdbcfa78c1015b8d735a55f54933f9679cc3026fa12a0",
    "last_success": "2027-01-02"
   },
   {
@@ -236,8 +199,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "街と町、人と人を、つないでいく。エルガミオ",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "034c069ab10ca69e02709dcf1a42b3d2e9d50e5abfedb15e6dca60ec6f81987a",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.isuzu.co.jp/product/bus/gala/",
@@ -246,8 +218,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "安全の追求に、終わりはない。",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d90f7a0f9ce8d5a8449c1a9219a3484addd151e59ae19a8f21eb0b934e691a71",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.isuzu.co.jp/product/bus/galamio/",
@@ -502,6 +483,44 @@
    "topic": false,
    "digest": "f4822c3760d6e43b53cd366659551939f49a15162112e8ce1325c2491bc13614",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_fcv/",
+   "title": "ERGA FCV （大型路線FCVバス）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "ISUZU：ERGA FCV",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "cbf2be552afcd63657a5a242b8f511908bd56ff010bf17dc6813955ac4a19300",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.isuzu.co.jp/product/bus/erga_rt/",
+   "title": "ERGA （大型路線・送迎バス）",
+   "source": "https://www.isuzu.co.jp/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "この進化は、笑顔を守る。ERGA",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "68e233c663a0d94e6f63d4b7025204236088393d1a6d425c19a1c55bccebfcd3",
+   "last_success": "2027-01-02"
   }
  ]
 }

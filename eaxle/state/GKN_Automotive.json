@@ -28,7 +28,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "American Axle & Manufacturing and GKN Automotive issue 2025 Sustainability Reports, achieving key progress against goals",
    "published": null,
@@ -52,7 +52,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "GKN Automotive opens STEM Innovation Lab in Pune, India",
    "published": null,
@@ -70,7 +70,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "The circular economy is key to reaching net zero",
    "published": null,
@@ -88,7 +88,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "31ebc9685dd00c276be2c76bae8f17daf09aeb4a2c4b93d3ec3b8955105bb6c8",
@@ -117,7 +117,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "caa94965b5e823aad97dbc349c524dc698d39644bcc44028a298388e5dc56af9",
@@ -157,7 +157,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "oversize",
+   "check": "pending",
    "attempt": "2027-01-02"
   },
   "https://www.gknautomotive.com/media/ctyd00bg/gkn-automotive-sustainability-progress-report-2024-web-ready-pdf-2.pdf": {
@@ -167,7 +167,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "oversize",
+   "check": "pending",
    "attempt": "2027-01-02"
   },
   "https://www.gknautomotive.com/media/fetdfkz3/gkn-automotive-sustainability-progress-report.pdf": {
@@ -177,8 +177,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01"
+   "check": "oversize",
+   "attempt": "2027-01-02"
   },
   "https://www.gknautomotive.com/media/sc3napn3/gkn-automotive-sustainability-report-2022-1.pdf": {
    "title": "Download our 2022 report",
@@ -187,8 +187,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01"
+   "check": "oversize",
+   "attempt": "2027-01-02"
   },
   "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/?current=tabpanel-type&type=1": {
    "title": "View all news",
@@ -197,8 +197,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Latest news and insights",
    "published": null,
    "review_tags": [],
@@ -206,7 +206,7 @@
    "values": [],
    "topic": false,
    "digest": "92f88b3cc1ebca7c4ba006b56b0e2470b05d2519ea2ac0aa10f78031024d7c7f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/2025/celebrating-15-years-of-zero-lost-time-accidents-at-gkn-automotive-s-nagoya-tokoname-operations/": {
    "title": "News Tuesday, November 25, 2025 Celebrating 15 Years of Zero Lost Time Accidents at GKN Automotive’s Nagoya Tokoname Operations",
@@ -215,8 +215,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Celebrating 15 Years of Zero Lost Time Accidents at GKN Automotive’s Nagoya Tokoname Operations",
    "published": null,
    "review_tags": [],
@@ -224,7 +224,7 @@
    "values": [],
    "topic": false,
    "digest": "3b262754805ab9b60f20b66959f5412ddc67658f7a14ba6d6929ccbbf53c8bea",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/?current=tabpanel-type&type=2": {
    "title": "View all insights",
@@ -233,8 +233,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Latest news and insights",
    "published": null,
    "review_tags": [],
@@ -242,7 +242,7 @@
    "values": [],
    "topic": false,
    "digest": "a2a3b433cb0a1683e59ef16906ad277e6c4db71fee3562a904d3478256c09fa0",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/2025/sideshaft-remanufacturing-part-3-creating-a-circular-economy/": {
    "title": "Insight Thursday, December 18, 2025 Sideshaft Remanufacturing – Part 3: Creating a circular economy Tom Salisbury",
@@ -251,8 +251,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Sideshaft Remanufacturing – Part 3: Creating a circular economy",
    "published": null,
    "review_tags": [],
@@ -260,7 +260,7 @@
    "values": [],
    "topic": false,
    "digest": "decf132fff89eaf2f671fdf0b844148a7244653009b0cd4873a66aad09a69f76",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.gknautomotive.com/en/news-and-media/latest-news-and-insights/2025/sideshaft-remanufacturing-part-2-the-gkn-automotive-process/": {
    "title": "Insight Wednesday, December 10, 2025 Sideshaft Remanufacturing – Part 2: The GKN Automotive process Arne Berger",
@@ -269,8 +269,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Sideshaft Remanufacturing – Part 2: The GKN Automotive process",
    "published": null,
    "review_tags": [],
@@ -280,7 +280,7 @@
    ],
    "topic": false,
    "digest": "96e971db8e0e18b2afd900e96a43f0633d987401723df36d74cfd1fc8fc2ebe5",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

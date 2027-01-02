@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "gap": 0,
+ "gap": 1,
  "last": "2027-01-02",
  "seen": {
   "https://en.byd.com/news/ranked-no-1-in-california-byd-energy-storage-offers-high-reliability-to-central-california-energy-storage-project/": {
@@ -84,8 +84,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "oversize",
-   "attempt": "2027-01-02"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   "https://en.byd.com/wp-content/uploads/2021/08/BYD-Bus-Fact-Sheet.docx": {
    "title": "Download Media Fact Sheet",

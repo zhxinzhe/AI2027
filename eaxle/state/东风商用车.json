@@ -333,8 +333,8 @@
    "date": "2026-12-08",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "东风汽车集团有限公司 -一盏马灯，点亮一个国家的汽车梦想",
    "published": null,
@@ -355,8 +355,8 @@
    "date": "2026-12-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "东风汽车集团有限公司 -《学习时报》刊发公司党委书记、董事长杨青署名文章",
    "published": null,
@@ -381,8 +381,8 @@
    "date": "2026-12-01",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "东风汽车集团有限公司 -《人民日报》报道“深山沟里的汽车城”",
    "published": null,
@@ -406,8 +406,8 @@
    "date": "2026-08-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "东风汽车集团有限公司 -东风汽车集团有限公司召回部分纳米06、风神L8、eπ007、eπ008汽车",
    "published": null,
@@ -428,8 +428,8 @@
    "date": "2026-06-09",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "东风汽车集团有限公司 -东风汽车集团股份有限公司奕派汽车科技分公司 东风集团新能源汽车生产制造成都基地设施设备技改项目 报批前环评公示",
    "published": null,
@@ -448,8 +448,8 @@
    "date": "2026-05-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "东风汽车集团有限公司 -东风汽车集团股份有限公司奕派汽车科技分公司东风集团新能源汽车生产制造成都基地设施设备技改项目第二次环评公示",
    "published": null,
@@ -468,8 +468,8 @@
    "date": "2026-03-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "东风汽车集团有限公司 -东风汽车采购招投标交易平台评标专家社会招募公告",
    "published": null,
@@ -488,8 +488,8 @@
    "date": "2026-02-02",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "东风汽车集团有限公司 -东风汽车集团股份有限公司 奕派汽车科技分公司东风集团新能源汽车生产制造成都基地设施设备技改项目环境影响评价第一次公示",
    "published": null,
@@ -508,8 +508,19 @@
    "date": "2025-05-30",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -关于公布拖欠中小企业账款问题投诉方式的公告",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ded47cb5ab2f18402ee59972d07bbef4fd1f28e89533bb98ac529209a4fcc645",
+   "last_success": "2027-01-02"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312143775473.html": {
    "title": "",
@@ -517,8 +528,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -习近平出席二十国集团领导人第二十一次峰会",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "33c440ec286ae2df49496a39c0fc7861a96b7aff640748df80f261dfdc1f5e99",
+   "last_success": "2027-01-02"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312110543567.html": {
    "title": "",
@@ -526,8 +548,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -中央经济工作会议在北京举行",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "009b2da8cf1951e72a2a38e2391ec36b714f6571e0e73285863f2ac11eef978d",
+   "last_success": "2027-01-02"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910302415585.html": {
    "title": "",
@@ -535,8 +568,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6c263f6745adb9f65dad67423fe25cfa9497f6f67b449b0b17628afd83e6c7d6",
+   "last_success": "2027-01-02"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910283696294.html": {
    "title": "",
@@ -544,8 +588,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "00e2131327264d2a0ceac8e8380970d23d14007c2911089adc0ca7fe876f2270",
+   "last_success": "2027-01-02"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/28/article_2026122809242572548.html": {
    "title": "",
@@ -553,8 +608,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -把“防”的功夫下在平时",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "dffda286d5a888db11295eff8835816a38c9e341135403298ec2e188eaac922e",
+   "last_success": "2027-01-02"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/25/article_2026122510284854923.html": {
    "title": "",
@@ -562,8 +628,21 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -东风岚图泰山X8挑战汽车爬坡物理边界，完成行业首个45度100%坡度雪坡实测挑战",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "100%"
+   ],
+   "topic": false,
+   "digest": "c2f4caf4138ae82e2b359b15bfcd0e884ce5d8493f54ac6c5860b6aa91b11ca2",
+   "last_success": "2027-01-02"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/25/article_2026122510262228303.html": {
    "title": "",
@@ -571,8 +650,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -政企协作由产业项目向民生服务延伸",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "3fe9ba7c99075ef38d4d7ba66b651fe01d9e8d3f04b31b9abc10bffdb21deead",
+   "last_success": "2027-01-02"
   },
   "https://www.dfmc.com.cn/pdf/20260609huanping01.pdf": {
    "title": "附件1 东风汽车集团股份有限公司奕派汽车科技分公司东风集团新能源汽车生产制造成都基地设施设备技改项目环境影响报告书报批前公示本",
@@ -580,7 +670,8 @@
    "date": null,
    "first": "2027-01-02",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.dfmc.com.cn/pdf/20260609huanping02.pdf": {
    "title": "附件2 公众参与说明.docx",
@@ -588,7 +679,8 @@
    "date": null,
    "first": "2027-01-02",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.dfmc.com.cn/pdf/20260513huanping01.pdf": {
    "title": "附件1 东风汽车集团股份有限公司奕派汽车科技分公司东风集团新能源汽车生产制造成都基地设施设备技改项目环境影响报告书公示本",
@@ -596,7 +688,8 @@
    "date": null,
    "first": "2027-01-02",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://www.dfmc.com.cn/pdf/20260513huanping02.pdf": {
    "title": "附件2 建设项目环境影响评价公众意见表.docx",
@@ -604,7 +697,8 @@
    "date": null,
    "first": "2027-01-02",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   }
  }
 }

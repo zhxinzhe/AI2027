@@ -57,175 +57,23 @@
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://www.xcmg.com/product/pro-detail-138723.htm",
-   "title": "GKH50A",
-   "source": "https://www.xcmg.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "GKH50A",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "400kg",
-    "18 吨"
-   ],
-   "topic": false,
-   "digest": "8172a076a563441dd1b5f2b6ed44b46a4bffc7b0f0ec79a961c3cf1c74f56ea0",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.xcmg.com/product/pro-detail-138722.htm",
-   "title": "GKH75A",
-   "source": "https://www.xcmg.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "GKH75A",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "500kg"
-   ],
-   "topic": false,
-   "digest": "abf86c221caeba421058ca5db9e3a0267fd9dfc867f016d4b61630ff5bed4718",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.xcmg.com/product/pro-detail-138720.htm",
-   "title": "XSKP570",
-   "source": "https://www.xcmg.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "XSKP570",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "570kW"
-   ],
-   "topic": false,
-   "digest": "2e95959e94f42f2e1ec5c534e1a2f74391397f8ca35648354cc9d78218f8bffd",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.xcmg.com/product/pro-detail-138718.htm",
-   "title": "XCA3000-1",
-   "source": "https://www.xcmg.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "XCA3000-1",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "10MW",
-    "3000吨",
-    "566kW",
-    "1900rpm",
-    "566kw",
-    "2100rpm"
-   ],
-   "topic": false,
-   "digest": "88a60008037ee76c14bcc4c8a786fe26aa2ef7c4252b99d0d372c868530db6ff",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.xcmg.com/product/pro-detail-138437.htm",
-   "title": "XE700EV 新能源挖掘机",
-   "source": "https://www.xcmg.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "XE700EV",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "96.7%",
-    "8%",
-    "5%"
-   ],
-   "topic": false,
-   "digest": "41a3e7999da012dc26f8ac3378b49d3c27f3bd1917eb9f5495ea590637d999c7",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.xcmg.com/product/pro-detail-136767.htm",
-   "title": "XC958-EV 纯电动装载机",
-   "source": "https://www.xcmg.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "XC958-EV",
-   "published": null,
-   "review_tags": [
-    "regen"
-   ],
-   "models": [],
-   "values": [
-    "150吨",
-    "240kW",
-    "360kW",
-    "30%",
-    "15%"
-   ],
-   "topic": false,
-   "digest": "870d822afde0807c85c8eaee1d801f044e9365451ea0c2c655d44d675daf2ff4",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.xcmg.com/product/pro-detail-137275.htm",
-   "title": "XM2005KⅢ 大型铣刨机",
-   "source": "https://www.xcmg.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "XM2005KⅢ",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "30%"
-   ],
-   "topic": false,
-   "digest": "baebab3979908a432bd90a097bf35a93bad87cea19e253244d9f72643b281095",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.xcmg.com/product/pro-list.htm?catId=1002000025&erCatId=0&sanCatId=0",
    "title": "隧道工程装备",
    "source": "https://www.xcmg.com/",
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "隧道工程装备",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "84518ca255e04be8b5a930628e1e33c8278cf855a75d8020543f11762293b6aa",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.xcmg.com/product/pro-list.htm?catId=1002000026&erCatId=0&sanCatId=0",
@@ -234,8 +82,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "资源钻采装备",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "e903ae18820443e810d9e4d412e437113a11493e2b3696e9c115df87c76895e2",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.xcmg.com/product/pro-list.htm?catId=1001034534&erCatId=0&sanCatId=0",
@@ -244,8 +101,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "非开挖机械",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c528402940800e02a96d8c2bfa67da77acef6b5073267c181eeddc3421a3dda9",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.xcmg.com/product/pro-list.htm?catId=1001001868&erCatId=0&sanCatId=0",
@@ -254,8 +120,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "桩工机械",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a955b055efbb9bc8af3c75b27646c1928792895765b1168d1b4fe3cc8fc11a76",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.xcmg.com/product/pro-list.htm?catId=32204&erCatId=0&sanCatId=0",
@@ -264,8 +139,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "混凝土机械",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "7f06e1c19a86b5b4732d9e78b4b5909d034fc60a454d228964d0f305861fc516",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.xcmg.com/product/pro-list.htm?catId=1001000304&erCatId=0&sanCatId=0",
@@ -274,8 +158,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "农业机械",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "98d33aa7ad142e6a54c185c0cf9b6ccfd17714eed36aa78304e496ff65ee528b",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.xcmg.com/product/pro-list.htm?catId=1001000236&erCatId=0&sanCatId=0",
@@ -284,8 +177,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "应急救援装备",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0e434796ca927321ab59dce73aa15e9de428d75a41d8857e32fd02aeb0550a04",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.xcmg.com/product/pro-list.htm?catId=1714&erCatId=0&sanCatId=0",
@@ -1031,6 +933,187 @@
    "last_success": "2027-01-01"
   },
   {
+   "url": "https://www.xcmg.com/product/pro-detail-138723.htm",
+   "title": "GKH50A",
+   "source": "https://www.xcmg.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "GKH50A",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "400kg",
+    "18 吨"
+   ],
+   "topic": false,
+   "digest": "8172a076a563441dd1b5f2b6ed44b46a4bffc7b0f0ec79a961c3cf1c74f56ea0",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.xcmg.com/product/pro-detail-138722.htm",
+   "title": "GKH75A",
+   "source": "https://www.xcmg.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "GKH75A",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "500kg"
+   ],
+   "topic": false,
+   "digest": "abf86c221caeba421058ca5db9e3a0267fd9dfc867f016d4b61630ff5bed4718",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.xcmg.com/product/pro-detail-138720.htm",
+   "title": "XSKP570",
+   "source": "https://www.xcmg.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "XSKP570",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "570kW"
+   ],
+   "topic": false,
+   "digest": "2e95959e94f42f2e1ec5c534e1a2f74391397f8ca35648354cc9d78218f8bffd",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.xcmg.com/product/pro-detail-138718.htm",
+   "title": "XCA3000-1",
+   "source": "https://www.xcmg.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "XCA3000-1",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "10MW",
+    "3000吨",
+    "566kW",
+    "1900rpm",
+    "566kw",
+    "2100rpm"
+   ],
+   "topic": false,
+   "digest": "88a60008037ee76c14bcc4c8a786fe26aa2ef7c4252b99d0d372c868530db6ff",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.xcmg.com/product/pro-detail-138437.htm",
+   "title": "XE700EV 新能源挖掘机",
+   "source": "https://www.xcmg.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "XE700EV",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "96.7%",
+    "8%",
+    "5%"
+   ],
+   "topic": false,
+   "digest": "41a3e7999da012dc26f8ac3378b49d3c27f3bd1917eb9f5495ea590637d999c7",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.xcmg.com/product/pro-detail-136767.htm",
+   "title": "XC958-EV 纯电动装载机",
+   "source": "https://www.xcmg.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "XC958-EV",
+   "published": null,
+   "review_tags": [
+    "regen"
+   ],
+   "models": [],
+   "values": [
+    "150吨",
+    "240kW",
+    "360kW",
+    "30%",
+    "15%"
+   ],
+   "topic": false,
+   "digest": "870d822afde0807c85c8eaee1d801f044e9365451ea0c2c655d44d675daf2ff4",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.xcmg.com/product/pro-detail-137275.htm",
+   "title": "XM2005KⅢ 大型铣刨机",
+   "source": "https://www.xcmg.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "XM2005KⅢ",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "30%"
+   ],
+   "topic": false,
+   "digest": "baebab3979908a432bd90a097bf35a93bad87cea19e253244d9f72643b281095",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.xcmg.com/core/control/common/down.jsp?filename=%2Fupload%2Ffile%2F2026%2F04%2F21%2Fd409ed625ad14511ae3db17b2d31f175.pdf&title=XE700EV",
+   "title": "产品手册",
+   "source": "https://www.xcmg.com/product/pro-detail-138437.htm",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "known",
+   "reference": false
+  },
+  {
+   "url": "https://www.xcmg.com/core/control/common/down.jsp?filename=%2Fupload%2Ffile%2F2026%2F08%2F17%2F52febfaeae94483d85acb2346953b787.pdf&title=XC958-EV",
+   "title": "产品手册",
+   "source": "https://www.xcmg.com/product/pro-detail-136767.htm",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "known",
+   "reference": false
+  },
+  {
    "url": "https://www.xcmg.com/info/xin-xi-gong-shi.htm",
    "title": "信息公示",
    "source": "https://www.xcmg.com/",
@@ -1048,24 +1131,6 @@
    "topic": false,
    "digest": "ddb045da9ee35e6ceb9edd2a4f6c224e7ec65cdc9224282498e70a5111595cb8",
    "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.xcmg.com/core/control/common/down.jsp?filename=%2Fupload%2Ffile%2F2026%2F04%2F21%2Fd409ed625ad14511ae3db17b2d31f175.pdf&title=XE700EV",
-   "title": "产品手册",
-   "source": "https://www.xcmg.com/product/pro-detail-138437.htm",
-   "date": null,
-   "first": "2027-01-02",
-   "check": "pending",
-   "event": "attachment"
-  },
-  {
-   "url": "https://www.xcmg.com/core/control/common/down.jsp?filename=%2Fupload%2Ffile%2F2026%2F08%2F17%2F52febfaeae94483d85acb2346953b787.pdf&title=XC958-EV",
-   "title": "产品手册",
-   "source": "https://www.xcmg.com/product/pro-detail-136767.htm",
-   "date": null,
-   "first": "2027-01-02",
-   "check": "pending",
-   "event": "attachment"
   }
  ]
 }

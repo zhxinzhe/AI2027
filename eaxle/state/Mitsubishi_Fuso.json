@@ -112,7 +112,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "external_link",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Press Release | Fuso Launches AI and Vehicle Data Pilot",
    "published": null
@@ -124,7 +124,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "external_link",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Press Release | ARCHION Group establishes common values",
    "published": null
@@ -136,7 +136,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "external_link",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Press Release | Super Great 30th Anniversary Edition",
    "published": null
@@ -148,7 +148,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "external_link",
+   "attempt": "2027-01-02",
+   "heading": "Press Release | ISO45001 Certification Achieved",
+   "published": null
   },
   "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/10/26/fuso-bus-company/": {
    "title": "2026/10/26 Mitsubishi Fuso and Hon Hai Precision Industry (Foxconn) Announce Day 1 timing for ‘FUSO BUS’",
@@ -157,7 +160,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "external_link",
+   "attempt": "2027-01-02",
+   "heading": "Press Release | Announce Day 1 timing for ‘FUSO BUS’",
+   "published": null
   },
   "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/09/18/jms2026/": {
    "title": "2026/09/18 Mitsubishi Fuso exhibits at “JAPAN MOBILITY SHOW BIZWEEK 2026”",
@@ -166,7 +172,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "external_link",
+   "attempt": "2027-01-02",
+   "heading": "Press Release | FUSO exhibits at \"JAPAN MOBILITY SHOW BIZWEEK 2026\"",
+   "published": null
   },
   "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/08/26/integrated-platform-strategy-truck/": {
    "title": "2026/08/26 ARCHION takes first step in its Integrated Platform Strategy with the launch of new medium-duty truck models for Japanese market under both Hino and Mitsubishi Fuso brands",

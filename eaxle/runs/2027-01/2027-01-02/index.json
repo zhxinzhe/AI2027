@@ -5,7 +5,7 @@
    "name": "汉德车桥",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 10,
+   "topic_pages": 9,
    "sections": 5,
    "candidates": 26,
    "parsed": 12,
@@ -22,15 +22,20 @@
    "name": "东风德纳",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 1,
-   "sections": 6,
-   "candidates": 59,
+   "topic_pages": 2,
+   "sections": 5,
+   "candidates": 33,
    "parsed": 11,
-   "issues": [],
+   "issues": [
+    [
+     "https://www.dfmc.com.cn/",
+     "ReadTimeout"
+    ]
+   ],
    "checks": {
-    "HTTP_404": 1,
+    "host_deferred": 1,
     "parsed": 11,
-    "pending": 47
+    "pending": 26
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -40,7 +45,7 @@
    "name": "青特集团",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 2,
+   "topic_pages": 4,
    "sections": 4,
    "candidates": 21,
    "parsed": 12,
@@ -78,7 +83,7 @@
    "name": "诸城义和",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 5,
+   "topic_pages": 4,
    "sections": 2,
    "candidates": 28,
    "parsed": 12,
@@ -120,7 +125,7 @@
    "name": "Dana",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 5,
+   "topic_pages": 2,
    "sections": 6,
    "candidates": 33,
    "parsed": 12,
@@ -216,14 +221,14 @@
    "name": "BPW",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 2,
+   "topic_pages": 1,
    "sections": 5,
    "candidates": 28,
    "parsed": 12,
    "issues": [],
    "checks": {
     "parsed": 12,
-    "pending": 25
+    "pending": 21
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -233,7 +238,7 @@
    "name": "零一汽车",
    "group": "核心车桥",
    "priority": "core",
-   "topic_pages": 11,
+   "topic_pages": 9,
    "sections": 5,
    "candidates": 39,
    "parsed": 12,
@@ -379,23 +384,24 @@
    "group": "国内配套",
    "priority": "focus",
    "topic_pages": 0,
-   "sections": 4,
-   "candidates": 10,
-   "parsed": 6,
+   "sections": 2,
+   "candidates": 0,
+   "parsed": 0,
    "issues": [
     [
-     "https://en.byd.com/comments/feed/",
-     "no_feed_items"
+     "https://en.byd.com/newsroom/",
+     "render_Error"
+    ],
+    [
+     "https://en.byd.com/newsroom/",
+     "no_links"
     ]
    ],
    "checks": {
-    "parsed": 6,
-    "oversize": 1,
-    "short_body": 1,
-    "pending": 2
+    "short_body": 2
    },
    "day": "2027-01-02",
-   "gap": 0,
+   "gap": 1,
    "last": "2027-01-02"
   },
   {
@@ -458,11 +464,12 @@
    "topic_pages": 0,
    "sections": 4,
    "candidates": 9,
-   "parsed": 1,
+   "parsed": 2,
    "issues": [],
    "checks": {
-    "parsed": 1,
-    "oversize": 7,
+    "parsed": 2,
+    "oversize": 5,
+    "SSLError": 1,
     "pending": 1
    },
    "day": "2027-01-02",
@@ -511,13 +518,14 @@
    "name": "陕汽",
    "group": "国内配套",
    "priority": "focus",
-   "topic_pages": 0,
+   "topic_pages": 1,
    "sections": 5,
    "candidates": 22,
-   "parsed": 8,
+   "parsed": 7,
    "issues": [],
    "checks": {
-    "parsed": 8,
+    "parsed": 7,
+    "ocr_sparse": 1,
     "pending": 18
    },
    "day": "2027-01-02",
@@ -597,7 +605,7 @@
    ],
    "checks": {
     "parsed": 8,
-    "pending": 20
+    "pending": 22
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -615,7 +623,7 @@
    "checks": {
     "parsed": 7,
     "oversize": 1,
-    "pending": 37
+    "pending": 34
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -632,7 +640,7 @@
    "issues": [],
    "checks": {
     "parsed": 8,
-    "pending": 6
+    "pending": 5
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -669,8 +677,8 @@
    "parsed": 6,
    "issues": [],
    "checks": {
-    "parsed": 6,
     "oversize": 2,
+    "parsed": 6,
     "pending": 7
    },
    "day": "2027-01-02",
@@ -701,10 +709,11 @@
    "topic_pages": 1,
    "sections": 2,
    "candidates": 20,
-   "parsed": 8,
+   "parsed": 7,
    "issues": [],
    "checks": {
-    "parsed": 8,
+    "parsed": 7,
+    "external_link": 1,
     "pending": 12
    },
    "day": "2027-01-02",
@@ -753,10 +762,11 @@
    "topic_pages": 0,
    "sections": 1,
    "candidates": 21,
-   "parsed": 8,
+   "parsed": 7,
    "issues": [],
    "checks": {
-    "parsed": 8,
+    "parsed": 7,
+    "oversize": 1,
     "pending": 18
    },
    "day": "2027-01-02",
@@ -767,23 +777,16 @@
    "name": "BRIST",
    "group": "海外配套",
    "priority": "focus",
-   "topic_pages": 2,
-   "sections": 2,
-   "candidates": 15,
-   "parsed": 7,
-   "issues": [
-    [
-     "https://bristaxle.com/comments/feed/",
-     "no_feed_items"
-    ]
-   ],
+   "topic_pages": 0,
+   "sections": 1,
+   "candidates": 2,
+   "parsed": 0,
+   "issues": [],
    "checks": {
-    "parsed": 7,
-    "HTTP_404": 1,
-    "pending": 7
+    "short_body": 7
    },
    "day": "2027-01-02",
-   "gap": 0,
+   "gap": 1,
    "last": "2027-01-02"
   },
   {
@@ -791,21 +794,24 @@
    "group": "海外配套",
    "priority": "focus",
    "topic_pages": 0,
-   "sections": 3,
-   "candidates": 9,
-   "parsed": 8,
+   "sections": 0,
+   "candidates": 1,
+   "parsed": 0,
    "issues": [
     [
-     "https://conmet.com/comments/feed/",
-     "no_feed_items"
+     "https://conmet.com/",
+     "render_sparse_or_dynamic"
+    ],
+    [
+     "https://conmet.com/",
+     "no_links"
     ]
    ],
    "checks": {
-    "parsed": 8,
-    "pending": 1
+    "short_body": 1
    },
    "day": "2027-01-02",
-   "gap": 0,
+   "gap": 1,
    "last": "2027-01-02"
   },
   {
@@ -832,10 +838,19 @@
    "group": "国内商用车",
    "priority": "standard",
    "topic_pages": 0,
-   "sections": 1,
+   "sections": 0,
    "candidates": 0,
    "parsed": 0,
-   "issues": [],
+   "issues": [
+    [
+     "https://www.jmc.com.cn/",
+     "render_Error"
+    ],
+    [
+     "https://www.jmc.com.cn/",
+     "no_links"
+    ]
+   ],
    "checks": {},
    "day": "2027-01-02",
    "gap": 2,
@@ -914,11 +929,10 @@
    "topic_pages": 0,
    "sections": 2,
    "candidates": 7,
-   "parsed": 2,
+   "parsed": 3,
    "issues": [],
    "checks": {
-    "short_body": 1,
-    "parsed": 2,
+    "parsed": 3,
     "pending": 4
    },
    "day": "2027-01-02",
@@ -1156,11 +1170,7 @@
    "issues": [
     [
      "https://www.paccar.com/news/",
-     "render_sparse_or_dynamic"
-    ],
-    [
-     "https://www.paccar.com/news/",
-     "no_links"
+     "HTTP_403"
     ]
    ],
    "checks": {},
@@ -1179,11 +1189,7 @@
    "issues": [
     [
      "https://www.kenworth.com/news/",
-     "render_sparse_or_dynamic"
-    ],
-    [
-     "https://www.kenworth.com/news/",
-     "no_links"
+     "HTTP_403"
     ]
    ],
    "checks": {},
@@ -1261,16 +1267,22 @@
    "group": "海外商用车",
    "priority": "standard",
    "topic_pages": 0,
-   "sections": 2,
-   "candidates": 7,
-   "parsed": 3,
-   "issues": [],
-   "checks": {
-    "parsed": 3,
-    "pending": 4
-   },
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.newflyer.com/",
+     "render_iframe_or_dynamic"
+    ],
+    [
+     "https://www.newflyer.com/",
+     "no_links"
+    ]
+   ],
+   "checks": {},
    "day": "2027-01-02",
-   "gap": 0,
+   "gap": 1,
    "last": "2027-01-02"
   },
   {
@@ -1351,9 +1363,7 @@
    "parsed": 0,
    "issues": [],
    "checks": {
-    "short_body": 1,
-    "robots_redirect": 1,
-    "host_deferred": 1,
+    "short_body": 3,
     "pending": 61
    },
    "day": "2027-01-02",
@@ -1383,11 +1393,11 @@
    "topic_pages": 1,
    "sections": 2,
    "candidates": 2,
-   "parsed": 1,
+   "parsed": 2,
    "issues": [],
    "checks": {
-    "parsed": 1,
-    "pdf_ocr_review": 2,
+    "parsed": 2,
+    "pdf_ocr_review": 1,
     "pending": 3
    },
    "day": "2027-01-02",
@@ -1405,7 +1415,7 @@
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 4
+    "pending": 2
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -1483,7 +1493,7 @@
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 6
+    "pending": 4
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -1569,11 +1579,10 @@
    "topic_pages": 0,
    "sections": 2,
    "candidates": 5,
-   "parsed": 2,
+   "parsed": 3,
    "issues": [],
    "checks": {
-    "parsed": 2,
-    "oversize": 1,
+    "parsed": 3,
     "pending": 2
    },
    "day": "2027-01-02",
@@ -1585,41 +1594,71 @@
   [
    [
     "东风德纳",
-    "https://www.dana.com/newsroom/media-contact/"
+    "https://www.dana.com/newsroom/press-releases/dana-stockholders-approve-combination-with-eatons-mobility-business/"
    ],
    [
     "Dana",
-    "https://www.dana.com/newsroom/media-contact/"
+    "https://www.dana.com/newsroom/press-releases/dana-stockholders-approve-combination-with-eatons-mobility-business/"
    ]
   ],
   [
    [
     "东风德纳",
-    "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-third-quarter-results-eaton-mobility-transaction-on-track-increases-share-repurchases/"
+    "https://www.dana.com/newsroom/press-releases/dana-launches-$1.7-billion-senior-notes-offering"
    ],
    [
     "Dana",
-    "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-third-quarter-results-eaton-mobility-transaction-on-track-increases-share-repurchases/"
+    "https://www.dana.com/newsroom/press-releases/dana-launches-$1.7-billion-senior-notes-offering"
    ]
   ],
   [
    [
     "东风德纳",
-    "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-second-quarter-results-increases-full-year-guidance-restarts-share-repurchase-program/"
+    "https://www.dana.com/newsroom/press-releases/dana-incorporated-to-participate-in-ubs-global-industrials-and-transportation-conference3/"
    ],
    [
     "Dana",
-    "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-second-quarter-results-increases-full-year-guidance-restarts-share-repurchase-program/"
+    "https://www.dana.com/newsroom/press-releases/dana-incorporated-to-participate-in-ubs-global-industrials-and-transportation-conference3/"
    ]
   ],
   [
    [
     "东风德纳",
-    "https://www.dana.com/newsroom/press-releases/dana-and-paccar-announce-formation-of-joint-venture-for-commercial-vehicle-axle-and-driveline-manufacturing/"
+    "https://www.dana.com/newsroom/press-releases/dana-announces-pricing-expiration-and-results-of-tender-offers-for-any-and-all-of-its-outstanding-4.250-senior-notes-due-2030-and-4.500-senior-notes-due-2032"
    ],
    [
     "Dana",
-    "https://www.dana.com/newsroom/press-releases/dana-and-paccar-announce-formation-of-joint-venture-for-commercial-vehicle-axle-and-driveline-manufacturing/"
+    "https://www.dana.com/newsroom/press-releases/dana-announces-pricing-expiration-and-results-of-tender-offers-for-any-and-all-of-its-outstanding-4.250-senior-notes-due-2030-and-4.500-senior-notes-due-2032"
+   ]
+  ],
+  [
+   [
+    "东风德纳",
+    "https://www.dana.com/newsroom/press-releases/dana-incorporated-to-participate-in-barclays-17th-annual-global-automotive-and-mobility-tech-conference/"
+   ],
+   [
+    "Dana",
+    "https://www.dana.com/newsroom/press-releases/dana-incorporated-to-participate-in-barclays-17th-annual-global-automotive-and-mobility-tech-conference/"
+   ]
+  ],
+  [
+   [
+    "东风德纳",
+    "https://www.dana.com/newsroom/press-releases/dana-announces-launch-of-tender-offers-for-any-and-all-of-its-outstanding-4.250-senior-notes-due-2030-and-4.500-senior-notes-due-2032"
+   ],
+   [
+    "Dana",
+    "https://www.dana.com/newsroom/press-releases/dana-announces-launch-of-tender-offers-for-any-and-all-of-its-outstanding-4.250-senior-notes-due-2030-and-4.500-senior-notes-due-2032"
+   ]
+  ],
+  [
+   [
+    "东风德纳",
+    "https://www.dana.com/newsroom/press-releases/dana-incorporated-to-participate-in-gabelli-50th-annual-automotive-symposium/"
+   ],
+   [
+    "Dana",
+    "https://www.dana.com/newsroom/press-releases/dana-incorporated-to-participate-in-gabelli-50th-annual-automotive-symposium/"
    ]
   ],
   [
@@ -1643,15 +1682,11 @@
   [
    [
     "陕汽",
-    "https://www.sxqc.com/product/pro_list.htm?id=109440"
+    "https://www.sxqc.com/product/pro_list.htm?id=109422"
    ],
    [
     "陕汽",
-    "https://www.sxqc.com/product/pro_list.htm?id=109421"
-   ],
-   [
-    "陕汽",
-    "https://www.sxqc.com/product/pro_list.htm?id=109442"
+    "https://www.sxqc.com/product/pro_list.htm?id=109441"
    ]
   ],
   [
@@ -1666,16 +1701,6 @@
    [
     "Bosch",
     "https://www.bosch-mobility.com/en/solutions/powertrain/battery-electric/eaxle/"
-   ]
-  ],
-  [
-   [
-    "Bosch",
-    "https://www.bosch-mobility.com/en/solutions/actuators/pressure-or-flow-activated-direct-electric-shift-control/"
-   ],
-   [
-    "Bosch",
-    "https://www.bosch-mobility.com/en/solutions/transmission-technology/pressure-or-flow-activated-direct-electric-shift-control/"
    ]
   ]
  ]

@@ -34,45 +34,6 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/12/09/ai-and-vehicle-data-pilot/",
-   "title": "2026/12/09 Mitsubishi Fuso Launches AI and Vehicle Data Pilot to Support Safer Driving",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-12-09",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "external_link",
-   "attempt": "2027-01-02",
-   "heading": "Press Release | Fuso Launches AI and Vehicle Data Pilot",
-   "published": null
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/12/07/archion-common-values/",
-   "title": "2026/12/07 ARCHION Group establishes common values",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-12-07",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "external_link",
-   "attempt": "2027-01-02",
-   "heading": "Press Release | ARCHION Group establishes common values",
-   "published": null
-  },
-  {
-   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/11/26/super-great-30th/",
-   "title": "2026/11/26 Celebrating 30 Years of Super Great with a 90-Unit Limited Edition",
-   "source": "https://www.mitsubishi-fuso.com/en/news/",
-   "date": "2026-11-26",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "external_link",
-   "attempt": "2027-01-02",
-   "heading": "Press Release | Super Great 30th Anniversary Edition",
-   "published": null
-  },
-  {
    "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/11/04/iso_45001/",
    "title": "2026/11/04 Headquarters and Kawasaki Plant Achieves ISO 45001 Certification",
    "source": "https://www.mitsubishi-fuso.com/en/news/",
@@ -80,7 +41,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "external_link",
+   "attempt": "2027-01-02",
+   "heading": "Press Release | ISO45001 Certification Achieved",
+   "published": null
   },
   {
    "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/10/26/fuso-bus-company/",
@@ -90,7 +54,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "external_link",
+   "attempt": "2027-01-02",
+   "heading": "Press Release | Announce Day 1 timing for ‘FUSO BUS’",
+   "published": null
   },
   {
    "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/09/18/jms2026/",
@@ -100,7 +67,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "external_link",
+   "attempt": "2027-01-02",
+   "heading": "Press Release | FUSO exhibits at \"JAPAN MOBILITY SHOW BIZWEEK 2026\"",
+   "published": null
   },
   {
    "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/08/26/integrated-platform-strategy-truck/",
@@ -1888,6 +1858,45 @@
    "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Release | 1.5 Million Vehicle Sales Milestone in Indonesia",
+   "published": null
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/12/09/ai-and-vehicle-data-pilot/",
+   "title": "2026/12/09 Mitsubishi Fuso Launches AI and Vehicle Data Pilot to Support Safer Driving",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-12-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Press Release | Fuso Launches AI and Vehicle Data Pilot",
+   "published": null
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/12/07/archion-common-values/",
+   "title": "2026/12/07 ARCHION Group establishes common values",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-12-07",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Press Release | ARCHION Group establishes common values",
+   "published": null
+  },
+  {
+   "url": "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/11/26/super-great-30th/",
+   "title": "2026/11/26 Celebrating 30 Years of Super Great with a 90-Unit Limited Edition",
+   "source": "https://www.mitsubishi-fuso.com/en/news/",
+   "date": "2026-11-26",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Press Release | Super Great 30th Anniversary Edition",
    "published": null
   }
  ]

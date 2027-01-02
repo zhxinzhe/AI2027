@@ -10,8 +10,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "UD Trucks holds UD Extra Mile Challenge 2026 global final",
    "published": null,
    "review_tags": [],
@@ -19,7 +19,7 @@
    "values": [],
    "topic": false,
    "digest": "be1d09ae1c9098ec7c239715eb537292f41fe69e46cdf364fce9f21d1d70c4a1",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.udtrucks.com/news-and-stories/news/JMSbiz2026_eng": {
    "title": "Press Release October 06, 2026 Isuzu and UD Trucks to exhibit at JAPAN MOBILITY SHOW BIZWEEK 2026 Read More",
@@ -117,8 +117,8 @@
    "date": "2020-06-15",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Quester for good in Thailand",
    "published": null,
@@ -135,8 +135,8 @@
    "date": "2020-02-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Fantastic voyage",
    "published": null,
@@ -153,8 +153,8 @@
    "date": "2019-12-02",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Riding the highs and lows",
    "published": null,
@@ -171,8 +171,17 @@
    "date": "2019-10-25",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "A century of waste management, decades of partnership",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0389d91cdd7a1689ab17fabc17cf557a75addffec995d8915eabe7b78ad55a26",
+   "last_success": "2027-01-02"
   },
   "https://www.udtrucks.com/news-and-stories/stories/tamworth-car-carrying": {
    "title": "UD Customer Stories March 12, 2019 Tamworth Car Carrying",
@@ -180,8 +189,17 @@
    "date": "2019-03-12",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Tamworth Car Carrying",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "928e4c74b3479d69afbfc5a4c894754f90842bbecf5ab083815a7a03b079de38",
+   "last_success": "2027-01-02"
   }
  }
 }

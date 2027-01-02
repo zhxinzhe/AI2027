@@ -125,8 +125,8 @@
    "date": "2026-10-26",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "DAF XDC named ‘Construction Truck of the Year 2027’",
    "published": null,
@@ -147,8 +147,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "DAF, Ergon and Summa win SER Diversity in Business Award",
    "published": null,
@@ -165,8 +165,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Arla Foods improves its transport with DAF XD Electric",
    "published": null,
@@ -188,8 +188,17 @@
    "date": "2026-09-29",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "DAF Trucks receives order for 131 vehicles from FedEx",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c2c01248e1baa7c461f88c277618785410a9d08c0ee8e17f42375a21bafafa2d",
+   "last_success": "2027-01-02"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/14-09-2026-daf-presents-a-full-suite-of-product-innovations-at-the-iaa-2026": {
    "title": "9/14/2026\r\n                                            - Eindhoven DAF presents a full suite of product innovations at the IAA 2026",
@@ -197,8 +206,19 @@
    "date": "2026-09-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "DAF presents a full suite of product innovations at the IAA 2026 - DAF Trucks N.V.",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "100%"
+   ],
+   "topic": false,
+   "digest": "03687bb56eec83d833b5cdd79a6fa93ef8d161f99b8588a0bd58e409bc75b644",
+   "last_success": "2027-01-02"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/27-08-2026-unique-daf-xd-electric-finds-a-typically-dutch-application": {
    "title": "8/27/2026\r\n                                            - Eindhoven Unique DAF XD Electric finds a typically Dutch application",
@@ -206,8 +226,21 @@
    "date": "2026-08-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Unique DAF XD Electric finds a typically Dutch application",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "350 kW"
+   ],
+   "topic": false,
+   "digest": "8b12e0877b6e4da2ee40e45bb11be04f270555e14a3cbfd7f98d7300542fafbd",
+   "last_success": "2027-01-02"
   },
   "https://www.daf.com/en/news-and-media/news-articles/global/2026/12-08-2026-einride-and-daf-partner-to-accelerate-scaleup-of-autonomous-electric-freight": {
    "title": "8/12/2026\r\n                                            - Eindhoven DAF and Einride partner to accelerate scale-up of autonomous electric freight",

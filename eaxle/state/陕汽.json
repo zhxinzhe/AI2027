@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "整车",
    "published": null,
@@ -28,7 +28,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "整车",
    "published": null,
@@ -46,7 +46,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "整车",
    "published": null,
@@ -64,8 +64,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "整车",
    "published": null,
    "review_tags": [],
@@ -73,7 +73,7 @@
    "values": [],
    "topic": false,
    "digest": "6d095bf3f93da3cf9a5b405ee5f571e316f9b4ed6f59a185878e2f8b09eefc8a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.sxqc.com/product/pro_list.htm?id=109441": {
    "title": "清洁能源",
@@ -82,8 +82,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "整车",
    "published": null,
    "review_tags": [],
@@ -91,7 +91,7 @@
    "values": [],
    "topic": false,
    "digest": "6d095bf3f93da3cf9a5b405ee5f571e316f9b4ed6f59a185878e2f8b09eefc8a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.sxqc.com/product/bus_vehicle.htm": {
    "title": "产业布局",
@@ -100,8 +100,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "整车板块",
    "published": null,
    "review_tags": [],
@@ -109,7 +109,7 @@
    "values": [],
    "topic": false,
    "digest": "7b0d1bcc39b1e65d2d452443c2780447af934aff19276a131ed94aae3b1f2168",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.sxqc.com/product/shan-xi-tong-li.htm": {
    "title": "专用车板块",
@@ -118,8 +118,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "陕西通力",
    "published": null,
    "review_tags": [],
@@ -130,7 +130,7 @@
    ],
    "topic": false,
    "digest": "080992eb896dba6b541dc77908748479d8d6f6e524d214952e6c9e33bd4d24cd",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.sxqc.com/product/de-chuang-wei-lai.htm": {
    "title": "零部件板块",
@@ -139,8 +139,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "德创未来",
    "published": null,
    "review_tags": [
@@ -150,7 +150,7 @@
    "values": [],
    "topic": false,
    "digest": "107536a3cf945cb21cdb072617876449a023f12641ff227e4cae163636e5d6ff",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.sxqc.com/product/bus_aftermarket.htm": {
    "title": "后市场板块",
@@ -159,8 +159,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "后市场板块",
    "published": null,
    "review_tags": [],
@@ -168,7 +168,7 @@
    "values": [],
    "topic": false,
    "digest": "558629f7e6d96573826478db932a97a03036d776a80d8964847554d71f12d554",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.sxqc.com/product/after-sales-service.htm": {
    "title": "售后服务",
@@ -177,8 +177,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "ocr_sparse",
+   "attempt": "2027-01-02",
    "heading": "售后服务",
    "published": null
   },
@@ -189,8 +189,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "汉德车桥",
    "published": null,
    "review_tags": [],
@@ -200,7 +200,7 @@
    ],
    "topic": true,
    "digest": "baa3192f4c708cc7cbf14b9e604287de96c09cf47d241cbca44a13638100f210",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://szq.sxqc.com/product/pro-center.htm": {
    "title": "产品中心",
@@ -298,8 +298,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "产品中心-陕汽重型汽车有限公司",
    "published": null,
@@ -316,8 +316,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "德龙S6000天然气牵引车-牵引车-陕汽重型汽车有限公司",
    "published": null,
@@ -340,8 +340,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "德龙X5000自卸车-自卸车-陕汽重型汽车有限公司",
    "published": null,
@@ -358,8 +358,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "德龙G6000 4×2宽体大单桥载货车-载货车-陕汽重型汽车有限公司",
    "published": null,
@@ -376,8 +376,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "X5000E牵引车-新能源-陕汽重型汽车有限公司",
    "published": null,
@@ -411,7 +411,8 @@
    "date": null,
    "first": "2027-01-02",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://szq.sxqc.com/upload/file/2025/04/02/d1a00c12087c402b906c0c34a68e9806.pdf": {
    "title": " 产品手册下载",
@@ -419,7 +420,8 @@
    "date": null,
    "first": "2027-01-02",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://szq.sxqc.com/upload/file/2025/04/07/97533b6fb5af46ac91994d03aea02645.pdf": {
    "title": " 产品手册下载",
@@ -427,7 +429,8 @@
    "date": null,
    "first": "2027-01-02",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   },
   "https://szq.sxqc.com/upload/file/2025/04/03/393258572e934d0cb6e01c3aaf02780b.pdf": {
    "title": " 产品手册下载",
@@ -435,7 +438,8 @@
    "date": null,
    "first": "2027-01-02",
    "check": "pending",
-   "event": "attachment"
+   "event": "known",
+   "reference": false
   }
  }
 }

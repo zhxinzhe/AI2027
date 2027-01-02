@@ -8,9 +8,7 @@
  "parsed": 0,
  "issues": [],
  "checks": {
-  "short_body": 1,
-  "robots_redirect": 1,
-  "host_deferred": 1,
+  "short_body": 3,
   "pending": 61
  },
  "day": "2027-01-02",
@@ -40,28 +38,6 @@
    "published": null
   },
   {
-   "url": "https://trailerdynamics.de/wp-content/uploads/2023/09/ETRC_Zusammenschnitt_V5_1.mp4",
-   "title": "Mission Record Run: Zusammenschnitt Rennstrecke Mehr lesen",
-   "source": "https://www.trailerdynamics.de/news",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "robots_redirect",
-   "attempt": "2027-01-02"
-  },
-  {
-   "url": "https://trailerdynamics.de/wp-content/uploads/2023/06/TrailerDynamics_final_1_1.mp4",
-   "title": "Video Erklärfilm zum eTrailer von Trailer Dynamics Mehr lesen",
-   "source": "https://www.trailerdynamics.de/news",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "host_deferred",
-   "attempt": "2027-01-02"
-  },
-  {
    "url": "https://www.trailerdynamics.de/press-releases/traktuell-06-25---roll-out-fur-elektrische-trailer",
    "title": "Presse December 16, 2025 Traktuell 06/25 - Roll-out für elektrische Trailer Mehr lesen",
    "source": "https://www.trailerdynamics.de/news",
@@ -69,7 +45,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "Trailer Dynamics",
+   "published": null
   },
   {
    "url": "https://www.trailerdynamics.de/press-releases/funding-accelerates-e-trailer-rollout",
@@ -79,7 +58,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "Trailer Dynamics",
+   "published": null
   },
   {
    "url": "https://www.trailerdynamics.de/press-releases/eib-fordert-roll-out-elektrischer-trailer-im-europaischen-logistiksektor-mit-25-mio-eu",
@@ -682,6 +664,28 @@
    "attempt": "2027-01-01",
    "heading": "Trailer Dynamics",
    "published": null
+  },
+  {
+   "url": "https://trailerdynamics.de/wp-content/uploads/2023/09/ETRC_Zusammenschnitt_V5_1.mp4",
+   "title": "Mission Record Run: Zusammenschnitt Rennstrecke Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02"
+  },
+  {
+   "url": "https://trailerdynamics.de/wp-content/uploads/2023/06/TrailerDynamics_final_1_1.mp4",
+   "title": "Video Erklärfilm zum eTrailer von Trailer Dynamics Mehr lesen",
+   "source": "https://www.trailerdynamics.de/news",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02"
   }
  ]
 }

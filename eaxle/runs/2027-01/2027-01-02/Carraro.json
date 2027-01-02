@@ -9,7 +9,7 @@
  "issues": [],
  "checks": {
   "parsed": 3,
-  "pending": 4
+  "pending": 2
  },
  "day": "2027-01-02",
  "gap": 0,
@@ -25,91 +25,6 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.carraro.com/storage/app/uploads/public/6ab/25f/7ea/cs_220926_eng__6ab25f7ea56bb066088806.pdf",
-   "title": "Press Release 22.09.2026 22 September 2026, 338.45 KB , pdf Download",
-   "source": "https://www.carraro.com/en/financial-data/press-news/post/first-half-2026-volumes-and-profitability-continue-grow",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "parsed",
-   "event": "backfill",
-   "reference": false,
-   "attempt": "2027-01-02",
-   "pdf": {
-    "file_sha": "cda2649e67d9e522c1519724ee6dd5cbd5e6d053c54207c327bba22c9ae66faa",
-    "pages": 3,
-    "hashes": [
-     "18304022b165b50a54449f084dbfd1cc8a69269e73a29ee498bd559ae224079a",
-     "c4cb69af0d5aded20229a1db83f28f2a4588eaa52edc5f8aaf1d811b48d979c4",
-     "b89f514e1728f179313266e24f26ebfd631698161b4d915a1e80faf129d9721a"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "12.7%",
-    "12.8%",
-    "69.8%",
-    "8.5%",
-    "3.7%",
-    "3.6%"
-   ],
-   "topic": false,
-   "digest": "b1ba182e391c7a32529bdd1ec4c99e3d2f83301c62bde4f91397f6f366deee68",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.carraro.com/storage/app/uploads/public/6b0/93e/fb1/cs_201126_eng__6b093efb1024c071613478.pdf",
-   "title": "Press Release 27 November 2026, 119.63 KB , pdf Download",
-   "source": "https://www.carraro.com/en/media-news/news/post/carraro-wins-first-prize-conai-packaging-awards",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "parsed",
-   "event": "backfill",
-   "reference": false,
-   "attempt": "2027-01-02",
-   "pdf": {
-    "file_sha": "2f1ee77836ea9b44336251015ef85babf4eac7a09544c10f1aa63aa159fb3df2",
-    "pages": 2,
-    "hashes": [
-     "eab5b329cc17727481ea0ddcc2aca2c2a43961a4977f5408696966fff6d406de",
-     "b294aa1206c664b01256b04b41e98e8f0200e5a1125b786dd3c94f2a0bd7ed79"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "da4a7a2b468742fd18beedee13a823ccf03d645adb84ba99722b2730ccffa747",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.carraro.com/en/financial-data/press-news/post/siap-invests-future-new-company-canteen-inaugurated-part-major-plant-development-programme",
-   "title": "23 September 2026 SIAP invests in the future: new company canteen inaugurated as part of a major plant development programme New facilities dedicated to people’s wellbeing, operational efficiency and the qualit",
-   "source": "https://www.carraro.com/en/media-news",
-   "date": "2026-09-23",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "SIAP invests in the future: new company canteen inaugurated as part of a major plant development programme",
-   "published": "2026-09-23",
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "a478fef4365146692c95ad2f632fc207b0aae77c851a1fb797638cacd8a3e91c",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.carraro.com/en/financial-data/press-news/post/first-half-2026-volumes-and-profitability-continue-grow",
    "title": "22 September 2026 First Half 2026: Volumes and Profitability continue to Grow Revenue at €397.6 million, up 12.7% EBITDA at €50.9 million (12.8% of revenue), up 69.8% Innovative electric and hydrostatic transmi",
    "source": "https://www.carraro.com/en/media-news",
@@ -117,8 +32,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "First Half 2026: Volumes and Profitability continue to Grow",
    "published": "2026-09-22",
    "review_tags": [],
@@ -133,7 +48,7 @@
    ],
    "topic": false,
    "digest": "10dc349e0e00d0d82e639a202bb25da32e2f54c490fba6363ee63cb3e3fbf0cb",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.carraro.com/en/media-news/news/post/carraro-cultura-chapter-six-now-online-words-become-awareness-workplace",
@@ -143,8 +58,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Carraro Cultura chapter six now online: “Words that become awareness in the workplace”",
    "published": "2026-12-02",
    "review_tags": [],
@@ -152,7 +67,7 @@
    "values": [],
    "topic": false,
    "digest": "f97a5510245963e83aa02dd85d778e6d999b4cfcdd331146f14d52a0f51844ef",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.carraro.com/en/media-news/news/post/carraro-wins-first-prize-conai-packaging-awards",
@@ -162,8 +77,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Carraro wins the first prize at CONAI packaging awards",
    "published": "2026-11-30",
    "review_tags": [],
@@ -171,7 +86,7 @@
    "values": [],
    "topic": false,
    "digest": "ba86a96f37d69536e68b2081ebd5e8e6cc5c598940a4444172cdf48eb833f695",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.carraro.com/storage/app/uploads/public/684/bfd/7c0/carraro_press_pack_en__684bfd7c08263955478980.pdf",
@@ -218,6 +133,25 @@
    "topic": false,
    "digest": "5dff1631261dc430bc4e9275536b9d5a5d3c89bf6aa0136f152033f28471aa71",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.carraro.com/en/financial-data/press-news/post/siap-invests-future-new-company-canteen-inaugurated-part-major-plant-development-programme",
+   "title": "23 September 2026 SIAP invests in the future: new company canteen inaugurated as part of a major plant development programme New facilities dedicated to people’s wellbeing, operational efficiency and the qualit",
+   "source": "https://www.carraro.com/en/media-news",
+   "date": "2026-09-23",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "SIAP invests in the future: new company canteen inaugurated as part of a major plant development programme",
+   "published": "2026-09-23",
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a478fef4365146692c95ad2f632fc207b0aae77c851a1fb797638cacd8a3e91c",
+   "last_success": "2027-01-02"
   }
  ]
 }

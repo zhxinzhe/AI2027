@@ -22,7 +22,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Erik Landgren: From Dubai’s desert to Scania’s Commercial leadership team",
    "published": null,
@@ -40,7 +40,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "From trainee to Process Engineer: William’s journey at Scania",
    "published": null,
@@ -58,7 +58,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Meet the people behind the Scania Super 11 engine",
    "published": null,
@@ -76,8 +76,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "From Brazil to South Africa: Scania and Nepomuceno Logistics in growing partnership",
    "published": null,
    "review_tags": [],
@@ -85,7 +85,7 @@
    "values": [],
    "topic": false,
    "digest": "2a784fd51eaef1804eb51b34c40694084e84c12514945e903a909c7cf92a5410",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.scania.com/group/en/home/newsroom/news/2026/smorgasbord-for-bus-operators-in-transition.html": {
    "title": "A smorgasbord for bus- and coach operators in transition 15 Dec 2026 Explore Scania’s bus and coach solutions, from battery-electric platforms and plug-in hybrids to Super powertrains, supporting operators thro",
@@ -94,8 +94,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "A smorgasbord for bus- and coach operators in transition",
    "published": null,
    "review_tags": [],
@@ -103,7 +103,7 @@
    "values": [],
    "topic": false,
    "digest": "b1b43a85766ea66b93cb4d394116605ab183df83262af45086473bbfab506217",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.scania.com/group/en/home/newsroom/news/2026/scania-trainee-programme-emelie-career-journey.html": {
    "title": "Scania trainee programme: Emelie’s career journey 14 Dec 2026 Discover how Scania’s Young Potential Trainee programme helped Emelie Deniz explore different roles and find her path to becoming a Scrum Master.",
@@ -112,8 +112,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "From trainee to Scrum Master: Emelie’s journey at Scania",
    "published": null,
    "review_tags": [],
@@ -121,7 +121,7 @@
    "values": [],
    "topic": false,
    "digest": "d682b39afeea0932602006c36ec15827eadfef9e14c98121c6d240171a0e5e06",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.scania.com/group/en/home/newsroom/news/2026/scania-wins-swedish-lean-award-2026.html": {
    "title": "Scania wins Swedish Lean Award 2026 24 Nov 2026 Scania Battery Production won the 2026 Swedish Lean Award by using agile methods and the Scania Production System to build teamwork and adapt faster.",
@@ -130,8 +130,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Scania Battery Production wins the 2026 Swedish Lean Award",
    "published": null,
    "review_tags": [],
@@ -139,7 +139,7 @@
    "values": [],
    "topic": false,
    "digest": "2fb1197b9797b47f43747132ad681a88db61cd871da8459992723d0007490ce5",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.scania.com/group/en/home/newsroom/news/2026/sip-students-trusted-to-contribute-from-day-one.html": {
    "title": "SIP students trusted to contribute from day one 17 Nov 2026 KTH students Suzanna Roos and Mattias Alsmak share what they learned and experienced during the Scania Internship Production programme.",
@@ -148,8 +148,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "SIP students trusted to contribute from day one",
    "published": null,
    "review_tags": [],
@@ -157,7 +157,7 @@
    "values": [],
    "topic": false,
    "digest": "54feef707fdf0f753fab98369ef8612ffac90f32de7d6a8591c2b6e1cdfe384a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.scania.com/group/en/home/newsroom/news/2026/a-better-filtration-system-saves-water-and-reduces-costs.html": {
    "title": "A better filtration system saves water and reduces costs 10 Nov 2026 Discover how Richard Carnoto helped introduce dry filtration at Scania’s paint booth in Brazil, saving water and reducing costs.",
@@ -166,8 +166,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "A better filtration system saves water and reduces costs",
    "published": null,
    "review_tags": [],
@@ -175,7 +175,7 @@
    "values": [],
    "topic": false,
    "digest": "87bbbd53f23b7ec128ffb3781af211e2566fa50036d4a688f35cfdeb82326c28",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.scania.com/group/en/home/newsroom/news/2026/reduce-waste-scania-engine-manufacturing.html": {
    "title": "Small changes reduce waste in Scania’s engine manufacturing 05 Nov 2026 Scania’s engine manufacturing teams are changing how they handle grinding residue, with a new method expected to cut waste by around 240 t",
@@ -184,8 +184,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Small changes reduce waste in Scania’s engine manufacturing",
    "published": null,
    "review_tags": [],
@@ -193,7 +193,7 @@
    "values": [],
    "topic": false,
    "digest": "f3c512efa76209f2023260bbe764ac8be5defba63f2dfb1b1d7bae64952f1d72",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.scania.com/group/en/home/newsroom/image-and-videos.html": {
    "title": "Discover Scania’s image and video libraries Explore Scania’s official image and video libraries with downloadable visuals of trucks, buses, power solutions, R&D, production and historic material.",
@@ -273,8 +273,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "New Scania Dynamic strengthens driver focus and energy efficiency",
    "published": null,
@@ -291,8 +291,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Scania G-series and R-series achieve five-star Euro NCAP results",
    "published": null,
@@ -309,8 +309,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Scania Irizar i6S Efficient PHEV wins Sustainable Bus Award 2027",
    "published": null,
@@ -327,8 +327,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Scania Performance Summary July – September 2026",
    "published": null,

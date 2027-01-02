@@ -235,8 +235,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "24f0cf9e0daa6fef1b01f2647a77c133f8aad444ae7ea93850ac6c9caeda27fc",
@@ -266,8 +266,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "8be49ef0c009a78f1bf7e25ffb7030a2cb915c458031630e9f3ce378f54ad255",
@@ -316,8 +316,28 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "5be2b9242e2f7a6426dff2e6f46d4cbe678ef603d74c16649b4f9060d8dc89c1",
+    "pages": 1,
+    "hashes": [
+     "62ad63c6f9fcc41e30c608c961a62a88fa44977be12c6325021465ebaeab47ae"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "99.89%"
+   ],
+   "topic": false,
+   "digest": "5ab08cafee43586c45bb03c7806f523543aa45b34ecfc841241166fdfaff1841",
+   "last_success": "2027-01-02"
   },
   "https://www.valeo.com/wp-content/uploads/2026/03/Information-relating-to-the-Chief-Executive-Officers-compensation-for-the-2025-financial-year-as-determined-by-the-Board-of-Directors-on-February-26-2026.pdf": {
    "title": "Information relating to the Chief Executive Officer’s compensation for the 2025 financial year as determined by the Board of Directors on February 26, 2026 PDF.283.68 KB",
@@ -325,8 +345,49 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "9fdc3dc4e70b92532eac51ee960543d5d071e6ef1c90970e6653b36d6d25f50c",
+    "pages": 4,
+    "hashes": [
+     "01a06cf403b526d27b6dbc31e13262925dde3ce6183ac1eea50297f027d88020",
+     "60925bac51778ff804e8e3a7f62c067ebef44063d9311a61bef2779caeca56ec",
+     "c357a0b1a79fd1d111b933930409b27dea79b7a88915a8a246372cfe119906cc",
+     "7692663e99ffbee04aed18167124c71ebcea9482c095bcfffe6a9b8241722633"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "98.41%",
+    "61%",
+    "90%",
+    "60%",
+    "121%",
+    "150%",
+    "80.67%",
+    "54.75%",
+    "20%",
+    "12%",
+    "100%",
+    "10%",
+    "50%",
+    "9%",
+    "68%",
+    "0%",
+    "4.7%",
+    "40%",
+    "70%"
+   ],
+   "topic": false,
+   "digest": "373b0e74580136248ee6677bfef5f28a82d3ef7c183b01ef45da30708b0d0d84",
+   "last_success": "2027-01-02"
   },
   "https://www.valeo.com/wp-content/uploads/2025/05/Approval-of-corporate-officers-compensation-policies-for-2025.pdf": {
    "title": "Approval of corporate officers’ compensation policies for 2025 PDF.552.71 KB",

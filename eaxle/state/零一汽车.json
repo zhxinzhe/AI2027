@@ -380,8 +380,8 @@
    "date": "2025-12-09",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "星耀启程，共驭未来！零一汽车焦作生态体验中心盛大启幕",
    "published": "2025-12-09",
@@ -406,8 +406,8 @@
    "date": "2025-11-20",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "零一智卡“惊蛰雷震子”震撼发布，电桥专家创领智运新篇章",
    "published": "2025-11-20",
@@ -441,8 +441,8 @@
    "date": "2025-11-20",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "零一汽车云南交付中心盛大开业！",
    "published": "2025-11-20",
@@ -466,8 +466,8 @@
    "date": "2025-09-24",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "零一汽车广东联省城生态店盛大开业 “小满好运来”华南重磅上市",
    "published": "2025-09-24",
@@ -494,8 +494,8 @@
    "date": "2025-09-24",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "“服务零距离 故障不过夜” 零一汽车盖章承诺！",
    "published": "2025-09-24",
@@ -515,8 +515,20 @@
    "date": "2025-09-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "山河壮阔阅荣光，零一同心向家国",
+   "published": "2025-09-04",
+   "review_tags": [],
+   "models": [
+    "惊蛰",
+    "小满好运来"
+   ],
+   "values": [],
+   "topic": false,
+   "digest": "40a512fe798204c0da617753a3d625be69c71bc35c75af2b558325a3fe10dac9",
+   "last_success": "2027-01-02"
   },
   "https://www.zerontruck.com/mediareport/673.html": {
    "title": "零一智卡小满好运来正式发布，电桥专家亮出新能源重卡新名片 2025-09-03",
@@ -524,8 +536,38 @@
    "date": "2025-09-03",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "零一智卡小满好运来正式发布，电桥专家亮出新能源重卡新名片",
+   "published": "2025-09-03",
+   "review_tags": [
+    "central",
+    "regen",
+    "integrated"
+   ],
+   "models": [
+    "小满好运来",
+    "惊蛰",
+    "矩石"
+   ],
+   "values": [
+    "24.35%",
+    "9.16吨",
+    "25%",
+    "5挡",
+    "30%",
+    "20%",
+    "13%",
+    "18吨",
+    "10%",
+    "6%",
+    "12%",
+    "80%"
+   ],
+   "topic": true,
+   "digest": "cc4e493bd70751151f54ddf16edaf24618416f9d8d55c2ea062bc3369a165ae7",
+   "last_success": "2027-01-02"
   },
   "https://www.zerontruck.com/mediareport/672.html": {
    "title": "零一汽车与特来电达成战略合作丨共筑新能源重卡与充电生态新格局 2025-05-21",
@@ -533,8 +575,20 @@
    "date": "2025-05-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "零一汽车与特来电达成战略合作丨共筑新能源重卡与充电生态新格局",
+   "published": "2025-05-21",
+   "review_tags": [],
+   "models": [
+    "惊蛰",
+    "小满好运来"
+   ],
+   "values": [],
+   "topic": false,
+   "digest": "af291e942cefadcf7fa96de18f1660211899f21d6b63ee92769b4103e03e0df4",
+   "last_success": "2027-01-02"
   },
   "https://www.zerontruck.com/mediareport/671.html": {
    "title": "服务零距离|助客户创富无忧，零一汽车主动关怀在身边 2025-05-16",
@@ -542,8 +596,21 @@
    "date": "2025-05-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "服务零距离|助客户创富无忧，零一汽车主动关怀在身边",
+   "published": "2025-05-16",
+   "review_tags": [],
+   "models": [
+    "惊蛰"
+   ],
+   "values": [
+    "100%"
+   ],
+   "topic": false,
+   "digest": "8f799963cfa1d2a33044e97f2aacd51edccbe393b827fe9a292123b771643474",
+   "last_success": "2027-01-02"
   },
   "https://www.zerontruck.com/mediareport/670.html": {
    "title": "顶尖学府深度赋能！零一汽车携手浙大ZIBS共探全球化新征程 2025-05-03",
@@ -551,8 +618,21 @@
    "date": "2025-05-03",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "顶尖学府深度赋能！零一汽车携手浙大ZIBS共探全球化新征程",
+   "published": "2025-05-03",
+   "review_tags": [],
+   "models": [
+    "惊蛰"
+   ],
+   "values": [
+    "30%"
+   ],
+   "topic": true,
+   "digest": "1469d5834e17f551740426064b4e86649ed34edae1524f7b8f74c21421849d34",
+   "last_success": "2027-01-02"
   },
   "https://www.zerontruck.com/mediareport/668.html": {
    "title": "太仓市人大常委会调研零一汽车：独角兽企业领跑新能源智能重卡新赛道 2025-04-29",

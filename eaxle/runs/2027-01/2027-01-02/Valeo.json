@@ -51,8 +51,8 @@
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://www.valeo.com/wp-content/uploads/2026/05/Approval-of-corporate-officers-compensation-policies-for-2026.pdf",
-   "title": "Approval of corporate officers' compensation policies for 2026 PDF.230.51 KB",
+   "url": "https://www.valeo.com/wp-content/uploads/2026/03/Compensation-policy-of-the-Chairman-of-the-Board-for-the-2026-financial-year.pdf",
+   "title": "Compensation policy of the Chairman of the Board of Directors for the 2026 financial year PDF.30.54 KB",
    "source": "https://www.valeo.com/en/financial-and-legal-documents/",
    "date": null,
    "first": "2027-01-01",
@@ -61,10 +61,10 @@
    "check": "parsed",
    "attempt": "2027-01-02",
    "pdf": {
-    "file_sha": "24f0cf9e0daa6fef1b01f2647a77c133f8aad444ae7ea93850ac6c9caeda27fc",
+    "file_sha": "5be2b9242e2f7a6426dff2e6f46d4cbe678ef603d74c16649b4f9060d8dc89c1",
     "pages": 1,
     "hashes": [
-     "9ea0e39d681a431ecf2b8d6b3dfab0f47ead8484c4e1a23cfd22d215c1f517ce"
+     "62ad63c6f9fcc41e30c608c961a62a88fa44977be12c6325021465ebaeab47ae"
     ],
     "ocr": [],
     "unreadable": [],
@@ -74,17 +74,15 @@
    "review_tags": [],
    "models": [],
    "values": [
-    "99.67%",
-    "99.93%",
-    "98.45%"
+    "99.89%"
    ],
    "topic": false,
-   "digest": "1dd3cbd84925443971aff2b35867319204b1f271c6d1a0253ef278a5f9539e87",
+   "digest": "5ab08cafee43586c45bb03c7806f523543aa45b34ecfc841241166fdfaff1841",
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://www.valeo.com/wp-content/uploads/2026/03/Compensation-policy-of-the-Chief-Executive-Officer-for-the-2026-financial-year.pdf",
-   "title": "Compensation policy of the Chief Executive Officer for the 2026 financial year PDF.358.29 KB",
+   "url": "https://www.valeo.com/wp-content/uploads/2026/03/Information-relating-to-the-Chief-Executive-Officers-compensation-for-the-2025-financial-year-as-determined-by-the-Board-of-Directors-on-February-26-2026.pdf",
+   "title": "Information relating to the Chief Executive Officer’s compensation for the 2025 financial year as determined by the Board of Directors on February 26, 2026 PDF.283.68 KB",
    "source": "https://www.valeo.com/en/financial-and-legal-documents/",
    "date": null,
    "first": "2027-01-01",
@@ -93,13 +91,13 @@
    "check": "parsed",
    "attempt": "2027-01-02",
    "pdf": {
-    "file_sha": "8be49ef0c009a78f1bf7e25ffb7030a2cb915c458031630e9f3ce378f54ad255",
+    "file_sha": "9fdc3dc4e70b92532eac51ee960543d5d071e6ef1c90970e6653b36d6d25f50c",
     "pages": 4,
     "hashes": [
-     "3e6e1fecc0eaa20ad2d55ced357c0a6d93139877806890a538a4e94dcc89ff4d",
-     "0a11b6595f75c4f7690c7c960f225605f1fa34038d2fdd746061267c70b0e583",
-     "5f0c19f2b199625acd39d53a217aaa4f7a4a3a20795141ac199a9c81e272763f",
-     "a539ec1176ce391887276ccde46603bfea4595107bb7a8c6b1b8809c754a82af"
+     "01a06cf403b526d27b6dbc31e13262925dde3ce6183ac1eea50297f027d88020",
+     "60925bac51778ff804e8e3a7f62c067ebef44063d9311a61bef2779caeca56ec",
+     "c357a0b1a79fd1d111b933930409b27dea79b7a88915a8a246372cfe119906cc",
+     "7692663e99ffbee04aed18167124c71ebcea9482c095bcfffe6a9b8241722633"
     ],
     "ocr": [],
     "unreadable": [],
@@ -110,48 +108,28 @@
    "models": [],
    "values": [
     "98.41%",
-    "150%",
+    "61%",
     "90%",
-    "20%",
-    "30%",
-    "15%",
     "60%",
-    "10%",
-    "75%",
-    "200%",
-    "80%",
+    "121%",
+    "150%",
+    "80.67%",
+    "54.75%",
+    "20%",
+    "12%",
     "100%",
+    "10%",
+    "50%",
+    "9%",
+    "68%",
     "0%",
-    "15.8%",
     "4.7%",
-    "16%",
-    "32%",
-    "27%",
-    "28.6%"
+    "40%",
+    "70%"
    ],
    "topic": false,
-   "digest": "ce138afcc219a85f6dff0a52061b4f6c60081a3515d4fb22b6535a9b21d6a96c",
+   "digest": "373b0e74580136248ee6677bfef5f28a82d3ef7c183b01ef45da30708b0d0d84",
    "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2026/03/Compensation-policy-of-the-Chairman-of-the-Board-for-the-2026-financial-year.pdf",
-   "title": "Compensation policy of the Chairman of the Board of Directors for the 2026 financial year PDF.30.54 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.valeo.com/wp-content/uploads/2026/03/Information-relating-to-the-Chief-Executive-Officers-compensation-for-the-2025-financial-year-as-determined-by-the-Board-of-Directors-on-February-26-2026.pdf",
-   "title": "Information relating to the Chief Executive Officer’s compensation for the 2025 financial year as determined by the Board of Directors on February 26, 2026 PDF.283.68 KB",
-   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "pending"
   },
   {
    "url": "https://www.valeo.com/wp-content/uploads/2025/05/Approval-of-corporate-officers-compensation-policies-for-2025.pdf",
@@ -827,6 +805,89 @@
    "topic": false,
    "digest": "2eb281316ddf9d27dd8133e126e7e5b4ba105a59e82ff61a231f6027354b9ec3",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2026/05/Approval-of-corporate-officers-compensation-policies-for-2026.pdf",
+   "title": "Approval of corporate officers' compensation policies for 2026 PDF.230.51 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "24f0cf9e0daa6fef1b01f2647a77c133f8aad444ae7ea93850ac6c9caeda27fc",
+    "pages": 1,
+    "hashes": [
+     "9ea0e39d681a431ecf2b8d6b3dfab0f47ead8484c4e1a23cfd22d215c1f517ce"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "99.67%",
+    "99.93%",
+    "98.45%"
+   ],
+   "topic": false,
+   "digest": "1dd3cbd84925443971aff2b35867319204b1f271c6d1a0253ef278a5f9539e87",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.valeo.com/wp-content/uploads/2026/03/Compensation-policy-of-the-Chief-Executive-Officer-for-the-2026-financial-year.pdf",
+   "title": "Compensation policy of the Chief Executive Officer for the 2026 financial year PDF.358.29 KB",
+   "source": "https://www.valeo.com/en/financial-and-legal-documents/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "8be49ef0c009a78f1bf7e25ffb7030a2cb915c458031630e9f3ce378f54ad255",
+    "pages": 4,
+    "hashes": [
+     "3e6e1fecc0eaa20ad2d55ced357c0a6d93139877806890a538a4e94dcc89ff4d",
+     "0a11b6595f75c4f7690c7c960f225605f1fa34038d2fdd746061267c70b0e583",
+     "5f0c19f2b199625acd39d53a217aaa4f7a4a3a20795141ac199a9c81e272763f",
+     "a539ec1176ce391887276ccde46603bfea4595107bb7a8c6b1b8809c754a82af"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "98.41%",
+    "150%",
+    "90%",
+    "20%",
+    "30%",
+    "15%",
+    "60%",
+    "10%",
+    "75%",
+    "200%",
+    "80%",
+    "100%",
+    "0%",
+    "15.8%",
+    "4.7%",
+    "16%",
+    "32%",
+    "27%",
+    "28.6%"
+   ],
+   "topic": false,
+   "digest": "ce138afcc219a85f6dff0a52061b4f6c60081a3515d4fb22b6535a9b21d6a96c",
+   "last_success": "2027-01-02"
   }
  ]
 }

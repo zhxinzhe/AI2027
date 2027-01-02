@@ -95,8 +95,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Shaanxi HanDe Axle Co., Ltd-HANDE AXLE",
    "published": null,
    "review_tags": [
@@ -106,7 +106,7 @@
    "values": [],
    "topic": true,
    "digest": "f9844b8de81180653e3fc664db9c5a7762adab3fa932dee3c65f2153f2a5a496",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.handeaxle.com/product/Steering-Axle.jsp": {
    "title": "Steering Axle",
@@ -217,7 +217,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Hande Axle has delivered impressive results in the international market, with annual export sales exceeding 50,000 units, a year-on-year increase of 40%.-News-HANDE AXLE",
    "published": null,
@@ -239,7 +239,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Hande Axle’s Full Range of Off-Road Products Shines at bauma CHINA 2026-News-HANDE AXLE",
    "published": null,
@@ -260,7 +260,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Hande Axle Showcases Global One-Stop Service Solutions at the 2026 Shacman Global Partners Conference-News-HANDE AXLE",
    "published": null,
@@ -283,8 +283,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Looking Back from IAA: How Hande Axle’s Smart Manufacturing Is Redefining Axle Quality on the Global Stage-News-HANDE AXLE",
    "published": null,
    "review_tags": [
@@ -297,7 +297,7 @@
    ],
    "topic": true,
    "digest": "8cffc721233ba830dfe2e726610ed4d9aa1b7f2daaa5931c2da3c7af38be5ea6",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.handeaxle.com/news/news-detail-3893.htm": {
    "title": "07/22，2026 Green E-Drive Solutions Shine in ASEAN! HanDe Axle Appears at Shandong Heavy Industry Group's Green Intelligent Products Exhibition! Green E-Drive Solutions Shine in ASEAN! Hande Axle Appears at Shan",
@@ -306,8 +306,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Green E-Drive Solutions Shine in ASEAN! HanDe Axle Appears at Shandong Heavy Industry Group's Green Intelligent Products Exhibition!-News-HANDE AXLE",
    "published": null,
    "review_tags": [],
@@ -317,7 +317,7 @@
    ],
    "topic": true,
    "digest": "128af35184627d9373e0f241dd0d10af9a4c494d9cc711ba5888e8f002aa2fef",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.handeaxle.com/news/news-detail-3884.htm": {
    "title": "06/18，2026 HanDe Axle Shines at Busworld Istanbul 2026, China technology Enables Green Mobility HanDe Axle Shines at Busworld Istanbul 2026, China technology Enables Green Mobility read more",
@@ -326,8 +326,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "HanDe Axle Shines at Busworld Istanbul 2026, China technology Enables Green Mobility-News-HANDE AXLE",
    "published": null,
    "review_tags": [],
@@ -337,7 +337,7 @@
    ],
    "topic": false,
    "digest": "396952331717cdfeffef90018972bd2da9f5e9311c677bc6ed6dfe40b88a49a6",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.handeaxle.com/news/company_news.jsp?nowPage=20": {
    "title": "",
@@ -355,8 +355,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Sany Crane Delegation Visited Hande Axle-News-HANDE AXLE",
    "published": null,
    "review_tags": [],
@@ -366,7 +366,7 @@
    ],
    "topic": true,
    "digest": "1a4af89596448b55cc8d0b41f3a6751eb4cf717ef85beb2d351d8bbe040bbe8b",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.handeaxle.com/news/news-detail-3841.htm": {
    "title": "11/12，2024 HanDe Axle shined at SHACMAN Worldwide Partnership Conference HanDe Axle shined at SHACMAN Worldwide Partnership Conference on Nov.8 in Xian. With excellent produ read more",
@@ -375,8 +375,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "HanDe Axle shined at SHACMAN Worldwide Partnership Conference -News-HANDE AXLE",
    "published": null,
    "review_tags": [],
@@ -386,7 +386,7 @@
    ],
    "topic": true,
    "digest": "4f3839322a484f1787438069dde43c18aaefaebf0faf5faac14de5723faa1d9a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.handeaxle.com/news/news-detail-3839.htm": {
    "title": "10/24，2024 HanDe Q Series Coal Transportation Special Axle is  a upgraded product focusing on user segmented scenarios. In recent years, HanDe Axle has launched a series of upgraded products focusing on user se",
@@ -395,8 +395,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "HanDe Q Series Coal Transportation Special Axle is  a upgraded product focusing on user segmented scenarios.-News-HANDE AXLE",
    "published": null,
    "review_tags": [
@@ -410,7 +410,7 @@
    ],
    "topic": false,
    "digest": "b44f66ea6c5dbfcd5669cb770f5462e4d637c9e6da9db08d5dc041777e735160",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.handeaxle.com/news/news-detail-3836.htm": {
    "title": "09/18，2024 HanDe Axle Shines at IAA 2024, Hannover, Germany From Sept.17 to 20, 2024, the IAA TRANSPORATION 2024 was held in Hannover, Germany, with the theme of \"People and Goods ... read more",
@@ -419,8 +419,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "HanDe Axle Shines at IAA 2024, Hannover, Germany-News-HANDE AXLE",
    "published": null,
    "review_tags": [],
@@ -430,7 +430,7 @@
    ],
    "topic": false,
    "digest": "68c92613f49713e28107f173cf2b88ee30b347ba52875049d982f705b07b63ec",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.handeaxle.com/news/news-detail-3834.htm": {
    "title": "09/10，2024 You are sincerely invited to visit our booth at IAA 2024 on Sept.17-22,2024. You are sincerely invited to visit our booth at IAA 2024 on Sept.17-22,2024.   IAA TRANSPORATION is one of the largest a..",
@@ -438,8 +438,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "You are sincerely invited to visit our booth at IAA 2024 on Sept.17-22,2024.-News-HANDE AXLE",
    "published": null,
@@ -458,8 +458,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "HanDe Axle ranks 51st on the Top 100 list of China automotive supply chain.-News-HANDE AXLE",
    "published": null,
@@ -480,8 +480,8 @@
    "date": "2024-08-18",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "HanDe Axle shines in Mexico-News-HANDE AXLE",
    "published": null,
@@ -500,8 +500,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "HanDe Axle presented a series of popular products in International Expo of New Energy and Digital Technology for Public Transportation -News-HANDE AXLE",
    "published": null,
@@ -520,8 +520,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Hande’s strong presence in the show ACTEXPO-News-HANDE AXLE",
    "published": null,

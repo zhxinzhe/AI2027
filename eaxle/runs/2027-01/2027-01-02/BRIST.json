@@ -2,32 +2,22 @@
  "name": "BRIST",
  "group": "海外配套",
  "priority": "focus",
- "topic_pages": 2,
- "sections": 2,
- "candidates": 15,
- "parsed": 7,
- "issues": [
-  [
-   "https://bristaxle.com/comments/feed/",
-   "no_feed_items"
-  ]
- ],
+ "topic_pages": 0,
+ "sections": 1,
+ "candidates": 2,
+ "parsed": 0,
+ "issues": [],
  "checks": {
-  "parsed": 7,
-  "HTTP_404": 1,
-  "pending": 7
+  "short_body": 7
  },
  "day": "2027-01-02",
- "gap": 0,
+ "gap": 1,
  "last": "2027-01-02",
  "entries": [
-  "https://bristaxle.com/",
-  "https://bristaxle.com/feed/",
-  "https://bristaxle.com/comments/feed/"
+  "https://bristaxle.com/"
  ],
  "checked": [
-  "https://bristaxle.com/",
-  "https://bristaxle.com/feed/"
+  "https://bristaxle.com/"
  ],
  "external": [],
  "items": [
@@ -39,9 +29,9 @@
    "first": "2027-01-01",
    "reference": true,
    "event": "known",
-   "check": "parsed",
+   "check": "short_body",
    "attempt": "2027-01-02",
-   "heading": "Corner Drive e-Axle (eCOR)",
+   "heading": "",
    "published": null,
    "review_tags": [],
    "models": [],
@@ -69,175 +59,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "HTTP_404",
-   "attempt": "2027-01-02"
-  },
-  {
-   "url": "https://bristaxle.com/corner-drive-e-axle-for-super-low-floor-bus/",
-   "title": "Corner Drive e-Axle for Super Low Floor Bus",
-   "source": "https://bristaxle.com/feed/",
-   "date": "Wed, 06 Sep 2017 07:32:29 +0000",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "parsed",
+   "check": "short_body",
    "attempt": "2027-01-02",
-   "heading": "eCOR-225 LF : A Game Changer e-Axle for Value Added OEM Differentiation",
-   "published": "2017-09-06",
-   "review_tags": [
-    "wheel_end"
-   ],
-   "models": [],
-   "values": [],
-   "topic": true,
-   "digest": "551efe2f1e7f0ed5b7585cefaa2d667fb29044d640011f771db63165240c3341",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://bristaxle.com/products/rigid-front-suspension/",
-   "title": "Rigid Front Suspension",
-   "source": "https://bristaxle.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Rigid Front Suspension (RFS)",
-   "published": null,
-   "review_tags": [
-    "wheel_end"
-   ],
-   "models": [],
-   "values": [
-    "4,500 kg",
-    "212 kg",
-    "303 kg",
-    "255 kg",
-    "6,000 kg",
-    "320 kg"
-   ],
-   "topic": false,
-   "digest": "53f2efb67712d8f59f224a6bee75825cb7dcced37d8349516d0f0f3049f8e9d9",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://bristaxle.com/products/independent-front-suspension/",
-   "title": "Independent Front Suspension",
-   "source": "https://bristaxle.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Independent Front Suspension (IFS)",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "3,000 kg",
-    "130 kg",
-    "4,500 kg",
-    "278 kg",
-    "6,000 kg",
-    "380 kg",
-    "5,800 kg",
-    "469 kg",
-    "9,000 kg",
-    "460 kg",
-    "12,000 kg",
-    "572 kg"
-   ],
-   "topic": false,
-   "digest": "802b9d9f2de74e774486d274b8477f73f6f2b6afbcb8a96b5d1133306f073ff1",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://bristaxle.com/products/rigid-drive-axle/",
-   "title": "Rigid Drive Axle",
-   "source": "https://bristaxle.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Rigid Drive Axles (RDA or BRA)",
-   "published": null,
-   "review_tags": [
-    "regen"
-   ],
-   "models": [],
-   "values": [
-    "6,500 kg",
-    "370 kg",
-    "10,500 kg",
-    "556 kg",
-    "375 kg",
-    "561 kg",
-    "10,400 kg",
-    "35,000 Nm",
-    "602 kg"
-   ],
-   "topic": false,
-   "digest": "ad73e4725ef3a329bf584d21565afe076b712a935b14a6da9250131fd9b05d01",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://bristaxle.com/products/independent-drive-suspension/",
-   "title": "Independent Drive Suspension",
-   "source": "https://bristaxle.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Independent Drive Suspension (IDS) | Optionally Steerable",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "3,000 kg",
-    "4,500 kg",
-    "12,000 kg"
-   ],
-   "topic": false,
-   "digest": "c34e1d4f269909c65cddd65e51f7c2d72f1d2a580c1796089e91281d5294077c",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://bristaxle.com/products/transmission/",
-   "title": "e-Transmission",
-   "source": "https://bristaxle.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Electric Transmissions",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "340 Nm",
-    "12,000 rpm",
-    "75 kW",
-    "125 kW",
-    "45 kg",
-    "580 Nm",
-    "160 kW",
-    "250 kW",
-    "60 kg",
-    "780 Nm",
-    "370 kW",
-    "80 kg"
-   ],
-   "topic": false,
-   "digest": "c3165f2ea71c048aa437288d5ce0daa56a6c17355d2370335e7c893e2f085214",
-   "last_success": "2027-01-02"
+   "heading": "",
+   "published": null
   },
   {
    "url": "https://bristaxle.com/wp-content/uploads/2026/01/908170_en_53448.pdf",
@@ -247,7 +72,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   {
    "url": "https://bristaxle.com/wp-content/uploads/2025/12/BRIST_ISO-90012015.pdf",
@@ -257,7 +85,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   {
    "url": "https://bristaxle.com/wp-content/uploads/2025/12/BRIST_ISO-140012015.pdf",
@@ -267,7 +98,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   {
    "url": "https://bristaxle.com/wp-content/uploads/2025/12/BRIST_ISO-450012015.pdf",
@@ -277,7 +111,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   {
    "url": "https://bristaxle.com/independent-suspension-vs-rigid-axle-suspension/",
@@ -287,27 +124,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
-  },
-  {
-   "url": "https://bristaxle.com/independent-front-suspension-and-independent-drive-axle-for-electric-bus/",
-   "title": "Independent Drive Axle for All-Wheel Steering Platforms",
-   "source": "https://bristaxle.com/feed/",
-   "date": "Wed, 06 Sep 2017 09:52:37 +0000",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "pending"
-  },
-  {
-   "url": "https://bristaxle.com/independent-front-suspension-and-inverted-portal-axle/",
-   "title": "Inverted Portal Axle for Low Floor Midibus",
-   "source": "https://bristaxle.com/feed/",
-   "date": "Wed, 06 Sep 2017 07:09:06 +0000",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   }
  ]
 }

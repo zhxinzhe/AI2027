@@ -51,7 +51,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "东风柳汽2026年秋季新品发布会盛大举行 _东风柳汽官方网站",
    "published": null,
@@ -81,8 +81,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "从“护航”到“首航”，东风柳汽与平陆运河一路同行 _东风柳汽官方网站",
    "published": null,
    "review_tags": [
@@ -94,7 +94,7 @@
    ],
    "topic": false,
    "digest": "bc8894af7622a93c4644cb9e0061288c2caf8a3a472320254bf9246e29ec8795",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

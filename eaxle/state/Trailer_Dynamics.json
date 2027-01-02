@@ -70,7 +70,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "robots_redirect",
+   "check": "pending",
    "attempt": "2027-01-02"
   },
   "https://trailerdynamics.de/wp-content/uploads/2023/06/TrailerDynamics_final_1_1.mp4": {
@@ -80,7 +80,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "host_deferred",
+   "check": "pending",
    "attempt": "2027-01-02"
   },
   "https://www.trailerdynamics.de/press-releases/traktuell-06-25---roll-out-fur-elektrische-trailer": {
@@ -90,7 +90,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "Trailer Dynamics",
+   "published": null
   },
   "https://www.trailerdynamics.de/press-releases/funding-accelerates-e-trailer-rollout": {
    "title": "Presse November 19, 2025 Funding accelerates e-trailer rollout Mehr lesen",
@@ -99,7 +102,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "Trailer Dynamics",
+   "published": null
   },
   "https://www.trailerdynamics.de/press-releases/eib-fordert-roll-out-elektrischer-trailer-im-europaischen-logistiksektor-mit-25-mio-eu": {
    "title": "Presse November 18, 2025 EIB fördert Roll-out elektrischer Trailer im europäischen Logistiksektor mit 25 Mio. € Mehr lesen",

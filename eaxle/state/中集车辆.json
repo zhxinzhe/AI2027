@@ -175,8 +175,8 @@
    "date": "2024-05-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "c5ec8c36573763351dcc7b703f46783a33ba0b6af2f97e3cae541a57eda2187e",
@@ -203,8 +203,8 @@
    "date": "2024-05-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "b10db271379af690edbb2f13d3a4b1d60a0fb23676466899f28695f94a669b8b",
@@ -230,8 +230,8 @@
    "date": "2024-05-24",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "d8f7d8bcb7a1e6f2dc3705a82d99f3b992a32ff8e15c8bf9825ab7c4273e9630",
@@ -261,8 +261,27 @@
    "date": "2024-05-23",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "0d643d404cca885069c45ba1a4246b012059052c8f29bd6c660d35b6e9bf54b3",
+    "pages": 2,
+    "hashes": [
+     "5141c90d4b260b97c46524ba699262c672866746b27b0f53dd84d00ad20443fa",
+     "4cf552fb02b8a511e80b64c0e9a72d67ed7dc1c95906bdf3ad8f8110d8c6dc5d"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b91122d1414a935cb7dc6321bbf353ecf75cfbfd1b1dee91f2b50d4c51fd147b",
+   "last_success": "2027-01-02"
   },
   "https://www.cimcvehiclesgroup.com/upload/portal/20240523/3617/2024052200526_c.pdf": {
    "title": "2024-05-22 根据《收购守则》规则22作出的交易披露",
@@ -270,8 +289,30 @@
    "date": "2024-05-22",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "485472d12c5da11a6ca60f4ac456be1d6a249f1958c9d4d9d45ed8e772e7f209",
+    "pages": 2,
+    "hashes": [
+     "169608ec8a701364214ca6e4fa7b51c4706f46c5cd7131258fa73df3009181c8",
+     "44fe68e17b43f395437e19dc7886d5a30e479d162e32e3808e424721a0889920"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "1%",
+    "20%"
+   ],
+   "topic": false,
+   "digest": "4e30336991fd607928a2807f18a988e8dc582a9067bed74f0fa9839b507d79d2",
+   "last_success": "2027-01-02"
   },
   "https://www.cimcvehiclesgroup.com/upload/portal/20240522/3367/2024052100569_c.pdf": {
    "title": "2024-05-21 根据《收购守则》规则22作出的交易披露",
@@ -279,8 +320,30 @@
    "date": "2024-05-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "abf023400c7da6115bc6a287bd03ad702280cd262db6825709d3823363abea40",
+    "pages": 2,
+    "hashes": [
+     "a4e88c18a7857484a92337abff35acdad8664790ab94e62094baabfe665cb796",
+     "d32d392c98783e1e1b2c15e527f7518e233f3ef8d0dc424503d9e6acaa4d491f"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "1%",
+    "20%"
+   ],
+   "topic": false,
+   "digest": "721d881172508fcdd920c2c9ef54f6cdb7c6c24bc099355e1be43d47a36391cc",
+   "last_success": "2027-01-02"
   },
   "https://www.cimcvehiclesgroup.com/upload/portal/20240521/8850/2024052000799_c.pdf": {
    "title": "2024-05-20 根据《收购守则》规则22作出的交易披露",

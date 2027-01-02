@@ -83,8 +83,8 @@
    "date": "2026-12-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "d8d137185212b93d4551b27db964612e7bde76d4070bb9933305edc0661f346c",
@@ -113,8 +113,8 @@
    "date": "2026-11-05",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "49018b6c886260ab1c3a368e1e9830baa87ef0c59c69a3843126c9df46ecddaa",
@@ -143,8 +143,17 @@
    "date": "2026-10-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": "2026-10-28",
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f94fad30cd1dc3e3c59c3938421ea30e0151346840cf76c476d97efbd636fe8b",
+   "last_success": "2027-01-02"
   },
   "https://www.aisin.com/en/news/2026/010732.html": {
    "title": "Oct. 27, 2026 IR Notice of Publication: \"Integrated Report 2026\"",
@@ -152,8 +161,17 @@
    "date": "2026-10-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": "2026-10-27",
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0643eb661928986b2fbed41e158cfff9bbe6fd3dea745aefd1f7c9576e213e82",
+   "last_success": "2027-01-02"
   },
   "https://www.aisin.com/en/news/uploads/20261006_1610_en.pdf": {
    "title": "Oct. 6, 2026 IR Notice Concerning the Status of Stock Repurchases",

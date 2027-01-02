@@ -36,7 +36,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
@@ -54,7 +54,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
@@ -74,7 +74,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
@@ -94,8 +94,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -112,7 +112,7 @@
    ],
    "topic": false,
    "digest": "3ff619d51887dae0464d56914c568aafa59ddda972aff4afef40b4a12b4d4f45",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-prices-$1.7-billion-senior-notes-offering": {
    "title": "Dana Prices $1.7 Billion Senior Notes Offering",
@@ -121,8 +121,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -137,7 +137,7 @@
    ],
    "topic": false,
    "digest": "a5cd12e8fc4f5f8112b44c6dd219c65fb3a7108218a1d71f77e5c16c862981f9",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-stockholders-approve-combination-with-eatons-mobility-business/": {
    "title": "Dana Stockholders Approve Combination with Eaton's Mobility Business",
@@ -146,8 +146,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -157,7 +157,7 @@
    ],
    "topic": false,
    "digest": "89a578310c9ad4dd7f896c9a910283fbabec4e46db62c36a92e5c981d6dcf710",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-launches-$1.7-billion-senior-notes-offering": {
    "title": "Dana Launches $1.7 Billion Senior Notes Offering",
@@ -166,8 +166,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -180,7 +180,7 @@
    ],
    "topic": false,
    "digest": "bf40440ef525901ecb37d5433fbc8280a5c0cf3e416f47865b931f2e7224fd40",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-incorporated-to-participate-in-ubs-global-industrials-and-transportation-conference3/": {
    "title": "Dana Incorporated to Participate in UBS Global Industrials and Transportation Conference",
@@ -189,8 +189,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -198,7 +198,7 @@
    "values": [],
    "topic": false,
    "digest": "7e8bb3c8eb71a58bc27d24bc0a71758f5d7e45060713959bf1cdbca2dbeb1cb8",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-announces-pricing-expiration-and-results-of-tender-offers-for-any-and-all-of-its-outstanding-4.250-senior-notes-due-2030-and-4.500-senior-notes-due-2032": {
    "title": "Dana Announces Pricing, Expiration and Results of Tender Offers for Any and All of its Outstanding 4.250% Senior Notes due 2030 and 4.500% Senior Notes due 2032",
@@ -207,8 +207,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -223,7 +223,7 @@
    ],
    "topic": false,
    "digest": "d9e1f7d13fa38b194b952996d55096cd1983ac861cccd40f6dc4c2b51b709fd4",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-incorporated-to-participate-in-barclays-17th-annual-global-automotive-and-mobility-tech-conference/": {
    "title": "Dana Incorporated to Participate in Barclays 17th Annual Global Automotive and Mobility Tech Conference",
@@ -232,8 +232,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -241,7 +241,7 @@
    "values": [],
    "topic": false,
    "digest": "a6984a376ad8a086443d51924dc043354ed905f45187d301596461320a14a2ef",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-announces-launch-of-tender-offers-for-any-and-all-of-its-outstanding-4.250-senior-notes-due-2030-and-4.500-senior-notes-due-2032": {
    "title": "Dana Announces Launch of Tender Offers for Any and All of its Outstanding 4.250% Senior Notes due 2030 and 4.500% Senior Notes due 2032",
@@ -250,8 +250,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -264,7 +264,7 @@
    ],
    "topic": false,
    "digest": "97f61d86dfbee0b37daf42a7b8c6e3aaacd994f73f98435ed1bad72ab37afb64",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-incorporated-to-participate-in-gabelli-50th-annual-automotive-symposium/": {
    "title": "Dana Incorporated to Participate in Gabelli 50th Annual Automotive Symposium",
@@ -273,8 +273,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -282,7 +282,7 @@
    "values": [],
    "topic": false,
    "digest": "71287f4455b3b024ca34d5bbc581b8f8ee0ebfe66ecd93c222be2037496e3429",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/products/light-vehicle/": {
    "title": "Light Vehicle",
@@ -291,8 +291,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Light Vehicle",
    "published": null,
    "review_tags": [
@@ -306,7 +306,7 @@
    ],
    "topic": true,
    "digest": "eceb3f9ff575d2ad2814cc43d2500b8fb482c8847d99c7f98e093a6def3edc9f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/products/commercial-vehicle/": {
    "title": "Commercial Vehicle",
@@ -315,8 +315,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Commercial Vehicle",
    "published": null,
    "review_tags": [],
@@ -324,7 +324,7 @@
    "values": [],
    "topic": false,
    "digest": "55df16b0f0ea12b5583d9ef118c5ccf3015145288202cf7de0be60693205ce4e",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/products/hydraulics/": {
    "title": "Hydraulics",
@@ -502,8 +502,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Linehaul",
    "published": null,
@@ -520,8 +520,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Heavy-Haul",
    "published": null,
@@ -538,8 +538,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Medium-Duty",
    "published": null,
@@ -558,8 +558,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Vocational",
    "published": null,
@@ -576,8 +576,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Defense",
    "published": null,
@@ -596,8 +596,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Events",
    "published": null,
@@ -614,8 +614,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Get News",
    "published": null,
@@ -632,8 +632,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Media Contact",
    "published": null,

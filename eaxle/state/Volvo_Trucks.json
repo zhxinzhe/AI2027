@@ -38,7 +38,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "News & insights",
    "published": null,
@@ -56,7 +56,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Industry insights",
    "published": null,
@@ -74,8 +74,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Volvo Trucks stories",
    "published": null,
    "review_tags": [],
@@ -83,7 +83,7 @@
    "values": [],
    "topic": false,
    "digest": "97b137e5023c5c90f10d1d075d6dfdb8569eac7ab8d5c18009d9044b68b6dc7f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/news-stories/press-contact.html": {
    "title": "Contact press",
@@ -92,8 +92,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Contact media relations",
    "published": null,
    "review_tags": [],
@@ -101,7 +101,7 @@
    "values": [],
    "topic": false,
    "digest": "2570b632fd2ae6d1b8490420482591a110880599d23082b2c567aa0fa58d6da0",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/news-stories/image-gallery.html": {
    "title": "Media gallery",
@@ -110,8 +110,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01"
+   "check": "external_link",
+   "attempt": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/trucks/information-and-tools.html": {
    "title": "Information and tools",
@@ -120,8 +120,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Information and tools",
    "published": null,
    "review_tags": [],
@@ -129,7 +129,7 @@
    "values": [],
    "topic": false,
    "digest": "3b640c4f8a60b9e9228710614ee9da80855fa5b9d98c6a3b9e98516131d1c3a5",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/trucks/information-and-tools/driver-guide.html": {
    "title": "Driver Guide",
@@ -138,8 +138,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Driver Guide",
    "published": null,
    "review_tags": [],
@@ -147,7 +147,7 @@
    "values": [],
    "topic": false,
    "digest": "108527563ebbfdcc96d52a7192551a327dcaed0a912b030eab82687909faf124",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/trucks/information-and-tools/truck-builder.html": {
    "title": "Truck builder",
@@ -156,8 +156,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Design your Volvo truck",
    "published": null,
    "review_tags": [],
@@ -165,7 +165,7 @@
    "values": [],
    "topic": false,
    "digest": "bb07ee91318b93f77b1e6c25a2962d1947c2049cb1760b269d76747e05411c80",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/trucks/information-and-tools/environmental-footprint.html": {
    "title": "Environmental footprint calculator",
@@ -174,8 +174,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Calculate your environmental footprint",
    "published": null,
    "review_tags": [],
@@ -183,7 +183,7 @@
    "values": [],
    "topic": false,
    "digest": "9393d6428deac76fc16b2ae258c3a3fe21ee6abafb2c54985748569bb581b86c",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/news-stories/press-releases/2026/dec/volvo-trucks-starts-european-retail-network-expansion-by-acquiri.html": {
    "title": "Volvo Trucks acquires French retail partner",
@@ -281,8 +281,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Volvo Trucks receives record order for gas-powered trucks",
    "published": null,
@@ -299,8 +299,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Volvo Trucks electric range wins “International Truck of the Year 2027” award",
    "published": null,
@@ -317,8 +317,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Volvo starts series production of electric trucks with up to 700 km range",
    "published": null,
@@ -335,8 +335,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Volvo releases special-edition truck to celebrate its 100 year anniversary",
    "published": null,
@@ -353,8 +353,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Volvo Trucks at IAA 2026: New drivelines and technologies show the way forward for customers and the transport industry",
    "published": null,

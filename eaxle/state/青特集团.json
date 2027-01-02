@@ -31,8 +31,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "垃圾清运类产品",
    "published": null,
    "review_tags": [
@@ -43,7 +43,7 @@
    "values": [],
    "topic": true,
    "digest": "935496d908633a8ebce74a4f977417d22229493a919394e6c2f2b1a164797da6",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.qingtegroup.com/product/guachechezhou.jsp": {
    "title": "挂车桥",
@@ -52,8 +52,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "挂车车轴",
    "published": null,
    "review_tags": [
@@ -64,7 +64,7 @@
    "values": [],
    "topic": true,
    "digest": "4ad00d2c882b1e8c5e78fd26b722512bcfac3054361fd047f3840461fe6195cf",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.qingtegroup.com/product/gongchengjixie.jsp": {
    "title": "车桥零部件",
@@ -73,8 +73,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "工程机械",
    "published": null,
    "review_tags": [
@@ -85,7 +85,7 @@
    "values": [],
    "topic": true,
    "digest": "d1699fa54351926610578a25d279e42e45ec89c5cd001b0ee1d27cf003f1d5c9",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.qingtegroup.com/news/28027_for_qiyexinwen_text.htm": {
    "title": "",
@@ -130,7 +130,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "企业新闻",
    "published": null,
@@ -148,7 +148,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "企业新闻",
    "published": null,
@@ -166,7 +166,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "企业新闻",
    "published": null,
@@ -184,7 +184,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "企业新闻",
    "published": null,
@@ -202,7 +202,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "企业新闻",
    "published": null,
@@ -220,7 +220,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "企业新闻",
    "published": null,
@@ -238,7 +238,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "企业新闻",
    "published": null,
@@ -256,7 +256,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "企业新闻",
    "published": null,
@@ -274,7 +274,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "招标公告",
    "published": null,
@@ -292,8 +292,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "行业新闻",
    "published": null,
    "review_tags": [
@@ -303,7 +303,7 @@
    "values": [],
    "topic": false,
    "digest": "edfa3765bb4aa648f0ad2d1a4bf6191ee1c36c2abadee7cdd14b270a07ad3e2f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.qingtegroup.com/news/23213_for_hangyexinwen_text.htm": {
    "title": "",
@@ -312,8 +312,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "行业新闻",
    "published": null,
    "review_tags": [],
@@ -325,7 +325,7 @@
    ],
    "topic": false,
    "digest": "45672fd0b6db7b2c97a2f06322a65c0bfed7f25283370103f49cc24d639bb9e3",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.qingtegroup.com/news/23214_for_hangyexinwen_text.htm": {
    "title": "",
@@ -334,8 +334,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "行业新闻",
    "published": null,
    "review_tags": [],
@@ -345,7 +345,7 @@
    ],
    "topic": false,
    "digest": "88620e975c32392c66e5155dbcb71a61d6e80ad1f258e0575c1dc0b783240a5a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.qingtegroup.com/news/23215_for_hangyexinwen_text.htm": {
    "title": "",
@@ -354,8 +354,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "行业新闻",
    "published": null,
    "review_tags": [],
@@ -365,7 +365,7 @@
    ],
    "topic": false,
    "digest": "137c926f9079448317cdeb5a11a1fbbb8b0bb1348ea66a01a273c4ac56b16b89",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.qingtegroup.com/news/23216_for_hangyexinwen_text.htm": {
    "title": "",
@@ -374,8 +374,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "行业新闻",
    "published": null,
    "review_tags": [
@@ -387,7 +387,7 @@
    ],
    "topic": false,
    "digest": "3c982f4151c9b568889bec31dee5619eb22cb850d1027682e5fec38c19cc67e4",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.qingtegroup.com/news/23217_for_hangyexinwen_text.htm": {
    "title": "",
@@ -396,8 +396,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "行业新闻",
    "published": null,
    "review_tags": [
@@ -410,7 +410,7 @@
    ],
    "topic": false,
    "digest": "7ee047a66f572dc172f38ec609473cca99a21c501d0df19e11fddde5af0e5c45",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "day": "2027-01-02",
- "gap": 0,
+ "gap": 1,
  "last": "2027-01-02",
  "seen": {
   "https://bristaxle.com/products/e-axle/": {
@@ -10,9 +10,9 @@
    "first": "2027-01-01",
    "reference": true,
    "event": "known",
-   "check": "parsed",
+   "check": "short_body",
    "attempt": "2027-01-02",
-   "heading": "Corner Drive e-Axle (eCOR)",
+   "heading": "",
    "published": null,
    "review_tags": [],
    "models": [],
@@ -39,8 +39,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "HTTP_404",
-   "attempt": "2027-01-02"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   "https://bristaxle.com/corner-drive-e-axle-for-super-low-floor-bus/": {
    "title": "Corner Drive e-Axle for Super Low Floor Bus",
@@ -210,7 +212,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   "https://bristaxle.com/wp-content/uploads/2025/12/BRIST_ISO-90012015.pdf": {
    "title": "",
@@ -219,7 +224,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   "https://bristaxle.com/wp-content/uploads/2025/12/BRIST_ISO-140012015.pdf": {
    "title": "",
@@ -228,7 +236,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   "https://bristaxle.com/wp-content/uploads/2025/12/BRIST_ISO-450012015.pdf": {
    "title": "",
@@ -237,7 +248,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   "https://bristaxle.com/independent-suspension-vs-rigid-axle-suspension/": {
    "title": "Independent Suspension vs. Rigid Axle Suspension",
@@ -246,7 +260,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   "https://bristaxle.com/independent-front-suspension-and-independent-drive-axle-for-electric-bus/": {
    "title": "Independent Drive Axle for All-Wheel Steering Platforms",

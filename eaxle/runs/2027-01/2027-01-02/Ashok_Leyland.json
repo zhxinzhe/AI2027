@@ -25,76 +25,23 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-and-iit-madras-take-battery-electric-truck-awareness-nationwide-with-the-40-city-demonstration-drive",
-   "title": "Ashok Leyland and IIT Madras take Battery Electric Truck awareness nationwide with the 40-city  demonstration drive",
-   "source": "https://www.ashokleyland.com/in/newsroom",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Ashok Leyland and IIT Madras take Battery Electric Truck awareness nationwide with the 40-city  demonstration drive",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "100%"
-   ],
-   "topic": false,
-   "digest": "d59d4e3a266e38320d04d7c282c0d4496c3c1af13d560d9d3669fe27a67ed848",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-kerala-grameena-bank-for-providing-vehicle-finance-facilities",
-   "title": "Ashok Leyland partners with Kerala Grameena Bank for providing Vehicle Finance facilities",
-   "source": "https://www.ashokleyland.com/in/newsroom",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Ashok Leyland partners with Kerala Grameena Bank for providing Vehicle Finance facilities",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "9d23db585f838c46a509c4506da061b78e8f96ea32fc7b030443858c922e0e3c",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-karnataka-opens-a-new-dealership-in-raichur",
-   "title": "Ashok Leyland expands its footprint in Karnataka, opens a new dealership in Raichur",
-   "source": "https://www.ashokleyland.com/in/newsroom",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Ashok Leyland expands its footprint in Karnataka, opens a new dealership in Raichur",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "110 Nm",
-    "1,120 kg"
-   ],
-   "topic": false,
-   "digest": "61fd17650e1f4df770702259a6d77b6423a67fe755ee8b1887e043d7726d20ec",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-joins-hands-with-government-of-haryana-to-build-next-generation-institute-of-driving-training-research-in-ambala",
    "title": "Ashok Leyland Joins Hands with Government of Haryana to Build Next-Generation Institute of Driving Training & Research in Ambala",
    "source": "https://www.ashokleyland.com/in/newsroom",
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Ashok Leyland Joins Hands with Government of Haryana to Build Next-Generation Institute of Driving Training & Research in Ambala",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "4ab8cf044ce305c900d2d1561a70c78dea03fbf133e52f5da64ab8ca15914c7a",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-posts-record-q1-volumes-revenue-profits",
@@ -103,8 +50,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Ashok Leyland posts Record Q1 Volumes,  Revenue & Profits",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "10.1%",
+    "11.1%",
+    "15%",
+    "21%"
+   ],
+   "topic": false,
+   "digest": "973c35bd818077ac67dbf53c661c0c3253fec82f3e1f109d79ddc29559dfa71e",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-drivn-for-providing-financing-solutions-to-ev-customers",
@@ -113,8 +74,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Ashok Leyland Partners with Drivn for Providing Financing Solutions  to EV Customers",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "aafe1574a2dee3e7c6d92cf9ecd51d0678b4295807600b47f8d26670456c7640",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-uco-bank-for-providing-vehicle-finance-facilities",
@@ -1717,6 +1687,68 @@
    "topic": false,
    "digest": "9fc602e680c2516be467eda76e8fd591becc10185ed87cda9b19b6ce102522bc",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-and-iit-madras-take-battery-electric-truck-awareness-nationwide-with-the-40-city-demonstration-drive",
+   "title": "Ashok Leyland and IIT Madras take Battery Electric Truck awareness nationwide with the 40-city  demonstration drive",
+   "source": "https://www.ashokleyland.com/in/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Ashok Leyland and IIT Madras take Battery Electric Truck awareness nationwide with the 40-city  demonstration drive",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "100%"
+   ],
+   "topic": false,
+   "digest": "d59d4e3a266e38320d04d7c282c0d4496c3c1af13d560d9d3669fe27a67ed848",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-kerala-grameena-bank-for-providing-vehicle-finance-facilities",
+   "title": "Ashok Leyland partners with Kerala Grameena Bank for providing Vehicle Finance facilities",
+   "source": "https://www.ashokleyland.com/in/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Ashok Leyland partners with Kerala Grameena Bank for providing Vehicle Finance facilities",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "9d23db585f838c46a509c4506da061b78e8f96ea32fc7b030443858c922e0e3c",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-karnataka-opens-a-new-dealership-in-raichur",
+   "title": "Ashok Leyland expands its footprint in Karnataka, opens a new dealership in Raichur",
+   "source": "https://www.ashokleyland.com/in/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Ashok Leyland expands its footprint in Karnataka, opens a new dealership in Raichur",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "110 Nm",
+    "1,120 kg"
+   ],
+   "topic": false,
+   "digest": "61fd17650e1f4df770702259a6d77b6423a67fe755ee8b1887e043d7726d20ec",
+   "last_success": "2027-01-02"
   }
  ]
 }

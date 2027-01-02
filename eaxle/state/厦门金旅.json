@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "News",
    "published": null,
@@ -28,7 +28,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Golden Dragon Bus GC Wins First User Praise in Tianjin",
    "published": null,
@@ -48,8 +48,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Golden Dragon E-Buses Shine at Nordic-Africa EV Summit, Localisation Drives Africa's Green Mobility",
    "published": null,
    "review_tags": [],
@@ -57,7 +57,7 @@
    "values": [],
    "topic": false,
    "digest": "0efa2e02903154e1fff10519bfeb901fe3015985488a121c82b08a8aed4af3e9",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.goldendragonbus.com/news/35": {
    "title": "Golden Dragon E-Buses Ace 1,600-km East Africa Test Explore",
@@ -66,8 +66,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Golden Dragon E-Buses Ace 1,600-km East Africa Test",
    "published": null,
    "review_tags": [],
@@ -78,7 +78,7 @@
    ],
    "topic": false,
    "digest": "3aac9a9249a368ebbca6ec26425e1c91686d35d198ec0f2d8333036da9c0bcb9",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.goldendragonbus.com/news/12": {
    "title": "NEW ENERGY, GREENER FUTURE Sep 23, 2026",
@@ -87,8 +87,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "NEW ENERGY, GREENER FUTURE",
    "published": null,
    "review_tags": [],
@@ -96,7 +96,7 @@
    "values": [],
    "topic": false,
    "digest": "acee2a4cde643b8ea2146507dbfd0728b25ded46fd694938c242d8cb15839052",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.goldendragonbus.com/news/13": {
    "title": "GOLDEN DRAGON ACTIVITY Sep 22, 2026",
@@ -123,7 +123,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "GLOBAL EXTREME CHALLENGES",
    "published": null

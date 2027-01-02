@@ -58,7 +58,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "oversize",
+   "check": "SSLError",
    "attempt": "2027-01-02"
   },
   "https://www.chinafastgear.com/storage/posts/October2023/zy5uPLIlvQqbdIKR9Xf8.pdf": {
@@ -88,7 +88,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "oversize",
+   "check": "pending",
    "attempt": "2027-01-02"
   },
   "https://www.chinafastgear.com/storage/posts/May2025/3zFQkRsADEe1jRWuJozN.pdf": {
@@ -98,8 +98,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "483c6bd0f213f5d0ef576b1bacd162426c85078af7c42ffeee5c7931e988f3a6",
     "pages": 2,
@@ -117,7 +117,7 @@
    "values": [],
    "topic": false,
    "digest": "5efe0667da5f503f28d549fc60373d3c0950bc2791c9926cdf1f072b932ccf4a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

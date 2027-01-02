@@ -148,7 +148,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "9-Speed",
    "published": null,
@@ -170,7 +170,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "3000 Series™",
    "published": null,
@@ -190,7 +190,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "4000 Series™",
    "published": null,
@@ -208,7 +208,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "6000 Series™",
    "published": null,
@@ -228,7 +228,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "8000 Series™",
    "published": null,
@@ -248,8 +248,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "9000 Series™",
    "published": null,
    "review_tags": [],
@@ -259,7 +259,7 @@
    ],
    "topic": false,
    "digest": "66cf766601a7d4527e11d7263809f98876cfd5d989989c51431978b3c0dcfb0c",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.allisontransmission.com/applications--products/products/fractran": {
    "title": "FracTran®",
@@ -268,8 +268,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "FracTran®",
    "published": null,
    "review_tags": [],
@@ -277,7 +277,7 @@
    "values": [],
    "topic": false,
    "digest": "fb8781945de543387f933006102dfa7255fb288edd2e70f59bd88068155d6231",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.allisontransmission.com/applications--products/products/x-models": {
    "title": "X Models",
@@ -286,8 +286,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Allison Transmission X Models",
    "published": null,
    "review_tags": [],
@@ -297,7 +297,7 @@
    ],
    "topic": false,
    "digest": "ab72bb42687c8b5c73fc1653f901de231bad1258dc4c691b25c41f072535c359",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.allisontransmission.com/applications--products/products/egen-flex": {
    "title": "eGen Flex®",
@@ -306,8 +306,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "eGen Flex®",
    "published": null,
    "review_tags": [],
@@ -320,7 +320,7 @@
    ],
    "topic": false,
    "digest": "aa8afc132593dfd0afa4fc75826790188a510464c26f860d8fb7f239fe072f6f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.allisontransmission.com/applications--products/products/egen-force": {
    "title": "eGen Force™",
@@ -329,8 +329,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "eGen Force™",
    "published": null,
    "review_tags": [],
@@ -340,7 +340,7 @@
    ],
    "topic": false,
    "digest": "d410dfdbd41fa565928bbcdf16c86a5d04ea876cea73b6bd578bbc4ffcce3f33",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

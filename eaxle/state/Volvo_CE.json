@@ -10,8 +10,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "First excavator from Volvo CE’s new U.S. assembly line goes to work for North Carolina contractor",
    "published": null,
    "review_tags": [],
@@ -19,7 +19,7 @@
    "values": [],
    "topic": false,
    "digest": "fc06ea2c626dd1296a4d49e7eca9346045d89b7c50d55f5034d5a2e753ca1877",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/how-volvo-ce-develops-and-tests-construction-machines-for-the-real-world/": {
    "title": "",
@@ -28,8 +28,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "How Volvo CE develops and tests construction machines for the real world",
    "published": null,
    "review_tags": [],
@@ -37,7 +37,7 @@
    "values": [],
    "topic": false,
    "digest": "a5b4c92c871e904f4f23d41b0e464e3f469a5be4f08763f6527324df16477e0b",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/lower-thames-crossing-becomes-worlds-first-project-to-deploy-volvo-a40-electric/": {
    "title": "",
@@ -46,8 +46,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Lower Thames Crossing becomes world’s first project to deploy Volvo A40 Electric",
    "published": null,
    "review_tags": [
@@ -61,7 +61,7 @@
    ],
    "topic": false,
    "digest": "bdebb1a4facf46aa09ec70ed8ea885fafc62a9dc66734fae464a9844429b40dd",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.volvoce.com/global/en/news-and-events/press-contacts/": {
    "title": "",
@@ -123,8 +123,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Product launch | Virtual event",
    "published": null,

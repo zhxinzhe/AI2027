@@ -9,11 +9,7 @@
  "issues": [
   [
    "https://www.kenworth.com/news/",
-   "render_sparse_or_dynamic"
-  ],
-  [
-   "https://www.kenworth.com/news/",
-   "no_links"
+   "HTTP_403"
   ]
  ],
  "checks": {},

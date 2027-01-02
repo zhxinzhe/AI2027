@@ -54,163 +54,23 @@
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://www.daimlertruck.com/newsroom/pressemitteilung/74-mercedes-benz-elektrobusse-fuer-ulm-und-neu-ulm-daimler-buses-schliesst-auslieferung-an-die-stadtwerke-ab-53706214",
-   "title": "21.12.2026 eCitaro 74 Mercedes-Benz Elektrobusse für Ulm und Neu-Ulm: Daimler Buses schließt Auslieferung an die Stadtwerke ab Daimler Buses schließt mit der Übergabe des 37. Mercedes-Benz eCitaro und eCitaro G",
-   "source": "https://www.daimlertruck.com/newsroom",
-   "date": "2026-12-21",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "74 Mercedes-Benz Elektrobusse für Ulm und Neu-Ulm: Daimler Buses schließt Auslieferung an die Stadtwerke ab",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "232df5d381bbd3eb8df2655e2bdfb908b7737973d8b28bae7bbaabec94b5e66c",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.daimlertruck.com/newsroom/pressemitteilung/neue-zugkraft-fuer-die-personalgewinnung-erster-von-sechs-neuen-mercedes-benz-actros-an-bundeswehr-uebergeben-53703871",
-   "title": "16.12.2026 Actros Neue Zugkraft für die Personalgewinnung: Erster von sechs neuen Mercedes-Benz Actros an Bundeswehr übergeben Sechs neue Mercedes-Benz Actros Sattelzugmaschinen mit ProCabin sind künftig bei de",
-   "source": "https://www.daimlertruck.com/newsroom",
-   "date": "2026-12-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Neue Zugkraft für die Personalgewinnung: Erster von sechs neuen Mercedes-Benz Actros an Bundeswehr übergeben",
-   "published": null,
-   "review_tags": [
-    "trailer"
-   ],
-   "models": [],
-   "values": [
-    "330 kW"
-   ],
-   "topic": false,
-   "digest": "daee948f901cbe10ec39bf15573d78941d0fb202bdc7c7dc2f04fd620d92cd9e",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.daimlertruck.com/newsroom/pressemitteilung/daimler-truck-staerkt-eigenes-vertriebsnetz-in-grossbritannien-deutlich-uebernahme-von-zehn-standorten-53703567",
-   "title": "15.12.2026 Unternehmen Daimler Truck stärkt eigenes Vertriebsnetz in Großbritannien deutlich: Übernahme von zehn Standorten Daimler Truck baut sein eigenes Vertriebs- und Servicenetz in Europa weiter aus: Mit d",
-   "source": "https://www.daimlertruck.com/newsroom",
-   "date": "2026-12-15",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Daimler Truck stärkt eigenes Vertriebsnetz in Großbritannien deutlich: Übernahme von zehn Standorten",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "47b598a9cf5eeea6ffd3632a9e39520a57759e43ff82b13c301cad7c763f40ba",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.daimlertruck.com/newsroom/pressemitteilung/bayer-uebernimmt-23-mercedes-benz-ecitaro-und-eroeffnet-neuen-betriebshof-53701145",
-   "title": "14.12.2026 eCitaro Bayer übernimmt 23 Mercedes-Benz eCitaro und eröffnet neuen Betriebshof Das Busunternehmen Bayer übernimmt 23 neue Mercedes-Benz eCitaro und treibt damit die Elektrifizierung seines Linienver",
-   "source": "https://www.daimlertruck.com/newsroom",
-   "date": "2026-12-14",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Bayer übernimmt 23 Mercedes-Benz eCitaro und eröffnet neuen Betriebshof",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "70 %",
-    "55 %"
-   ],
-   "topic": false,
-   "digest": "95858cbaa142d38bc44bd660b2ac2fb7c946ed066713eb2896806eeaf008818e",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.daimlertruck.com/newsroom/pressemitteilung/daimler-truck-feiert-fuenf-jahre-eigenstaendigkeit-und-bekraeftigt-ambitionen-der-strategie-stronger-2030-53699884",
-   "title": "11.12.2026 Unternehmen Daimler Truck feiert fünf Jahre Eigenständigkeit und bekräftigt Ambitionen der Strategie „Stronger 2030“ Fünf Jahre nach seinem Börsendebüt hat sich die Daimler Truck Holding AG („Daimler",
-   "source": "https://www.daimlertruck.com/newsroom",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Daimler Truck feiert fünf Jahre Eigenständigkeit und bekräftigt Ambitionen der Strategie „Stronger 2030“",
-   "published": null,
-   "review_tags": [
-    "trailer"
-   ],
-   "models": [
-    "eActros 600"
-   ],
-   "values": [
-    "80 %",
-    "63 %"
-   ],
-   "topic": false,
-   "digest": "2046788770a4624b75a1571c8c8ef1e8ed924066e8c0b5bdc2860577788aefb3",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.daimlertruck.com/newsroom/pressemitteilung/aus-gaggenau-in-die-welt-neue-lkw-getriebemontage-geht-im-mercedes-benz-werk-gaggenau-in-betrieb-53697408",
-   "title": "10.12.2026 Mercedes-Benz Trucks Aus Gaggenau in die Welt: Neue Lkw-Getriebemontage geht im Mercedes-Benz Werk Gaggenau in Betrieb Im Mercedes-Benz Werk Gaggenau ist die Produktion einer neuen Generation schwere",
-   "source": "https://www.daimlertruck.com/newsroom",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Aus Gaggenau in die Welt: Neue Lkw-Getriebemontage geht im Mercedes-Benz Werk Gaggenau in Betrieb",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "b8fb12e3a4782aaae39310d3d27394f895bb2de2a4b1a6ab08df04ddad40ef62",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.daimlertruck.com/newsroom/events/2026/mit-dem-eactros-600-in-80-ladungen-um-die-welt",
-   "title": "16.12.2026 eActros 600 Welttour Mit dem eActros 600 in 80 Ladungen um die Welt Mercedes-Benz Trucks geht gemeinsam mit dem Content Creator und Berufskraftfahrer Tobias Wagner ein außergewöhnliches Projekt an: D",
-   "source": "https://www.daimlertruck.com/newsroom",
-   "date": "2026-12-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Mit dem eActros 600 in 80 Ladungen um die Welt",
-   "published": null,
-   "review_tags": [],
-   "models": [
-    "eActros 600"
-   ],
-   "values": [],
-   "topic": false,
-   "digest": "b791dbd1d045c2c94b87f00129f835f0a6217d9a0b017269e6f715177e3cef8a",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.daimlertruck.com/newsroom/events/2026/daimler-buses-emobility-days-2026",
    "title": "10.11.2026 Buses Daimler Buses eMobility Days 2026 Bei den Daimler Buses eMobility Days 2026 stehen aktuelle Entwicklungen rund um die Elektromobilität im Stadtbusverkehr und die nächste Generation des Mercedes",
    "source": "https://www.daimlertruck.com/newsroom",
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Daimler Buses eMobility Days 2026",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6ed28ea945ae6ab2b2f94f978ee521fff9ddcd838dec5a426ae8214b6e1337d2",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.daimlertruck.com/newsroom/events/2026/daimler-truck-auf-der-iaa-transportation-2026",
@@ -219,8 +79,20 @@
    "date": "2026-09-13",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Daimler Truck auf der IAA Transportation 2026",
+   "published": null,
+   "review_tags": [],
+   "models": [
+    "eActros ",
+    "eActros 600"
+   ],
+   "values": [],
+   "topic": false,
+   "digest": "3247eef717ee8beb6316420672fcfe10999b7efee6c14f7904ad007f1a25e9fa",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.daimlertruck.com/newsroom/media-center?modal=53658424&tx_solr%5Bq%5D=53658424",
@@ -229,8 +101,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Media Center",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d148e5d11cd46ff19d9cfa6ba5ae2fd68181bc3b0fbb3783fa29887f1caec925",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.daimlertruck.com/newsroom/media-center?modal=53658429&tx_solr%5Bq%5D=53658429",
@@ -239,8 +120,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Media Center",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d31b8e0eb07a5dac23b4412645bd86bebd47b33d67af983273a15c242056e7b9",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.daimlertruck.com/newsroom/media-center?modal=53700659&tx_solr%5Bq%5D=53700659",
@@ -249,8 +139,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Media Center",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d24a2242425e3f7a6dd9ed8608dccfead568e9b8870e04b5374a03731e8c6f74",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.daimlertruck.com/newsroom/media-center?modal=53701168&tx_solr%5Bq%5D=53701168",
@@ -259,8 +158,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Media Center",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "42269a30c3e6f1e6f2e0f4cd2fefb16da677325eb35f693976bd32df70148fc9",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.daimlertruck.com/en/newsroom/news-stories",
@@ -269,8 +177,24 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News & Stories",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [
+    "eActros 600",
+    "eActros ",
+    "eActros 2021",
+    "eActros 87"
+   ],
+   "values": [],
+   "topic": false,
+   "digest": "2ced3c4f0843e950629fc1bb47848ee0fd8b4239f395089429bbcd6f2abe2512",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.daimlertruck.com/en/newsroom/media-center",
@@ -749,6 +673,155 @@
    "topic": false,
    "digest": "2d71a75858126ddae747dba58012eb93547d01a3d346b54fa416092b329f338a",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.daimlertruck.com/newsroom/pressemitteilung/74-mercedes-benz-elektrobusse-fuer-ulm-und-neu-ulm-daimler-buses-schliesst-auslieferung-an-die-stadtwerke-ab-53706214",
+   "title": "21.12.2026 eCitaro 74 Mercedes-Benz Elektrobusse für Ulm und Neu-Ulm: Daimler Buses schließt Auslieferung an die Stadtwerke ab Daimler Buses schließt mit der Übergabe des 37. Mercedes-Benz eCitaro und eCitaro G",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": "2026-12-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "74 Mercedes-Benz Elektrobusse für Ulm und Neu-Ulm: Daimler Buses schließt Auslieferung an die Stadtwerke ab",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "232df5d381bbd3eb8df2655e2bdfb908b7737973d8b28bae7bbaabec94b5e66c",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.daimlertruck.com/newsroom/pressemitteilung/neue-zugkraft-fuer-die-personalgewinnung-erster-von-sechs-neuen-mercedes-benz-actros-an-bundeswehr-uebergeben-53703871",
+   "title": "16.12.2026 Actros Neue Zugkraft für die Personalgewinnung: Erster von sechs neuen Mercedes-Benz Actros an Bundeswehr übergeben Sechs neue Mercedes-Benz Actros Sattelzugmaschinen mit ProCabin sind künftig bei de",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Neue Zugkraft für die Personalgewinnung: Erster von sechs neuen Mercedes-Benz Actros an Bundeswehr übergeben",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "330 kW"
+   ],
+   "topic": false,
+   "digest": "daee948f901cbe10ec39bf15573d78941d0fb202bdc7c7dc2f04fd620d92cd9e",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.daimlertruck.com/newsroom/pressemitteilung/daimler-truck-staerkt-eigenes-vertriebsnetz-in-grossbritannien-deutlich-uebernahme-von-zehn-standorten-53703567",
+   "title": "15.12.2026 Unternehmen Daimler Truck stärkt eigenes Vertriebsnetz in Großbritannien deutlich: Übernahme von zehn Standorten Daimler Truck baut sein eigenes Vertriebs- und Servicenetz in Europa weiter aus: Mit d",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": "2026-12-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Daimler Truck stärkt eigenes Vertriebsnetz in Großbritannien deutlich: Übernahme von zehn Standorten",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "47b598a9cf5eeea6ffd3632a9e39520a57759e43ff82b13c301cad7c763f40ba",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.daimlertruck.com/newsroom/pressemitteilung/bayer-uebernimmt-23-mercedes-benz-ecitaro-und-eroeffnet-neuen-betriebshof-53701145",
+   "title": "14.12.2026 eCitaro Bayer übernimmt 23 Mercedes-Benz eCitaro und eröffnet neuen Betriebshof Das Busunternehmen Bayer übernimmt 23 neue Mercedes-Benz eCitaro und treibt damit die Elektrifizierung seines Linienver",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": "2026-12-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Bayer übernimmt 23 Mercedes-Benz eCitaro und eröffnet neuen Betriebshof",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "70 %",
+    "55 %"
+   ],
+   "topic": false,
+   "digest": "95858cbaa142d38bc44bd660b2ac2fb7c946ed066713eb2896806eeaf008818e",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.daimlertruck.com/newsroom/pressemitteilung/daimler-truck-feiert-fuenf-jahre-eigenstaendigkeit-und-bekraeftigt-ambitionen-der-strategie-stronger-2030-53699884",
+   "title": "11.12.2026 Unternehmen Daimler Truck feiert fünf Jahre Eigenständigkeit und bekräftigt Ambitionen der Strategie „Stronger 2030“ Fünf Jahre nach seinem Börsendebüt hat sich die Daimler Truck Holding AG („Daimler",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Daimler Truck feiert fünf Jahre Eigenständigkeit und bekräftigt Ambitionen der Strategie „Stronger 2030“",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [
+    "eActros 600"
+   ],
+   "values": [
+    "80 %",
+    "63 %"
+   ],
+   "topic": false,
+   "digest": "2046788770a4624b75a1571c8c8ef1e8ed924066e8c0b5bdc2860577788aefb3",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.daimlertruck.com/newsroom/pressemitteilung/aus-gaggenau-in-die-welt-neue-lkw-getriebemontage-geht-im-mercedes-benz-werk-gaggenau-in-betrieb-53697408",
+   "title": "10.12.2026 Mercedes-Benz Trucks Aus Gaggenau in die Welt: Neue Lkw-Getriebemontage geht im Mercedes-Benz Werk Gaggenau in Betrieb Im Mercedes-Benz Werk Gaggenau ist die Produktion einer neuen Generation schwere",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Aus Gaggenau in die Welt: Neue Lkw-Getriebemontage geht im Mercedes-Benz Werk Gaggenau in Betrieb",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b8fb12e3a4782aaae39310d3d27394f895bb2de2a4b1a6ab08df04ddad40ef62",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.daimlertruck.com/newsroom/events/2026/mit-dem-eactros-600-in-80-ladungen-um-die-welt",
+   "title": "16.12.2026 eActros 600 Welttour Mit dem eActros 600 in 80 Ladungen um die Welt Mercedes-Benz Trucks geht gemeinsam mit dem Content Creator und Berufskraftfahrer Tobias Wagner ein außergewöhnliches Projekt an: D",
+   "source": "https://www.daimlertruck.com/newsroom",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Mit dem eActros 600 in 80 Ladungen um die Welt",
+   "published": null,
+   "review_tags": [],
+   "models": [
+    "eActros 600"
+   ],
+   "values": [],
+   "topic": false,
+   "digest": "b791dbd1d045c2c94b87f00129f835f0a6217d9a0b017269e6f715177e3cef8a",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.daimlertruck.com/fileadmin/user_upload/dokumente/unternehmen/datenschutz/Principles_of_processing_feedback.pdf",

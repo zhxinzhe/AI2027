@@ -10,8 +10,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Blog and Newsletters",
    "published": null,
    "review_tags": [],
@@ -19,7 +19,7 @@
    "values": [],
    "topic": false,
    "digest": "324e3026a1802d9731cad10684ffbdd09a2a0c3d13e9d01c8969c72aa355abdf",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.freightliner.com/blog-and-newsletters/experience-whats-next-with-freightliner-at-world-of-concrete-2027/": {
    "title": "12.18.26 Experience What's Next with Freightliner at World of Concrete 2027",
@@ -28,8 +28,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Experience What's Next with Freightliner at World of Concrete 2027",
    "published": null,
    "review_tags": [],
@@ -37,7 +37,7 @@
    "values": [],
    "topic": false,
    "digest": "6baab6b97c83a40f15ced6abea209f61a87d3622a9be7538021e8be4a114b274",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.freightliner.com/blog-and-newsletters/active-brake-assist-6/": {
    "title": "11.30.26 Active Brake Assist 6",
@@ -117,8 +117,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "John Penn Named Overdrive Magazine’s 2025 Driver of the Year",
    "published": null,
@@ -135,8 +135,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "500K+ Miles with Celeste: A Pro’s Perspective",
    "published": null,
@@ -155,8 +155,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Fifth Generation Cascadia: Lower the Total Cost of Ownership",
    "published": null,
@@ -176,8 +176,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "The Unsung Heroes of Motorsports",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5470236cc32d62077a459a2a6c413ca9b306eec8999899366e953bdf7c4e8228",
+   "last_success": "2027-01-02"
   }
  }
 }

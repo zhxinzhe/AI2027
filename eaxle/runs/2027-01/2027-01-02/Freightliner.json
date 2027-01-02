@@ -25,76 +25,23 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.freightliner.com/blog-and-newsletters/john-penn-named-overdrive-magazine-s-2025-driver-of-the-year/",
-   "title": "9.9.26 John Penn Named Overdrive Magazine’s 2025 Driver of the Year",
-   "source": "https://www.freightliner.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "John Penn Named Overdrive Magazine’s 2025 Driver of the Year",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "597848e4a19815acb3847237404e9dcf65d5a59a4a2d58c8887872f6157380d6",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.freightliner.com/blog-and-newsletters/freightliner-cascadia-500k-mile-owner-review/",
-   "title": "7.20.26 500K+ Miles with Celeste: A Pro’s Perspective",
-   "source": "https://www.freightliner.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "500K+ Miles with Celeste: A Pro’s Perspective",
-   "published": null,
-   "review_tags": [
-    "trailer"
-   ],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "d70f87a4e35c1a24eb78950023b34e496171204936e1bc731ef0da1b30ffa1af",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.freightliner.com/blog-and-newsletters/truck-total-cost-of-ownership-tco-guide-freightliner/",
-   "title": "3.31.26 Total Cost of Ownership",
-   "source": "https://www.freightliner.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Fifth Generation Cascadia: Lower the Total Cost of Ownership",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [
-    "1.9%",
-    "0.6%"
-   ],
-   "topic": false,
-   "digest": "57d2c01ae28978150fc8996d71d7907ecc94d17c25787b0787dc23ee8385e50f",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.freightliner.com/blog-and-newsletters/the-unsung-heroes-of-motorsports/",
    "title": "Freightliner Racing",
    "source": "https://www.freightliner.com/",
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "The Unsung Heroes of Motorsports",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5470236cc32d62077a459a2a6c413ca9b306eec8999899366e953bdf7c4e8228",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.freightliner.com/blog-and-newsletters/",
@@ -104,8 +51,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Blog and Newsletters",
    "published": null,
    "review_tags": [],
@@ -113,7 +60,7 @@
    "values": [],
    "topic": false,
    "digest": "324e3026a1802d9731cad10684ffbdd09a2a0c3d13e9d01c8969c72aa355abdf",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.freightliner.com/blog-and-newsletters/experience-whats-next-with-freightliner-at-world-of-concrete-2027/",
@@ -123,8 +70,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Experience What's Next with Freightliner at World of Concrete 2027",
    "published": null,
    "review_tags": [],
@@ -132,7 +79,7 @@
    "values": [],
    "topic": false,
    "digest": "6baab6b97c83a40f15ced6abea209f61a87d3622a9be7538021e8be4a114b274",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.freightliner.com/blog-and-newsletters/active-brake-assist-6/",
@@ -209,6 +156,68 @@
    "topic": false,
    "digest": "8d3893175811a77fc717e7ace6b0107ca5e5a9d58612dda0a1ae885966d8e1f2",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/john-penn-named-overdrive-magazine-s-2025-driver-of-the-year/",
+   "title": "9.9.26 John Penn Named Overdrive Magazine’s 2025 Driver of the Year",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "John Penn Named Overdrive Magazine’s 2025 Driver of the Year",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "597848e4a19815acb3847237404e9dcf65d5a59a4a2d58c8887872f6157380d6",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/freightliner-cascadia-500k-mile-owner-review/",
+   "title": "7.20.26 500K+ Miles with Celeste: A Pro’s Perspective",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "500K+ Miles with Celeste: A Pro’s Perspective",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d70f87a4e35c1a24eb78950023b34e496171204936e1bc731ef0da1b30ffa1af",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.freightliner.com/blog-and-newsletters/truck-total-cost-of-ownership-tco-guide-freightliner/",
+   "title": "3.31.26 Total Cost of Ownership",
+   "source": "https://www.freightliner.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Fifth Generation Cascadia: Lower the Total Cost of Ownership",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "1.9%",
+    "0.6%"
+   ],
+   "topic": false,
+   "digest": "57d2c01ae28978150fc8996d71d7907ecc94d17c25787b0787dc23ee8385e50f",
+   "last_success": "2027-01-02"
   }
  ]
 }

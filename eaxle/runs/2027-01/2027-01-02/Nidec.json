@@ -25,100 +25,37 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-05/261216-05en.pdf",
-   "title": "16/12/2026 Investor Relations Notice regarding Differences between Forecast of Consolidated Financial Performance and Actual Results for the Second Quarter of the Fiscal Year Ending March 31, 2027, and Revision",
-   "source": "https://www.nidec.com/en/news/",
-   "date": "2026-12-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "pdf": {
-    "file_sha": "ef31c14d5574e488fc5c7129bcd9b7620a3fe410ab8cdb26ba8b490115d875a6",
-    "pages": 2,
-    "hashes": [
-     "3e91e9d5a01a09fbf68893fc293dc681b22f111da74654e063811c26faf1b660",
-     "123a33b70193877a6eef3448be48f7c02c2a7e85db4eacfa0376b1b174883070"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "5d7719154e5dc981ac68386daab82c6509aeb7b5ccb9009a6c1725b8b7a6bfca",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-04/261216-04en.pdf",
-   "title": "16/12/2026 Investor Relations Notice Regarding Completion of Submission of the Semi-Annual Securities Report for the Fiscal Year Ending March 31, 2027",
-   "source": "https://www.nidec.com/en/news/",
-   "date": "2026-12-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "pdf": {
-    "file_sha": "65285298511f19d9ab6e9577d05fccb229ce7da7784fa8295faf6896f0fee419",
-    "pages": 1,
-    "hashes": [
-     "d63e44cfc4f482f61b1ac30d3b48ed0b78dae33f128ca30fcff91df4f0948442"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "74f8527fade28e1293ac275aea78b3e63d8d44caa960665c293ff93344e08e6c",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-03/261216-03en.pdf",
-   "title": "16/12/2026 Investor Relations Notice regarding the record of impairment losses on non-financial assets, reversal of provisions for loss of contract and special investigation and related expenses",
-   "source": "https://www.nidec.com/en/news/",
-   "date": "2026-12-16",
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "pdf": {
-    "file_sha": "586196d699d21a2cd7fde7d7c891855c213c3b46246fc3b6cdde2451beeeb593",
-    "pages": 2,
-    "hashes": [
-     "be45cd9af337d803c49bd0dbc4791163f658fd02e9ebbeefabc7b20aaf683ab8",
-     "0330b4ce644f051e1b0d9b6a2306e495e1bdc867ed748a3bc953528d2076434e"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "0ec6753607897a0b71b9e22d6f97d6d2add7415827e36d48f6fdff1bb1347803",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-02/261216-02en.pdf",
    "title": "16/12/2026 Investor Relations Notice Regarding Disclaimer of Review Conclusion for the Financial Results for the First Quarter of the Fiscal Year Ending March 31, 2027, and the Semi-Annual Securities Report for",
    "source": "https://www.nidec.com/en/news/",
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "5b726a0ed283716980262a2bcecf1d1232b0fb6865eeee9112130b3ae331e8a1",
+    "pages": 6,
+    "hashes": [
+     "9f123f6e830705e99c83ca7a932f2889949d9df5168f843fbca8a49e170bb78e",
+     "5d2fb4044f92d145c5fc11b3ca30049fed24857cf6533e3adec801ce551195a4",
+     "c6680657a4320b179ab83a292e6622cbab36b1f5850b0da0d15ddb397befb7dc",
+     "4a9d8f4aad5f7c333207e7f084561b4fb2fb5f4fc7c4884bd81cf9aa598e9da1",
+     "3a1ef932808f28d026fe85d14efda62afdc84ea4cd93dc4fda9241d8ee150a34",
+     "147523ebdd31dd1b559bd89f8dc9f9f2615869312a6ead00325c17bfe76fd816"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "29d7bbf5ffe19d597a1e8dea5f281340cca0a1e2933265ce44f106a1bac7dfd4",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1215-01/261215-01en.pdf",
@@ -127,8 +64,26 @@
    "date": "2026-12-15",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "2fd6c28d7d77993f45db26c3a57b3c28885382d62b2a1ade540379f67d5373da",
+    "pages": 1,
+    "hashes": [
+     "1469f9ca15185edada496b4866a9a7a74b285daac98f716a292c28baa3c3472a"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b9abb6c98901a30ac2ec2dc384548e0e00d45ec27eb7f99547eb91aee563a622",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1214-01/261214-01en.pdf",
@@ -137,8 +92,26 @@
    "date": "2026-12-14",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "07254d62d8343cca54fdd2dd57ffb2bdd3a1bc0d71b59d50e82578ddb8c0e3a4",
+    "pages": 1,
+    "hashes": [
+     "f62303025490368fb559c6985cab27a16fc099c274335b92ad21962e16cf9068"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "65d70964039ce0414438e1b2eddc5944a80e5808ef59dcf0cbf3f27470c5448b",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1201-01/261201-01en.pdf",
@@ -1436,6 +1409,92 @@
    "topic": false,
    "digest": "36ac233eb54d9fc7c9f02c75b7a1f6d2b6bf6638786e61f1d3991bc3fcfcae85",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-05/261216-05en.pdf",
+   "title": "16/12/2026 Investor Relations Notice regarding Differences between Forecast of Consolidated Financial Performance and Actual Results for the Second Quarter of the Fiscal Year Ending March 31, 2027, and Revision",
+   "source": "https://www.nidec.com/en/news/",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "ef31c14d5574e488fc5c7129bcd9b7620a3fe410ab8cdb26ba8b490115d875a6",
+    "pages": 2,
+    "hashes": [
+     "3e91e9d5a01a09fbf68893fc293dc681b22f111da74654e063811c26faf1b660",
+     "123a33b70193877a6eef3448be48f7c02c2a7e85db4eacfa0376b1b174883070"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5d7719154e5dc981ac68386daab82c6509aeb7b5ccb9009a6c1725b8b7a6bfca",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-04/261216-04en.pdf",
+   "title": "16/12/2026 Investor Relations Notice Regarding Completion of Submission of the Semi-Annual Securities Report for the Fiscal Year Ending March 31, 2027",
+   "source": "https://www.nidec.com/en/news/",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "65285298511f19d9ab6e9577d05fccb229ce7da7784fa8295faf6896f0fee419",
+    "pages": 1,
+    "hashes": [
+     "d63e44cfc4f482f61b1ac30d3b48ed0b78dae33f128ca30fcff91df4f0948442"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "74f8527fade28e1293ac275aea78b3e63d8d44caa960665c293ff93344e08e6c",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-03/261216-03en.pdf",
+   "title": "16/12/2026 Investor Relations Notice regarding the record of impairment losses on non-financial assets, reversal of provisions for loss of contract and special investigation and related expenses",
+   "source": "https://www.nidec.com/en/news/",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "586196d699d21a2cd7fde7d7c891855c213c3b46246fc3b6cdde2451beeeb593",
+    "pages": 2,
+    "hashes": [
+     "be45cd9af337d803c49bd0dbc4791163f658fd02e9ebbeefabc7b20aaf683ab8",
+     "0330b4ce644f051e1b0d9b6a2306e495e1bdc867ed748a3bc953528d2076434e"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0ec6753607897a0b71b9e22d6f97d6d2add7415827e36d48f6fdff1bb1347803",
+   "last_success": "2027-01-02"
   }
  ]
 }

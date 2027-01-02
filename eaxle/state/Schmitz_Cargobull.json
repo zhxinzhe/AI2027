@@ -30,7 +30,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Schmitz Cargobull ausgezeichnet mit dem Deutschen Nachhaltigkeitspreis Unternehmen 2025",
    "published": null,
@@ -50,7 +50,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Schmitz Cargobull expands refurbishment offering for extended trailer use",
    "published": null,
@@ -70,8 +70,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Schmitz Cargobull expands portfolio for city logistics: efficient vehicle solutions for inner-city distribution",
    "published": null,
    "review_tags": [
@@ -82,7 +82,7 @@
    "values": [],
    "topic": false,
    "digest": "633202a6582e1d4eee47e04d41da7d6fe11a73084e369ada209bf4ba2c6d624e",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.cargobull.com/en/press/2026/2026---155-cargobull-operating-system-und-ctd": {
    "title": "Read more",
@@ -91,8 +91,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Cargobull Operating System connects trailers, data, and digital services",
    "published": null,
    "review_tags": [
@@ -103,7 +103,7 @@
    "values": [],
    "topic": false,
    "digest": "258a48e3d07ceb5a2fb66507e25c1321971be73d8305cc4e489e31bd40f64e8a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

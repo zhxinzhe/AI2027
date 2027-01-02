@@ -50,7 +50,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Renault Trucks encourages more women to pursue careers in science and technology",
    "published": null,
@@ -68,8 +68,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "CSR: Renault Trucks earns the Ecovadis Platinum, joining the top 1% of companies",
    "published": null,
    "review_tags": [],
@@ -80,7 +80,7 @@
    ],
    "topic": false,
    "digest": "8d5a15ec78ce02bc55ffad8d01dfe376f3d1105b9298f943392ad98eb165c9ce",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

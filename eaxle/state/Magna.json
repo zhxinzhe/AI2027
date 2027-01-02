@@ -28,7 +28,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "oversize",
+   "check": "pending",
    "attempt": "2027-01-02"
   },
   "https://www.magna.com/stories/news-press-release/2026/magna-earns-three-honors-at-2026-automotive-news-pace-awards": {
@@ -38,7 +38,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Magna Earns Three Honors at 2026 Automotive News PACE Awards",
    "published": "2026-11-11",
@@ -56,8 +56,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Magna Outlines Path to Turn Enterprise Strength into Lasting Value at Investor Day",
    "published": "2026-11-19",
    "review_tags": [],
@@ -65,7 +65,7 @@
    "values": [],
    "topic": false,
    "digest": "e8199d2b74ffa205fd7a586e357b7874d239325cbf66fb9c1f0acf9bda72afee",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.magna.com/stories/news-press-release/2026/magna-to-host-investor-day-on-november-11--2026": {
    "title": "Read story",
@@ -74,8 +74,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Magna to Host Investor Day on November 11, 2026",
    "published": "2026-11-19",
    "review_tags": [],
@@ -83,7 +83,7 @@
    "values": [],
    "topic": false,
    "digest": "3e8bd9eef324a9a9d8277f8fdd0f3b85902243e610ba38d69e2d85c9ce54beeb",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

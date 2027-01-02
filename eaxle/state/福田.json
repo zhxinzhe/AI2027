@@ -542,7 +542,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "6adf7846a5bca4bf789f4c508d2add1db0b4640b398f6b8e64769eb892419694",
@@ -644,7 +644,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "628e5de4a5d76da1c1272901c17b8e98375ec25b97024a27773f89a64a3177d9",
@@ -749,8 +749,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "5790b2354a2a4a20b3db1dbc0c4aaffaeb8113b7e4cae9ef86c6cf64514c4ccc",
     "pages": 37,
@@ -842,7 +842,7 @@
    ],
    "topic": false,
    "digest": "94e3ef508f5ade3a0d7f0573a5679a60e13d4b3527b2946fc94abcee03a0b53d",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.foton.com.cn/futian/4bb4df3e-82cd-4dbe-a8ba-51acf8dcc260.pdf": {
    "title": "《董办简报》2026年第3期 2026-04-08",
@@ -851,8 +851,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "932d6aaec92f86c0c4de77514066336024147c23c7d6e779f0f1f7747ac425dd",
     "pages": 35,
@@ -945,7 +945,7 @@
    ],
    "topic": true,
    "digest": "85981d0f01ac4f7e57d2c119d1d6bb5ba1d6c95e2cbd4dba7d38847035692ea5",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

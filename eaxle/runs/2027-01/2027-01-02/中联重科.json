@@ -25,8 +25,8 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.zoomlion.com/content/details332_98.html",
-   "title": "登高平台消防车",
+   "url": "https://www.zoomlion.com/content/details332_94.html",
+   "title": "抢险救援消防车",
    "source": "https://www.zoomlion.com/",
    "date": null,
    "first": "2027-01-01",
@@ -40,31 +40,12 @@
    "models": [],
    "values": [],
    "topic": false,
-   "digest": "9b4939063eef6c86f7c0dfa3f0b5c65f081eb9e483d00921c803a0bbb8510144",
+   "digest": "370ed6113419a3e1b21bc711c59bf45ed5bd7d2ec7c8f235915460f2390e261d",
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://www.zoomlion.com/content/details332_97.html",
-   "title": "举高喷射消防车",
-   "source": "https://www.zoomlion.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "应急设备",
-   "published": null,
-   "review_tags": [],
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "361b93384e3452d76e126702d4d4ce2bb890f13a1105b4ddcdb76f14b4ddf434",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.zoomlion.com/content/details332_96.html",
-   "title": "城市主战消防车",
+   "url": "https://www.zoomlion.com/content/details332_95.html",
+   "title": "泡沫/水罐消防车",
    "source": "https://www.zoomlion.com/",
    "date": null,
    "first": "2027-01-01",
@@ -77,31 +58,11 @@
    "review_tags": [],
    "models": [],
    "values": [
-    "4.5 吨"
+    "25 吨"
    ],
    "topic": false,
-   "digest": "5a3096f81adf0680f018d4852c9f09801650ae48f60eab8a2ce83f30c20c130c",
+   "digest": "9f2e55644c79ed7ba6c390eb7fc18dc93770d4f50789d10256001b8110946e4f",
    "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.zoomlion.com/content/details332_94.html",
-   "title": "抢险救援消防车",
-   "source": "https://www.zoomlion.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.zoomlion.com/content/details332_95.html",
-   "title": "泡沫/水罐消防车",
-   "source": "https://www.zoomlion.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "reference": false,
-   "event": "known",
-   "check": "pending"
   },
   {
    "url": "https://www.zoomlion.com/content/details332_93.html",
@@ -110,8 +71,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "应急设备",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "220c8be565efb1e967c778ae059a81b73cf40206313c697c26c7c2e2acb1ae29",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.zoomlion.com/content/details332_92.html",
@@ -578,6 +548,65 @@
    "topic": false,
    "digest": "de4116a31bc22033866149d283e8da010f6afd3e8a69cad3013cd878d0f9caf6",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.zoomlion.com/content/details332_98.html",
+   "title": "登高平台消防车",
+   "source": "https://www.zoomlion.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "应急设备",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "9b4939063eef6c86f7c0dfa3f0b5c65f081eb9e483d00921c803a0bbb8510144",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.zoomlion.com/content/details332_97.html",
+   "title": "举高喷射消防车",
+   "source": "https://www.zoomlion.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "应急设备",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "361b93384e3452d76e126702d4d4ce2bb890f13a1105b4ddcdb76f14b4ddf434",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.zoomlion.com/content/details332_96.html",
+   "title": "城市主战消防车",
+   "source": "https://www.zoomlion.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "应急设备",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "4.5 吨"
+   ],
+   "topic": false,
+   "digest": "5a3096f81adf0680f018d4852c9f09801650ae48f60eab8a2ce83f30c20c130c",
+   "last_success": "2027-01-02"
   }
  ]
 }
