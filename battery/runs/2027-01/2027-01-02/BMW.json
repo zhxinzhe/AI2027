@@ -1,0 +1,1037 @@
+{
+ "name": "BMW",
+ "group": "整车",
+ "priority": "focus",
+ "topic_pages": 2,
+ "sections": 4,
+ "candidates": 92,
+ "parsed": 8,
+ "issues": [
+  [
+   "https://www.bmwgroup.com/en/news.html",
+   "ReadTimeout"
+  ],
+  [
+   "https://www.press.bmwgroup.com/global/",
+   "robots_redirect"
+  ]
+ ],
+ "checks": {
+  "parsed": 8,
+  "pending": 84
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://newsroom.bmwgroup.com/americas/",
+  "https://www.bmwgroup.com/en/news.html",
+  "https://www.press.bmwgroup.com/global/",
+  "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+  "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+  "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3"
+ ],
+ "checked": [
+  "https://newsroom.bmwgroup.com/americas/",
+  "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+  "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+  "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=Automated+Driving%2CChassis-Suspension%2CConcept+Vehicles-Design%2CDrive+Technologies%2CInfotainment-Entertainment%2CIntelligent+Connected+Vehicle%2CSoftware+Defined+Vehicle",
+   "title": "Innovation",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Articles tagged with 'Automated Driving' & 'Chassis-Suspension' & 'Concept Vehicles-Design' & 'Drive Technologies' & 'Infotainment-Entertainment' & 'Intelligent Connected Vehicle' & 'Software Defined ",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "61%"
+   ],
+   "topic": true,
+   "digest": "f0b9935275e8192db3c3ea34df087699cbd96e8511a071d277ab7efd382ffc3b",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/e-mail-subscription/",
+   "title": "Subscribe",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "E-Mail Subscription",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ac916cc5d766b8672cf0cb9158bce1f7f229d8e7ae3753089352046b538d17ef",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-motorrad-international-gs-trophy-2026-romania-the-adventure-in-the-carpathians-has-been-decided/",
+   "title": "BMW Motorrad International GS Trophy 2026 Romania: The adventure in the Carpathians has been decided.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "BMW Motorrad International GS Trophy 2026 Romania: The adventure in the Carpathians has been decided.",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "52ec4ad5a022a23dd695d12a0b7b9d37a906346bdef752f5836a1f96b50e61ad",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/carpathian-calling-the-bmw-motorrad-int-gs-trophy-2026-romania-begins/",
+   "title": "Carpathian Calling: The BMW Motorrad Int. GS Trophy 2026 Romania begins.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Carpathian Calling: The BMW Motorrad Int. GS Trophy 2026 Romania begins.",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "03633e0868764eb802449985bce3f8dc1e215960e62c2338c158413c84da8229",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-motorrad-presents-the-bmw-r-1300-r-superhooligan/",
+   "title": "BMW Motorrad presents the BMW R 1300 R Superhooligan.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "BMW Motorrad presents the BMW R 1300 R Superhooligan.",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "cdc7bc98f145ca289fcb2ce87bc7eea589bea51ce7cc9a44fa63073db8a30a3e",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-2026-bmw-r-1300-rs/",
+   "title": "The new 2026 BMW R 1300 RS.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "The new 2026 BMW R 1300 RS.",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b05ed75aee1300163c416be2448ba36d8db9a3c82eb4101eb74c11655cae9312",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-2026-bmw-r-1300-rt/",
+   "title": "The new 2026 BMW R 1300 RT.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "The new 2026 BMW R 1300 RT.",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "39fa775ad88b1d3f5a0473072c142a8ab475a90ef00588c4e55488e0767c43af",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-motorrad-presents-the-new-bmw-r-1300-r/",
+   "title": "BMW Motorrad presents the new BMW R 1300 R.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "BMW Motorrad presents the new BMW R 1300 R.",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2db6818b82ca3dbc11ad4b0a6baba026ba9d9cad8f64e2b4eb705fe9ec79c636",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-2026-bmw-r-12-gs/",
+   "title": "The new 2026 BMW R 12 G/S.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-updated-2025-bmw-r-18/",
+   "title": "The updated 2025 BMW R 18.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-2025-bmw-r-12-s/",
+   "title": "The new 2025 BMW R 12 S.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-motorrad-international-gs-trophy-2024-namibia-recap/",
+   "title": "BMW Motorrad International GS Trophy 2024 Namibia. Recap.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-r-1300-gs-adventure/",
+   "title": "The new BMW R 1300 GS Adventure.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-2024-bmw-r-12-ninet-and-r-12/",
+   "title": "The new 2024 BMW R 12 nineT and R 12.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-motorrad-presents-the-r-18-one-eight-c/",
+   "title": "BMW Motorrad presents the R 18 One Eight “C”.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-motorrad-and-metzeler-climb-the-worlds-highest-active-volcano-with-series-production-bmw-r-1300-gs-models/",
+   "title": "BMW Motorrad and Metzeler climb the world's highest active volcano with series production BMW R 1300 GS models.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-2024-bmw-r-1300-gs/",
+   "title": "The new 2024 BMW R 1300 GS.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-motorrad-presents-customizing-championship/",
+   "title": "BMW Motorrad presents Customizing Championship.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-2022-bmw-r-18-b-and-r-18-transcontinental/",
+   "title": "The new 2022 BMW R 18 B and R 18 Transcontinental.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-claims-two-2016-moty-awards-from-motorcyclist-magazine-bmw-r-1200-gs-adventure-and-bmw-r-1200-rt-are-three-peat-winners/",
+   "title": "BMW Claims Two 2016 MOTY Awards From Motorcyclist Magazine BMW R 1200 GS Adventure And BMW R 1200 RT Are “Three-peat” Winners",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-motorrad-international-gs-trophy-2016-spectacular-southeast-asia/",
+   "title": "BMW Motorrad International GS Trophy 2016. Spectacular Southeast Asia!",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-r-1200-gs-adventure-bmw-r-1200-rt-and-bmw-g-650-xchallenge-win-2007-motorcycle-of-the-year-awards-from-motorcyclist/",
+   "title": "BMW R 1200 GS Adventure, BMW R 1200 RT and BMW G 650 Xchallenge Win 2007 Motorcycle of the Year Awards from Motorcyclist",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=r+series",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-performance-centers-partner-with-furman-university/",
+   "title": "BMW PERFORMANCE CENTERS PARTNER WITH FURMAN UNIVERSITY.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-ranks-as-consumer-reports-top-luxury-automotive-brand-for-fifth-consecutive-year/",
+   "title": "BMW RANKS AS CONSUMER REPORTS’ TOP LUXURY AUTOMOTIVE BRAND FOR FIFTH CONSECUTIVE YEAR",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-bmw-group-integrates-apple-music-directly-into-bmw-and-mini-vehicles/",
+   "title": "THE BMW GROUP INTEGRATES APPLE MUSIC DIRECTLY INTO BMW AND MINI VEHICLES",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=infotainment-entertainment",
+   "title": "Infotainment & Entertainment",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmwgroup-celebrates-10-years-of-john-baldessaris-art-car-19-at-art-basel-miami-beach/",
+   "title": "BMW CELEBRATES 10 YEARS OF JOHN BALDESSARI’S ART CAR #19 AT ART BASEL MIAMI BEACH",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/ionna-and-automaker-partners-prove-network-scale-with-multiple-cross-country-road-trips/",
+   "title": "IONNA and Automaker Partners Prove Network Scale with Multiple Cross-Country Road Trips.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-of-north-america-launches-ai-powered-vehicle-shopping-plugin-in-chatgpt/",
+   "title": "BMW OF NORTH AMERICA LAUNCHES AI-POWERED VEHICLE SHOPPING PLUGIN IN CHATGPT.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-bmw-x3-m50-xdrive-black-package/",
+   "title": "The BMW X3 M50 xDrive Black Package",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-x5--additional-media-assets/",
+   "title": "THE NEW BMW X5 – ADDITIONAL MEDIA ASSETS",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-maps-with-driver-assistance/",
+   "title": "BMW Maps with Driver Assistance",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-7-series-additional-media-assets/",
+   "title": "THE NEW BMW 7 SERIES – ADDITIONAL MEDIA ASSETS.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-ix3-m60-xdrive-dynamically-outstanding-m-performance-model-added-to-the-line-up-for-the-fully-electric-suv-en-us/",
+   "title": "THE NEW BMW iX3 M60 xDrive: DYNAMICALLY OUTSTANDING M PERFORMANCE MODEL ADDED TO THE LINE-UP FOR THE FULLY ELECTRIC SUV.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-3-series-en-us/",
+   "title": "THE NEW BMW 3 SERIES.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-m-and-bmw-motorrad-celebrate-100-years-of-nurburgring-with-six-exclusive-high-performance-models/",
+   "title": "BMW M and BMW Motorrad celebrate 100 years of Nürburgring with six exclusive high-performance models.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-m-performance-parts-and-functional-bmw-accessories-for-the-new-bmw-x5-and-the-first-bmw-ix5-en-us/",
+   "title": "BMW M Performance Parts and functional BMW accessories for the new BMW X5 and the first BMW iX5.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/cool-as-ice-hot-on-the-track-the-new-bmw-3-series-with-four--and-six-cylinder-engines-completes-its-final-round-of-summer-driving-dynamics-testing-in-miramas-en-us/",
+   "title": "Cool as ICE, hot on the track: the new BMW 3 Series with four- and six-cylinder engines completes its final round of summer driving dynamics testing in Miramas.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-i-ventures-leads-investment-in-kredosai-to-advance-behavioral-intelligence-for-revenue-recovery/",
+   "title": "BMW i Ventures Leads Investment in KredosAi to Advance Behavioral Intelligence for Revenue Recovery.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-group-completes-17-billion-us-investment-and-premieres-all-new-bmw-x5-at-home-of-x-event-in-spartanburg-sc/",
+   "title": "BMW Group Completes $1.7 Billion U.S. Investment and Premieres All New BMW X5 at “Home of X” Event in Spartanburg, SC.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-x5-and-ix5/",
+   "title": "The New BMW X5 and iX5.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-unveils-new-home-of-x-sculpture-at-the-bmw-zentrum-in-south-carolina/",
+   "title": "BMW Unveils New \"Home of X\" Sculpture at the BMW Zentrum in South Carolina.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-officially-announces-pricing-and-range-for-2027-bmw-ix3-50-xdrive/",
+   "title": "BMW Officially Announces Pricing and Range for 2027 BMW iX3 50 xDrive.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-i-ventures-announces-300-million-fund-to-back-ai-startups-reshaping-the-automotive-ecosystem/",
+   "title": "BMW i Ventures Announces $300 Million Fund to Back AI Startups Reshaping the Automotive Ecosystem.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-7-series_20261020102729809/",
+   "title": "The New BMW 7 Series.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/a-new-era-of-luxury-arrives-the-new-bmw-7-series-to-make-world-premiere-at-grand-central-terminal-in-new-york-city/",
+   "title": "A New Era of Luxury Arrives: The New BMW 7 Series to Make World Premiere at Grand Central Terminal in New York City.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-of-north-america-reports-q1-2026-us-sales-results/",
+   "title": "BMW of North America Reports Q1 2026 U.S. Sales Results.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-of-north-america-makes-premium-driving-more-affordable-with----enhanced-value-service-program-for-bmw-and-mini-drivers-in-the-united-states/",
+   "title": "BMW of North America Makes Premium Driving More Affordable with    Enhanced Value Service Program for BMW And MINI Drivers in the United States.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/double-victory-bmw-ix3-named-world-car-of-the-year-and---world-electric-vehicle-2026/",
+   "title": "Double victory: BMW iX3 named “World Car of the Year” and   “World Electric Vehicle” 2026.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-i3-second-model-of-the-neue-klasse/",
+   "title": "The new BMW i3. Second model of the Neue Klasse.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/2026-bmw-alpina-xb7-manufaktur-limited-to-120-units-marking-the-close-of-a-chapter/",
+   "title": "2026 BMW ALPINA XB7 MANUFAKTUR: Limited to 120 Units, Marking the Close of a Chapter.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-bmw-ix3-ushers-in-next-generation-innovations-at-ces-2026/",
+   "title": "The BMW iX3 Ushers in Next-Generation Innovations at CES 2026.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/a-milestone-for-human-vehicle-interaction-bmw-intelligent-personal-assistant-expanded-to-include-amazon-alexa--technology/",
+   "title": "A Milestone for Human-Vehicle Interaction. BMW Intelligent Personal Assistant expanded to include Amazon Alexa + Technology.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/chapter-50-the-second-revolution-a-neue-klasse-for-the-21st-century/",
+   "title": "Chapter 50. The Second Revolution: A Neue Klasse for the 21st Century.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/all-new-bmw-ix3-to-make-north-american-debut-in-new-york-city-on-september-21-signaling-the-future-of-the-ultimate-driving-machine/",
+   "title": "All-New BMW iX3 to Make North American Debut in New York City on September 21, Signaling the Future of “The Ultimate Driving Machine.”",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-all-new-bmw-ix3/",
+   "title": "The All-New BMW iX3.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-efficient-drivetrain-for-the-purely-electric-bmw-ix3/",
+   "title": "The efficient drivetrain for the purely electric BMW iX3.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/electromobility-under-extreme-conditions-the-bmw-ix3-the-bmw-i4-and-the-bmw-inext-undergo-cold-testing-in-the-arctic-circle/",
+   "title": "Electromobility under extreme conditions: The BMW iX3, the BMW i4 and the BMW iNEXT undergo cold testing in the Arctic Circle.",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw+motorrad",
+   "title": "BMW Motorrad",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=motorsport",
+   "title": "Motorsport",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?d=MINI%2CBMW+Motorrad&h=1&t=Product",
+   "title": "BMW",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&match=1&t=Product%2CMINI",
+   "title": "MINI",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&match=1&t=Product%2CBMW+Motorrad",
+   "title": "BMW Motorrad",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=Sustainability%2CResponsibility",
+   "title": "Sustainability & Responsibility",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=Sports%2CMotorsport%2CCultural+Engagement",
+   "title": "Culture & Sports",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=safety+security",
+   "title": "Safety, Security",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=innovation",
+   "title": "Innovation",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=battery+electric+vehicle",
+   "title": "Battery Electric Vehicle",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=charging+infrastructure",
+   "title": "Charging Infrastructure",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=artificial+intelligence",
+   "title": "Artificial Intelligence",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=digitalisation",
+   "title": "Digitalisation",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=m+performance+automobiles",
+   "title": "M Performance Automobiles",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=connecteddrive",
+   "title": "ConnectedDrive",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=software+defined+vehicle",
+   "title": "Software Defined Vehicles",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=automated+driving",
+   "title": "Automated Driving",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=technical+data",
+   "title": "Technical Data",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=sales-finance",
+   "title": "Sales & Finance",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw+alpina",
+   "title": "BMW Alpina",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=intelligent+connected+vehicle",
+   "title": "Intelligent Connected Vehicles",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=drive+technologies",
+   "title": "Drive Technologies",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=efficient+dynamics",
+   "title": "Efficient Dynamics",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/bmw-motorrad-usa-mourns-the-passing-of-udo-gietl/",
+   "title": "BMW MOTORRAD USA MOURNS THE PASSING OF UDO GIETL",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "BMW MOTORRAD USA MOURNS THE PASSING OF UDO GIETL",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "7e5ed8d8fda88ed46fa9a8999df45e8fce80c25ccd91f8d30eab78bd58a48244",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/2027-bmw-ix3-earns-iihs-top-safety-pick/",
+   "title": "2027 BMW IX3 EARNS IIHS TOP SAFETY PICK+",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "2027 BMW IX3 EARNS IIHS TOP SAFETY PICK+",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "15,1 kWh"
+   ],
+   "topic": false,
+   "digest": "0b05a81b9f2e4655da3d33f45c97a31791b969df151041af1889f6572e405221",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/mini-takes-the-states-2026-recaps-20th-anniversary-celebration-that-brought-thousands-of-mini-fans-to-the-road-across-three-states/",
+   "title": "MINI TAKES THE STATES 2026 RECAPS 20TH-ANNIVERSARY CELEBRATION, THAT BROUGHT THOUSANDS OF MINI FANS TO THE ROAD ACROSS THREE STATES",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "MINI TAKES THE STATES 2026 RECAPS 20TH-ANNIVERSARY CELEBRATION, THAT BROUGHT THOUSANDS OF MINI FANS TO THE ROAD ACROSS THREE STATES",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "59%",
+    "87%",
+    "77%",
+    "43%"
+   ],
+   "topic": false,
+   "digest": "b9488a8e3c62842621d5bc40cf5603cb7faef4c5090fff4470e1bbdae2dfd6bb",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/change-at-the-top-of-bmw-group-design/",
+   "title": "CHANGE AT THE TOP OF BMW GROUP DESIGN December 16 , 2026 | 09:37 AM America/New_York Maximilian Missoni takes over from April 1, 2027 35 years of design-defining work by Adrian van … Read more",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": "2027-04-01",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "CHANGE AT THE TOP OF BMW GROUP DESIGN",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "092b9d7813e21020aac314fc80abfc45f38a00b915547d6162bd500229ea13c6",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/digital-milestone-mini-intelligent-personal-assistant-will-be-powered-by-alexa/",
+   "title": "DIGITAL MILESTONE: MINI INTELLIGENT PERSONAL ASSISTANT WILL BE POWERED BY ALEXA+. December 15 , 2026 | 18:01 PM America/New_York MINI enhances its Intelligent Personal Assistant with AI-powered voice interactio",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "DIGITAL MILESTONE: MINI INTELLIGENT PERSONAL ASSISTANT WILL BE POWERED BY ALEXA+.",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "efef4ea8813147fa950ebd192e98e3a4d457f0dfde6f6e393b6584dbb0af4436",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/ces-2027-world-premiere-of-the-new-bmw-m3/",
+   "title": "CES 2027: WORLD PREMIERE OF THE NEW BMW M3 December 14 , 2026 | 09:00 AM America/New_York CES 2027: WORLD PREMIERE OF THE NEW BMW M3 Read more",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "CES 2027: WORLD PREMIERE OF THE NEW BMW M3",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "100 kWh"
+   ],
+   "topic": false,
+   "digest": "359eb3f33581fdfed534146d15a788516d5061a530048b3e29e89e78c6092e3f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/the-new-2027-bmw-m-1000-rs-limited-edition/",
+   "title": "THE NEW 2027 BMW M 1000 RS LIMITED EDITION. December 10 , 2026 | 11:47 AM America/New_York The return of the storied BMW Rennsport moniker Limited to 1,000 units globally 205 hp and 432 lb. unladen … Read more",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "THE NEW 2027 BMW M 1000 RS LIMITED EDITION.",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "3e9346964cd3dad91d6d937cb8a7031eebe606edb7ce16baef01569875053d02",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=Production%2CSales-Finance%2CPeople%2CLocations%2CCorporate+Heritage%2CSpeeches-Statements",
+   "title": "Company",
+   "source": "https://newsroom.bmwgroup.com/americas/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "Articles tagged with 'Production' & 'Sales-Finance' & 'People' & 'Locations' & 'Corporate Heritage' & 'Speeches-Statements' | AMERICAS",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35.1%",
+    "5.4%",
+    "29.4%",
+    "6,5 %",
+    "2.3%",
+    "7.6%",
+    "5.0%",
+    "7.7%",
+    "61%",
+    "17.7%"
+   ],
+   "topic": false,
+   "digest": "8a492ab1ec8c8a640b48766b9bb5ab028664ad0c081ce8a9527600eb69485e9f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=g05",
+   "title": "G05",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=bmw",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=g08",
+   "title": "G08",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://newsroom.bmwgroup.com/americas/?h=1&t=g26",
+   "title": "G26",
+   "source": "https://newsroom.bmwgroup.com/americas/?h=1&t=ix3",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  }
+ ]
+}

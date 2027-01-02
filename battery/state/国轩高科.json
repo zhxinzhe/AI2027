@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.gotion.com.cn/newsInfo/1017": {
    "title": "安徽省固态电池产业联盟成立大会举办 国轩高科当选轮值执行秘书长单位 2026-12-30 2026-12-30",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "国轩高科",
    "published": null,
    "route": "unconfirmed",
@@ -18,7 +18,7 @@
    "values": [],
    "topic": true,
    "digest": "1adced023d0622c9d7c6345a1bf89726c06ba670429cb1fd821c796ca6ac4840",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.gotion.com.cn/sustainable?id=1": {
    "title": "可持续发展战略",
@@ -101,8 +101,8 @@
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "国轩高科",
    "published": null,
@@ -120,8 +120,8 @@
    "source": "https://www.gotion.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "国轩高科",
    "published": null,
@@ -139,16 +139,36 @@
    "source": "https://www.gotion.com.cn/",
    "date": "2026-12-31",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "50GWh"
+   ],
+   "topic": true,
+   "digest": "f12c65f8463838110146e0d7db755a2054c8ec059ee11f06069c5119120370ae",
+   "last_success": "2027-01-02"
   },
   "https://www.gotion.com.cn/newsInfo/1016": {
    "title": "坚持价值创造 国轩高科发布2027五大战略 2026-12-25 2026-12-25",
    "source": "https://www.gotion.com.cn/",
    "date": "2026-12-25",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "2454729f4c463bf2876c3b2872483290ae822577245c2cf4f7b313f3f8127831",
+   "last_success": "2027-01-02"
   },
   "https://www.gotion.com.cn/newsInfo/1015": {
    "title": "共创汽车生态圈！国轩高科联合捷途汽车举办技术开放日 2026-12-10 2026-12-10",

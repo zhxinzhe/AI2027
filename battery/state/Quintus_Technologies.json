@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://quintustechnologies.com/products/battery-processing-systems/": {
    "title": "Battery Processing Systems Battery Processing Systems All-solid-state battery (ASSB) technology has been under development for years, offering significant improvements in safety, charging times, and energy dens",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Battery Processing Systems",
    "published": null,
    "route": "mixed_or_liquid_review",
@@ -18,7 +18,7 @@
    "values": [],
    "topic": true,
    "digest": "0ad696fda2ccacb736a08d7169f4d8f068045cf72764db1ee7dc6bf91ece7d1e",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://quintustechnologies.com/news/largest-hpp-juice-wakefresh/": {
    "title": "Read more",
@@ -59,8 +59,8 @@
    "source": "https://quintustechnologies.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Quintus Technologies Hot Isostatic Press with Advanced Features Goes to T.A.G. Medical Products",
    "published": "2026-11-06",
@@ -76,8 +76,8 @@
    "source": "https://quintustechnologies.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Quintus High Pressure Press paves path to new shucked oyster venture in Pacific Northwest",
    "published": "2026-09-28",
@@ -125,16 +125,34 @@
    "source": "https://quintustechnologies.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Quintus Technologies drives breakthrough academic alliance to accelerate All-Solid-State Battery innovation",
+   "published": "2025-11-11",
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "a820eedd21630fb6af1d865b08d6963f83aad3b8062094e4fa389ed5747cd617",
+   "last_success": "2027-01-02"
   },
   "https://quintustechnologies.com/news/worlds-fastest-fan-driven-hip-from-quintus-technologies-supports-am-post-production-for-pres-x/": {
    "title": "Read more",
    "source": "https://quintustechnologies.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "World’s Fastest Fan-Driven HIP from Quintus Technologies Supports AM Post-Production for PRES-X",
+   "published": "2026-11-06",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a1f59051abdc46535ba54fd3628f7d6ce5cba7c53f6f00e87282b2994bf08ebe",
+   "last_success": "2027-01-02"
   },
   "https://quintustechnologies.com/news/sheet-metal-press-floridas-pimco/": {
    "title": "Read more",

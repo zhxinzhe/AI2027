@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.mitsui-kinzoku.com/news_detail_20160613/": {
    "title": "「三井金属」をかたったリサイクル事業への投資勧誘にご注意ください",
@@ -9,8 +9,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "「三井金属」をかたったリサイクル事業への投資勧誘にご注意ください | 三井金属株式会社",
    "published": null,
    "route": "unconfirmed",
@@ -18,7 +18,7 @@
    "values": [],
    "topic": false,
    "digest": "5c85660b229fa7d21cdb275c0d834ad64c20bf4fa4f508d41a59ef0924dd2c0f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.mitsui-kinzoku.com/20261209_important_notice.pdf": {
    "title": "当社ホームページへの不正アクセスについて（第二報）",
@@ -26,8 +26,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "97d952812b1ed4d010d40a04c2788c136a0f31e0304ab22db89c59dfa3555e56",
     "pages": 2,
@@ -45,7 +45,7 @@
    "values": [],
    "topic": false,
    "digest": "97ce7e57f1080761101c789da2d6728d6792e42e967bf65a15fbf8a32a0aa6c1",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.mitsui-kinzoku.com/20261124_important_notice.pdf": {
    "title": "当社ホームページへの不正アクセスについて",
@@ -53,8 +53,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "52f269e499e4036a3ea3b610718866974de008392b7fa8a429bb43a67487e07d",
     "pages": 2,
@@ -72,7 +72,7 @@
    "values": [],
    "topic": false,
    "digest": "01f08ed20c8460f1c9db2726bb2d31d1dd0486f832e8a6ef3425abea192d679a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.mitsui-kinzoku.com/news_a/?dispmid=1073&itemid=2028": {
    "title": "機能性液体「iconos™」のパワー半導体分野への展開を加速",
@@ -130,8 +130,8 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": "2026-12-17",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "9c208d7537019f333fe76afcbddf0333a14dc3145f01affc6d050c8441425bc0",
@@ -159,8 +159,8 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "f5d170345ff7dcbad66ca5d488c2c3eedb91dc1693dcccd5574653d660962abb",
@@ -227,8 +227,8 @@
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "56b60fe8528170595fbf7a708f8207147d58d0842daeddd3acf39e5c36949ddd",

@@ -1,16 +1,16 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.welion.tech/zh/research/": {
    "title": "固态电池产业化",
    "source": "https://www.welion.tech/zh/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "",
    "published": null,
    "route": "unconfirmed",
@@ -18,16 +18,16 @@
    "values": [],
    "topic": true,
    "digest": "bf6be900a2672fa2c02ab0d0ac564bbb423fcfd31ba82ef50870e254ba80a8f8",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.welion.tech/zh/manufacture/": {
    "title": "固态电池制造",
    "source": "https://www.welion.tech/zh/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "short_body",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "",
    "published": null
   },
@@ -36,9 +36,9 @@
    "source": "https://www.welion.tech/en/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "",
    "published": null,
    "route": "unconfirmed",
@@ -46,16 +46,16 @@
    "values": [],
    "topic": true,
    "digest": "af8771b62081292ebdd6eaf9f86e682c8db8a6378b92dfb8bb4330f104bb561a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.welion.tech/en/manufacture/": {
    "title": "Solid-state battery manufacturing",
    "source": "https://www.welion.tech/en/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "short_body",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "",
    "published": null
   }

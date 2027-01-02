@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.umicore.com/en/markets-products/jewelry-lifestyle/": {
    "title": "Jewelry & Lifestyle",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Jewelry & Lifestyle | Umicore",
    "published": null,
    "route": "unconfirmed",
@@ -18,7 +18,7 @@
    "values": [],
    "topic": true,
    "digest": "95f98cc8ba7ae0ef141bd8b229594a9de7007771cdd7151ac2266f09482e060f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.umicore.com/en/media/newsroom/?financial_news%5B%5D=32677&financial_news%5B%5D=32678": {
    "title": "Regulated announcements",
@@ -96,8 +96,8 @@
    "source": "https://www.umicore.com/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Fuel cell catalysts: Turning hydrogen into power on the road\n        | Umicore",
    "published": "2026-12-16",
@@ -113,8 +113,8 @@
    "source": "https://www.umicore.com/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Average blood lead level lower than last autumn, but above the historic low recorded in spring | Umicore",
    "published": "2026-12-16",
@@ -146,16 +146,46 @@
    "source": "https://www.umicore.com/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Umicore updates sustainability goals and sets SBTi-validated net-zero target | Umicore",
+   "published": "2026-12-16",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "31.4%",
+    "20%",
+    "60%",
+    "50%",
+    "80%",
+    "1.5°C",
+    "40%",
+    "5%"
+   ],
+   "topic": false,
+   "digest": "b76fbfdaa43a1a6a735f4691568623a80a219b95215fa3709fc267c70c9846c7",
+   "last_success": "2027-01-02"
   },
   "https://www.umicore.com/en/media/newsroom/tungsten-built-to-take-the-heat/": {
    "title": "Tungsten: Built to take the heat",
    "source": "https://www.umicore.com/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Tungsten: Built to take the heat\n        | Umicore",
+   "published": "2026-12-16",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "3,422 °C",
+    "95%"
+   ],
+   "topic": false,
+   "digest": "ff662f80f19ccb00ac1b96a9597f96eb18c56acc9bc038ecdc27fca8c7e176bc",
+   "last_success": "2027-01-02"
   },
   "https://www.umicore.com/en/media/newsroom/umicore-to-invest-450-million-euros-for-growth/": {
    "title": "Umicore to invest €450 million for growth; intends to strengthen operating model and reiterates FY 2026 guidance",
@@ -332,6 +362,14 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "pending"
+  },
+  "https://www.umicore.com/files/secure-documents/7c85fe4c-00a4-4ad5-a23c-16daf7879275.pdf": {
+   "title": "Read Umicore’s updated Climate Transition Plan",
+   "source": "https://www.umicore.com/en/media/newsroom/umicore-sets-sbti-validated-net-zero-target/",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
   }
  }
 }

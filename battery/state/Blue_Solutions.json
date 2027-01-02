@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.blue-solutions.com/wp-content/uploads/2026/05/pr-2026-04-blue-solutions-and-avl-launch-complete-joint-safety-program-to-prepare-next-generation-solid-state-cell-technology-scale-up.pdf": {
    "title": "DOWNLOAD",
@@ -106,8 +106,8 @@
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "c3369b4c5edb5c89d64a9af4c2ae9e44bbe0c7053b78c0305853a3247b513334",
@@ -139,8 +139,8 @@
    "source": "https://www.blue-solutions.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "GEN4 SOLID-STATE Specifications Targeted Properties with Differentiating Characterictics",
    "published": "2025-01-16",
@@ -160,8 +160,8 @@
    "source": "https://www.blue-solutions.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Blue Solutions: The French Champion of Solid-State Batteries",
    "published": "2026-02-23",
@@ -180,24 +180,56 @@
    "source": "https://www.blue-solutions.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Scaling solid-state batteries : Blue Solutions’ CEO on China collaboration and the next battery breakthrough",
+   "published": "2025-10-23",
+   "route": "mixed_or_liquid_review",
+   "models": [
+    "PowerCo"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "2bc552a0ca3268a49785217cf129fcc545bbd69c828ddb18dd3ca8916da62895",
+   "last_success": "2027-01-02"
   },
   "https://www.blue-solutions.com/blue-solutions-and-avl-launch-complete-joint-safety-program-to-prepare-next-generation-solid-state-cell-technology-scale-up/": {
    "title": "Blue Solutions and AVL Launch Complete Joint Safety Program to Prepare Next Generation Solid-State Cell Technology Scale Up",
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Blue Solutions and AVL Launch Complete Joint Safety Program to Prepare Next Generation Solid-State Cell Technology Scale Up",
+   "published": "2026-05-12",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "25%",
+    "13%"
+   ],
+   "topic": true,
+   "digest": "84e2ffaa5bdb02d065b0f4df8e63c2aa98cd556d5d30dc451ed622849d376079",
+   "last_success": "2027-01-02"
   },
   "https://www.blue-solutions.com/strategic-partnership-moving-forward-on-next-generation-solid-state-batteries-manufacturing-between-putailai-and-blue-solutions/": {
    "title": "Strategic partnership: moving forward on next-generation solid-state batteries manufacturing between Putailai and Blue Solutions.",
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Strategic partnership: moving forward on next-generation solid-state batteries manufacturing between Putailai and Blue Solutions.",
+   "published": "2025-08-13",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "1f09a6585f9e9abc8d04ec25ee260ffaf3eb80d51a8a721c36fbb41c99ed0c29",
+   "last_success": "2027-01-02"
   },
   "https://www.blue-solutions.com/blue-solutions-joins-forces-with-the-cnrs-the-college-de-france-and-sorbonne-university-to-develop-the-next-generation-of-solid-state-batteries/": {
    "title": "Blue Solutions joins forces with the CNRS, the Collège de France and Sorbonne University to develop the next generation of solid-state batteries",

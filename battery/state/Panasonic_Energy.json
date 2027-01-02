@@ -1,15 +1,15 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://news.panasonic.com/global/stories/19241": {
    "title": "Company Panasonic Group’s Logistics Reforms to Strengthen Its Management Foundation Dec 11, 2026",
    "source": "https://news.panasonic.com/global/",
    "date": "2026-12-11",
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Panasonic Group’s Logistics Reforms to Strengthen Its Management Foundation",
    "published": null,
@@ -25,8 +25,8 @@
    "source": "https://news.panasonic.com/global/",
    "date": "2026-12-04",
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Next-Generation Data Center Cooling in Europe: Behind the Scenes of Commercializing Liquid Cooling Systems",
    "published": null,
@@ -42,8 +42,8 @@
    "source": "https://news.panasonic.com/global/",
    "date": "2026-12-25",
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Panasonic invests in Next-Generation Entertainment IP creator Yoyogi Animation Group through the Panasonic Kurashi Visionary Fund",
    "published": null,
@@ -59,8 +59,8 @@
    "source": "https://news.panasonic.com/global/",
    "date": "2026-12-18",
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Personnel Changes of Directors and Executive Officers of Panasonic Energy",
    "published": null,
@@ -76,8 +76,8 @@
    "source": "https://news.panasonic.com/global/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Panasonic Energy’s Growth Strategy and Contribution to AI Infrastructure",
    "published": null,
@@ -93,8 +93,8 @@
    "source": "https://news.panasonic.com/global/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Q2 FY2027 Financial Results Key Points: Record-High 2Q Profit, Upward Revision to Full-Year Forecast, and FY2029 Target to Be Achieved Two Years Ahead of Schedule",
    "published": null,
@@ -110,8 +110,8 @@
    "source": "https://news.panasonic.com/global/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Konosuke Matsushita “Make Collective Wisdom the Power to Grow”—Stories Behind Panasonic History Episode 10",
    "published": null,
@@ -127,8 +127,8 @@
    "source": "https://news.panasonic.com/global/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Dialog Between Outside Directors: The Board of Directors That Formulated the Group Growth Strategy—Shinobu Matsui x Junko Seto",
    "published": null,
@@ -140,27 +140,45 @@
    "last_success": "2027-01-01"
   },
   "https://news.panasonic.com/global/press/en261214-2": {
-   "title": "1 Dec 14, 2026 Company Press Releases Panasonic Holdings Announces Personnel Changes Related to Executive Officers, Operating Company Presidents, and Others",
+   "title": "2 Dec 14, 2026 Company Press Releases Panasonic Holdings Announces Personnel Changes Related to Executive Officers, Operating Company Presidents, and Others",
    "source": "https://news.panasonic.com/global/",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Panasonic Holdings Announces Personnel Changes Related to Executive Officers, Operating Company Presidents, and Others",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "fb391c691dd06614a135666562139f7fec0084977c1cd4b5fdff881048c731d2",
+   "last_success": "2027-01-02"
   },
   "https://news.panasonic.com/global/press/en261030-4": {
-   "title": "2 Oct 30, 2026 Company Press Releases Panasonic Industry to Invest Approx. 92 Billion Yen in AI-related Business to Accelerate Growth",
+   "title": "5 Oct 30, 2026 Company Press Releases Panasonic Industry to Invest Approx. 92 Billion Yen in AI-related Business to Accelerate Growth",
    "source": "https://news.panasonic.com/global/",
-   "date": "2026-10-02",
+   "date": "2026-10-05",
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Panasonic Industry to Invest Approx. 92 Billion Yen in AI-related Business to Accelerate Growth",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "fb3f97c2f01c662c0095a62c9855acc3ca72167d82d23067558231d00a77d3b5",
+   "last_success": "2027-01-02"
   },
   "https://news.panasonic.com/global/press/en261015-1": {
    "title": "6 Oct 15, 2026 Sustainability Press Releases Panasonic launches pilot projects to collect and recycle used home appliances in Vietnam and the Philippines",
    "source": "https://news.panasonic.com/global/",
    "date": "2026-10-06",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/press/en261214-4": {
@@ -168,47 +186,92 @@
    "source": "https://news.panasonic.com/global/",
    "date": "2026-12-04",
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Panasonic Holdings Announces Withdrawal of Plan to List its Supply Chain Management Business",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "381e74b2da48b076b51603cc8ba200e55957466c200e9177d29dcd3bb769be5e",
+   "last_success": "2027-01-02"
   },
   "https://news.panasonic.com/global/press/en261201-3": {
    "title": "4 Dec 01, 2026 Company Press Releases Panasonic HD Announces Personnel Changes",
    "source": "https://news.panasonic.com/global/",
    "date": "2026-12-04",
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Panasonic HD Announces Personnel Changes",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "69fb76ff734b06fe55b2b2cb5b1913a4c5bc9e0b49e914ad60592fd39365fb95",
+   "last_success": "2027-01-02"
   },
   "https://news.panasonic.com/global/press/en261203-4": {
    "title": "5 Dec 03, 2026 Company Press Releases Panasonic Corporation Announces Personnel Changes",
    "source": "https://news.panasonic.com/global/",
    "date": "2026-12-05",
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Panasonic Corporation Announces Personnel Changes",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0da79d5316e607778cc02570c557d505eb20ae488dc1408c9c5bf690fc573eae",
+   "last_success": "2027-01-02"
   },
   "https://news.panasonic.com/global/press/en261215-3": {
    "title": "12/15/2026 Company Press Releases Kitakyushu City and Panasonic HD sign comprehensive partnership agreement to launch joint demonstration of Co-caring OS T",
    "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
    "date": "2026-12-15",
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Kitakyushu City and Panasonic HD sign comprehensive partnership agreement to launch joint demonstration of Co-caring OS",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "71738f953fcaef160fc64a4510d7244fba3ba36c8110b22c3ba284cfcb68fc99",
+   "last_success": "2027-01-02"
   },
   "https://news.panasonic.com/global/press/en261214-6": {
    "title": "12/14/2026 Company Press Releases Growth Strategy of the Business & Social Operations Sector (Outline)",
    "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
    "date": "2026-12-14",
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Growth Strategy of the Business & Social Operations Sector (Outline)",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f6f4679033d45a9f39faf90f93d3de85f9e020f83e2f61b1c6708500a6901b86",
+   "last_success": "2027-01-02"
   },
   "https://news.panasonic.com/global/press/en261214-8": {
    "title": "12/14/2026 Company Press Releases Notice Concerning Change of Representative Director (Additional Appointment)",
    "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
    "date": "2026-12-14",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/press/en261209-2": {
@@ -216,7 +279,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/press/en261207-2": {
@@ -224,7 +287,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/press/en261203-2": {
@@ -232,7 +295,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/press/en261202-3": {
@@ -240,7 +303,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/press/en261201-7": {
@@ -248,7 +311,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/company/recent",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/stories/18842": {
@@ -256,7 +319,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
    "date": "2026-07-17",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/stories/18773": {
@@ -264,7 +327,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/stories/18660": {
@@ -272,7 +335,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/stories/18597": {
@@ -280,7 +343,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/stories/18461": {
@@ -288,7 +351,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
    "date": "2026-03-13",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/press/en260220-2": {
@@ -296,7 +359,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
    "date": "2026-02-20",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/stories/18369": {
@@ -304,7 +367,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
    "date": "2026-02-13",
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/stories/17953": {
@@ -312,7 +375,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/stories/18259": {
@@ -320,7 +383,7 @@
    "source": "https://news.panasonic.com/global/articles/search/category/people/recent",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/articles/search/category/event-sponsorship/recent": {
@@ -328,7 +391,7 @@
    "source": "https://news.panasonic.com/global/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/articles/search/category/products-solutions/recent": {
@@ -336,7 +399,7 @@
    "source": "https://news.panasonic.com/global/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://news.panasonic.com/global/topics/19217": {
@@ -344,8 +407,25 @@
    "source": "https://news.panasonic.com/global/articles/search/category/all/recent",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
+  },
+  "https://news.panasonic.com/global/press/en261124-3": {
+   "title": "4 Nov 24, 2026 Company Press Releases Panasonic HD brings forward full-scale production of glass-based perovskite solar cells by one year to start production at Nagahama site in April 2029",
+   "source": "https://news.panasonic.com/global/",
+   "date": "2026-11-04",
+   "first": "2027-01-02",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Panasonic HD brings forward full-scale production of glass-based perovskite solar cells by one year to start production at Nagahama site in April 2029",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "880ca3f5890929a1987302bb96fc010e3c795aa84cd2d0afd7d00315bcc45174",
+   "last_success": "2027-01-02"
   }
  }
 }

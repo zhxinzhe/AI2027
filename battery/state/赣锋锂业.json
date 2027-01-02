@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.ganfenglithium.com/news.html": {
    "title": "新闻中心",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "赣锋锂业集团股份有限公司--赣锋锂业丨Ganfeng Lithium",
    "published": null,
    "route": "unconfirmed",
@@ -20,7 +20,7 @@
    ],
    "topic": true,
    "digest": "2b9933d78e688fe6df906c0310bf8ff2de9d16836bf12682f9343d440c45847c",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.ganfenglithium.com/news2.html": {
    "title": "媒体资源",
@@ -29,7 +29,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "赣锋锂业集团股份有限公司--赣锋锂业丨Ganfeng Lithium",
    "published": null,
    "route": "unconfirmed",
@@ -37,7 +37,7 @@
    "values": [],
    "topic": false,
    "digest": "93536223c18ecc7f3db29c794ee9db6e06899f8e5623e31ce56dcaf5445211e4",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

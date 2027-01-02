@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://factorialenergy.com/press-releases/factorial-signs-joint-development-agreement-with-top-10-global-automaker-to-advance-solstice-all-solid-state-battery-technology/": {
    "title": "",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Factorial Signs Joint Development Agreement with Top 10 Global Automaker to Advance Solstice™ All-Solid-State Battery Technology",
    "published": "2026-12-01",
    "route": "explicit_wording_review",
@@ -26,7 +26,7 @@
    ],
    "topic": true,
    "digest": "8da5798103f276a2107ac6f5bd5ad3e52164ab3b0626284c55e5754aa32ae099",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://ir.factorialenergy.com/news-releases/news-release-details/factorial-announces-third-quarter-2026-results-begins-generating": {
    "title": "Earnings Release",
@@ -57,7 +57,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "host_deferred",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://ir.factorialenergy.com/news-releases/news-release-details/factorial-participate-fireside-chat-bernstein-insights-5th": {
    "title": "",
@@ -130,7 +130,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Factorial Launches FAERO™, Debuting with Anode-Free Design for High Energy and High Power Aerospace Missions",
    "published": "2026-11-18",
    "route": "mixed_or_liquid_review",
@@ -143,7 +143,7 @@
    ],
    "topic": true,
    "digest": "cd4570d99ec38ffa91e6a28fe66676724243f36ad6d181a8c1a9660fe7748460",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://factorialenergy.com/press-releases/peugeot-rcz-vision-emotion-at-the-heart-of-the-future-of-peugeot/": {
    "title": "",
@@ -152,7 +152,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "PEUGEOT RCZ VISION: EMOTION AT THE HEART OF THE FUTURE OF PEUGEOT",
    "published": "2026-10-12",
    "route": "unconfirmed",
@@ -166,7 +166,7 @@
    ],
    "topic": true,
    "digest": "27983193b77e62e635e8c0f9d0b0bd8a9bfc176b12dd364a1c8fef4c69c98408",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://ir.factorialenergy.com/news-releases/news-release-details/factorial-announces-second-quarter-2026-results": {
    "title": "Earnings Release",
@@ -197,7 +197,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "host_deferred",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://ir.factorialenergy.com/static-files/3fd9731e-2294-44e8-880e-891f6ecf3cfb": {
    "title": "Investor Presentation",
@@ -206,7 +206,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "host_deferred",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://ir.factorialenergy.com/static-files/846ff08d-e586-415f-8643-ddc0ef226c61": {
    "title": "Investor Presentation",
@@ -215,7 +215,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "host_deferred",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://ir.factorialenergy.com/static-files/e513a5d1-dd98-47ed-a4a2-69e4f9134c96": {
    "title": "Shareholder Letter - June 30",
@@ -224,7 +224,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "host_deferred",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   }
  }
 }

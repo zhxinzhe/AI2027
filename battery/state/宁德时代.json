@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.catl.com/news/10484.html": {
    "title": "宁家服务24城同步开业，累计完成180城签约 2026-12-29",
@@ -115,8 +115,8 @@
    "source": "https://www.catl.com/news/",
    "date": "2026-12-11",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "又一百万级换电合作！长安汽车与宁德时代签约",
    "published": null,
@@ -132,8 +132,8 @@
    "source": "https://www.catl.com/news/",
    "date": "2026-12-09",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "五城公交客运集团与宁德时代签约",
    "published": null,
@@ -149,8 +149,8 @@
    "source": "https://www.catl.com/news/",
    "date": "2026-12-07",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "柳钢集团与宁德时代签约",
    "published": null,
@@ -168,24 +168,55 @@
    "source": "https://www.catl.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "新闻",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "10GWh"
+   ],
+   "topic": false,
+   "digest": "9bd4e274558c9c9a20093c3f74bba9165460fa1d5f450b032ed624cff4731d49",
+   "last_success": "2027-01-02"
   },
   "https://www.catl.com/news/index_3.html": {
    "title": "3",
    "source": "https://www.catl.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "新闻",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "33b419ef88605f789985e4d97c3d581cc61ee4c6bd3db305f0fdf45ba51bfb39",
+   "last_success": "2027-01-02"
   },
   "https://www.catl.com/news/index_4.html": {
    "title": "4",
    "source": "https://www.catl.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "新闻",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "3GWh"
+   ],
+   "topic": false,
+   "digest": "41ce7b14188bc48826b6a07381db281710278cb891c787d917b4518b22277821",
+   "last_success": "2027-01-02"
   },
   "https://www.catl.com/news/index_5.html": {
    "title": "5",

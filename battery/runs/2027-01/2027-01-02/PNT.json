@@ -1,0 +1,24 @@
+{
+ "name": "PNT",
+ "group": "设备",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 2,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.epnt.co.kr/",
+  "https://www.epnt.co.kr/board/board.php?bbsid=press"
+ ],
+ "checked": [
+  "https://www.epnt.co.kr/",
+  "https://www.epnt.co.kr/board/board.php?bbsid=press"
+ ],
+ "external": [],
+ "items": []
+}

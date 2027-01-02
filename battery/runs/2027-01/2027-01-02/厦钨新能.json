@@ -1,0 +1,25 @@
+{
+ "name": "厦钨新能",
+ "group": "材料",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.xtc-xny.com/",
+   "ConnectTimeout"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.xtc-xny.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

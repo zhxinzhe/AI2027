@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.reptbattero.com/news/rept-battero-selected-as-bess-supplier-to-lebanons-presidential-palace/": {
    "title": "",
@@ -148,8 +148,8 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "News",
    "published": "2025-07-22",
@@ -165,8 +165,8 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "News",
    "published": "2025-05-29",
@@ -184,8 +184,8 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "News",
    "published": "2025-04-11",
@@ -203,24 +203,59 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": "2025-02-09",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6d65e95818aa62c3c51d4b6d7072fc93d1006e26f0c2bac5a6e44bca49109aea",
+   "last_success": "2027-01-02"
   },
   "https://www.reptbattero.com/news/page/14/": {
    "title": "14",
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": "2024-11-01",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "564Ah"
+   ],
+   "topic": false,
+   "digest": "9dfbffa6ef8467832e55820668fa3c1ab652b1d3e2a3f25c7c4e1b3895c95cea",
+   "last_success": "2027-01-02"
   },
   "https://www.reptbattero.com/news/page/15/": {
    "title": "15",
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": "2024-08-23",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "40MWh",
+    "587Ah",
+    "625Ah",
+    "1400 MWh",
+    "200 MWh"
+   ],
+   "topic": false,
+   "digest": "78d667ff09dbf3da9dc20016f6c01480923c1d7b636f60b30d66b9b58976ae64",
+   "last_success": "2027-01-02"
   },
   "https://www.reptbattero.com/news/page/16/": {
    "title": "16",

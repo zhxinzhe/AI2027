@@ -1,0 +1,118 @@
+{
+ "name": "清陶",
+ "group": "国内电池",
+ "priority": "standard",
+ "topic_pages": 3,
+ "sections": 2,
+ "candidates": 7,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 4
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.jsqingtao.com/",
+  "https://www.jsqingtao.com/News/list.aspx"
+ ],
+ "checked": [
+  "https://www.jsqingtao.com/",
+  "https://www.jsqingtao.com/News/list.aspx"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.jsqingtao.com/News/info.aspx?itemid=118",
+   "title": "CIBF2023 | 清陶能源李峥博士做《复合固态电解质与固态锂电池产业化》报告 5月15-17日，由中国化学与物理电源行业协会主办的国际先进电池前沿技术研讨会（CIBF2023）在深圳国际会展中心隆重召开。 查看详情 2023-05-24",
+   "source": "https://www.jsqingtao.com/News/list.aspx",
+   "date": "2023-05-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "清陶（昆山）能源发展集团股份有限公司",
+   "published": "2023-05-24",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "f5bbfe1e30812a4e5c07559a90974234360a69ac71c9e3eebd02c18876867d77",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.jsqingtao.com/Product/list.aspx?lcid=11&subid=19",
+   "title": "固态电池",
+   "source": "https://www.jsqingtao.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "固态电池、锂电池、储能、电芯、电池应用、新能源-清陶（昆山）能源发展集团股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "fe3057a6016b054e60878ae3d9326498b02be51b6db5db7bc32a731bdcc4d62d",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.jsqingtao.com/Product/list.aspx?lcid=37&subid=16",
+   "title": "固态电池产业配套",
+   "source": "https://www.jsqingtao.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "固态电池、锂电池、储能、电芯、电池应用、新能源-清陶（昆山）能源发展集团股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "0a575515261af5ab3edb56840151ff4afa8c32ca0019a5b5b9f850e6b0f5cbf6",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.jsqingtao.com/News/info.aspx?itemid=120",
+   "title": "清陶能源与上汽集团深化战略合作 5月31日，清陶能源与上汽集团在上海举行了战略合作、G+轮增资扩股签约仪式。 查看详情",
+   "source": "https://www.jsqingtao.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.jsqingtao.com/News/info.aspx?itemid=119",
+   "title": "2014-2023 | 清陶能源九周年系列活动成功举办 凝心聚力开新篇，砥砺奋进再起航。清陶能源九周年系列活动成功举办。 查看详情 2023-05-25",
+   "source": "https://www.jsqingtao.com/News/list.aspx",
+   "date": "2023-05-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.jsqingtao.com/News/info.aspx?itemid=117",
+   "title": "“十四五”国家重点研发计划项目启动暨实施方案论证会在清陶能源召开 5月8日，由清华大学牵头承担的“十四五”国家重点研发计划“高端功能与智能材料”重点专项“高安全锂离子动力与储能电池关键材料及应用”（2022YFB3803500) 项目启动暨实施方案论证会在清陶（昆山）能源发展股份有限公司顺利召开。 查看详情 2023-05-09",
+   "source": "https://www.jsqingtao.com/News/list.aspx",
+   "date": "2023-05-09",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.jsqingtao.com/News/info.aspx?itemid=122",
+   "title": "第五届锂电池技术与产业发展论坛成功举办 7月16日，由昆山开发区管委会主办，昆山开发区科技局、苏州清陶新能源科技有限公司、民建昆山市委产业创新发展委员会承办的第五届锂电池技术与产业发展论坛在昆山举行，中国复合材料学会新型电池与新能源复合材料分会进行了全程指导。 查看详情 2022-07-19",
+   "source": "https://www.jsqingtao.com/News/list.aspx",
+   "date": "2022-07-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  }
+ ]
+}

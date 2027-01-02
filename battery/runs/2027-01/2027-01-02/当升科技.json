@@ -1,0 +1,35 @@
+{
+ "name": "当升科技",
+ "group": "材料",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=300073",
+   "issuer_not_verified"
+  ],
+  [
+   "https://www.easpring.com.cn/xwzx/gsyw/",
+   "SSLError"
+  ],
+  [
+   "https://www.easpring.com.cn/",
+   "host_deferred"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=300073",
+  "https://www.easpring.com.cn/xwzx/gsyw/",
+  "https://www.easpring.com.cn/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://eng.sk.com/news/sk-on-presents-new-research-advances-in-solid-state-batteries": {
    "title": "News SK On Presents New Research Advances in Solid-State Batteries May 6, 2025",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "SK On Presents New Research Advances in Solid-State Batteries",
    "published": null,
    "route": "explicit_wording_review",
@@ -21,7 +21,7 @@
    ],
    "topic": true,
    "digest": "97881d515bad5d44e788f1f79e54ed96614ea727dd22737155d10eb0013a9acd",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://eng.sk.com/news/sk-hynix-indiana-groundbreaking-bringing-next-generation-ai-memory-to-the-u-s": {
    "title": "SK hynix Indiana Groundbreaking: Bringing Next-Generation AI Memory to the U.S.",
@@ -99,8 +99,8 @@
    "source": "https://eng.sk.com/",
    "date": "2026-09-24",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "SK On Adds Large-Scale Battery Cell Agreement as U.S. ESS Business Accelerates",
    "published": null,
@@ -119,8 +119,8 @@
    "source": "https://eng.sk.com/perspectives",
    "date": "2025-10-31",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "SK Accelerates AI Transformation in Manufacturing with AI Factory Powered By NVIDIA",
    "published": null,
@@ -136,16 +136,34 @@
    "source": "https://eng.sk.com/perspectives",
    "date": "2025-08-27",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "SK Group and TerraPower Strengthen Strategic Partnership to Commercialize Advanced Nuclear Energy Technology",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "27128a2e9b2b8c07319ec0b73e2696ad2ad98cb4d96acea3d05ab05edd191d14",
+   "last_success": "2027-01-02"
   },
   "https://eng.sk.com/news/sk-on-tennessee-becomes-newest-sk-on-u-s-company": {
    "title": "US Investments SK On Tennessee Becomes Newest SK On U.S. Company May 21, 2026",
    "source": "https://eng.sk.com/perspectives",
    "date": "2026-05-21",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "SK On Tennessee Becomes Newest SK On U.S. Company",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d8ae296d4372e91bfe11aff34708aad1bc2c37df7cf0bff221da82b4f8c5f43d",
+   "last_success": "2027-01-02"
   },
   "https://eng.sk.com/news/solidigm-expands-sacramento-development-fueling-global-ai-leadership": {
    "title": "News Solidigm Expands Sacramento Development, Fueling Global AI Leadership April 2, 2026",

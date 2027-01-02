@@ -1,0 +1,48 @@
+{
+ "name": "天赐材料",
+ "group": "材料",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=002709",
+   "issuer_not_verified"
+  ],
+  [
+   "https://tinci.com/",
+   "SSLError"
+  ],
+  [
+   "https://cn.tinci.com/",
+   "render_sparse_or_dynamic"
+  ],
+  [
+   "https://cn.tinci.com/",
+   "no_links"
+  ],
+  [
+   "https://www.tinci.com/",
+   "render_sparse_or_dynamic"
+  ],
+  [
+   "https://www.tinci.com/",
+   "no_links"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=002709",
+  "https://tinci.com/",
+  "https://cn.tinci.com/",
+  "https://www.tinci.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

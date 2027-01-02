@@ -1,0 +1,37 @@
+{
+ "name": "POSCO_Future_M",
+ "group": "材料",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 2,
+ "candidates": 1,
+ "parsed": 0,
+ "issues": [],
+ "checks": {
+  "oversize": 1
+ },
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.poscofuturem.com/",
+  "https://www.poscofuturem.com/pr/list.do?topic=18"
+ ],
+ "checked": [
+  "https://www.poscofuturem.com/",
+  "https://www.poscofuturem.com/pr/list.do?topic=18"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.poscofuturem.com/resources/file/media/2025_brochure(kor).pdf",
+   "title": "회사소개서",
+   "source": "https://www.poscofuturem.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "oversize",
+   "attempt": "2027-01-02"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.calb-tech.com/NewsDetails/52.html": {
    "title": "2026.12.25 香港大学「AI战略企业家」首期班成都行走进中创新航 三方共探AI产业落地新路径",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "香港大学「AI战略企业家」首期班成都行走进中创新航 三方共探AI产业落地新路径-CALB中创新航",
    "published": null,
    "route": "unconfirmed",
@@ -18,7 +18,7 @@
    "values": [],
    "topic": false,
    "digest": "422b156d200b4cf18cc16602fef80e801268526e37c337f7cdbc41512e7567bb",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.calb-tech.com/NewsDetails/51.html": {
    "title": "2026.12.17 全系标配，实至名归丨中创新航获小鹏汽车多项大奖",
@@ -27,7 +27,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "全系标配，实至名归丨中创新航获小鹏汽车多项大奖-CALB中创新航",
    "published": null,
    "route": "unconfirmed",
@@ -38,7 +38,7 @@
    ],
    "topic": false,
    "digest": "43ce7350762589ff9ca01fda1db7cd10f9d40f3b10730be2ed5923fcd1140fd7",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.calb-tech.com/NewsDetails/50.html": {
    "title": "2026.12.10 高安全、高可靠、高性能 | 中创新航领跑航空级动力电池赛道",
@@ -46,8 +46,8 @@
    "date": "2026-12-10",
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "高安全、高可靠、高性能 | 中创新航领跑航空级动力电池赛道-CALB中创新航",
    "published": null,
    "route": "unconfirmed",
@@ -58,7 +58,7 @@
    ],
    "topic": false,
    "digest": "454a549e41bb1eb4fd677e8b62e49c7cfec8287df93aca90a8f7aeeffb106905",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.calb-tech.com/informationNews/4.html": {
    "title": "公告公示",
@@ -116,8 +116,8 @@
    "source": "https://www.calb-tech.com/ESGNews/1.html",
    "date": "2026-11-25",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "江河集支联动，共筑“枢纽扬州” | 中创新航服务国家标志性水运场景建设-CALB中创新航",
    "published": null,

@@ -1,16 +1,16 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://pressroom.toyota.com/toyota-full-line-pricing/": {
    "title": "Pricing",
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "ocr_sparse",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Copyright Notice",
    "published": "2026-12-18"
   },
@@ -19,9 +19,9 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Related Stories",
    "published": "2026-12-16",
    "route": "unconfirmed",
@@ -29,16 +29,16 @@
    "values": [],
    "topic": false,
    "digest": "8baf4b67ab4e0a9c0b628b9e7014a1dadf01f8f73bc267aad9b1f94705f16508",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://pressroom.toyota.com/driving-possibilities-across-southern-nevada-serving-up-healthy-hearts-and-minds/": {
    "title": "",
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Related Stories",
    "published": "2026-12-18",
    "route": "unconfirmed",
@@ -46,16 +46,16 @@
    "values": [],
    "topic": false,
    "digest": "5b650ef72a1dc28f2acc3266261abf76378a5c6ad5784ebf0db95e954cfa716e",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://pressroom.toyota.com/2027-gr-corolla-carries-proven-performance-with-track-tested-awd-lineup/": {
    "title": "",
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Related Images",
    "published": "2026-12-15",
    "route": "unconfirmed",
@@ -63,16 +63,16 @@
    "values": [],
    "topic": false,
    "digest": "8936857a51c1f60d71de6ea9181613144998d049ec12eea37e489753775cfad1",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://pressroom.toyota.com/toyota-west-virginia-powers-forward-with-sixth-generation-hybrid-transaxle/": {
    "title": "",
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Related Images",
    "published": "2026-12-16",
    "route": "unconfirmed",
@@ -80,15 +80,15 @@
    "values": [],
    "topic": false,
    "digest": "abf398fca3f96cd0680c82b8f71cf6d2ebf15af4803d91664a4989aae3409a79",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://pressroom.toyota.com/toyota-motor-north-america-tmna-announces-executive-leadership-changes/": {
    "title": "",
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Related Images",
    "published": "2026-12-14",
@@ -104,8 +104,8 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Related Stories",
    "published": "2026-12-11",
@@ -121,8 +121,8 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Related Images",
    "published": "2026-12-08",
@@ -138,31 +138,68 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Related Stories",
+   "published": "2026-12-02",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "61b1f10521204d5a01b77c00c195fb5382e8bdce95ae1d38e532a1ef9f3a4739",
+   "last_success": "2027-01-02"
   },
   "https://pressroom.toyota.com/fame-program-helps-grow-talent-futures-at-toyota-research-development/": {
    "title": "",
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Related Stories",
+   "published": "2026-11-18",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b675eb780db5e8e84259ab341566fedfe26e28f97551fe8e33b692500ea79575",
+   "last_success": "2027-01-02"
   },
   "https://pressroom.toyota.com/california-voluntary-carbon-market-disclosures-act/": {
    "title": "AB 1305",
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "California Voluntary Carbon Market Disclosures Act",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "45%",
+    "100%",
+    "68%",
+    "42%",
+    "24%",
+    "30%",
+    "29%",
+    "22%",
+    "70%"
+   ],
+   "topic": false,
+   "digest": "bd664ffb6f2d8a778023cf4e9ab8d087e3e23942d432268d85b005d32db212d0",
+   "last_success": "2027-01-02"
   },
   "https://pressroom.toyota.com/products/cars-minivans/": {
    "title": "Cars & Minivans",
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-camry/": {
@@ -170,7 +207,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-corolla/": {
@@ -178,7 +215,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-corolla-hybrid/": {
@@ -186,7 +223,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-corolla-hatchback": {
@@ -194,7 +231,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-crown/": {
@@ -202,7 +239,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-mirai/": {
@@ -210,7 +247,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-prius/": {
@@ -218,7 +255,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-prius-plug-in-hybrid/": {
@@ -226,7 +263,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-sienna/": {
@@ -234,7 +271,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-tacoma/": {
@@ -242,7 +279,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-tacoma-i-force-max/": {
@@ -250,7 +287,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-tundra/": {
@@ -258,7 +295,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-tundra": {
@@ -266,7 +303,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-tundra-i-force-max/": {
@@ -274,7 +311,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-4runner/": {
@@ -282,7 +319,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-bz/": {
@@ -290,7 +327,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-bz-woodland/": {
@@ -298,7 +335,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-c-hr/": {
@@ -306,7 +343,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-corolla-cross/": {
@@ -314,7 +351,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-corolla-cross-hybrid/": {
@@ -322,7 +359,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-crown-signia/": {
@@ -330,7 +367,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-grand-highlander/": {
@@ -338,7 +375,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2028-toyota-highlander/": {
@@ -346,7 +383,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-land-cruiser/": {
@@ -354,7 +391,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-rav4/": {
@@ -362,7 +399,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-rav4-plug-in-hybrid/": {
@@ -370,7 +407,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-sequoia/": {
@@ -378,7 +415,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-gr86/": {
@@ -386,7 +423,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2027-toyota-gr-corolla/": {
@@ -394,7 +431,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2026-toyota-gr-supra/": {
@@ -402,7 +439,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/concept-vehicles/": {
@@ -410,7 +447,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/historic-vehicles/": {
@@ -418,7 +455,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/auto-shows-events/": {
@@ -426,7 +463,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/event/toyota-new-product-showcase-3/": {
@@ -434,7 +471,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/event/2025-ces/": {
@@ -442,7 +479,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/event/2023-chicago-auto-show/": {
@@ -450,7 +487,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/event/2022-north-american-international-auto-show/": {
@@ -458,7 +495,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/event/2023-los-angeles-auto-show/": {
@@ -466,7 +503,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/event/2022-new-york-international-auto-show/": {
@@ -474,7 +511,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/event/2026-sema-show/": {
@@ -482,7 +519,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/auto-shows-events/global-shows/": {
@@ -490,7 +527,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/whats-new-for-2027/": {
@@ -498,7 +535,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/whats-new-for-2028/": {
@@ -506,7 +543,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/whats-new-for-2026/": {
@@ -514,7 +551,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/product-images-videos/": {
@@ -522,7 +559,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/corporate/sales-financial/": {
@@ -530,7 +567,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/topic/community-engagement/": {
@@ -538,7 +575,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/topic/finance-insurance-banking/": {
@@ -546,7 +583,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/newsroom-connection/": {
@@ -554,7 +591,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/topic/advanced-technology/": {
@@ -562,7 +599,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/topic/research-development/": {
@@ -570,7 +607,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/topic/safety-technology/": {
@@ -578,7 +615,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/facility/production-engineering-and-manufacturing-center/": {
@@ -586,7 +623,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/facility/calty-design-research/": {
@@ -594,7 +631,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/facility/toyota-hydrogen-headquarters-h2hq/": {
@@ -602,7 +639,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/facility/toyota-arizona-proving-ground-tapg/": {
@@ -610,7 +647,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/corporate/community-engagement/": {
@@ -618,7 +655,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/?generate_pdf=124741": {
@@ -626,7 +663,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/?generate_pdf=124723": {
@@ -634,7 +671,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/?generate_pdf=124726": {
@@ -642,7 +679,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/?generate_pdf=124756": {
@@ -650,7 +687,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/?generate_pdf=124524": {
@@ -658,7 +695,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/?generate_pdf=124447": {
@@ -666,7 +703,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/?generate_pdf=124477": {
@@ -674,7 +711,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/?generate_pdf=123530": {
@@ -682,7 +719,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/innovation/research-development/": {
@@ -690,7 +727,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/?generate_pdf=123159": {
@@ -698,7 +735,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/terms-agreements/": {
@@ -706,7 +743,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/cdn-cgi/l/email-protection": {
@@ -714,7 +751,7 @@
    "source": "https://pressroom.toyota.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2026-toyota-tacoma/": {
@@ -722,7 +759,7 @@
    "source": "https://pressroom.toyota.com/products/trucks/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2026-toyota-tacoma-i-force-max/": {
@@ -730,7 +767,7 @@
    "source": "https://pressroom.toyota.com/products/trucks/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2026-toyota-tundra-i-force-max/": {
@@ -738,7 +775,7 @@
    "source": "https://pressroom.toyota.com/products/trucks/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2026-toyota-tundra/": {
@@ -746,7 +783,7 @@
    "source": "https://pressroom.toyota.com/products/trucks/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2025-toyota-tacoma/": {
@@ -754,7 +791,7 @@
    "source": "https://pressroom.toyota.com/products/trucks/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2026-toyota-gr-corolla/": {
@@ -762,7 +799,7 @@
    "source": "https://pressroom.toyota.com/products/sports-cars/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2026-toyota-gr86/": {
@@ -770,7 +807,7 @@
    "source": "https://pressroom.toyota.com/products/sports-cars/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2025-toyota-gr-corolla/": {
@@ -778,7 +815,7 @@
    "source": "https://pressroom.toyota.com/products/sports-cars/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2025-toyota-gr86/": {
@@ -786,7 +823,7 @@
    "source": "https://pressroom.toyota.com/products/sports-cars/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2025-toyota-gr-supra/": {
@@ -794,7 +831,7 @@
    "source": "https://pressroom.toyota.com/products/sports-cars/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://pressroom.toyota.com/vehicle/2024-toyota-gr-corolla/": {
@@ -802,7 +839,7 @@
    "source": "https://pressroom.toyota.com/products/sports-cars/",
    "date": null,
    "first": "2027-01-01",
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   }
  }

@@ -1,0 +1,1647 @@
+{
+ "name": "恩捷股份",
+ "group": "材料",
+ "priority": "standard",
+ "topic_pages": 3,
+ "sections": 2,
+ "candidates": 170,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 167
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.semcorp.com/",
+  "https://www.semcorp.com/news/company-news"
+ ],
+ "checked": [
+  "https://www.semcorp.com/",
+  "https://www.semcorp.com/news/company-news"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.semcorp.com/news/company-news/843",
+   "title": "恩捷股份在云南省玉溪市建固态电池材料厂 深化固态电池材料领域的战略布局 2025-02-05 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-02-05",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "恩捷股份在云南省玉溪市建固态电池材料厂 深化固态电池材料领域的战略布局",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "3c1f26ffd4d0e9c6094f6b9bf8088b395cea8959679dbb9cdac21ab082e4bb2d",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/840",
+   "title": "固态半固态领域！上海恩捷与北京卫蓝新能源签订不少于3亿平方米订单 2025-01-15 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-01-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "固态半固态领域！上海恩捷与北京卫蓝新能源签订不少于3亿平方米订单",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "80%"
+   ],
+   "topic": true,
+   "digest": "f9dfc407a23f67920e2a612f9f9a0ba56e3412c4f68a65d0a38f323b653b1836",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/408",
+   "title": "反馈良好！湖南恩捷LPSC硫化物固态电解质产品获客户认可 2024-10-21 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-10-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "反馈良好！湖南恩捷LPSC硫化物固态电解质产品获客户认可",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "11mS/cm",
+    "5μm"
+   ],
+   "topic": true,
+   "digest": "7f4a8a36a603ef21d686ccd757d0cc41cd56697968cade9ce34946234ce58474",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/405",
+   "title": "高电导率！湖南恩捷成功研发固态电解质膜 2024-10-08 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-10-08",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "高电导率！湖南恩捷成功研发固态电解质膜",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "30μm",
+    "2mS/cm"
+   ],
+   "topic": true,
+   "digest": "6de583e11ff64873001de0f6288f592046a67a1338d6456a83c1f57eae96485c",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/389",
+   "title": "全固态领域　湖南恩捷搭建完成百吨级硫化锂中试生产线 2024-07-02 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-07-02",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "全固态领域　湖南恩捷搭建完成百吨级硫化锂中试生产线",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "98a580d70d4f35f0bcd45a2658ac45b92cb8faca69c05d2d608fd1b765947ad4",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/388",
+   "title": "全固态！恩捷股份董事长李晓明与中国科学院院士欧阳明高座谈交流 2024-06-25 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-06-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "全固态！恩捷股份董事长李晓明与中国科学院院士欧阳明高座谈交流",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "db71f002dc7e6bd12af8dbb1352c3df496a8ce9a690b860e900b53a10771a526",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/385",
+   "title": "布局前瞻 恩捷股份在2024ABES-7分享固态半固态产品研发进展 2024-06-13 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-06-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "布局前瞻 恩捷股份在2024ABES-7分享固态半固态产品研发进展",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "99.7%",
+    "10mS/cm",
+    "10μm",
+    "1mS/cm"
+   ],
+   "topic": true,
+   "digest": "31fa44f3d7d424a2e6676d3ff82d0dabcb4dab6d812e77338c5a9d98b697fe24",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/360",
+   "title": "-30℃！恩捷股份研发成功高比能电池用半固态电解质复合膜 2024-01-23 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-01-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "-30℃！恩捷股份研发成功高比能电池用半固态电解质复合膜",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "30℃",
+    "10%",
+    "30%"
+   ],
+   "topic": true,
+   "digest": "23608aea67d249ce69c3baf03f64b26fbfc83e93e6ef6a64b29e86222ae67100",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.semcorp.com/news/media-coverage",
+   "title": "媒体报道",
+   "source": "https://www.semcorp.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/877",
+   "title": "引领“革”膜，链动全球｜恩捷股份出席第十四届电池与薄膜产业发展高峰论坛 2025-11-10 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-11-10",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/876",
+   "title": "三喜临门！恩捷股份连获ESG与投资者关系权威认可 2025-11-03 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-11-03",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/875",
+   "title": "重阳节|登高致远启新程，以“膜”领航向未来 2025-10-29 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-10-29",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/874",
+   "title": "西班牙先进材料代表团到访恩捷集团 共话先进材料新未来 2025-10-24 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-10-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/873",
+   "title": "江西省通瑞新能源科技发展有限公司碳核查报告 2025-10-13 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-10-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/872",
+   "title": "江西省通瑞新能源科技发展有限公司社会责任报告 2025-10-13 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-10-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/871",
+   "title": "江西省通瑞新能源科技发展有限公司利益相关方承诺书 2025-10-13 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-10-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/869",
+   "title": "江西省通瑞新能源科技发展有限公司 2024年ESG报告 2025-10-13 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-10-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/868",
+   "title": "江西省通瑞新能源科技发展有限公司产品碳足迹核查报告 2025-10-13 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-10-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/849",
+   "title": "恩捷股份应邀出席云南玉溪市优化营商环境加快开放招商大会 2025-03-07 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-03-07",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/848",
+   "title": "恩捷股份四登中国新经济企业500强榜单，以科技力助推高质量发展 2025-03-04 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-03-04",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/847",
+   "title": "创新突破！恩捷推出适配低温热压工艺锂电池隔膜，助力电池制造迈向高效低碳新时代 2025-02-25 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-02-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/846",
+   "title": "湖南恩捷前沿新材料科技有限公司：硫卤化物电解质-从实验室到产业化 2025-02-18 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-02-18",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/845",
+   "title": "上海恩捷再度荣获高新技术企业认定 2025-02-13 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-02-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/842",
+   "title": "强强联手，共赢未来！上海恩捷与韩国LGES签订约35.5亿平方米隔膜《供应协议》 2025-01-23 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-01-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/839",
+   "title": "客户信赖认可！恩捷股份及旗下公司获欣旺达、亿纬锂能等多家客户奖项 2025-01-13 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-01-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/838",
+   "title": "投资者关系及ESG管理成绩斐然！恩捷股份斩获三个奖项 2025-01-08 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-01-08",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/837",
+   "title": "恩捷股份2024年度记忆：追“新”逐“智”，走向世界 2025-01-02 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-01-02",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/834",
+   "title": "6,625万美元！匈牙利恩捷与美国Ultium Cells LLC签订大单 2024-12-23 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-12-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/833",
+   "title": "恩捷股份获国轩高科“卓越供应奖”  签约25年战略合作！ 2024-12-20 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-12-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/832",
+   "title": "实力认证+4！恩捷股份及旗下基地获政府及社会荣誉 2024-12-17 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-12-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/830",
+   "title": "强强联合！恩捷股份与凌云光签订AI大模型战略合作协议 2024-12-09 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-12-09",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/828",
+   "title": "期待您的建议！恩捷股份邀您参与2024年可持续发展报告实质性议题调查问卷 2024-12-06 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-12-06",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/418",
+   "title": "卓越伙伴、高新认定、单项冠军、四星上云！恩捷股份旗下基地又一拨捷报 2024-12-05 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-12-05",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/417",
+   "title": "德国《经济周刊》报道：全球领先的锂电池隔膜供应商恩捷股份等新材料企业赶超西方 2024-12-02 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-12-02",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/416",
+   "title": "卓越合作伙伴奖、最佳交付奖、技术先锋奖、金曙光奖——恩捷股份又一拨奖项来袭 2024-11-27 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-11-27",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/415",
+   "title": "不少于30亿平方米！上海恩捷与亿纬锂能签订《全球战略合作框架协议》 2024-11-24 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-11-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/414",
+   "title": "恩捷股份高浸润陶瓷涂覆隔膜，实测究竟如何？ 2024-11-21 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-11-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/413",
+   "title": "品质卫冕！恩捷股份获LGES“卓越质量奖” 2024-11-16 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-11-16",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/412",
+   "title": "金信披、高新技术企业、瞪羚、企业技术中心、智能工厂——又一拨荣誉来袭 2024-11-11 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-11-11",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/411",
+   "title": "马来西亚总理安瓦尔会见恩捷股份董事长李晓明一行 2024-11-08 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-11-08",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/410",
+   "title": "AI加持！恩捷股份应用AI助力产品厚度一致性迈向新高度 2024-11-04 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-11-04",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/409",
+   "title": "一次两个！恩捷股份旗下公司双获“绿色工厂”认证 2024-10-28 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-10-28",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/407",
+   "title": "云南恩捷新材料股份有限公司 2024年度财务报表及内部控制审计服务项目邀标公告 2024-10-16 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-10-16",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/406",
+   "title": "开创国内先河！恩捷股份成功研发抗枝晶涂布膜 为电池低温安全性护航 2024-10-14 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-10-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/404",
+   "title": "进度条刷新！玉溪恩捷迎来建设新进展 2024-09-29 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-09-29",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/403",
+   "title": "落子东南亚！恩捷股份拟20亿元投建马来西亚隔膜项目 2024-09-24 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-09-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/402",
+   "title": "恩捷股份连获客户、媒体、高校等多项荣誉 2024-09-19 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-09-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/401",
+   "title": "年最高达2亿元！上海恩捷成为印度电池龙头EESL合格供应商 2024-09-09 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-09-09",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/400",
+   "title": "关键性提升！恩捷股份长循环涂布膜助力锂电池长续航 2024-09-03 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-09-03",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/399",
+   "title": "恩捷股份发布2024年半年报：出海布局迅速 长期价值突出 2024-08-27 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-08-27",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/398",
+   "title": "硬实力！恩捷股份入选“2024年《财富》中国科技50强” 2024-08-23 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-08-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/397",
+   "title": "速度！湖北恩捷16条隔膜生产线全线贯通 2024-08-19 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-08-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/396",
+   "title": "3微米！恩捷股份超薄高安全基膜新品通过客户验证 2024-08-12 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-08-12",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/395",
+   "title": "一期建设完成！匈牙利恩捷样品制备和验证工作进行中 2024-08-05 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-08-05",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/394",
+   "title": "客户满意、政府肯定 | 恩捷股份旗下多家公司获荣誉 2024-07-30 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-07-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/393",
+   "title": "恩捷股份与LGES双方高层韩国会晤 携手发力全球新能源事业 2024-07-25 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-07-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/392",
+   "title": "恩程万里 捷创未来 | 恩捷股份2024年管培生入职集训营顺利结营 2024-07-22 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-07-22",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/391",
+   "title": "速度！江苏恩捷16条隔膜生产线全线投产 2024-07-10 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-07-10",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/390",
+   "title": "以市场为中心——2024恩捷股份领导力论坛（上海）圆满结束 2024-07-09 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-07-09",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/387",
+   "title": "全球化布局进行时！匈牙利恩捷二期项目规划投建 2024-06-19 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-06-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/386",
+   "title": "抢占知识产权高地　恩捷股份累计获得专利606项 2024-06-17 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-06-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/384",
+   "title": "上海市委常委、浦东新区区委书记朱芝松调研走访上海恩捷 2024-06-06 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-06-06",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/383",
+   "title": "恩捷股份获评2024年《财富》杂志“中国全球化未来新星” 2024-06-04 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-06-04",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/382",
+   "title": "国内首创！恩捷股份成功研发高安全芳纶涂布膜，持续获国外量产订单 2024-05-27 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-05-27",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/378",
+   "title": "科创引领！上海恩捷膜材料创新中心获浦东新区“大企业开放创新中心(GOI)”称号 2024-05-21 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-05-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/377",
+   "title": "以市场和技术为导向 恩捷股份筑牢产品力“护城河” 2024-05-14 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-05-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/376",
+   "title": "一文读懂！6大核心竞争力成就恩捷股份全球锂电池隔膜龙头地位 2024-05-07 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-05-07",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/375",
+   "title": "国内唯一吹塑法！江西恩博干法隔膜生产线全线贯通 2024-04-30 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-04-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/374",
+   "title": "恩捷股份：产品种类业内领先，投资技术打开未来空间 2024-04-25 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-04-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/373",
+   "title": "一图看懂！恩捷股份2023年社会责任报告 2024-04-24 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-04-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/372",
+   "title": "共创未来！上海恩捷荣获浦东新区“经济突出贡献奖” 2024-04-15 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-04-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/371",
+   "title": "团聚力量！2024恩捷股份领导力培训会圆满举行 2024-04-09 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-04-09",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/370",
+   "title": "深化校企合作！匈牙利恩捷与德布勒森大学签署协议 2024-04-02 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-04-02",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/369",
+   "title": "蝉联！上海恩捷入选“2024上海硬核科技企业TOP100” 2024-03-26 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-03-26",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/368",
+   "title": "敢闯新材料“无人区”！上海市政协副主席肖贵玉一行调研上海恩捷 2024-03-20 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-03-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/367",
+   "title": "深耕技术！恩捷股份快充隔膜助力充电速度提升 2024-03-14 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-03-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/366",
+   "title": "快成长高潜力！江西通瑞荣获“2023江西省瞪羚企业”称号 2024-03-07 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-03-07",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/365",
+   "title": "新华社研究院团组莅临匈牙利恩捷交流参观 2024-03-01 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-03-01",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/364",
+   "title": "工业场景与AI算法深度结合！恩捷股份创新应用再获国家工信部认可 2024-02-23 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-02-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/363",
+   "title": "实力“奖”话！恩捷股份旗下多家公司频获客户认可 2024-02-14 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-02-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/362",
+   "title": "TOP 50！恩捷股份入选中国非金融业上市公司ESG榜单 2024-02-06 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-02-06",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/361",
+   "title": "AI赋能隔膜研发生产 | 恩捷股份董事长李晓明与中国科学院院士鄂维南座谈交流 2024-02-02 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-02-02",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/358",
+   "title": "连续3年上榜！恩捷股份荣登2023新经济企业TOP500 2024-01-17 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-01-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/357",
+   "title": "入选国家级案例！恩捷股份工业互联网平台创新应用获工信部褒奖 2024-01-10 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-01-10",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/356",
+   "title": "企业成功是对国家的贡献！上海市政协副主席寿子琪调研上海恩捷 2024-01-05 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-01-05",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/355",
+   "title": "步履不停，共启新程 | 恩捷股份2023年大盘点 2024-01-02 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-01-02",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/354",
+   "title": "强强联合！恩捷股份与长三角国创中心成立“创新中心” 2023-12-28 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-12-28",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/353",
+   "title": "客户认可是硬道理 ！上海恩捷获国轩高科、亿纬锂能等多家客户奖项 2023-12-25 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-12-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/352",
+   "title": "267亿！恩捷股份入选“中国品牌500强” 2023-12-19 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-12-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/351",
+   "title": "见证历史 | 匈牙利恩捷首条隔膜线全线贯通 2023-12-12 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-12-12",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/350",
+   "title": "“连中三元” | 苏州捷力入选国家级《2023年5G工厂名录》 2023-12-06 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-12-06",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/349",
+   "title": "国家级！上海恩捷荣获2023年度“国家知识产权优势企业”称号 2023-11-30 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-11-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/348",
+   "title": "恩捷股份获“2023高工金球奖—零碳转型先锋”奖项 2023-11-27 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-11-27",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/347",
+   "title": "共伟大 共美好！恩捷股份获中创新航“钻石供应商”奖 2023-11-22 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-11-22",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/346",
+   "title": "共谋发展 李晓明董事长出席云南玉溪新能源产业企业家座谈会 2023-11-20 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-11-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/345",
+   "title": "李晓华副董事长在匈牙利恩捷调研强调：抢抓战略机遇 加速国际化进程 2023-11-17 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-11-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/344",
+   "title": "材料更环保、成本更低！恩捷股份非氟体系大颗粒PMMA混涂隔膜获客户青睐 2023-11-15 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-11-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/343",
+   "title": "深受学子热捧！恩捷股份2024届校招火热进行 2023-11-07 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-11-07",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/342",
+   "title": "喜报丨珠海恩捷被授予“珠海市优秀民营企业”称号 2023-11-03 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-11-03",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/341",
+   "title": "原民建中央副主席吴晓青到珠海恩捷调研 2023-10-30 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-10-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/340",
+   "title": "匈牙利WHB集团CEO一行拜访恩捷股份 2023-10-24 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-10-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/339",
+   "title": "重庆市政协主席唐方裕莅临重庆恩捷调研 2023-10-17 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-10-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/338",
+   "title": "恩捷股份2024届全球校招正式启动 2023-10-11 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-10-11",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/337",
+   "title": "“智造”升级！苏州捷力入选2023年度江苏省5G工厂项目 2023-10-07 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-10-07",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/336",
+   "title": "“马太效应”显现！恩捷股份持续提升全球市场竞争力 2023-09-27 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-09-27",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/335",
+   "title": "江西省宜春市委书记严允莅临江西睿捷调研 2023-09-19 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-09-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/334",
+   "title": "喜报！上海恩捷荣获浦东新区“民营企业突出贡献20强” 2023-09-18 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-09-18",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/333",
+   "title": "首进“上海企业100强”！上海恩捷连登上海百强企业6大榜单 2023-09-13 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-09-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/332",
+   "title": "第18位！恩捷股份入选2023胡润中国能源民营企业TOP100 2023-09-12 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-09-12",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/331",
+   "title": "携手同行，共创未来丨韩国LGES副会长权暎寿一行访问恩捷股份 2023-09-08 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-09-08",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/330",
+   "title": "升至A级！恩捷股份 MSCI ESG 评级创历史最佳 2023-09-04 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-09-04",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/329",
+   "title": "不少于 9.6 亿平方米！匈牙利恩捷再获海外大单 2023-08-30 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-08-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/328",
+   "title": "在线涂布一体化！湖北恩捷首条隔膜产线贯通 2023-08-28 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-08-28",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/327",
+   "title": "重庆市长胡衡华莅临重庆恩捷调研 2023-08-25 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-08-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/326",
+   "title": "一图看懂恩捷股份2023年半年报 2023-08-24 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-08-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/325",
+   "title": "80000→数字背后，藏着恩捷的点滴暖心瞬间 2023-08-16 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-08-16",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/324",
+   "title": "干法隔膜、铝塑膜、湿法隔膜——恩捷股份携新品亮相世界电池产业博览会 2023-08-10 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-08-10",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/323",
+   "title": "锚定目标！请查阅恩捷股份上半年发展“答卷” 2023-08-01 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-08-01",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/322",
+   "title": "为跨越国产化“最后1公里”！欢迎走进恩捷股份“膜”法世界， 聊聊铝塑膜 2023-07-27 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-07-27",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/321",
+   "title": "干货！这场行业国际论坛大咖云集，恩捷股份冠名 2023-07-21 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-07-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/320",
+   "title": "重磅丨16亿平方米！玉溪恩捷隔膜项目开工 2023-07-20 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-07-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/319",
+   "title": "常州市委书记陈金虎一行莅临江苏恩捷调研 2023-07-17 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-07-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/318",
+   "title": "突破！超200℃，恩捷股份自行研发的隔膜产品破膜温度提升50℃以上，为电池安全“护航” 2023-07-13 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-07-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/317",
+   "title": "重磅！匈牙利恩捷首条涂布生产线开机 2023-07-04 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-07-04",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/316",
+   "title": "恩捷股份向卫蓝新能源360Wh/kg锂电池供应隔膜产品 2023-07-01 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-07-01",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/315",
+   "title": "从制造到“智”造！苏州捷力入选2023年度苏州市5G全连接工厂车间级项目 2023-06-26 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-06-26",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/314",
+   "title": "捷报频传！恩捷股份连获殊荣，综合实力获多方认可 2023-06-20 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-06-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/311",
+   "title": "75亿元定增落地 恩捷股份获多家境内外知名投资者认可 2023-06-14 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-06-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/310",
+   "title": "蝉联！恩捷股份入选中国锂电材料产业TOP50企业 2023-06-08 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-06-08",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/309",
+   "title": "助力东西部“携手兴乡村” 上海恩捷结对帮扶云南乡镇 2023-05-31 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-05-31",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/308",
+   "title": "跑出“加速度”！江苏恩捷首条隔膜生产线全线贯通 2023-05-30 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-05-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/307",
+   "title": "全球首家！上海恩捷与欧洲Morrow签署合作协议 2023-05-25 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-05-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/306",
+   "title": "上海“金桥1851”项目封顶！恩捷全球新能源总部、研发中心雏形初显 2023-05-24 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-05-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/305",
+   "title": "预测25.90亿元大单！珠海恩捷成为日本PPES公司锂电池隔膜供应商 2023-05-24 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-05-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/304",
+   "title": "上海恩捷与日本帝人进一步达成专利合作 2023-05-22 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-05-22",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/303",
+   "title": "江西省长叶建春深入调研江西通瑞 2023-05-16 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-05-16",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/302",
+   "title": "新增产能2亿平方米！苏州捷力锂离子隔膜项目二期投产仪式隆重举行 2023-05-09 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-05-09",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/301",
+   "title": "PPES公司代表赴珠海恩捷考察交流 2023-05-05 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-05-05",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/300",
+   "title": "喜报 | 上海恩捷荣获浦东新区“民营企业经济贡献奖” 2023-05-04 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-05-04",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/298",
+   "title": "致敬每一位劳动者！ 2023-05-01 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-05-01",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/297",
+   "title": "江西省委书记尹弘莅临江西通瑞调研 2023-04-23 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-04-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/296",
+   "title": "计划投资20.5亿元 年产120亿包的红创无菌包装新项目签约 2023-04-20 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-04-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/295",
+   "title": "硬核技术—恩捷股份全球率先实现基膜-涂布一体化 2023-04-18 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-04-18",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/294",
+   "title": "第25位！恩捷股份荣登2022中国新经济企业500强 2023-04-11 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-04-11",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/293",
+   "title": "喜报 | 珠海恩捷荣获“岭南好企业”称号 2023-04-04 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-04-04",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/292",
+   "title": "骄傲！上海恩捷入选“2023上海硬核科技企业TOP100” 2023-03-28 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-03-28",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/291",
+   "title": "恩捷股份上榜2022胡润中国民营企业可持续发展百强榜 2023-03-21 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-03-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/290",
+   "title": "喜报连连！恩捷股份旗下无锡恩捷、重庆纽米科技、江苏恩捷、江苏睿捷等多基地接连获奖 2023-03-14 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-03-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/289",
+   "title": "央媒集中报道！人民网、新华社、学习强国等报道恩捷股份2022年年报优秀成绩 2023-03-08 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-03-08",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/288",
+   "title": "营收增长57.73%！恩捷股份2022年年度报告新鲜出炉 净利润达40亿元 2023-03-03 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-03-03",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/286",
+   "title": "湖北恩捷获评“省级重点项目” 首条产线预计下半年投产 2023-03-01 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-03-01",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/285",
+   "title": "实至名归！上海恩捷企业技术中心喜获“国家企业技术中心”认定 2023-02-21 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-02-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/284",
+   "title": "上海恩捷与宁德时代签订2023年度保供协议 2023-02-14 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-02-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/283",
+   "title": "银企合作 上海恩捷与上海农商银行签订战略合作协议 2023-02-09 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-02-09",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/281",
+   "title": "第65名！恩捷股份荣登2022胡润中国500强 2023-02-08 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-02-08",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/280",
+   "title": "业绩大幅提升！恩捷股份2022年年度业绩预告出炉 2023-01-30 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-01-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/279",
+   "title": "客户肯定是最高的荣誉 上海恩捷获宁德时代、国轩高科等众多客户奖项 2023-01-26 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-01-26",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/278",
+   "title": "三分钟 回顾恩捷2022年的十件大事 2023-01-21 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-01-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/277",
+   "title": "学习强国、新华社等报道锂电池“膜王”恩捷连签大单 2023-01-19 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-01-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/274",
+   "title": "携手共赢，迎接TWh时代的来临——高级副总裁程跃在国轩高科供应商大会发表主题演讲 2023-01-12 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-01-12",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/269",
+   "title": "匈牙利恩捷一期建设已进入设备安装阶段 预计今年如期投产 2023-01-06 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2023-01-06",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/268",
+   "title": "官宣！恩捷股份官网全面升级，多元焕新迎接2023 2022-12-28 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2022-12-28",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/264",
+   "title": "无锡恩捷“高端动力锂电池隔离膜智能制造车间”入选江苏省智能制造示范车间 2022-12-23 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2022-12-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/263",
+   "title": "23亿元！上海恩捷与国轩高科签订2023年年度采购合同 2022-12-20 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2022-12-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/262",
+   "title": "深化合作 共同发展 扬子石化塑料厂张勇厂长一行到访上海恩捷 2022-12-13 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2022-12-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/261",
+   "title": "喜报 | 江西通瑞获“2022江西省省级企业技术中心”称号 2022-12-09 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2022-12-09",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/12",
+   "title": "恩捷股份填补钠离子电池专用隔膜市场空白 助力钠离子电池产业化 2022-12-05 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2022-12-05",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news_10",
+   "title": "10",
+   "source": "https://www.semcorp.com/news/company-news",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news_11",
+   "title": "11",
+   "source": "https://www.semcorp.com/news/company-news",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news_53",
+   "title": "",
+   "source": "https://www.semcorp.com/news/company-news",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "一汽",
+ "group": "整车",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 2,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.faw.com.cn/",
+  "https://www.faw.com.cn/fawcn/373694/373706/index.html"
+ ],
+ "checked": [
+  "https://www.faw.com.cn/",
+  "https://www.faw.com.cn/fawcn/373694/373706/index.html"
+ ],
+ "external": [],
+ "items": []
+}

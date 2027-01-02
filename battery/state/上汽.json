@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.saicmotor.com/chinese/xwzx/xwk/2026/66061.shtml": {
    "title": "",
@@ -154,8 +154,8 @@
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "上汽集团",
    "published": null,
@@ -176,8 +176,8 @@
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "上汽集团",
    "published": null,
@@ -206,8 +206,8 @@
    "source": "https://www.saicmotor.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "上汽集团",
    "published": null,
@@ -234,24 +234,118 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-12-02",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "80172ea94940875ac79606308e11fa1c5257f4c4d2c2a742fd737809f4b6f4ba",
+    "pages": 1,
+    "hashes": [
+     "f11d7d456028e40b172c361cec5ec08b1cac3182cdf57d5d4f1c23b7d8a497f7"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "15.62%",
+    "40.11%",
+    "15.51%",
+    "40.21%",
+    "28.05%",
+    "36.27%",
+    "31.69%",
+    "33.59%",
+    "32.74%",
+    "19.30%",
+    "41.61%",
+    "18.32%",
+    "6.28%",
+    "12.94%",
+    "4.92%",
+    "6.73%",
+    "34.63%",
+    "37.94%",
+    "32.02%",
+    "36.56%",
+    "47.70%",
+    "1.71%",
+    "42.26%",
+    "8.84%",
+    "162.24%",
+    "4.54%",
+    "14.19%",
+    "1.82%",
+    "86.43%",
+    "11.63%",
+    "7.93%",
+    "12.97%",
+    "43.73%",
+    "17.81%",
+    "51.33%"
+   ],
+   "topic": false,
+   "digest": "9cd23adfe84776b2d0abe5a7898717509af402ca0421fa23ef2ef5a1629921ec",
+   "last_success": "2027-01-02"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/11/6/7F34741F45364C25BC0C0AA782800356.pdf": {
    "title": "2026-11-07上海汽车集团股份有限公司关于公司高级管理人员离任的公告",
    "source": "https://www.saicmotor.com/",
    "date": "2026-11-07",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "f56b1fd3eb821dfd81fd1db0e194285db9dd50c810d2424940fa54199f7caaed",
+    "pages": 1,
+    "hashes": [
+     "4f8dab1e4618ab54f643dc98773b1f78672742527efd9c877b87933311c443cf"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "25c9345adf3efbd99977f15f5250a0fa3a4d1253d787d792589a6fad7f729c6e",
+   "last_success": "2027-01-02"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/11/5/3658CACD0F7346C7B9E71C99FBF3ADC4.pdf": {
    "title": "2026-11-06上海汽车集团股份有限公司九届十四次董事会会议决议公告",
    "source": "https://www.saicmotor.com/",
    "date": "2026-11-06",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "f7f4473b45be7670f34ddb5ceeab113206b5aaf4127fd2f5c44d43f3dbd0d5ad",
+    "pages": 1,
+    "hashes": [
+     "657bb13fc26fac72428f2a6f162fd3b0c19ab33cf80715bef78abc246c0508fa"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "25%",
+    "24%",
+    "51%"
+   ],
+   "topic": false,
+   "digest": "a6868db42158beec578d010ab8f0774d83331d42b499a87b6fb8d52753859c50",
+   "last_success": "2027-01-02"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/11/2/CA9812873ED04105AD54EDA4D43C5566.pdf": {
    "title": "2026-11-02上海汽车集团股份有限公司2026年10月份产销快报",

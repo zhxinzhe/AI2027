@@ -1,6 +1,6 @@
 {
- "day": "2027-01-01",
- "gap": 1,
+ "day": "2027-01-02",
+ "gap": 2,
  "last": "2027-01-01",
  "seen": {
   "https://www.btrchina.com/informagainst/informagainst.html": {
@@ -76,7 +76,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "",
    "published": null
@@ -87,7 +87,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "",
    "published": null
@@ -98,7 +98,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "",
    "published": null
@@ -109,7 +109,10 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   "https://www.btrchina.com/News/info.aspx?itemid=1226": {
    "title": "查看详细",
@@ -117,7 +120,10 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   "https://www.btrchina.com/News/info.aspx?itemid=1221": {
    "title": "查看详细",
@@ -125,7 +131,10 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending"
+   "check": "short_body",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
   },
   "https://www.btrchina.com/News/info.aspx?itemid=1211": {
    "title": "查看详细",

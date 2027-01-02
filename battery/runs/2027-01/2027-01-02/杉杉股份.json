@@ -1,0 +1,98 @@
+{
+ "name": "杉杉股份",
+ "group": "材料",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 1,
+ "candidates": 4,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 1
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.ssgf.net/"
+ ],
+ "checked": [
+  "https://www.ssgf.net/"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.ssgf.net/index/zh/news.html",
+   "title": "新闻动态",
+   "source": "https://www.ssgf.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "新闻动态",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2435821b5472edfa682ecd1cc399fd3fe4c4b206531d2a8ec936646d021c6fb9",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.ssgf.net/index/zh/newsinfo.html?id=356",
+   "title": "了解更多>>",
+   "source": "https://www.ssgf.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "杉杉股份上海总部落户陆家嘴",
+   "published": "2026-12-29",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c1806223f65f610704a6c6a8a19c658eb9f938d01b5e27138ad934630f0e1467",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.ssgf.net/index/zh/newsinfo.html?id=355",
+   "title": "",
+   "source": "https://www.ssgf.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "杉杉股份上海总部落户陆家嘴",
+   "published": "2026-12-24",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "064994b8f92fcc4fc9f15cb4d64ed412d2a919f3ff9e603c2920ede248face57",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.ssgf.net/index/zh/newsinfo.html?id=354",
+   "title": "了解更多>>",
+   "source": "https://www.ssgf.net/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "杉杉股份上海总部落户陆家嘴",
+   "published": "2026-12-22",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "248fa8b75df5c6c23fdc170d08a8b91d6029b2311ee3da1aa682dbfe6171e0f4",
+   "last_success": "2027-01-01"
+  }
+ ]
+}

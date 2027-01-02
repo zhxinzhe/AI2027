@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://manst.com/nshow/1002.html": {
    "title": "曼恩斯特固态电解质核心装备实现交付，助力固态电池产业化提速",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "企业新闻_涂布模头_涂布技术_涂布设备_涂布配件_涂布头【深圳市曼恩斯特科技股份有限公司】",
    "published": null,
    "route": "explicit_wording_review",
@@ -23,7 +23,7 @@
    ],
    "topic": true,
    "digest": "6c0480e8b5bd60ac8128542be4c6f47bbbd3660e90851d51af4f8bfe876e70d2",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://manst.com/nshow/1001.html": {
    "title": "CBIS2026 | 曼恩斯特联合发布固态电池行业蓝皮书，助力关键制造技术产业化",
@@ -32,7 +32,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "企业新闻_涂布模头_涂布技术_涂布设备_涂布配件_涂布头【深圳市曼恩斯特科技股份有限公司】",
    "published": null,
    "route": "unconfirmed",
@@ -40,7 +40,7 @@
    "values": [],
    "topic": true,
    "digest": "d34f5b6cb5b38424efe1408becac1b6546b39d9474565da5f9d4ee4660024036",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://manst.com/nshow/998.html": {
    "title": "曼恩斯特固态电解质膜系统解决方案，破解“固态电解质膜”量产难题",
@@ -49,7 +49,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "企业新闻_涂布模头_涂布技术_涂布设备_涂布配件_涂布头【深圳市曼恩斯特科技股份有限公司】",
    "published": null,
    "route": "unconfirmed",
@@ -62,7 +62,7 @@
    ],
    "topic": true,
    "digest": "79b732ff5e5a6e769e616e9e8a107dd51fe4f363b2f601590f55acd198dc7190",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://manst.com/nshow/894.html": {
    "title": "CIBF2026 盛会启幕 | 曼恩斯特固态电解质膜系统解决方案发布",

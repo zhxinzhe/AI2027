@@ -1,0 +1,35 @@
+{
+ "name": "TDK",
+ "group": "海外及其他电池",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.tdk.com/en/news_center/press/",
+   "HTTP_403"
+  ],
+  [
+   "https://www.tdk.com/ja/news_center/",
+   "host_deferred"
+  ],
+  [
+   "https://www.tdk.com/en/news_center/",
+   "host_deferred"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.tdk.com/en/news_center/press/",
+  "https://www.tdk.com/ja/news_center/",
+  "https://www.tdk.com/en/news_center/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

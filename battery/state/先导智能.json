@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.leadintelligent.com/news-detail/583": {
    "title": "先导智能温等静压设备成功交付",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "先导智能温等静压设备成功交付",
    "published": null,
    "route": "explicit_wording_review",
@@ -24,7 +24,7 @@
    ],
    "topic": true,
    "digest": "a6a7e5dc673f70d2fd074f6ef83123dd5179243bd2ee4573e6ebbb99d13d629f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.leadintelligent.com/news-detail/569": {
    "title": "先导智能为国内头部车企全固态电池中试线提供固态湿法涂布设备",
@@ -33,7 +33,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "先导智能为国内头部车企全固态电池中试线提供固态湿法涂布设备，助力硫化物固态电池产业化提速",
    "published": null,
    "route": "explicit_wording_review",
@@ -45,7 +45,7 @@
    ],
    "topic": true,
    "digest": "4bb89c80b2d8e470c7f2404f3eea64ef252f623d3f46f150fc9f52086186fe0a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.leadintelligent.com/product-list1-2": {
    "title": "固态电池智能制造",
@@ -54,7 +54,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "先导智能-致力于成为全球智能装备领军企业",
    "published": null,
    "route": "explicit_wording_review",
@@ -72,7 +72,7 @@
    ],
    "topic": true,
    "digest": "1d3bdf1d3bc8e6d2b47724b4b6249ed852a6c1e19d851cfe15ed3feea6965c19",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.leadintelligent.com/product-list1": {
    "title": "固态电池智能制造 解决方案",

@@ -1,0 +1,249 @@
+{
+ "name": "国轩高科",
+ "group": "国内电池",
+ "priority": "standard",
+ "topic_pages": 3,
+ "sections": 2,
+ "candidates": 14,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 11
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.gotion.com.cn/",
+  "https://www.gotion.com.cn/news"
+ ],
+ "checked": [
+  "https://www.gotion.com.cn/",
+  "https://www.gotion.com.cn/news"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.gotion.com.cn/newsInfo/1017",
+   "title": "安徽省固态电池产业联盟成立大会举办 国轩高科当选轮值执行秘书长单位 2026-12-30 2026-12-30",
+   "source": "https://www.gotion.com.cn/",
+   "date": "2026-12-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "1adced023d0622c9d7c6345a1bf89726c06ba670429cb1fd821c796ca6ac4840",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.gotion.com.cn/newsInfo/1018",
+   "title": "国轩高科向零跑汽车交付第一亿支电芯，再签三年战略合作 2026-12-31 2026-12-31",
+   "source": "https://www.gotion.com.cn/",
+   "date": "2026-12-31",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "50GWh"
+   ],
+   "topic": true,
+   "digest": "f12c65f8463838110146e0d7db755a2054c8ec059ee11f06069c5119120370ae",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.gotion.com.cn/newsInfo/1016",
+   "title": "坚持价值创造 国轩高科发布2027五大战略 2026-12-25 2026-12-25",
+   "source": "https://www.gotion.com.cn/",
+   "date": "2026-12-25",
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "2454729f4c463bf2876c3b2872483290ae822577245c2cf4f7b313f3f8127831",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.gotion.com.cn/newsInfo/1015",
+   "title": "共创汽车生态圈！国轩高科联合捷途汽车举办技术开放日 2026-12-10 2026-12-10",
+   "source": "https://www.gotion.com.cn/",
+   "date": "2026-12-10",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.gotion.com.cn/newsInfo/1014",
+   "title": "国轩高科入选首届潮生大会“中国科创价值 50”榜单 2026-12-10 2026-12-10",
+   "source": "https://www.gotion.com.cn/",
+   "date": "2026-12-10",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.gotion.com.cn/newsInfo/1012",
+   "title": "国轩高科庐江绣溪200MWh乾元智储电网侧项目并网投运 2026-12-04 2026-12-04",
+   "source": "https://www.gotion.com.cn/",
+   "date": "2026-12-04",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.gotion.com.cn/newsInfo/1013",
+   "title": "国轩高科CDP评级获评B级，并获安永2026杰出企业 2026-12-03 2026-12-03",
+   "source": "https://www.gotion.com.cn/",
+   "date": "2026-12-03",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.gotion.com.cn/newsInfo/1011",
+   "title": "国轩高科与阿联酋拉斯海玛酋长国签署MOU  联合打造可复制的创新性未来城市新能源样板 2026-12-03 2026-12-03",
+   "source": "https://www.gotion.com.cn/",
+   "date": "2026-12-03",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.gotion.com.cn/sustainable?id=1",
+   "title": "可持续发展战略",
+   "source": "https://www.gotion.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.gotion.com.cn/sustainable?id=3",
+   "title": "可持续发展治理",
+   "source": "https://www.gotion.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.gotion.com.cn/sustainable?id=4",
+   "title": "可持续发展行动",
+   "source": "https://www.gotion.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.gotion.com.cn/sustainable?id=5",
+   "title": "可持续发展动态",
+   "source": "https://www.gotion.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.gotion.com.cn/sustainable?id=6",
+   "title": "报告与政策",
+   "source": "https://www.gotion.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.gotion.com.cn/sustainable?id=7",
+   "title": "荣誉与认可",
+   "source": "https://www.gotion.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "国轩高科",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35%"
+   ],
+   "topic": false,
+   "digest": "4a1960df567a5a8edb4bf3304a32799264bfdcb767af21b240503698d28dd703",
+   "last_success": "2027-01-01"
+  }
+ ]
+}

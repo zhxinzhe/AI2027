@@ -1,16 +1,16 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.yhwins.com/newsinfo399.html": {
    "title": "发布时间：2026.11.25 装备先行，破局固固界面｜赢合科技固态大幅宽转印设备量产发货 装备先行，破局固固界面｜赢合科技固态大幅宽转印设备量产发货",
    "source": "https://www.yhwins.com/",
    "date": "2026-11-25",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "event": "changed",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "公司动态",
    "published": null,
    "route": "unconfirmed",
@@ -20,8 +20,8 @@
     "1℃"
    ],
    "topic": true,
-   "digest": "daf1cc192e848d281062b73e8c06643cfdd5e24060a68706533cd5e748fcb1c4",
-   "last_success": "2027-01-01"
+   "digest": "4aa2cf4a4995a2cae9e6f755b382fe5b9bb0bf7fba5878f3600c04987aad1d6a",
+   "last_success": "2027-01-02"
   },
   "https://www.yhwins.com/product.html": {
    "title": "固态电池装备解决方案",
@@ -29,8 +29,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "锂电装备解决方案",
    "published": null,
    "route": "unconfirmed",
@@ -53,7 +53,7 @@
    ],
    "topic": true,
    "digest": "ec327b42ad68bd5928c339e91e4ea7c10d4e2440dea7f9c240dbe07a44cb0004",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.yhwins.com/productinfo3.html": {
    "title": "固态湿法涂布设备",
@@ -61,8 +61,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "固态湿法涂布设备",
    "published": null,
    "route": "unconfirmed",
@@ -72,7 +72,7 @@
    ],
    "topic": true,
    "digest": "41c6a0049189a0ff0b68538ba23f5780b4ebcc7477c4728a26c8ffcc79b97faa",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.yhwins.com/productinfo32.html": {
    "title": "固态电解质转印设备",
@@ -136,8 +136,8 @@
    "source": "https://www.yhwins.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "固态电池装备解决方案",
    "published": null,
@@ -168,8 +168,8 @@
    "source": "https://www.yhwins.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "湿法固态电池装备",
    "published": null,
@@ -200,8 +200,8 @@
    "source": "https://www.yhwins.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "干法固态电池装备",
    "published": null,

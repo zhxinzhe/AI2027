@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.dfmc.com.cn/dfmc/kjcx/xjdl/gtdc/index.html": {
    "title": "固态电池",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "东风汽车集团有限公司 -固态电池",
    "published": null,
    "route": "unconfirmed",
@@ -25,7 +25,7 @@
    ],
    "topic": true,
    "digest": "309d2bc5a375d6c74d69ff76101474a7cf022e93a21f9189da0ff8315204bdd2",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312280664661.html": {
    "title": "中共中央政治局常务委员会召开会议 2026.12.22 中共中央政治局常务委员会12月22日召开会议，研究部署甘肃会宁抗震救灾工作。中共中央总书记习近平主持...",
@@ -93,8 +93,8 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-14",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -国务院国资委党委传达学习贯彻习近平总书记重要指示研究部署12.14会宁地震抗震救灾工作",
    "published": null,
@@ -110,8 +110,8 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-12",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "东风汽车集团有限公司 -国务院国资委党委传达学习中央经济工作会议精神",
    "published": null,
@@ -127,16 +127,34 @@
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-06",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -国务院国资委党委举办理论学习中心组集体学习暨厅局级干部研修班",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "2ebc21e875dbfbf33a94b52f3b22eedcf0a39818cb83556063e394bc60f515c7",
+   "last_success": "2027-01-02"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910171239823.html": {
    "title": "国务院国资委启动“十五五”中央企业创新联合体升级行动 12月2日，国务院国资委启动“十五五”中央企业创新联合体升级行动，推动中央企业创新联合体全面升级，并... 2026.12.03",
    "source": "https://www.dfmc.com.cn/",
    "date": "2026-12-03",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -国务院国资委启动“十五五”中央企业创新联合体升级行动",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "3358cfefa176b0c99c7da1e769356e728203b66d743126a6fcc6d6a51b44910d",
+   "last_success": "2027-01-02"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/30/article_2026123009210890095.html": {
    "title": "东风岚图安全体验馆揭牌 2026.12.30 12月23日，东风岚图安全体验馆在云峰工厂落成。体验馆面积约400平方米，设安全教育区、VR消防体验区、实操训练区、应急救援区四大功能区，配置VR火灾灭火模拟、...",

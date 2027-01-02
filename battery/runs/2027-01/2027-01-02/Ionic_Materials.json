@@ -1,0 +1,22 @@
+{
+ "name": "Ionic_Materials",
+ "group": "海外及其他电池",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 1,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://ionicmaterials.com/"
+ ],
+ "checked": [
+  "https://ionicmaterials.com/"
+ ],
+ "external": [],
+ "items": []
+}

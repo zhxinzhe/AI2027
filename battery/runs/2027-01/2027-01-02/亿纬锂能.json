@@ -1,0 +1,93 @@
+{
+ "name": "亿纬锂能",
+ "group": "国内电池",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 2,
+ "candidates": 3,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.evebattery.com/",
+  "https://www.evebattery.com/cutting-edge-technology"
+ ],
+ "checked": [
+  "https://www.evebattery.com/",
+  "https://www.evebattery.com/cutting-edge-technology"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.evebattery.com/news-1121",
+   "title": "亿纬锂能18kWh户储首单交付菲律宾NSS，东南亚布局持续深化",
+   "source": "https://www.evebattery.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "亿纬锂能18kWh户储首单交付菲律宾NSS，东南亚布局持续深化",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "18kWh",
+    "356Ah",
+    "12.5%",
+    "30%",
+    "10%",
+    "400MWh"
+   ],
+   "topic": false,
+   "digest": "25470adb0b0141e9df5f8fd7dbdd09760a8549f2591e8ffed05eeac66b6d915c",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.evebattery.com/news-1120",
+   "title": "2026-09-29 亿纬锂能荣获湖北省长江质量奖",
+   "source": "https://www.evebattery.com/",
+   "date": "2026-09-29",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "亿纬锂能荣获湖北省长江质量奖",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "18kWh"
+   ],
+   "topic": false,
+   "digest": "777f31980a7cb9f9cdd46dcd622613996b541e7ed8bd54d872c164f907055bc2",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.evebattery.com/news-1119",
+   "title": "2026-09-29 亿纬锂能乘用车电池质量再获第一",
+   "source": "https://www.evebattery.com/",
+   "date": "2026-09-29",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "亿纬锂能乘用车电池质量再获第一",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "35.76GWh",
+    "66.47%"
+   ],
+   "topic": false,
+   "digest": "66eb0c658889700dc0081f04239cd4f454eb332cc0f12560720bd9fa945a97d4",
+   "last_success": "2027-01-02"
+  }
+ ]
+}

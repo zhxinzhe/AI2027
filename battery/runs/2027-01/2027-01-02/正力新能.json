@@ -1,0 +1,24 @@
+{
+ "name": "正力新能",
+ "group": "国内电池",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 2,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.zenergy.cn/",
+  "https://www.zenergy.cn/v2_foresight_technology.html"
+ ],
+ "checked": [
+  "https://www.zenergy.cn/",
+  "https://www.zenergy.cn/v2_foresight_technology.html"
+ ],
+ "external": [],
+ "items": []
+}

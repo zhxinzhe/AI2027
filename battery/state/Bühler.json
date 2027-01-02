@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.buhlergroup.com/global/en/media.html": {
    "title": "Media corner",
@@ -9,8 +9,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Media corner",
    "published": null,
    "route": "unconfirmed",
@@ -18,7 +18,7 @@
    "values": [],
    "topic": false,
    "digest": "b2cbb17543713890f0fc106aa18dbf2987620bee781f38ae5c316d4a7643628a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.buhlergroup.com/global/en/media-downloads.html": {
    "title": "Publications",
@@ -26,8 +26,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Media downloads",
    "published": null,
    "route": "unconfirmed",
@@ -35,7 +35,7 @@
    "values": [],
    "topic": false,
    "digest": "71e99892c93dbbb31e4859d75574b45ea1480ffca873fcf198d3276584353a59",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.buhlergroup.com/global/en/media/ad-hoc-announcements-pursuant-art-53-six-listing-rules.html": {
    "title": "Ad hoc announcements",
@@ -112,8 +112,8 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Bühler’s talent win Gold and Best of Nation at WorldSkills Shanghai 2026",
    "published": null,
@@ -129,8 +129,8 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "New Bühler OLFC flaker combines longer roll life, lower vibration, and smarter operation",
    "published": null,
@@ -150,8 +150,8 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Bühler celebrates 20 years of die-casting collaboration with Hyundai",
    "published": null,
@@ -178,8 +178,25 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Information Security",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "9038048316fcf6347bbbbd409856b3ccc5716459d25c0e70697c73c85684447b",
+   "last_success": "2027-01-02"
+  },
+  "https://www.buhlergroup.com/content/dam/Canto/NIS/Whitepaper/NIS2-Whitepaper.pdf": {
+   "title": "here",
+   "source": "https://www.buhlergroup.com/global/en/legal/information-security.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
   }
  }
 }

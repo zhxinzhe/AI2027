@@ -1,0 +1,35 @@
+{
+ "name": "Stellantis",
+ "group": "整车",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.media.stellantis.com/em-en/corporate",
+   "HTTP_403"
+  ],
+  [
+   "https://www.media.stellantis.com/me-en/corporate",
+   "host_deferred"
+  ],
+  [
+   "https://www.stellantis.com/en/news/press-releases",
+   "HTTP_403"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.media.stellantis.com/em-en/corporate",
+  "https://www.media.stellantis.com/me-en/corporate",
+  "https://www.stellantis.com/en/news/press-releases"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.capchem.com/Products/3.html": {
    "title": "电容化学品包括铝箔化学品、铝电解电容器电解液及化学品、固态电容器化学品、铝叠层/钽电容器化学品及电容器封装材料。",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "产品中心",
    "published": null,
    "route": "mixed_or_liquid_review",
@@ -21,7 +21,7 @@
    ],
    "topic": true,
    "digest": "66b9079c06a121d72e7b0a8a5f2c2a7285d09e93f9a5ba6756d8d207976ef567",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.capchem.com/Content.html": {
    "title": "联系我们",
@@ -96,8 +96,8 @@
    "source": "https://www.capchem.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻中心",
    "published": null,
@@ -140,8 +140,8 @@
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻中心",
    "published": null,
@@ -157,16 +157,34 @@
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "944cd5782be1b78c4545cf77c1e184d8cc7f90fd3771795b24ad57bd3d350e23",
+   "last_success": "2027-01-02"
   },
   "https://www.capchem.com/News_detail/114.html": {
    "title": "",
    "source": "https://www.capchem.com/news/2/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a8ae1325e6847fc98ac937d6823f1f389a49dacef53b1e5e98ba46efbcc04a04",
+   "last_success": "2027-01-02"
   },
   "https://www.capchem.com/News_detail/113.html": {
    "title": "",

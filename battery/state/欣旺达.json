@@ -1,6 +1,6 @@
 {
- "day": "2027-01-01",
- "gap": 1,
+ "day": "2027-01-02",
+ "gap": 2,
  "last": null,
  "seen": {
   "https://www.sunwoda.com/article/1244/9.html": {
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "short_body",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "安永全球产业与能源高层代表团到访欣旺达，共话储能与AIDC新机遇",
    "published": "2026-10-29"
   },
@@ -21,7 +21,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "short_body",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "欣旺达全球新总部正式启用",
    "published": "2026-07-09"
   },
@@ -32,7 +32,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "short_body",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "携手共进 向绿而行｜连云港港口集团与欣旺达签署合作框架协议",
    "published": "2026-10-22"
   },

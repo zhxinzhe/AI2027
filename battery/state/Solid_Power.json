@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.solidpowerbattery.com/all-solid-state-batteries/default.aspx": {
    "title": "All-Solid-State Batteries",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Solid Power Inc. - Solid Power’s  All-Solid-State  Battery Cell Technology",
    "published": null,
    "route": "explicit_wording_review",
@@ -25,7 +25,7 @@
    ],
    "topic": true,
    "digest": "de04e20a7f88ac35aed1f41664e2b5ae6eeafd72a2653d34e602be0f57cfa144",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.solidpowerbattery.com/investor-relations/resources/information-request-form/default.aspx": {
    "title": "Information Request Form",
@@ -51,7 +51,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Solid Power Inc. - Solid Power Announces Significant Advancement in Commercial Pathway, Commissioning MOBIUS™ Continuous Electrolyte Manufacturing Line",
    "published": null,
    "route": "explicit_wording_review",
@@ -63,7 +63,7 @@
    ],
    "topic": true,
    "digest": "b3e7c345a5b9d8c4e533ef463b39f40c1d69d0cd2d40e62081b63291cdc54deb",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.solidpowerbattery.com/investor-relations/investor-news/news-details/2026/Solid-Power-Reports-Third-Quarter-2026-Results/default.aspx": {
    "title": "Solid-Power-Reports-Third-Quarter-2026-Results",
@@ -72,7 +72,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Solid Power Inc. - Solid Power Reports Third Quarter 2026 Results",
    "published": null,
    "route": "unconfirmed",
@@ -82,7 +82,7 @@
    "values": [],
    "topic": true,
    "digest": "29e34e7ad3e097b927c207463ecabc76f3380e5181ffb52776c4e44683780fda",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

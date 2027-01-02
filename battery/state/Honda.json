@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://global.honda/en/newsroom/news/2026/c261224eng.html": {
    "title": "",
@@ -127,8 +127,8 @@
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Production, Sales and Export Results for October 2026",
    "published": null,
@@ -161,8 +161,8 @@
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Honda Presents World Premiere of All-new Avancier SUV",
    "published": null,
@@ -178,8 +178,8 @@
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Financial Results",
    "published": null,
@@ -195,24 +195,53 @@
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Honda Strengthens Commitment to Canadian Manufacturing with Investment to Expand Hybrid Production",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "451468017947320915b9995b299e913164cd7620c2243349f7cd3c521b7d4f87",
+   "last_success": "2027-01-02"
   },
   "https://global.honda/en/newsroom/news/2026/c261110beng.html": {
    "title": "",
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Honda to Boost U.S. Hybrid Production with New $3 Billion U.S. Auto Plant and Investments in Multiple Facilities",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "99%"
+   ],
+   "topic": false,
+   "digest": "8cd45b66f00333220cd05020fcb551bd1bc3d6367a4bb2a6fb7761f76b34b289",
+   "last_success": "2027-01-02"
   },
   "https://global.honda/en/newsroom/news/2026/2261106eng.html": {
    "title": "",
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Honda Celebrates 50 Years of Motorcycle Production in Brazil and Announces R$ 3.3 Billion Investment",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5291046526918487e779fcb3b3faf6224a5740574b95e5d1de74b23f78a433c7",
+   "last_success": "2027-01-02"
   },
   "https://global.honda/en/newsroom/news/2026/2261103eeng.html": {
    "title": "",
@@ -308,7 +337,7 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known"
   },
   "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/016/linkList/00/link/FYE202703_2Q_financial_presentation_e.pdf": {
    "title": "",
@@ -316,7 +345,7 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known"
   },
   "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/016/linkList/03/link/FYE202703_2Q_financial_presentation_script_e.pdf": {
    "title": "",
@@ -324,7 +353,7 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known"
   },
   "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/016/linkList/01/link/FYE202703_2Q_financial_reference_e.pdf": {
    "title": "",
@@ -332,7 +361,7 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known"
   },
   "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/016/linkList/05/link/FYE202703_2Q_financial_minutes_e_1.pdf": {
    "title": "",
@@ -340,7 +369,7 @@
    "date": null,
    "first": "2027-01-01",
    "check": "pending",
-   "event": "attachment"
+   "event": "known"
   },
   "https://global.honda/en/investors/library/financialresult/main/010/teaserItems3/015/linkList/0/link/FYE202703_1Q_financial_result_e.pdf": {
    "title": "",

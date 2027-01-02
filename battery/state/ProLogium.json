@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://prologium.com/prologium-technology-teams-up-with-germanys-fev-group-at-ces-to-showcase-next-generation-solid-state-battery-module/": {
    "title": "",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "ProLogium Teams Up with Germany’s FEV Group at CES to Showcase Next-Generation Solid-State Battery Module - ProLogium Technology Co., Ltd",
    "published": "2026-01-06",
    "route": "unconfirmed",
@@ -21,7 +21,7 @@
    ],
    "topic": true,
    "digest": "577c81145c95d1de1347b997ba1a7206945c9b91fcd457ece1d697bd33d1e86f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://prologium.com/cea-prologium-toward-new-removable-and-recyclable-solid-state-battery-modules/": {
    "title": "",
@@ -30,7 +30,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "CEA & ProLogium: Toward New Removable and Recyclable Solid-State Battery Modules - ProLogium Technology Co., Ltd",
    "published": "2025-09-03",
    "route": "unconfirmed",
@@ -41,7 +41,7 @@
    ],
    "topic": true,
    "digest": "abaafecd43d5d091548248dfc5770e45d23199b1001d950ebc6c034e37116226",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://prologium.com/prologium-and-mercedes-benz-entered-into-a-technology-cooperation-agreement-to-develop-solid-state-battery-cells-for-electric-vehicles/": {
    "title": "",
@@ -50,7 +50,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "ProLogium and Mercedes-Benz entered into a technology cooperation agreement - ProLogium Technology Co., Ltd",
    "published": "2022-01-27",
    "route": "unconfirmed",
@@ -58,7 +58,7 @@
    "values": [],
    "topic": true,
    "digest": "5370ba81c79f0f5581c480b82c0aa7226f65364478bc319570bcaa3b1a2ac33a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://prologium.com/mercedes-benz-and-prologium-have-entered-into-a-joint-testing-agreement-including-a-preliminary-platform-evaluation-of-of-prologiums-latest-gen4-superfluidized-all-inorganic-solid-state-batt/": {
    "title": "Mercedes-Benz and ProLogium have entered into a joint testing agreement, including a preliminary technology evaluation of ProLogium’s latest Gen4 Superfluidized All Inorganic Solid State Battery Cell Technology",

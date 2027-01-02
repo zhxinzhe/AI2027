@@ -1,0 +1,1602 @@
+{
+ "day": "2027-01-02",
+ "sources": [
+  {
+   "name": "Solid_Power",
+   "group": "US",
+   "priority": "US",
+   "topic_pages": 3,
+   "sections": 8,
+   "candidates": 3,
+   "parsed": 3,
+   "issues": [
+    [
+     "https://www.solidpowerbattery.com/investor-relations/investor-news/default.aspx",
+     "render_render_deferred"
+    ]
+   ],
+   "checks": {
+    "parsed": 3
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Factorial_Energy",
+   "group": "US",
+   "priority": "US",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 3,
+   "parsed": 3,
+   "issues": [
+    [
+     "https://ir.factorialenergy.com/",
+     "HTTP_403"
+    ],
+    [
+     "https://ir.factorialenergy.com/financials-filings/sec-filings",
+     "host_deferred"
+    ],
+    [
+     "https://ir.factorialenergy.com/news-events/news-releases",
+     "host_deferred"
+    ],
+    [
+     "https://factorialenergy.com/technology/",
+     "render_render_deferred"
+    ]
+   ],
+   "checks": {
+    "parsed": 3,
+    "host_deferred": 5
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "QuantumScape",
+   "group": "US",
+   "priority": "US",
+   "topic_pages": 11,
+   "sections": 2,
+   "candidates": 31,
+   "parsed": 12,
+   "issues": [
+    [
+     "https://ir.quantumscape.com/",
+     "HTTP_403"
+    ],
+    [
+     "https://ir.quantumscape.com/news-events/news-releases",
+     "host_deferred"
+    ],
+    [
+     "https://ir.quantumscape.com/financial-information/sec-filings",
+     "host_deferred"
+    ]
+   ],
+   "checks": {
+    "parsed": 12,
+    "pending": 24
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "比亚迪",
+   "group": "国内电池",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 6,
+   "candidates": 19,
+   "parsed": 8,
+   "issues": [
+    [
+     "https://www.bydglobal.com/",
+     "render_Error"
+    ],
+    [
+     "https://www.byd.com/",
+     "render_Error"
+    ],
+    [
+     "https://en.byd.com/comments/feed/",
+     "no_feed_items"
+    ]
+   ],
+   "checks": {
+    "parsed": 8,
+    "pending": 11
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "卫蓝",
+   "group": "国内电池",
+   "priority": "focus",
+   "topic_pages": 2,
+   "sections": 2,
+   "candidates": 4,
+   "parsed": 2,
+   "issues": [
+    [
+     "https://www.welion.tech/zh/news/",
+     "render_sparse_or_dynamic"
+    ],
+    [
+     "https://www.welion.tech/en/news/",
+     "render_sparse_or_dynamic"
+    ],
+    [
+     "https://www.solidstatelion.com/",
+     "render_sparse_or_dynamic"
+    ],
+    [
+     "https://www.solidstatelion.com/",
+     "no_links"
+    ]
+   ],
+   "checks": {
+    "parsed": 2,
+    "short_body": 2
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "太蓝",
+   "group": "国内电池",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.ctlne.com/",
+     "SSLError"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "LG_Energy_Solution",
+   "group": "海外及其他电池",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 4,
+   "candidates": 1,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://news.lgensol.com/",
+     "HTTP_403"
+    ]
+   ],
+   "checks": {
+    "oversize": 1
+   },
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "Maxell",
+   "group": "海外及其他电池",
+   "priority": "focus",
+   "topic_pages": 6,
+   "sections": 7,
+   "candidates": 11,
+   "parsed": 7,
+   "issues": [
+    [
+     "https://www.maxell.co.jp/news/",
+     "render_sparse_or_dynamic"
+    ]
+   ],
+   "checks": {
+    "parsed": 7,
+    "HTTP_404": 1,
+    "pending": 3
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Panasonic_Energy",
+   "group": "海外及其他电池",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 5,
+   "candidates": 34,
+   "parsed": 8,
+   "issues": [
+    [
+     "https://news.panasonic.com/global/press/",
+     "render_Error"
+    ],
+    [
+     "https://www.panasonic.com/global/energy/",
+     "HTTP_403"
+    ]
+   ],
+   "checks": {
+    "parsed": 8,
+    "pending": 27
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "TDK",
+   "group": "海外及其他电池",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.tdk.com/en/news_center/press/",
+     "HTTP_403"
+    ],
+    [
+     "https://www.tdk.com/ja/news_center/",
+     "host_deferred"
+    ],
+    [
+     "https://www.tdk.com/en/news_center/",
+     "host_deferred"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "广汽",
+   "group": "整车",
+   "priority": "focus",
+   "topic_pages": 4,
+   "sections": 5,
+   "candidates": 24,
+   "parsed": 8,
+   "issues": [
+    [
+     "https://www.gacgroup.com/en/news/",
+     "HTTP_404"
+    ],
+    [
+     "https://www.gacgroup.com/en/technology/intelligent-system",
+     "render_sparse_or_dynamic"
+    ],
+    [
+     "https://www.gacgroup.com/en/technology/engine-and-battery",
+     "render_sparse_or_dynamic"
+    ],
+    [
+     "https://www.gacgroup.com/en/technology/cutting-edge-technology",
+     "render_sparse_or_dynamic"
+    ]
+   ],
+   "checks": {
+    "parsed": 8,
+    "pending": 16
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "奇瑞",
+   "group": "整车",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 6,
+   "candidates": 4,
+   "parsed": 4,
+   "issues": [],
+   "checks": {
+    "parsed": 4
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Toyota",
+   "group": "整车",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 4,
+   "candidates": 92,
+   "parsed": 7,
+   "issues": [
+    [
+     "https://global.toyota/en/rss_feeds/",
+     "robots_redirect"
+    ],
+    [
+     "https://global.toyota/en/newsroom/",
+     "host_deferred"
+    ]
+   ],
+   "checks": {
+    "parsed": 7,
+    "ocr_sparse": 1,
+    "pending": 84
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "BMW",
+   "group": "整车",
+   "priority": "focus",
+   "topic_pages": 2,
+   "sections": 4,
+   "candidates": 92,
+   "parsed": 8,
+   "issues": [
+    [
+     "https://www.bmwgroup.com/en/news.html",
+     "ReadTimeout"
+    ],
+    [
+     "https://www.press.bmwgroup.com/global/",
+     "robots_redirect"
+    ]
+   ],
+   "checks": {
+    "parsed": 8,
+    "pending": 84
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Stellantis",
+   "group": "整车",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.media.stellantis.com/em-en/corporate",
+     "HTTP_403"
+    ],
+    [
+     "https://www.media.stellantis.com/me-en/corporate",
+     "host_deferred"
+    ],
+    [
+     "https://www.stellantis.com/en/news/press-releases",
+     "HTTP_403"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "出光兴产",
+   "group": "材料",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 6,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.idemitsu.com/en/news/",
+     "render_Error"
+    ],
+    [
+     "https://www.idemitsu.com/jp/news/",
+     "render_Error"
+    ],
+    [
+     "https://www.idemitsu.com/en/company/rd/laboratory/",
+     "render_Error"
+    ],
+    [
+     "https://www.idemitsu.com/en/company/rd/engineering/",
+     "render_Error"
+    ],
+    [
+     "https://www.idemitsu.com/en/company/rd/asphalt/",
+     "render_Error"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "天赐材料",
+   "group": "材料",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=002709",
+     "issuer_not_verified"
+    ],
+    [
+     "https://tinci.com/",
+     "SSLError"
+    ],
+    [
+     "https://cn.tinci.com/",
+     "render_sparse_or_dynamic"
+    ],
+    [
+     "https://cn.tinci.com/",
+     "no_links"
+    ],
+    [
+     "https://www.tinci.com/",
+     "render_sparse_or_dynamic"
+    ],
+    [
+     "https://www.tinci.com/",
+     "no_links"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "天齐锂业",
+   "group": "材料",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=002466",
+     "issuer_not_verified"
+    ],
+    [
+     "https://www.tianqilithium.com/",
+     "robots_policy"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "当升科技",
+   "group": "材料",
+   "priority": "focus",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=300073",
+     "issuer_not_verified"
+    ],
+    [
+     "https://www.easpring.com.cn/xwzx/gsyw/",
+     "SSLError"
+    ],
+    [
+     "https://www.easpring.com.cn/",
+     "host_deferred"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "宁德时代",
+   "group": "国内电池",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 3,
+   "candidates": 18,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 15
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "中创新航",
+   "group": "国内电池",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 7,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 4
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "国轩高科",
+   "group": "国内电池",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 14,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 11
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "欣旺达",
+   "group": "国内电池",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 5,
+   "parsed": 0,
+   "issues": [],
+   "checks": {
+    "short_body": 3,
+    "pending": 2
+   },
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "蜂巢能源",
+   "group": "国内电池",
+   "priority": "standard",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 4,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 1
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "清陶",
+   "group": "国内电池",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 7,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 4
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "亿纬锂能",
+   "group": "国内电池",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 3,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "孚能科技",
+   "group": "国内电池",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 21,
+   "parsed": 1,
+   "issues": [],
+   "checks": {
+    "oversize": 2,
+    "parsed": 1,
+    "pending": 18
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "力神",
+   "group": "国内电池",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 1,
+   "candidates": 11,
+   "parsed": 2,
+   "issues": [],
+   "checks": {
+    "parsed": 2,
+    "external_link": 1,
+    "pending": 9
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "鹏辉能源",
+   "group": "国内电池",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 19,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 21
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "正力新能",
+   "group": "国内电池",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "瑞浦兰钧",
+   "group": "国内电池",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 13,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 10
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Samsung_SDI",
+   "group": "海外及其他电池",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 4,
+   "parsed": 2,
+   "issues": [
+    [
+     "https://www.samsungsdi.com/sdi-now/sdi-news.html",
+     "HTTP_404"
+    ]
+   ],
+   "checks": {
+    "parsed": 2,
+    "HTTP_404": 1,
+    "pending": 1
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "SK_On",
+   "group": "海外及其他电池",
+   "priority": "standard",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 18,
+   "parsed": 3,
+   "issues": [
+    [
+     "https://www.sk-on.com/",
+     "SSLError"
+    ]
+   ],
+   "checks": {
+    "parsed": 3,
+    "pending": 15
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "ProLogium",
+   "group": "海外及其他电池",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 13,
+   "parsed": 3,
+   "issues": [
+    [
+     "https://prologium.com/comments/feed/",
+     "no_feed_items"
+    ]
+   ],
+   "checks": {
+    "parsed": 3,
+    "pending": 10
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Murata",
+   "group": "海外及其他电池",
+   "priority": "standard",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 42,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 39
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Ilika",
+   "group": "海外及其他电池",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.ilika.com/news/",
+     "HTTP_404"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "Ionic_Materials",
+   "group": "海外及其他电池",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 1,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "Blue_Solutions",
+   "group": "海外及其他电池",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 23,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 20
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Niterra",
+   "group": "海外及其他电池",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 33,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 53
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "上汽",
+   "group": "整车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 19,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 16
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Honda",
+   "group": "整车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 23,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 25
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Nissan",
+   "group": "整车",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 26,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 23
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Mercedes-Benz",
+   "group": "整车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 3,
+   "candidates": 4,
+   "parsed": 2,
+   "issues": [],
+   "checks": {
+    "oversize": 1,
+    "parsed": 2,
+    "pending": 6
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Volkswagen",
+   "group": "整车",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 105,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 102
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Hyundai",
+   "group": "整车",
+   "priority": "standard",
+   "topic_pages": 2,
+   "sections": 2,
+   "candidates": 38,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 35
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Kia",
+   "group": "整车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.kianewscenter.com/",
+     "SSLError"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "Ford",
+   "group": "整车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://media.ford.com/",
+     "HTTP_403"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "一汽",
+   "group": "整车",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "东风",
+   "group": "整车",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 30,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 27
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "三井金属",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 1,
+   "candidates": 9,
+   "parsed": 3,
+   "issues": [
+    [
+     "https://www.mitsui-kinzoku.com/rss.aspx?TabModule844=0&moduleid=1073&portalid=0",
+     "HTTP_404"
+    ],
+    [
+     "https://www.mitsui-kinzoku.com/rss.aspx?moduleid=859&portalid=0",
+     "no_links"
+    ]
+   ],
+   "checks": {
+    "parsed": 3,
+    "pending": 6
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "住友金属矿山",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 16,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 19
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "赣锋锂业",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 2,
+   "parsed": 2,
+   "issues": [],
+   "checks": {
+    "parsed": 2
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "容百科技",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 180,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 177
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "贝特瑞",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 22,
+   "parsed": 0,
+   "issues": [],
+   "checks": {
+    "short_body": 3,
+    "pending": 19
+   },
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "杉杉股份",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 1,
+   "candidates": 4,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 1
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "恩捷股份",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 170,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 167
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "新宙邦",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 16,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 13
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "厦钨新能",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.xtc-xny.com/",
+     "ConnectTimeout"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "华友钴业",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 16,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 13
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "POSCO_Future_M",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 1,
+   "parsed": 0,
+   "issues": [],
+   "checks": {
+    "oversize": 1
+   },
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "LG_Chem",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.lgchem.com/",
+     "external_link"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "BASF",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 9,
+   "parsed": 0,
+   "issues": [],
+   "checks": {
+    "short_body": 3,
+    "pending": 6
+   },
+   "day": "2027-01-02",
+   "gap": 1,
+   "last": "2027-01-01"
+  },
+  {
+   "name": "Umicore",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 31,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 29
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "AGC",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 11,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 9
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Toray",
+   "group": "材料",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "先导智能",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 18,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 15
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "赢合科技",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 16,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 13
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "海目星",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 1,
+   "sections": 2,
+   "candidates": 32,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 29
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "曼恩斯特",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 3,
+   "sections": 2,
+   "candidates": 21,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 18
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "利元亨",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 1,
+   "candidates": 1,
+   "parsed": 1,
+   "issues": [],
+   "checks": {
+    "parsed": 1
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "联赢激光",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 40,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 37
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "大族激光",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 11,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 8
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "杭可科技",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 1,
+   "parsed": 0,
+   "issues": [],
+   "checks": {
+    "short_body": 1
+   },
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "科恒股份",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 0,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [
+    [
+     "https://www.keheng.com.cn/",
+     "ConnectionError"
+    ]
+   ],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  },
+  {
+   "name": "璞泰来",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 2,
+   "sections": 2,
+   "candidates": 47,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 44
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Quintus_Technologies",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 2,
+   "sections": 1,
+   "candidates": 15,
+   "parsed": 3,
+   "issues": [
+    [
+     "https://quintustechnologies.com/feed/",
+     "no_feed_items"
+    ],
+    [
+     "https://quintustechnologies.com/comments/feed/",
+     "no_feed_items"
+    ]
+   ],
+   "checks": {
+    "parsed": 3,
+    "pending": 12
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Bühler",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 10,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 8
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Dürr",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 3,
+   "candidates": 28,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 25
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "Hirano_Tecseed",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 16,
+   "parsed": 3,
+   "issues": [],
+   "checks": {
+    "parsed": 3,
+    "pending": 18
+   },
+   "day": "2027-01-02",
+   "gap": 0,
+   "last": "2027-01-02"
+  },
+  {
+   "name": "PNT",
+   "group": "设备",
+   "priority": "standard",
+   "topic_pages": 0,
+   "sections": 2,
+   "candidates": 0,
+   "parsed": 0,
+   "issues": [],
+   "checks": {},
+   "day": "2027-01-02",
+   "gap": 2,
+   "last": null
+  }
+ ],
+ "duplicates": [
+  [
+   [
+    "广汽",
+    "https://www.gacgroup.com/en/news/article/it-s-ur-time--boundless-versatility--the-ideal-ride-for-the-slash-lifestyle-394"
+   ],
+   [
+    "广汽",
+    "https://www.gac.com.cn/en/news/article/it-s-ur-time--boundless-versatility--the-ideal-ride-for-the-slash-lifestyle-394"
+   ]
+  ]
+ ]
+}

@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.ronbaymat.com/index.php/News/index/id/154/cid/1/": {
    "title": "21/10/2025 容百科技：高镍及超高镍全固态正极材料已实现10吨级出货",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
    "published": null,
    "route": "explicit_wording_review",
@@ -20,7 +20,7 @@
    ],
    "topic": true,
    "digest": "4415641a70310c0f28ce79c61301b0231982a4ac4a7879910e6d8e82e91eac68",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.ronbaymat.com/index.php/News/index/id/150/cid/1/": {
    "title": "15/08/2025 容百科技固态电池领域正极材料专利获授权，全球知识产权护城河再添新盾",
@@ -29,7 +29,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
    "published": null,
    "route": "mixed_or_liquid_review",
@@ -40,7 +40,7 @@
    ],
    "topic": true,
    "digest": "f67598b8cbc0b4ff06b5b714df3a8c65c023d7e0bb04dd43116af4d6ab96bdbb",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.ronbaymat.com/index.php/News/index/id/146/cid/1/": {
    "title": "11/07/2025 容百科技全固态电池高镍正极材料“吨级”出货 目标2030年规模化装车",
@@ -48,8 +48,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
    "published": null,
    "route": "explicit_wording_review",
@@ -60,7 +60,7 @@
    ],
    "topic": true,
    "digest": "ddab1fa0230f19d30f7f8135f985a4dbc93b3f2e80a92d9645760ea0c8b4263d",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.ronbaymat.com/index.php/News/index/id/69/cid/1/": {
    "title": "30/04/2024 重磅|容百科技连续两届亮相CIBF大会 高能量密度全固态电池材料技术成展会焦点",
@@ -128,8 +128,8 @@
    "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
    "published": null,

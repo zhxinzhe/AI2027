@@ -1,0 +1,1045 @@
+{
+ "name": "Volkswagen",
+ "group": "整车",
+ "priority": "standard",
+ "topic_pages": 3,
+ "sections": 2,
+ "candidates": 105,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 102
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.volkswagen-group.com/en/press-releases",
+  "https://www.volkswagen-group.com/en/feeds/press-releases"
+ ],
+ "checked": [
+  "https://www.volkswagen-group.com/en/press-releases",
+  "https://www.volkswagen-group.com/en/feeds/press-releases"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-powerco-and-gotion-deepen-strategic-partnership-20710",
+   "title": "Volkswagen Group, PowerCo and Gotion deepen strategic partnership",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 28 Sep 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Volkswagen Group, PowerCo and Gotion deepen strategic partnership",
+   "published": "2026-09-28",
+   "route": "unconfirmed",
+   "models": [
+    "PowerCo",
+    "powerco"
+   ],
+   "values": [
+    "5.3 %",
+    "49 %"
+   ],
+   "topic": true,
+   "digest": "eec299b1ccefc04797fd24312a9fe7c85237fffa3059eeadd9aafdc2c9a7ccd6",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/rene-reif-appointed-new-chief-operations-officer-of-powerco-se-20234",
+   "title": "René Reif appointed new Chief Operations Officer of PowerCo SE",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 25 Mar 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "René Reif appointed new Chief Operations Officer of PowerCo SE",
+   "published": "2026-03-25",
+   "route": "unconfirmed",
+   "models": [
+    "PowerCo",
+    "powerco"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "c4f7b995044668b3fda2611963469cb074b2b4002a6aceb848bb3a6b4d963e78",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/start-of-european-battery-cell-production-powerco-commissions-salzgitter-gigafactory-20045",
+   "title": "Start of European battery cell production: PowerCo commissions Salzgitter gigafactory",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 17 Dec 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Start of European battery cell production: PowerCo commissions Salzgitter gigafactory",
+   "published": "2025-12-17",
+   "route": "unconfirmed",
+   "models": [
+    "PowerCo",
+    "powerco"
+   ],
+   "values": [
+    "20 GWh",
+    "40 GWh",
+    "10%",
+    "50%"
+   ],
+   "topic": true,
+   "digest": "3f7a9edd71cfdb696a69b4817d97950515b310dbf1379c6af432ad8a3ab0e167",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/alexander-schmitt-appointed-new-chief-procurement-officer-of-powerco-se-19994",
+   "title": "Alexander Schmitt appointed new Chief Procurement Officer of PowerCo SE",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 17 Nov 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "Alexander Schmitt appointed new Chief Procurement Officer of PowerCo SE",
+   "published": "2025-11-17",
+   "route": "unconfirmed",
+   "models": [
+    "PowerCo",
+    "powerco"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "b9966a72195295f66737f16ac1337af632fb1c38355d41ae24d8d9c95cb1acbe",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/made-in-europe-volkswagen-powerco-and-elli-launch-pioneering-battery-and-energy-technologies-19801",
+   "title": "Made in Europe: Volkswagen, PowerCo and Elli launch pioneering battery and energy technologies",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 8 Sep 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "Made in Europe: Volkswagen, PowerCo and Elli launch pioneering battery and energy technologies",
+   "published": "2025-09-08",
+   "route": "unconfirmed",
+   "models": [
+    "PowerCo",
+    "powerco",
+    "QSE-5"
+   ],
+   "values": [
+    "660 Wh/l",
+    "40 MWh"
+   ],
+   "topic": true,
+   "digest": "4da9e2754d2931ce54666f73879a7ff7d78583adc33a78e34a9b8f945adca0c0",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/media-15771",
+   "title": "Media",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/media-contacts-15997",
+   "title": "Media Contacts",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/information-on-the-placement-of-traton-se-shares-19088",
+   "title": "Information on the placement of Traton SE shares",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/information-relating-to-the-volkswagen-group-and-rivian-partnership-18390",
+   "title": "Information Relating to the Volkswagen Group & Rivian partnership",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/information-relating-to-the-ipo-of-porsche-ag-16100",
+   "title": "Porsche IPO",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-erika-rasch-to-assume-additional-responsibility-for-human-resources-at-the-volkswagen-brand-20915",
+   "title": "12/17/2026 Press Release Volkswagen Group: Erika Rasch to assume additional responsibility for Human Resources at the Volkswagen brand Erika Rasch, Member of the Board of Management of Volkswagen Group responsi",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": "2026-12-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/moving-forward-together-supervisory-board-approves-audi-plant-in-the-us-state-of-georgia-20914",
+   "title": "12/16/2026 Press Release Moving Forward Together: Supervisory Board Approves Audi Plant in the US State of Georgia At its extraordinary meeting today, the Supervisory Board of Volkswagen AG unanimously approved",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/second-round-of-collective-bargaining-talks-volkswagen-ag-remains-committed-to-swift-sustainable-solutions-on-costs-and-working-hours-20912",
+   "title": "12/15/2026 Press Release Second round of collective bargaining talks: Volkswagen AG remains committed to swift, sustainable solutions on costs and working hours The negotiating committees of Volkswagen AG and I",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": "2026-12-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-plans-to-develop-tailor-made-chips-for-next-generation-vehicles-with-technology-partners-20911",
+   "title": "12/11/2026 Press Release Volkswagen Group plans to develop tailor-made chips for next-generation vehicles with technology partners Volkswagen Group announced plans to co-develop a family of automotive chips wit",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-ag-continues-its-workforce-restructuring-voluntary-termination-agreements-with-an-additional-sprint-bonus-20908",
+   "title": "12/09/2026 Press Release Volkswagen AG continues its workforce restructuring: voluntary termination agreements with an additional “sprint” bonus As part of its restructuring, Volkswagen AG is already offering v",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-accelerates-implementation-of-future-plan-and-raises-forecast-for-2026-20906",
+   "title": "12/08/2026 Press Release Volkswagen Group accelerates implementation of Future Plan and raises forecast for 2026 The Volkswagen Group is advancing the implementation of the measures defined under Future Plan 20",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture-20905",
+   "title": "11/30/2026 Press Release Volkswagen Group and Accenture to Form AI-Driven Engineering Joint Venture Accenture (NYSE: ACN) and Volkswagen Group today announced an agreement to transform IAV into a provider of AI",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": "2026-11-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/elli-strengthens-public-charging-network-with-new-tariff-enbw-boost-for-all-electric-vehicles-20904",
+   "title": "11/27/2026 Press Release Elli strengthens public charging network with new tariff “EnBW Boost” for all electric vehicles Volkswagen Group subsidiary Elli is strengthening its public charging solution in Germany",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": "2026-11-27",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/start-of-negotiations-in-emden-volkswagen-ag-reaffirms-its-demands-and-the-need-for-action-20888",
+   "title": "11/24/2026 Press Release Start of negotiations in Emden: Volkswagen AG reaffirms its demands and the need for action Today, the negotiating committees of Volkswagen AG and IG Metall met in Emden for the first s",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": "2026-11-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/launch-of-the-first-vehicle-to-grid-charging-solution-for-the-mass-market-20883",
+   "title": "11/24/2026 Press Release Launch of the first Vehicle-to-Grid charging solution for the mass market The Volkswagen Group and Elli will launch Germany’s first Vehicle-to-Grid offering in December. Elli will offer",
+   "source": "https://www.volkswagen-group.com/en/press-releases",
+   "date": "2026-11-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/2026-collective-bargaining-negotiations-volkswagen-ag-calls-for-significant-relief-in-labor-costs-20874",
+   "title": "2026 collective bargaining negotiations: Volkswagen AG calls for significant relief in labor costs",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 19 Nov 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/successful-product-offensive-volkswagen-group-wins-six-das-goldene-lenkrad-awards-and-numerous-other-accolades-20852",
+   "title": "Successful product offensive: Volkswagen Group wins six “Das Goldene Lenkrad” awards and numerous other accolades",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 11 Nov 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-nine-month-results-underline-urgent-need-for-action-20799",
+   "title": "Volkswagen Group: Nine-month results underline urgent need for action",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 29 Oct 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/automated-vehicle-logistics-put-to-the-test-volkswagen-telekom-unikie-and-biba-conclude-innovation-project-in-emden-20796",
+   "title": "Automated vehicle logistics put to the test: Volkswagen, Telekom, Unikie and BIBA conclude innovation project in Emden",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 28 Oct 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/build-co-develop-partner-source-volkswagen-group-brings-technical-development-procurement-and-its-supplier-ecosystem-closer-together-20797",
+   "title": "Build, co-develop, partner, source: Volkswagen Group brings Technical Development, Procurement and its supplier ecosystem closer together",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 28 Oct 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-strengthens-its-strategic-semiconductor-ecosystem-through-partnership-with-nxp-20761",
+   "title": "Volkswagen Group strengthens its strategic semiconductor ecosystem through partnership with NXP",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 26 Oct 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/second-revision-talk-volkswagen-ag-and-ig-metall-agree-to-open-negotiations-20757",
+   "title": "Second revision talk: Volkswagen AG and IG Metall agree to open negotiations",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 23 Oct 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-6-million-vehicles-through-september-around-40-percent-of-the-order-book-in-europe-are-all-electric-models-20737",
+   "title": "Volkswagen Group delivers 6 million vehicles through September - Around 40 percent of the order book in Europe are all-electric models",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 12 Oct 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/for-europe-volkswagen-group-shows-how-europes-strengths-can-be-turned-into-an-agenda-for-the-future-20734",
+   "title": "For Europe: Volkswagen Group shows how Europe’s strengths can be turned into an agenda for the future",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Sun, 11 Oct 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-design-group-wide-synergies-with-distinctive-brands-20732",
+   "title": "Volkswagen Group Design: Group-wide synergies with distinctive brands",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Sun, 11 Oct 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/for-europe-volkswagen-group-is-committed-to-europes-future-and-competitiveness-20715",
+   "title": "For Europe: Volkswagen Group is committed to Europe’s future and competitiveness",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 1 Oct 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/revision-talks-underway-volkswagen-ag-to-terminate-several-collective-agreements-at-year-end-20714",
+   "title": "Revision talks underway – Volkswagen AG to terminate several collective agreements at year-end",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 30 Sep 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/setting-the-course-for-the-future-of-the-osnabrueck-site-20667",
+   "title": "Setting the course for the future of the Osnabrück site",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 7 Sep 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/supervisory-board-approves-future-plan-2030-a-strong-signal-for-volkswagen-group-20662",
+   "title": "Supervisory Board approves Future Plan 2030: A strong signal for Volkswagen Group",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 3 Sep 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/supervisory-board-appoints-erika-rasch-as-board-member-for-human-resources-at-volkswagen-ag-20663",
+   "title": "Supervisory Board appoints Erika Rasch as Board Member for Human Resources at Volkswagen AG",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 3 Sep 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/marianne-heiss-returns-to-the-supervisory-board-20661",
+   "title": "Marianne Heiß returns to the Supervisory Board",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 3 Sep 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/marco-schubert-to-become-a-member-of-the-extended-executive-committee-of-the-volkswagen-group-for-the-north-american-region-20655",
+   "title": "Marco Schubert to become a member of the Extended Executive Committee of the Volkswagen Group for the North American Region",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 2 Sep 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-stays-on-track-in-challenging-environment-and-expects-improved-margin-in-the-second-half-of-the-year-20542",
+   "title": "Volkswagen Group stays on track in challenging environment and expects improved margin in the second half of the year",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 24 Jul 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-41-million-vehicles-in-the-first-half-of-the-year-order-book-for-all-electric-vehicles-in-europe-rises-by-more-than-50-percent-20515",
+   "title": "Volkswagen Group delivers 4.1 million vehicles in the first half of the year – Order book for all-electric vehicles in Europe rises by more than 50 percent",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 10 Jul 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/executive-board-presents-future-plan-20514",
+   "title": "Executive Board Presents Future Plan",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 9 Jul 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-award-2026-recognizes-outstanding-supplier-performance-and-the-importance-of-a-strong-supplier-network-20492",
+   "title": "Volkswagen Group Award 2026 recognizes outstanding supplier performance and the importance of a strong supplier network",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 25 Jun 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/key-step-towards-streamlining-investment-portfolio-volkswagen-group-enters-into-exclusive-arrangement-with-bain-capital-for-sale-of-majority-stake-in-everllence-20491",
+   "title": "Key step towards streamlining investment portfolio: Volkswagen Group enters into exclusive arrangement with Bain Capital for sale of majority stake in Everllence",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 24 Jun 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-elli-bring-vehicle-to-grid-offer-to-the-volume-market-20489",
+   "title": "Volkswagen Group and Elli bring Vehicle-to-Grid offer to the volume market",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 23 Jun 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-shareholders-formally-approve-board-of-management-and-supervisory-board-actions-and-adopt-dividend-resolution-hans-dieter-poetsch-confirmed-as-chairman-of-the-supervisory-board-following-his-re-election-20486",
+   "title": "Volkswagen shareholders formally approve Board of Management and Supervisory Board actions and adopt dividend resolution – Hans Dieter Pötsch confirmed as Chairman of the Supervisory Board following his re-elec",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 18 Jun 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/strengthen-substance-invest-with-purpose-in-the-future-build-lasting-value-oliver-blume-presents-key-levers-of-plan-for-the-future-at-volkswagen-ag-annual-general-meeting-20483",
+   "title": "Strengthen substance, invest with purpose in the future, build lasting value: Oliver Blume presents key levers of plan for the future at Volkswagen AG Annual General Meeting",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 18 Jun 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/for-25-years-volkswagen-group-has-been-recognizing-its-top-young-talent-worldwide-20471",
+   "title": "For 25 years: Volkswagen Group has been recognizing its top young talent worldwide",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 11 Jun 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/new-professorship-volkswagen-group-and-technische-universitaet-braunschweig-strengthen-research-on-ai-and-mobility-20416",
+   "title": "New Professorship: Volkswagen Group and Technische Universität Braunschweig Strengthen Research on AI and Mobility",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 28 May 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-supports-education-program-of-the-german-pavilion-at-the-61st-biennale-arte-di-venezia-20364",
+   "title": "Volkswagen Group supports Education Program of the German Pavilion at the 61st Biennale Arte di Venezia",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 6 May 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/first-quarter-volkswagen-group-makes-progress-in-a-challenging-environment-overhead-costs-reduced-by-one-billion-euro-transformation-to-be-accelerated-further-20360",
+   "title": "First Quarter: Volkswagen Group makes progress in a challenging environment – overhead costs reduced by one billion Euro, transformation to be accelerated further",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 30 Apr 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/40-years-of-kunsthalle-emden-volkswagen-group-extends-time-for-art-experiences-20340",
+   "title": "40 Years of Kunsthalle Emden: Volkswagen Group extends time for art experiences",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 24 Apr 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/auto-china-2026-volkswagen-group-unveils-record-product-offensive-and-agentic-ai-roadmap-for-china-20333",
+   "title": "Auto China 2026: Volkswagen Group Unveils Record Product Offensive and Agentic AI Roadmap for China",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 21 Apr 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/electric-vehicle-batteries-as-grid-storage-volkswagen-and-elli-to-launch-vehicle-to-grid-offer-20329",
+   "title": "Electric vehicle batteries as grid storage: Volkswagen and Elli to launch Vehicle-to-Grid Offer",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 16 Apr 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/elli-mobility-provides-charging-services-for-the-vaticans-electric-fleet-20327",
+   "title": "Elli Mobility provides charging services for the Vatican’s electric fleet",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 14 Apr 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-maintains-stable-market-share-in-declining-global-market-in-q1-20313",
+   "title": "Volkswagen Group maintains stable market share in declining global market in Q1",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 13 Apr 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/in-china-for-china-four-world-premieres-and-the-latest-ai-powered-systems-make-their-debut-at-the-volkswagen-group-night-in-beijing-20288",
+   "title": "“In China, for China”: Four world premieres and the latest AI-powered systems make their debut at the Volkswagen Group Night in Beijing",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 6 Apr 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/software-defined-vehicles-joint-venture-rv-tech-successfully-completes-winter-testing-20235",
+   "title": "Software-Defined Vehicles: Joint Venture RV Tech Successfully Completes Winter Testing",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 27 Mar 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-extends-its-partnerships-with-nationalgalerie-institutions-in-berlin-20233",
+   "title": "Volkswagen Group extends its partnerships with Nationalgalerie institutions in Berlin",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 24 Mar 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-ag-nomination-committee-of-the-supervisory-board-proposes-hans-dieter-poetsch-for-re-election-20230",
+   "title": "Volkswagen AG: Nomination Committee of the Supervisory Board proposes Hans Dieter Pötsch for re-election",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 20 Mar 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/milestone-of-in-china-for-china-strategy-first-car-developed-jointly-by-volkswagen-and-xpeng-rolls-off-the-production-line-20218",
+   "title": "Milestone of “In China, for China”-strategy: First car developed jointly by Volkswagen and XPENG rolls off the production line",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 13 Mar 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-strengthens-financial-resilience-in-2025-strong-fourth-quarter-in-a-challenging-environment-20202",
+   "title": "Volkswagen Group strengthens financial resilience in 2025 – strong fourth quarter in a challenging environment",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 10 Mar 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/mobility-travel-freedom-iconic-exhibition-at-the-drive-volkswagen-group-forum-showcases-travel-icons-20190",
+   "title": "Mobility, Travel, Freedom. ICONIC Exhibition at the DRIVE. Volkswagen Group Forum Showcases Travel Icons",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 9 Mar 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/electrifying-milestone-volkswagen-group-delivers-four-million-all-electric-vehicles-20188",
+   "title": "Electrifying milestone: Volkswagen Group delivers four million all-electric vehicles",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 5 Mar 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-achieves-historic-record-in-best-cars-2026-20181",
+   "title": "Volkswagen Group achieves historic record in \"Best Cars 2026\"",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 2 Mar 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-andreas-mindt-appointed-new-head-of-group-design-20173",
+   "title": "Volkswagen Group: Andreas Mindt appointed new Head of Group Design",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 18 Feb 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-achieves-global-milestone-with-5-million-electric-drives-produced-app550-sets-the-benchmark-20166",
+   "title": "Volkswagen Group achieves global milestone with 5 million electric drives produced; APP550 sets the benchmark",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 9 Feb 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-china-starts-production-of-its-first-locally-developed-zonal-electronic-architecture-20144",
+   "title": "Volkswagen Group China starts production of its first locally developed zonal electronic architecture",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 28 Jan 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-deliveries-remain-stable-in-2025-20095",
+   "title": "Volkswagen Group deliveries remain stable in 2025",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 20 Jan 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/learning-from-data-volkswagen-group-launches-europe-wide-initiative-for-greater-road-safety-20088",
+   "title": "Learning from data: Volkswagen Group launches Europe-wide initiative for greater road safety",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 15 Jan 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-and-qualcomm-sign-letter-of-intent-to-power-next-generation-driving-experiences-20061",
+   "title": "Volkswagen Group and Qualcomm Sign Letter of Intent to Power Next Generation Driving Experiences",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 8 Jan 2026 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-launches-autonomous-vehicle-testing-with-its-genurban-in-wolfsburg-20029",
+   "title": "Volkswagen Group launches autonomous vehicle testing with its Gen.Urban in Wolfsburg",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 12 Dec 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-ludwig-fazel-appointed-new-head-of-group-strategy-20019",
+   "title": "Volkswagen Group: Ludwig Fazel Appointed New Head of Group Strategy",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 28 Nov 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/test-center-complete-volkswagen-group-now-able-to-fully-develop-and-validate-products-in-china-for-china-20009",
+   "title": "Test Center Complete: Volkswagen Group Now Able to Fully Develop and Validate Products in China for China",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 25 Nov 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/first-volkswagen-group-childrens-weekend-at-hamburger-bahnhof-in-berlin-20007",
+   "title": "First „Volkswagen Group Children’s Weekend“ at „Hamburger Bahnhof“ in Berlin",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 24 Nov 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-dominates-the-das-goldene-lenkrad-awards-with-six-prizes-and-a-historic-brand-record-19993",
+   "title": "Volkswagen Group dominates the „Das Goldene Lenkrad“ awards with six prizes and a historic brand record",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 18 Nov 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/one-year-after-its-founding-joint-venture-between-volkswagen-group-and-rivian-shows-strong-progress-19980",
+   "title": "One year after its founding: Joint venture between Volkswagen Group and Rivian shows strong progress",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 12 Nov 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-makes-decent-progress-in-a-difficult-environment-19924",
+   "title": "Volkswagen Group makes decent progress in a difficult environment",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 30 Oct 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/change-at-volkswagen-procurement-karsten-schnake-succeeds-dirk-grosse-loheide-19901",
+   "title": "Change at Volkswagen Procurement: Karsten Schnake succeeds Dirk Große-Loheide",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 23 Oct 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-ags-supervisory-board-appoints-oliver-blume-as-ceo-until-the-end-of-2030-19896",
+   "title": "Volkswagen AG’s Supervisory Board appoints Oliver Blume as CEO until the end of 2030",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 17 Oct 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-increases-global-deliveries-to-66-million-vehicles-by-the-end-of-september-19888",
+   "title": "Volkswagen Group increases global deliveries to 6.6 million vehicles by the end of September",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 10 Oct 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/ev-batteries-drive-the-energy-transition-roland-berger-study-shows-high-potential-of-decentralized-energy-in-germany-19871",
+   "title": "EV batteries drive the energy transition: Roland Berger study shows high potential of decentralized energy in Germany",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 30 Sep 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/karl-bernqvist-new-chief-purchasing-officer-at-traton-19870",
+   "title": "Karl Bernqvist new Chief Purchasing Officer at TRATON",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 23 Sep 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/semiconductors-at-the-core-of-automotive-innovation-volkswagen-group-highlights-procurement-strategy-and-rivian-alliance-at-the-iaa-19859",
+   "title": "Semiconductors at the Core of Automotive Innovation: Volkswagen Group Highlights Procurement Strategy and Rivian Alliance at the IAA",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 10 Sep 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/iaa-mobility-2025-elli-launches-bidirectional-charging-pilot-and-starts-recruiting-19857",
+   "title": "IAA Mobility 2025: Elli launches bidirectional charging pilot and starts recruiting",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 9 Sep 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/boosting-innovation-reshaping-mobility-volkswagen-group-invests-in-ai-19852",
+   "title": "Boosting innovation, reshaping mobility: Volkswagen Group invests in AI",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 9 Sep 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/sharpened-design-philosophy-of-the-volkswagen-group-as-the-key-to-sustainable-brand-success-19850",
+   "title": "Sharpened design philosophy of the Volkswagen Group as the key to sustainable brand success",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 8 Sep 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-strengthens-its-position-as-europes-leading-electric-vehicle-manufacturer-with-its-family-of-small-electric-cars-19839",
+   "title": "Volkswagen Group strengthens its position as Europe's leading electric vehicle manufacturer with its family of small electric cars",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 8 Sep 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/world-premieres-tech-highlights-and-iconic-products-volkswagen-group-unleashes-its-full-potential-as-a-global-technology-driver-at-iaa-mobility-19833",
+   "title": "World premieres, tech highlights, and iconic products: Volkswagen Group unleashes its full potential as a global technology driver at IAA Mobility",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Sun, 7 Sep 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/intelligent-mobility-for-all-volkswagen-group-showcases-innovative-strength-at-the-iaa-19776",
+   "title": "Intelligent mobility for all: Volkswagen Group showcases innovative strength at the IAA",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 1 Sep 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/more-efficient-smarter-more-resilient-volkswagen-group-collaborates-with-aws-to-help-transform-production-for-the-age-of-ai-19774",
+   "title": "More Efficient, Smarter, More Resilient: Volkswagen Group collaborates with AWS to help transform production for the age of AI",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 28 Aug 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/elli-launches-energy-trading-as-a-service-empowering-companies-with-green-energy-19772",
+   "title": "Elli launches Energy Trading as a Service - Empowering companies with green energy",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 26 Aug 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-supports-remembrance-work-of-the-international-auschwitz-committee-19682",
+   "title": "Volkswagen supports remembrance work of the International Auschwitz Committee",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 7 Aug 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-solid-results-in-challenging-environment-19501",
+   "title": "Volkswagen Group delivers solid results in challenging environment",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 25 Jul 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/tech-for-the-people-the-volkswagen-group-at-the-iaa-mobility-19425",
+   "title": "Tech for the People: The Volkswagen Group at the IAA Mobility",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 10 Jul 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-delivers-around-50-percent-more-all-electric-vehicles-worldwide-19423",
+   "title": "Volkswagen Group delivers around 50 percent more all-electric vehicles worldwide",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 9 Jul 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/susanne-wiegand-to-succeed-marianne-heiss-on-volkswagen-supervisory-board-19416",
+   "title": "Susanne Wiegand to succeed Marianne Heiß on Volkswagen Supervisory Board",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 4 Jul 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/gunnar-kilian-to-leave-volkswagens-group-board-of-management-19415",
+   "title": "Gunnar Kilian to leave Volkswagen’s Group Board of Management",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 4 Jul 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-awarded-the-worlds-most-innovative-automotive-group-19414",
+   "title": "Volkswagen Group Awarded the World’s Most Innovative Automotive Group",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 3 Jul 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-award-2025-honoring-supplier-excellence-and-strenghtening-strategic-collaboration-19413",
+   "title": "Volkswagen Group Award 2025: Honoring supplier excellence and strenghtening strategic collaboration",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 2 Jul 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/900000-charge-points-elli-continues-to-expand-europe-wide-charging-19410",
+   "title": "900,000 Charge Points: Elli Continues to Expand Europe-wide Charging",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 1 Jul 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/for-a-vibrant-shared-culture-volkswagen-group-raises-awareness-for-german-jewish-songs-19374",
+   "title": "For a vibrant shared culture: Volkswagen Group raises awareness for German-Jewish songs",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 2 Jun 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-shareholders-formally-approve-actions-of-board-of-management-and-supervisory-board-and-adopt-resolution-on-dividend-for-2024-19305",
+   "title": "Volkswagen shareholders formally approve actions of Board of Management and Supervisory Board and adopt resolution on dividend for 2024",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Fri, 16 May 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/dr-werner-tietz-takes-over-as-head-of-volkswagen-group-research-and-development-19304",
+   "title": "Dr. Werner Tietz takes over as head of Volkswagen Group Research and Development",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 12 May 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-with-mixed-start-to-fy-2025-strong-product-momentum-and-focus-on-cost-discipline-19223",
+   "title": "Volkswagen Group with mixed start to FY 2025; strong product momentum and focus on cost discipline",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Wed, 30 Apr 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/in-china-for-china-five-intelligent-fully-connected-vehicles-and-a-new-ai-based-adas-system-celebrate-their-debut-at-volkswagen-group-night-in-shanghai-19208",
+   "title": "“In China, for China”: Five intelligent, fully connected vehicles and a new AI-based ADAS system celebrate their debut at Volkswagen Group Night in Shanghai",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Tue, 22 Apr 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-in-china-presents-new-ai-powered-adas-system-for-the-next-generation-of-intelligent-electric-vehicles-19203",
+   "title": "Volkswagen Group in China presents new AI-powered ADAS system for the next generation of intelligent electric vehicles",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Thu, 17 Apr 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  }
+ ]
+}

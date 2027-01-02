@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.putailai.com/news/data_88.html": {
    "title": "2025-04-29 璞泰来与Blue Solutions携手合作，共同开发第四代固态电池材料与装备的最佳解决方案 上海璞泰来新能源科技股份有限公司于2025年4月24日与Bolloré集团旗下Blue Solutions签订《联合开发协议》，双方将利用璞泰来在原材料供应和生产设备方面的优势和Blue Solutions在固态电池方面的深厚积累，携手探索并落地第四代固态电池材料与装备的最佳解决方案。 了解更多",
@@ -10,15 +10,15 @@
    "first": "2027-01-01",
    "event": "changed",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "新闻动态",
    "published": null,
    "route": "unconfirmed",
    "models": [],
    "values": [],
    "topic": true,
-   "digest": "c1da928baf4d83c302b14f989eb7e3d5a354d0d0a44db6078139731c2aeb9304",
-   "last_success": "2027-01-01"
+   "digest": "2badf548b30f55e6bea3f485bd1497fd1cf312d2cdb988034f94363756987317",
+   "last_success": "2027-01-02"
   },
   "https://www.putailai.com/news/data_86.html": {
    "title": "2024-07-18 璞泰来助推锂电池市场新变革，平台化战略培育新突破 2024年7月18日，上海璞泰来新能源科技股份有限公司（以下简称“璞泰来”）与溧阳中科固能新能源科技有限公司（以下简称“中科固能”）在江苏溧阳签署战略合作协议。璞泰来董事总经理陈卫先生和中科固能董事长吴凡先生出席活动，双方正式签订战略合作协议。本次公司和中科固能签订战略合作协议，标志双方将共同致力于固态电池技术的开发，包括半固态电池到全固态电池的",
@@ -27,15 +27,15 @@
    "first": "2027-01-01",
    "event": "changed",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "新闻动态",
    "published": null,
    "route": "mixed_or_liquid_review",
    "models": [],
    "values": [],
    "topic": true,
-   "digest": "6556f2ea725823121f5ed59b88e2ac2f15fd228bb99d634865db9471f33e250c",
-   "last_success": "2027-01-01"
+   "digest": "7a6ed98f759bc8a7b7bb211a1c3f90c458d4f2c5ff6f96dee71dcdcade6c7754",
+   "last_success": "2027-01-02"
   },
   "https://www.putailai.com/news/data_95.html": {
    "title": "2026-08-25 璞泰来携手肇庆共建华南基地零碳园区 8月25日上午，肇庆市人民政府与上海璞泰来新能源科技集团股份有限公司合作共建璞泰来新能源装备和材料华南基地零碳园区框架协议签约仪式在市委小礼堂举行。 了解更多",
@@ -76,8 +76,8 @@
    "source": "https://www.putailai.com/",
    "date": "2023-11-06",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "新闻动态",
    "published": null,
@@ -93,8 +93,17 @@
    "source": "https://www.putailai.com/",
    "date": "2023-10-25",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "新闻动态",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "1a25552f193891547a00ded6599f261fecfc9a70a0ff715f36e5761e00b23f88",
+   "last_success": "2027-01-02"
   },
   "https://www.putailai.com/news/data_79.html": {
    "title": "2023-10-09 江西紫宸“绿色工厂”顺利过审 2023年9月13日，江西省工业和信息化厅印发《关于江西省2023年度省级绿色制造名单的公示》，公布了2023年度省级绿色工厂名单。江西紫宸科技有限公司顺利通过“绿色工厂”评定，标志着公司在绿色制造关键技术和应用领域取得了阶段性进展，成为璞泰来集团首个省级“绿色工厂”。 了解更多",

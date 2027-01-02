@@ -1,6 +1,6 @@
 {
- "day": "2027-01-01",
- "gap": 0,
+ "day": "2027-01-02",
+ "gap": 1,
  "last": "2027-01-01",
  "seen": {
   "https://www.basf.com/global/en/media/news-releases/2026/11/p-26-200": {
@@ -9,8 +9,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "short_body",
+   "attempt": "2027-01-02",
    "heading": "BASF makes strong progress on its Winning Ways strategy",
    "published": null
   },
@@ -20,8 +20,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "short_body",
+   "attempt": "2027-01-02",
    "heading": "BASF receives funding approval for the construction of an electric boiler at its Ludwigshafen site",
    "published": null
   },
@@ -31,8 +31,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "short_body",
+   "attempt": "2027-01-02",
    "heading": "BASF expands Intermediates portfolio with launch of n-pentyl chloroformate",
    "published": null
   },
@@ -74,8 +74,8 @@
    "source": "https://www.basf.com/global/en/media",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Top News",
    "published": null,
@@ -91,8 +91,8 @@
    "source": "https://www.basf.com/global/en/media",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Quarterly Statement Q3 2026",
    "published": null,
@@ -109,7 +109,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Annual Press Conference 2025",
    "published": null

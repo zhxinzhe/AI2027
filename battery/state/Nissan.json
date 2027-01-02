@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://global.nissannews.com/en/releases/nismo-festival-2026-brings-25000-fans-together-to-celebrate-the-passion-heritage-and-future-of-nissan-motorsports": {
    "title": "",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "NISMO Festival 2026 brings 25,000 fans together to celebrate the passion, heritage and future of Nissan motorsports",
    "published": "2026-12-11",
    "route": "unconfirmed",
@@ -18,7 +18,7 @@
    "values": [],
    "topic": true,
    "digest": "e316e766d249e06b26d788b8578bff1a3e34b14ba21ec3c56068120e79830243",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://global.nissannews.com/en/releases/fans-unveil-nissan-formula-e-teams-gen4-livery-at-nismo-festival": {
    "title": "",
@@ -27,7 +27,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Fans unveil Nissan Formula E Team’s GEN4 livery at NISMO Festival",
    "published": "2026-12-06",
    "route": "unconfirmed",
@@ -37,7 +37,7 @@
    ],
    "topic": true,
    "digest": "3b1b8dc1b04a5ecb029efda620ebea0382d3482a1fdabb94adab006c296e9094",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://global.nissannews.com/en/releases/the-gt-spirit-lives-on_nissan-unveils-the-new-skyline": {
    "title": "",
@@ -78,8 +78,8 @@
    "source": "https://global.nissannews.com/en/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Nissan invests $1.4 billion in U.S. manufacturing to power next-generation SUVs, trucks and hybrids",
    "published": "2026-12-11",
@@ -95,8 +95,17 @@
    "source": "https://global.nissannews.com/en/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Nissan expands electrified lineup in Latin America with two new models",
+   "published": "2026-11-30",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "48604bae33d45bb9f398a45cdc4333476ab50fc4d1d4f66651eb65503c0ec547",
+   "last_success": "2027-01-02"
   },
   "https://global.nissannews.com/en/releases/261118-01-e": {
    "title": "",

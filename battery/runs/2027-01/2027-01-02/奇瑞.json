@@ -1,0 +1,110 @@
+{
+ "name": "奇瑞",
+ "group": "整车",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 6,
+ "candidates": 4,
+ "parsed": 4,
+ "issues": [],
+ "checks": {
+  "parsed": 4
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.chery.cn/brandshow/news",
+  "https://www.cheryinternational.com/",
+  "https://www.chery.cn/",
+  "https://www.chery.cn/brandshow/news/",
+  "https://www.cheryinternational.com/global/technology/csh/index.html",
+  "https://www.cheryinternational.com/global/technology/safety/index.html"
+ ],
+ "checked": [
+  "https://www.chery.cn/brandshow/news",
+  "https://www.cheryinternational.com/",
+  "https://www.chery.cn/",
+  "https://www.chery.cn/brandshow/news/",
+  "https://www.cheryinternational.com/global/technology/csh/index.html",
+  "https://www.cheryinternational.com/global/technology/safety/index.html"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.cheryinternational.com/global/news/news1/index.html",
+   "title": "VIEW ALL",
+   "source": "https://www.cheryinternational.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Chery News｜Chery Dynamics｜Chery Information｜Chery international",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "de680ac9aa446d6774f880851abc7b372049e8d6da7d3d0a30ba49f9252cbc5d",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.cheryinternational.com/global/news/news1/20261221/detail-2732.html",
+   "title": "EXPLORE",
+   "source": "https://www.cheryinternational.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "8d979c39a29b2318fd077465f3fb23b52f7bd26cf940836438d45f9851f6467a",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.cheryinternational.com/global/news/news1/20261216/detail-2731.html",
+   "title": "EXPLORE",
+   "source": "https://www.cheryinternational.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "66.1%",
+    "78.9%"
+   ],
+   "topic": false,
+   "digest": "8bf0550818816a25777068ee58fab9969b52080683e793066ebdd0c5f4524010",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.cheryinternational.com/global/news/news1/20261208/detail-2730.html",
+   "title": "EXPLORE",
+   "source": "https://www.cheryinternational.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "71f98cf0515923fd948ba724b01598c437fc41fb467744f43b34726554bef436",
+   "last_success": "2027-01-02"
+  }
+ ]
+}

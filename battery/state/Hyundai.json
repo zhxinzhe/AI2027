@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.hyundai.com/worldwide/en/brand-journal/lifestyle": {
    "title": "Lifestyle",
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Lifestyle",
    "published": null,
    "route": "unconfirmed",
@@ -18,7 +18,7 @@
    "values": [],
    "topic": true,
    "digest": "2ccc02a80c9c7b13937f03b1bcbd723c41cbe8a1ac29b9f8db07ed160f461a15",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.hyundai.com/worldwide/en/brand-journal/lifestyle/rewild-yourself": {
    "title": "Wellness David de Rothschild on Rewilding Everyday Life",
@@ -27,7 +27,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "David de Rothschild on Rewilding Everyday Life",
    "published": null,
    "route": "unconfirmed",
@@ -35,7 +35,7 @@
    "values": [],
    "topic": false,
    "digest": "909084dafb88b4991760f0cb4f4aafd3386ce5cc358c7d0882e0ee1d680b9e19",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.hyundai.com/worldwide/en/brand-journal/sports-gaming/the-crew-motorfest": {
    "title": "Sports Hyundai CRATER Concept Conquers New Terrain in The Crew™ Motorfest",
@@ -44,7 +44,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Hyundai CRATER Concept Conquers New Terrain in The Crew™ Motorfest",
    "published": null,
    "route": "unconfirmed",
@@ -52,7 +52,7 @@
    "values": [],
    "topic": true,
    "digest": "0117bb918c7ae6bda21b3ebec0b87b64b64a2a96f98bd640380fc11378a69ea5",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.hyundai.com/worldwide/en/newsroom/news-releases": {
    "title": "All news releases",

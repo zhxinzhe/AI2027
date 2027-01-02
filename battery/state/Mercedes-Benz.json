@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2025/": {
    "title": "Annual Reports",
@@ -9,8 +9,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Results and Annual Report 2025.",
    "published": "2026-02-12",
    "route": "unconfirmed",
@@ -33,7 +33,7 @@
    ],
    "topic": false,
    "digest": "826e7c04b8312ba017d5251762ab97c60e52a136d26a21ce96d2e8d0b14d2c59",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://group.mercedes-benz.com/company/news/turn-of-the-year-2026-2027.html": {
    "title": "2026 highlights and more",
@@ -41,8 +41,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Our best wishes for a healthy, prosperous New Year.",
    "published": null,
    "route": "unconfirmed",
@@ -50,7 +50,7 @@
    "values": [],
    "topic": false,
    "digest": "833e7e81145e3a2bde5dbf289129332bf14b7b1885aa9266f2935d375203c4ee",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://group.mercedes-benz.com/company/news/article.html": {
    "title": "Future package aproved. The key points of Mercedes-Benz's Productivity Initiative for Germany have been confirmed: The responsible bodies on the employee and employer sides have approved by majority vote the ne",
@@ -123,7 +123,7 @@
    "source": "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2025/",
    "date": null,
    "first": "2027-01-01",
-   "check": "oversize",
+   "check": "pending",
    "event": "known",
    "attempt": "2027-01-01"
   },
@@ -186,7 +186,7 @@
    "source": "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2025/",
    "date": null,
    "first": "2027-01-01",
-   "check": "oversize",
+   "check": "pending",
    "event": "known",
    "attempt": "2027-01-01"
   },
@@ -195,8 +195,9 @@
    "source": "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2025/",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "oversize",
+   "event": "known",
+   "attempt": "2027-01-02"
   },
   "https://group.mercedes-benz.com/dokumente/investoren/praesentationen/mercedes-benz-group-2026-strategy-update.pdf": {
    "title": "Mercedes-Benz Group 2026 Strategy Update PDF (6.85 MB)",

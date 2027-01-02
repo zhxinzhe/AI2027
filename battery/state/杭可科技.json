@@ -1,6 +1,6 @@
 {
- "day": "2027-01-01",
- "gap": 1,
+ "day": "2027-01-02",
+ "gap": 2,
  "last": null,
  "seen": {
   "https://www.chr-group.net/news.html": {
@@ -10,7 +10,7 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "short_body",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "杭可资讯｜杭可集团官网",
    "published": null
   }

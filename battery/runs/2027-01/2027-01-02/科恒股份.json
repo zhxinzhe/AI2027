@@ -1,0 +1,25 @@
+{
+ "name": "科恒股份",
+ "group": "设备",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.keheng.com.cn/",
+   "ConnectionError"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.keheng.com.cn/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

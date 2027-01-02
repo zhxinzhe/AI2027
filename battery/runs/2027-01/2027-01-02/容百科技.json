@@ -1,0 +1,1732 @@
+{
+ "name": "容百科技",
+ "group": "材料",
+ "priority": "standard",
+ "topic_pages": 3,
+ "sections": 2,
+ "candidates": 180,
+ "parsed": 3,
+ "issues": [],
+ "checks": {
+  "parsed": 3,
+  "pending": 177
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.ronbaymat.com/",
+  "https://www.ronbaymat.com/index.php/News/index/cid/1"
+ ],
+ "checked": [
+  "https://www.ronbaymat.com/",
+  "https://www.ronbaymat.com/index.php/News/index/cid/1"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/154/cid/1/",
+   "title": "21/10/2025 容百科技：高镍及超高镍全固态正极材料已实现10吨级出货",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-10-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "6000吨/年"
+   ],
+   "topic": true,
+   "digest": "4415641a70310c0f28ce79c61301b0231982a4ac4a7879910e6d8e82e91eac68",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/150/cid/1/",
+   "title": "15/08/2025 容百科技固态电池领域正极材料专利获授权，全球知识产权护城河再添新盾",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-08-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "248%",
+    "95%"
+   ],
+   "topic": true,
+   "digest": "f67598b8cbc0b4ff06b5b714df3a8c65c023d7e0bb04dd43116af4d6ab96bdbb",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/146/cid/1/",
+   "title": "11/07/2025 容百科技全固态电池高镍正极材料“吨级”出货 目标2030年规模化装车",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "225mAh",
+    "230mAh"
+   ],
+   "topic": true,
+   "digest": "ddab1fa0230f19d30f7f8135f985a4dbc93b3f2e80a92d9645760ea0c8b4263d",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/69/cid/1/",
+   "title": "30/04/2024 重磅|容百科技连续两届亮相CIBF大会 高能量密度全固态电池材料技术成展会焦点",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2024-04-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "20%",
+    "12.5%",
+    "700GWh",
+    "38.6%"
+   ],
+   "topic": true,
+   "digest": "2a5521e42ab196352287be105722dbe7cb44c764752c5a432d51a0351e6c0f68",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/154/cid/1",
+   "title": "21/10/2025 容百科技：高镍及超高镍全固态正极材料已实现10吨级出货",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-10-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "6000吨/年"
+   ],
+   "topic": true,
+   "digest": "3952d50e24fde65c547577497591ffca0c7b26a19841b735d8d6e2db81a0cdf1",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/150/cid/1",
+   "title": "15/08/2025 容百科技固态电池领域正极材料专利获授权，全球知识产权护城河再添新盾",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-08-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "248%",
+    "95%"
+   ],
+   "topic": true,
+   "digest": "548e81bc3b73ee56e14fc748bcedc12e3951ca101222ceca83726b3ff3e5e09f",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/146/cid/1",
+   "title": "11/07/2025 容百科技全固态电池高镍正极材料“吨级”出货 目标2030年规模化装车",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "新闻资讯-宁波容百新能源科技股份有限公司",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "225mAh",
+    "230mAh"
+   ],
+   "topic": true,
+   "digest": "889b138a45548bdcd2b9079830a76b48d1e9195143e7cfbc42795054527bd22d",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/180/",
+   "title": "容百科技旗下仙桃容百获评湖北省省级绿色工厂 容百科技旗下仙桃容百获评湖北省省级绿色工厂 11月16日，湖北省经济和信息化厅公示2026年湖北省绿色制造名单，容百科技旗下仙桃容百锂电材料有限公司入选省级绿色工厂公示名单。这是继湖北容百、贵州容百获评国家级绿色工厂后，容百科技在绿色制造体系建设上的又一实质性进展。 view more",
+   "source": "https://www.ronbaymat.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/179/",
+   "title": "容百科技亮相2026电池“达沃斯”：富锂锰基双轨布局推进下一代正极材料产业化 容百科技研发体系总裁兼中央研究院院长李琮熙受邀出席大会，并发表《富锂锰基正极材料的技术进展与产业化展望》主题演讲。 view more",
+   "source": "https://www.ronbaymat.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/180/cid/1/",
+   "title": "18/11/2026 容百科技旗下仙桃容百获评湖北省省级绿色工厂",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2026-11-18",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/179/cid/1/",
+   "title": "13/11/2026 容百科技亮相2026电池“达沃斯”：富锂锰基双轨布局推进下一代正极材料产业化",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2026-11-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/178/cid/1/",
+   "title": "21/10/2026 贵州省委书记徐麟莅临毕节容百锂电调研 赋能新能源材料产业高质量发展",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2026-10-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/177/cid/1/",
+   "title": "12/10/2026 容百集团召开高层干部任命会，三位干部履新",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/176/cid/1/",
+   "title": "09/10/2026 容百集团10月校园招聘线下宣讲会行程预告",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/175/cid/1/",
+   "title": "05/03/2026 销量翻倍增长，纯用量产在即：容百科技磷酸锰铁锂业务驶入快车道",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/172/cid/1/",
+   "title": "14/02/2026 共探知识产权保护新路径 容百科技出席动力电池领域知识产权专题论坛",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2026-02-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/171/cid/1/",
+   "title": "15/01/2026 国家认可！容百科技获批“国家知识产权示范企业”创建资格",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2026-01-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/167/cid/1/",
+   "title": "19/12/2025 喜报｜容百科技“电芯循环性能预测应用”荣获“2025人工智能典型案例”奖",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-12-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/170/cid/1/",
+   "title": "19/12/2025 容百科技高工钠电年会发布战略展望：推动钠电产业化提速，布局多场景千亿市场",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-12-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/169/cid/1/",
+   "title": "17/12/2025 战略落子，聚力共赢！容百科技4.82亿元控股贵州新仁，提速磷酸铁锂规模化布局",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-12-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/166/cid/1/",
+   "title": "11/12/2025 喜报｜容百科技荣登“2025年度Wind中国上市公司ESG最佳实践100强”榜单",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/165/cid/1/",
+   "title": "01/12/2025 共绘产业新蓝图 | 容百科技董事长兼总裁白厚善受邀出席国家工信部座谈会并建言产业高质量发展",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/163/cid/1/",
+   "title": "21/11/2025 白厚善董事长出席第十五届高工锂电年会并发表主题演讲",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-11-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/161/cid/1/",
+   "title": "20/11/2025 容百科技白厚善产业思想深度解读: 迎接",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-11-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/157/cid/1/",
+   "title": "17/11/2025 容百科技获宁德时代钠电正极材料长期订单 锁定第一供应商地位",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-11-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/156/cid/1/",
+   "title": "13/11/2025 容百集团研发体系总裁李琮熙出席第12届电池“达沃斯”并发表主题演讲",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-11-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/155/cid/1/",
+   "title": "07/11/2025 容百科技中高镍产品换代升级，迈入大规模放量关键期",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/153/cid/1/",
+   "title": "13/10/2025 中国证券报：容百科技海外稀缺产能与全新技术共筑全球竞争力",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-10-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/152/cid/1/",
+   "title": "26/09/2025 喜报 | 容百科技子公司凤谷节能获韩国发明专利 窑炉技术取得国际突破",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-09-26",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/151/cid/1/",
+   "title": "05/09/2025 喜报 | 容百科技荣登2025中国电子信息竞争力百强榜",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/149/cid/1/",
+   "title": "30/07/2025 喜报！容百科技旗下湖北公司荣获两项省级重要荣誉",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-07-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/148/cid/1/",
+   "title": "17/07/2025 容百集团副董事长刘相烈出席松下堪萨斯州电池工厂开工仪式",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-07-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/147/cid/1/",
+   "title": "15/07/2025 喜报！容百科技子公司湖北容百荣膺“湖北省优秀质量管理实践标杆”称号",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-07-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/145/cid/1/",
+   "title": "04/07/2025 容百集团仙桃基地6000吨钠电聚阴离子正极项目开工，加速钠电产业化进程",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/144/cid/1/",
+   "title": "11/06/2025 喜报！容百集团董事长白厚善先生当选第三届沔商总会会长",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/143/cid/1/",
+   "title": "05/06/2025 韩国忠州基地向全球出货超高镍前驱体 容百科技全球化再提速",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/142/cid/1/",
+   "title": "03/06/2025 喜报！容百科技跻身“最具成长力企业十五强”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/141/cid/1/",
+   "title": "23/05/2025 喜报！容百科技旗下子公司仙桃容百荣获“湖北省专精特新中小企业”称号",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-05-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/139/cid/1/",
+   "title": "19/05/2025 容百科技亮相CIBF2025，系列“明星”产品引热议",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-05-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/138/cid/1/",
+   "title": "14/05/2025 容百科技携手中南大学共筑新能源生态合作 创新引领产学研协同发展",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-05-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/137/cid/1/",
+   "title": "03/04/2025 容百集团研发体系总裁李琮熙出席中国电动汽车百人会论坛（2025）并发表主题演讲",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/60/cid/1/",
+   "title": "18/03/2025 容百集团追加投资12亿元深化仙桃布局 携手家乡打造全球新能源材料创新高地",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-03-18",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/62/cid/1/",
+   "title": "11/03/2025 致敬“她力量”！容百科技六大基地同庆“三八”妇女节",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/56/cid/1/",
+   "title": "21/02/2025 再创里程碑！容百科技聚阴离子产品一季度斩获头部战略客户数百吨级订单并迅速启动量产交付",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-02-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/55/cid/1/",
+   "title": "14/02/2025 容百科技子公司湖北容百、贵州容百荣获“2024年国家级绿色工厂”等多项荣誉",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-02-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/61/cid/1/",
+   "title": "22/01/2025 优势变胜势·携手向远方|容百集团2025新春年会圆满举办",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-01-22",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/53/cid/1/",
+   "title": "20/01/2025 容百科技获下游客户2025年三千吨钠电正极材料订单",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-01-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/63/cid/1/",
+   "title": "22/11/2024 容百科技白厚善：全球化战略是企业发展的必由之路",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2024-11-22",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/64/cid/1/",
+   "title": "15/11/2024 容百科技董事长助理周佳祥出席电池“达沃斯”论坛并发表开幕致辞",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2024-11-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/65/cid/1/",
+   "title": "06/11/2024 国家级荣誉！容百科技副董事长刘相烈荣获韩国产业通商资源部“长官奖”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/66/cid/1/",
+   "title": "17/09/2024 双喜报|首次荣登百强榜！",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2024-09-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/67/cid/1/",
+   "title": "03/06/2024 喜报|容百科技获2024年“产业突出贡献企业二十强”殊荣",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/68/cid/1/",
+   "title": "10/05/2024 喜报|浙江首张！容百科技获得 ISO56005《创新与知识产权管理能力》3级证书",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/70/cid/1/",
+   "title": "18/03/2024 共塑产业新质生产力|容百集团正极业务总裁佘圣贤出席中国电动汽车百人会论坛并发表主题演讲",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2024-03-18",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/71/cid/1/",
+   "title": "31/01/2024 聚势而起 容腾五洲|容百集团2024年会盛典圆满举办",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2024-01-31",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/104/cid/1/",
+   "title": "28/12/2023 关注|容百集团与武汉市汉阳区新一体化合作达成签约",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-12-28",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/72/cid/1/",
+   "title": "13/12/2023 喜报频传|容百科技子公司湖北容百与贵州容百斩获双项省级荣誉",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-12-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/73/cid/1/",
+   "title": "11/12/2023 国家级荣誉！容百科技获评“国家知识产权优势企业”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/74/cid/1/",
+   "title": "06/12/2023 【聚焦】容百科技联席总裁刘德贤在电池“达沃斯”论坛发表演讲",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/75/cid/1/",
+   "title": "04/12/2023 喜报|容百科技荣膺第十七届中国上市公司价值评选“科创板上市公司价值30强”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/76/cid/1/",
+   "title": "30/11/2023 喜讯|容百科技斩获AEO高级认证  保驾护航全球化布局",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-11-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/77/cid/1/",
+   "title": "30/10/2023 喜报|容百科技上榜“数字经济企业TOP500”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-10-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/78/cid/1/",
+   "title": "25/09/2023 领跑ESG发展|容百科技荣登“中国上市公司ESG百强”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-09-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/79/cid/1/",
+   "title": "19/09/2023 喜获资本青睐！容百科技13.34亿元定增落地",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-09-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/80/cid/1/",
+   "title": "13/09/2023 再登500强榜单！",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-09-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/81/cid/1/",
+   "title": "06/09/2023 续写新篇章！容百科技与仙桃市人民政府签署战略合作协议",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/82/cid/1/",
+   "title": "28/08/2023 向全球正极材料龙头进阶 容百科技全球化战略发布会系列活动圆满收官",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-08-28",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/83/cid/1/",
+   "title": "19/08/2023 容百科技·载世能源三元&磷酸锰铁锂正极材料二期开工仪式圆满举行",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-08-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/84/cid/1/",
+   "title": "19/08/2023 容百科技全球化战略发布会·韩国站暨韩国规划发布会成功举办",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-08-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/85/cid/1/",
+   "title": "10/08/2023 向全球正极龙头进击——容百科技2023年全球化战略发布会成功举办",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/86/cid/1/",
+   "title": "20/07/2023 喜报！湖北容百入选国家级第五批专精特新“小巨人”企业",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-07-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/87/cid/1/",
+   "title": "18/07/2023 “宁波经济奥斯卡”揭晓 容百科技荣获两项荣誉！",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-07-18",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/88/cid/1/",
+   "title": "13/07/2023 重磅！容百科技首次登榜《财富》中国上市公司500强",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-07-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/89/cid/1/",
+   "title": "06/07/2023 再创新突破|磷酸锰铁锂打破材料性能与成本的“跷跷板效应”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/90/cid/1/",
+   "title": "04/07/2023 重磅！容百科技超高镍产品正式应用蔚来",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/91/cid/1/",
+   "title": "13/06/2023 再获殊荣！容百科技荣登“中国最具成长力企业十五强”榜单",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-06-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/92/cid/1/",
+   "title": "09/06/2023 容百科技佘圣贤：从高镍龙头到全市场覆盖的正极综合供应商",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/93/cid/1/",
+   "title": "29/05/2023 关注|容百科技与亿纬锂能签署战略合作协议",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-05-29",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/94/cid/1/",
+   "title": "26/05/2023 喜报|韩国JS株式会社荣获4项国际权威体系认证",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-05-26",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/95/cid/1/",
+   "title": "19/05/2023 产品研发优势大放异彩 容百科技携“明星”产品集体亮相CIBF2023",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-05-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/96/cid/1/",
+   "title": "29/04/2023 喜报|贵州容百生产一部荣获“贵州省工人先锋号”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-04-29",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/97/cid/1/",
+   "title": "27/04/2023 亮相2023上海车展，钠电开启产业化元年",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-04-27",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/98/cid/1/",
+   "title": "04/04/2023 喜报|容百科技荣登2022中国新经济企业500强榜单，位列第148位",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-04-04",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/99/cid/1/",
+   "title": "02/03/2023 喜报|容百科技成功通过国家企业技术中心认定",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/100/cid/1/",
+   "title": "02/03/2023 喜报|容百科技荣获2022年度余姚市综合实力银鼎企业、专精特新示范企业及科技创新示范企业三项大奖",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/101/cid/1/",
+   "title": "24/02/2023 容百集团与蔚来签署战略合作协议",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-02-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/102/cid/1/",
+   "title": "18/01/2023 布局成势 蓬勃向上|容百集团2023新春年会圆满举办",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2023-01-18",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/103/cid/1/",
+   "title": "06/01/2023 喜报|容百科技荣获财联社“2022年度最具投资价值新能源企业”奖项",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/105/cid/1/",
+   "title": "24/12/2022 喜报|容百科技荣获“2022第一财经资本市场价值榜年度影响力企业”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-12-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/106/cid/1/",
+   "title": "07/11/2022 喜报|容百科技荣获宁波市国家级制造业“单项冠军企业”称号",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/107/cid/1/",
+   "title": "25/10/2022 喜报|热烈祝贺容百科技成功获批设立国家级博士后科研工作站",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-10-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/109/cid/1/",
+   "title": "15/10/2022 喜报 | 容百科技正极产品单月出货量突破万吨",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-10-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/49/cid/1/",
+   "title": "23/09/2022 宁波容百新能源科技股份有限公司 新能源材料运输项目招标公告",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-09-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/110/cid/1/",
+   "title": "25/08/2022 喜报|容百科技入选2022最佳ESG科创板上市公司",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-08-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/111/cid/1/",
+   "title": "20/08/2022 喜报|容百集团总裁刘相烈入选福布斯2022中国最佳CEO榜",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-08-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/112/cid/1/",
+   "title": "19/08/2022 关注|容百集团韩国忠州锂电正极材料项目1-2期完成厂房封顶",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-08-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/113/cid/1/",
+   "title": "13/08/2022 重磅|容百科技荣登《2022福布斯中国创新力企业50强》榜单",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-08-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/114/cid/1/",
+   "title": "01/08/2022 雏鹰展翅 逐梦容百 | 容百2022届校招大学生高管见面会暨董事长《创新与文化》培训圆满举行",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/115/cid/1/",
+   "title": "22/07/2022 上证报特刊报道：容百科技-从经营好企业到经营好产业",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-07-22",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/116/cid/1/",
+   "title": "22/07/2022 上市三周年喜报：容百科技荣获“中国动力电池供应链十强”奖项",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-07-22",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/117/cid/1/",
+   "title": "21/07/2022 高镍龙头进阶正极材料综合供应商 —— 容百科技2022年战略发布会成功举办",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-07-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/118/cid/1/",
+   "title": "02/07/2022 喜报|容百科技荣获维科杯2021年度锂电材料技术卓越品牌",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/119/cid/1/",
+   "title": "30/06/2022 容百集团韩国忠州锂电正极材料项目1-1期竣工仪式圆满举行",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-06-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/120/cid/1/",
+   "title": "18/06/2022 “云上宜宾”高端对话，白厚善阐述“容百观点”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-06-18",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/121/cid/1/",
+   "title": "16/06/2022 容百科技佘圣贤：正极材料向更高进阶",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-06-16",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/122/cid/1/",
+   "title": "25/05/2022 央视《财访》对话白厚善董事长 解读走在前沿的容百",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-05-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/123/cid/1/",
+   "title": "13/05/2022 白厚善：相生相融，新一体化经营",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-05-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/124/cid/1/",
+   "title": "27/04/2022 合作共赢|容百集团与卫蓝新能源签订战略合作协议",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-04-27",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/125/cid/1/",
+   "title": "20/04/2022 容百科技召开2021年年度股东大会",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-04-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/126/cid/1/",
+   "title": "07/04/2022 重磅！容百科技首份ESG报告发布",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/127/cid/1/",
+   "title": "29/03/2022 容百集团新一体化签约暨仙桃基地开工仪式圆满举行",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-03-29",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/128/cid/1/",
+   "title": "28/02/2022 关注|容百集团与格林美集团签订战略合作协议",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-02-28",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/129/cid/1/",
+   "title": "11/02/2022 最新|容百科技纳入MSCI中国指数",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/130/cid/1/",
+   "title": "25/01/2022 双喜报| 容百科技荣获浙江省“专精特新小巨人”&宁波市“单项冠军企业”称号",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-01-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/131/cid/1/",
+   "title": "24/01/2022 重磅|容百科技荣登《2021胡润中国500强》榜单",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2022-01-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/132/cid/1/",
+   "title": "06/01/2022 容百集团与湖北省能源局签署战略合作协议",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/134/cid/1/",
+   "title": "31/12/2021 容百科技荣获雪球“2021年度影响力上市公司TOP100”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2021-12-31",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/135/cid/1/",
+   "title": "30/12/2021 产能扩张与产业链布局并进 引领高镍市场",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2021-12-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/136/cid/1/",
+   "title": "21/12/2021 高镍龙头容百科技纳入沪股通",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2021-12-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/48/cid/1/",
+   "title": "24/04/2021 上海车展最亮的星，高镍电池驱动未来",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2021-04-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/44/cid/1/",
+   "title": "21/04/2021 容百科技全球化布局加快，韩国高镍正极项目正式开工",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2021-04-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/133/cid/1/",
+   "title": "31/01/2021 重磅 | 容百科技白厚善董事长荣获上证报“金质量”企业领袖奖",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2021-01-31",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/43/cid/1/",
+   "title": "31/08/2020 容百科技与华为签订框架合作协议",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2020-08-31",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/42/cid/1/",
+   "title": "30/01/2020 容百科技捐赠200万元助力湖北抗击疫情",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2020-01-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/41/cid/1/",
+   "title": "01/04/2019 朱从玖调研浙江科创板“考生” 勉励容百科技不断做强做大",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/31/cid/1/",
+   "title": "11/03/2019 中南大学接待",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/32/cid/1/",
+   "title": "23/01/2019 2019年年会",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2019-01-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/33/cid/1/",
+   "title": "17/12/2018 湖北项目签约",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2018-12-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/34/cid/1/",
+   "title": "19/11/2018 临山项目签约",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2018-11-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/35/cid/1/",
+   "title": "08/10/2018 独角兽",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/36/cid/1/",
+   "title": "24/09/2018 最具投资价值",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2018-09-24",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/37/cid/1/",
+   "title": "26/06/2018 土地拍卖",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2018-06-26",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/38/cid/1/",
+   "title": "19/03/2018 C轮融资",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2018-03-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/40/cid/1/",
+   "title": "25/01/2018 2018年年会",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2018-01-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/14/cid/1/",
+   "title": "27/12/2017 浙江省科技厅副厅长来宁波容百锂电调研",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2017-12-27",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/15/cid/1/",
+   "title": "23/12/2017 宁波新材料首批次应用保险首单落地",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2017-12-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/index/id/179/cid/1",
+   "title": "下一篇： 容百科技亮相2026电池“达沃斯”：富锂锰基双轨布局推进下一代正极材料产业化",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/180/cid/1",
+   "title": "18/11/2026 容百科技旗下仙桃容百获评湖北省省级绿色工厂",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2026-11-18",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/179/cid/1",
+   "title": "13/11/2026 容百科技亮相2026电池“达沃斯”：富锂锰基双轨布局推进下一代正极材料产业化",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2026-11-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/178/cid/1",
+   "title": "21/10/2026 贵州省委书记徐麟莅临毕节容百锂电调研 赋能新能源材料产业高质量发展",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2026-10-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/177/cid/1",
+   "title": "12/10/2026 容百集团召开高层干部任命会，三位干部履新",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/176/cid/1",
+   "title": "09/10/2026 容百集团10月校园招聘线下宣讲会行程预告",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/175/cid/1",
+   "title": "05/03/2026 销量翻倍增长，纯用量产在即：容百科技磷酸锰铁锂业务驶入快车道",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/172/cid/1",
+   "title": "14/02/2026 共探知识产权保护新路径 容百科技出席动力电池领域知识产权专题论坛",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2026-02-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/171/cid/1",
+   "title": "15/01/2026 国家认可！容百科技获批“国家知识产权示范企业”创建资格",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2026-01-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/167/cid/1",
+   "title": "19/12/2025 喜报｜容百科技“电芯循环性能预测应用”荣获“2025人工智能典型案例”奖",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-12-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/170/cid/1",
+   "title": "19/12/2025 容百科技高工钠电年会发布战略展望：推动钠电产业化提速，布局多场景千亿市场",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-12-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/169/cid/1",
+   "title": "17/12/2025 战略落子，聚力共赢！容百科技4.82亿元控股贵州新仁，提速磷酸铁锂规模化布局",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-12-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/166/cid/1",
+   "title": "11/12/2025 喜报｜容百科技荣登“2025年度Wind中国上市公司ESG最佳实践100强”榜单",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/165/cid/1",
+   "title": "01/12/2025 共绘产业新蓝图 | 容百科技董事长兼总裁白厚善受邀出席国家工信部座谈会并建言产业高质量发展",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/163/cid/1",
+   "title": "21/11/2025 白厚善董事长出席第十五届高工锂电年会并发表主题演讲",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-11-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/161/cid/1",
+   "title": "20/11/2025 容百科技白厚善产业思想深度解读: 迎接",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-11-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/157/cid/1",
+   "title": "17/11/2025 容百科技获宁德时代钠电正极材料长期订单 锁定第一供应商地位",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-11-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/156/cid/1",
+   "title": "13/11/2025 容百集团研发体系总裁李琮熙出席第12届电池“达沃斯”并发表主题演讲",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-11-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/155/cid/1",
+   "title": "07/11/2025 容百科技中高镍产品换代升级，迈入大规模放量关键期",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/153/cid/1",
+   "title": "13/10/2025 中国证券报：容百科技海外稀缺产能与全新技术共筑全球竞争力",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-10-13",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/152/cid/1",
+   "title": "26/09/2025 喜报 | 容百科技子公司凤谷节能获韩国发明专利 窑炉技术取得国际突破",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-09-26",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/151/cid/1",
+   "title": "05/09/2025 喜报 | 容百科技荣登2025中国电子信息竞争力百强榜",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/149/cid/1",
+   "title": "30/07/2025 喜报！容百科技旗下湖北公司荣获两项省级重要荣誉",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-07-30",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/148/cid/1",
+   "title": "17/07/2025 容百集团副董事长刘相烈出席松下堪萨斯州电池工厂开工仪式",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-07-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/147/cid/1",
+   "title": "15/07/2025 喜报！容百科技子公司湖北容百荣膺“湖北省优秀质量管理实践标杆”称号",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-07-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/145/cid/1",
+   "title": "04/07/2025 容百集团仙桃基地6000吨钠电聚阴离子正极项目开工，加速钠电产业化进程",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/144/cid/1",
+   "title": "11/06/2025 喜报！容百集团董事长白厚善先生当选第三届沔商总会会长",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/143/cid/1",
+   "title": "05/06/2025 韩国忠州基地向全球出货超高镍前驱体 容百科技全球化再提速",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/142/cid/1",
+   "title": "03/06/2025 喜报！容百科技跻身“最具成长力企业十五强”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/141/cid/1",
+   "title": "23/05/2025 喜报！容百科技旗下子公司仙桃容百荣获“湖北省专精特新中小企业”称号",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-05-23",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/139/cid/1",
+   "title": "19/05/2025 容百科技亮相CIBF2025，系列“明星”产品引热议",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-05-19",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/138/cid/1",
+   "title": "14/05/2025 容百科技携手中南大学共筑新能源生态合作 创新引领产学研协同发展",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-05-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/137/cid/1",
+   "title": "03/04/2025 容百集团研发体系总裁李琮熙出席中国电动汽车百人会论坛（2025）并发表主题演讲",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/60/cid/1",
+   "title": "18/03/2025 容百集团追加投资12亿元深化仙桃布局 携手家乡打造全球新能源材料创新高地",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-03-18",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/62/cid/1",
+   "title": "11/03/2025 致敬“她力量”！容百科技六大基地同庆“三八”妇女节",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/56/cid/1",
+   "title": "21/02/2025 再创里程碑！容百科技聚阴离子产品一季度斩获头部战略客户数百吨级订单并迅速启动量产交付",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-02-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/55/cid/1",
+   "title": "14/02/2025 容百科技子公司湖北容百、贵州容百荣获“2024年国家级绿色工厂”等多项荣誉",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-02-14",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/61/cid/1",
+   "title": "22/01/2025 优势变胜势·携手向远方|容百集团2025新春年会圆满举办",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-01-22",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/53/cid/1",
+   "title": "20/01/2025 容百科技获下游客户2025年三千吨钠电正极材料订单",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2025-01-20",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/63/cid/1",
+   "title": "22/11/2024 容百科技白厚善：全球化战略是企业发展的必由之路",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2024-11-22",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/64/cid/1",
+   "title": "15/11/2024 容百科技董事长助理周佳祥出席电池“达沃斯”论坛并发表开幕致辞",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2024-11-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/65/cid/1",
+   "title": "06/11/2024 国家级荣誉！容百科技副董事长刘相烈荣获韩国产业通商资源部“长官奖”",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/66/cid/1",
+   "title": "17/09/2024 双喜报|首次荣登百强榜！",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": "2024-09-17",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.ronbaymat.com/index.php/News/newsdotPhone/id/67/cid/1",
+   "title": "03/06/2024 喜报|容百科技获2024年“产业突出贡献企业二十强”殊荣",
+   "source": "https://www.ronbaymat.com/index.php/News/index/cid/1",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.smm.co.jp/news/release/2026/12/002240.html": {
    "title": "2026.12.22 事業・製品 タガニートHPALニッケル社の株式を取得",
@@ -116,8 +116,8 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-26",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "「PRIDE指標」最高位のゴールドに3年連続認定",
    "published": null,
@@ -133,8 +133,8 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-24",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "豪州カルグーリー・ニッケル・プロジェクト グーンガリー・ハブの開発計画が進展",
    "published": null,
@@ -155,8 +155,8 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-24",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "自己株式の取得状況および取得終了に関するお知らせ",
    "published": null,
@@ -172,24 +172,51 @@
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-10",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "2026年度（2027年3月期）第2四半期決算短信",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c385e5620afc5dbd7322850da08ede1085c462fd288284d31683c9cdc76dc4da",
+   "last_success": "2027-01-02"
   },
   "https://www.smm.co.jp/news/release/2026/11/002211.html": {
    "title": "2026.11.10 株主・投資家 自己株式取得に係る事項等の決定および自己株式の保有方針の決定に関するお知らせ",
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-10",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "自己株式取得に係る事項等の決定および自己株式の保有方針の決定に関するお知らせ",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "bee0ed88b975ca87c8af89b52b844fbb76d6c5835f96f4b536944e684f97b975",
+   "last_success": "2027-01-02"
   },
   "https://www.smm.co.jp/news/release/2026/11/002210.html": {
    "title": "2026.11.10 株主・投資家 減損損失の計上に関するお知らせ",
    "source": "https://www.smm.co.jp/news/",
    "date": "2026-11-10",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "減損損失の計上に関するお知らせ",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0303ea414e3e824f6444c9ef6b90fd64b568c004cf7b7db16ae4c4947bccdc4e",
+   "last_success": "2027-01-02"
   },
   "https://www.smm.co.jp/news/release/uploaded_files/261028_CGR.pdf": {
    "title": "2026.10.29 株主・投資家 コーポレートガバナンス報告書を更新しました",
@@ -244,6 +271,30 @@
    "source": "https://www.smm.co.jp/news/release/2026/11/002220.html",
    "date": null,
    "first": "2027-01-01",
+   "check": "pending",
+   "event": "known"
+  },
+  "https://www.smm.co.jp/news/release/uploaded_files/20261110_1_PressRelease_JP.pdf": {
+   "title": "2026年度（2027年3月期）第2四半期決算短信",
+   "source": "https://www.smm.co.jp/news/release/2026/11/002212.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.smm.co.jp/news/release/uploaded_files/20261110_2_PressRelease_JP.pdf": {
+   "title": "自己株式取得に係る事項等の決定および自己株式の保有方針の決定に関するお知らせ",
+   "source": "https://www.smm.co.jp/news/release/2026/11/002211.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.smm.co.jp/news/release/uploaded_files/20261110_3_PressRelease_JP.pdf": {
+   "title": "減損損失の計上に関するお知らせ",
+   "source": "https://www.smm.co.jp/news/release/2026/11/002210.html",
+   "date": null,
+   "first": "2027-01-02",
    "check": "pending",
    "event": "attachment"
   }

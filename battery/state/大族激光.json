@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.hanslaser.com/news-status.html": {
    "title": "新闻中心",
@@ -9,8 +9,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "集团动态 - 大族激光 - 激光打标机|切割机|焊接机|激光器 - 智能制造装备整体解决方案",
    "published": "2026-10-29",
    "route": "unconfirmed",
@@ -23,7 +23,7 @@
    ],
    "topic": false,
    "digest": "dffc8d289dacbb32c857a1ab6f3683726f68bb9c718978f5f9a270c14aa1b532",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.hanslaser.com/news-focus.html": {
    "title": "分子公司动态",
@@ -120,8 +120,8 @@
    "source": "https://www.hanslaser.com/",
    "date": "2026-10-16",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "三十而“砺”，光启新程丨大族激光2026中国国际工业博览会参展回顾",
    "published": "2026-10-16",
@@ -144,8 +144,8 @@
    "source": "https://www.hanslaser.com/",
    "date": "2026-10-21",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "深耕绿色制造 践行低碳发展丨大族激光获评“市级绿色工厂”",
    "published": "2026-10-21",
@@ -166,8 +166,8 @@
    "source": "https://www.hanslaser.com/",
    "date": "2026-09-10",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "破界・新生，领创版500W一体化光纤绿光激光器全球首发",
    "published": "2026-09-10",
@@ -189,16 +189,44 @@
    "source": "https://www.hanslaser.com/",
    "date": "2026-07-31",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "定义“最具影响力”丨大族激光荣膺维科杯 · OFweek 2026激光行业年度",
+   "published": "2026-07-31",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "77.3%",
+    "100%",
+    "130%",
+    "112%"
+   ],
+   "topic": false,
+   "digest": "8c09d94b295b562bf68a56003c174fe100c99005b16b4dba0b05e5503df3df94",
+   "last_success": "2027-01-02"
   },
   "https://www.hanslaser.com/news-status/399.html": {
    "title": "2026-07-16 权威认可丨大族激光ESG治理双突破：评级跃升与责任",
    "source": "https://www.hanslaser.com/",
    "date": "2026-07-16",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "权威认可丨大族激光ESG治理双突破：评级跃升与责任",
+   "published": "2026-07-16",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "77.3%",
+    "100%",
+    "130%",
+    "112%"
+   ],
+   "topic": false,
+   "digest": "ec3e6b963306dd15eb22b32e13a17cf05b6ec84c124d91a742754011a0a1d3a6",
+   "last_success": "2027-01-02"
   }
  }
 }

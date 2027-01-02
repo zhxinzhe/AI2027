@@ -1,0 +1,30 @@
+{
+ "name": "天齐锂业",
+ "group": "材料",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=002466",
+   "issuer_not_verified"
+  ],
+  [
+   "https://www.tianqilithium.com/",
+   "robots_policy"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.cninfo.com.cn/new/snapshot/companyDetailCn?code=002466",
+  "https://www.tianqilithium.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}
