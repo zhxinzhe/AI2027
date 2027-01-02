@@ -60,7 +60,7 @@
    "name": "QuantumScape",
    "group": "US",
    "priority": "US",
-   "topic_pages": 11,
+   "topic_pages": 12,
    "sections": 2,
    "candidates": 31,
    "parsed": 12,
@@ -90,7 +90,7 @@
    "name": "比亚迪",
    "group": "国内电池",
    "priority": "focus",
-   "topic_pages": 0,
+   "topic_pages": 1,
    "sections": 6,
    "candidates": 19,
    "parsed": 8,
@@ -270,7 +270,7 @@
    "name": "广汽",
    "group": "整车",
    "priority": "focus",
-   "topic_pages": 4,
+   "topic_pages": 3,
    "sections": 5,
    "candidates": 24,
    "parsed": 8,
@@ -347,7 +347,7 @@
    "name": "BMW",
    "group": "整车",
    "priority": "focus",
-   "topic_pages": 2,
+   "topic_pages": 1,
    "sections": 4,
    "candidates": 92,
    "parsed": 8,
@@ -558,7 +558,7 @@
    "name": "国轩高科",
    "group": "国内电池",
    "priority": "standard",
-   "topic_pages": 3,
+   "topic_pages": 2,
    "sections": 2,
    "candidates": 14,
    "parsed": 3,
@@ -592,7 +592,7 @@
    "name": "蜂巢能源",
    "group": "国内电池",
    "priority": "standard",
-   "topic_pages": 1,
+   "topic_pages": 2,
    "sections": 2,
    "candidates": 4,
    "parsed": 3,
@@ -648,8 +648,8 @@
    "parsed": 1,
    "issues": [],
    "checks": {
-    "oversize": 2,
     "parsed": 1,
+    "oversize": 2,
     "pending": 18
    },
    "day": "2027-01-02",
@@ -660,15 +660,14 @@
    "name": "力神",
    "group": "国内电池",
    "priority": "standard",
-   "topic_pages": 0,
+   "topic_pages": 1,
    "sections": 1,
    "candidates": 11,
-   "parsed": 2,
+   "parsed": 3,
    "issues": [],
    "checks": {
-    "parsed": 2,
-    "external_link": 1,
-    "pending": 9
+    "parsed": 3,
+    "pending": 8
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -737,8 +736,8 @@
     ]
    ],
    "checks": {
-    "parsed": 2,
     "HTTP_404": 1,
+    "parsed": 2,
     "pending": 1
    },
    "day": "2027-01-02",
@@ -749,7 +748,7 @@
    "name": "SK_On",
    "group": "海外及其他电池",
    "priority": "standard",
-   "topic_pages": 1,
+   "topic_pages": 2,
    "sections": 2,
    "candidates": 18,
    "parsed": 3,
@@ -793,7 +792,7 @@
    "name": "Murata",
    "group": "海外及其他电池",
    "priority": "standard",
-   "topic_pages": 1,
+   "topic_pages": 0,
    "sections": 2,
    "candidates": 42,
    "parsed": 3,
@@ -867,7 +866,7 @@
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 53
+    "pending": 75
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -877,14 +876,14 @@
    "name": "上汽",
    "group": "整车",
    "priority": "standard",
-   "topic_pages": 0,
+   "topic_pages": 1,
    "sections": 2,
    "candidates": 19,
    "parsed": 3,
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 16
+    "pending": 17
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -911,7 +910,7 @@
    "name": "Nissan",
    "group": "整车",
    "priority": "standard",
-   "topic_pages": 3,
+   "topic_pages": 2,
    "sections": 2,
    "candidates": 26,
    "parsed": 3,
@@ -934,8 +933,8 @@
    "parsed": 2,
    "issues": [],
    "checks": {
-    "oversize": 1,
     "parsed": 2,
+    "oversize": 1,
     "pending": 6
    },
    "day": "2027-01-02",
@@ -1049,7 +1048,7 @@
    "name": "三井金属",
    "group": "材料",
    "priority": "standard",
-   "topic_pages": 0,
+   "topic_pages": 3,
    "sections": 1,
    "candidates": 9,
    "parsed": 3,
@@ -1082,7 +1081,7 @@
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 19
+    "pending": 18
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -1128,15 +1127,16 @@
    "topic_pages": 0,
    "sections": 2,
    "candidates": 22,
-   "parsed": 0,
+   "parsed": 2,
    "issues": [],
    "checks": {
-    "short_body": 3,
+    "parsed": 2,
+    "short_body": 1,
     "pending": 19
    },
    "day": "2027-01-02",
-   "gap": 2,
-   "last": "2027-01-01"
+   "gap": 0,
+   "last": "2027-01-02"
   },
   {
    "name": "杉杉股份",
@@ -1301,11 +1301,12 @@
    "topic_pages": 0,
    "sections": 2,
    "candidates": 11,
-   "parsed": 3,
+   "parsed": 2,
    "issues": [],
    "checks": {
-    "parsed": 3,
-    "pending": 9
+    "short_body": 1,
+    "parsed": 2,
+    "pending": 8
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -1499,7 +1500,7 @@
    "name": "Quintus_Technologies",
    "group": "设备",
    "priority": "standard",
-   "topic_pages": 2,
+   "topic_pages": 1,
    "sections": 1,
    "candidates": 15,
    "parsed": 3,
@@ -1542,7 +1543,7 @@
    "name": "Dürr",
    "group": "设备",
    "priority": "standard",
-   "topic_pages": 0,
+   "topic_pages": 2,
    "sections": 3,
    "candidates": 28,
    "parsed": 3,
@@ -1566,7 +1567,7 @@
    "issues": [],
    "checks": {
     "parsed": 3,
-    "pending": 18
+    "pending": 19
    },
    "day": "2027-01-02",
    "gap": 0,
@@ -1596,6 +1597,20 @@
    [
     "广汽",
     "https://www.gac.com.cn/en/news/article/it-s-ur-time--boundless-versatility--the-ideal-ride-for-the-slash-lifestyle-394"
+   ]
+  ],
+  [
+   [
+    "三井金属",
+    "https://www.mitsui-kinzoku.com/news_a/?dispmid=1073&itemid=2028"
+   ],
+   [
+    "三井金属",
+    "https://www.mitsui-kinzoku.com/news_a/?dispmid=1073&itemid=2027"
+   ],
+   [
+    "三井金属",
+    "https://www.mitsui-kinzoku.com/news_a/?dispmid=1073&itemid=2026"
    ]
   ]
  ]

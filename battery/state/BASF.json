@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "BASF makes strong progress on its Winning Ways strategy",
    "published": null
@@ -20,7 +20,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "BASF receives funding approval for the construction of an electric boiler at its Ludwigshafen site",
    "published": null
@@ -31,7 +31,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "BASF expands Intermediates portfolio with launch of n-pentyl chloroformate",
    "published": null
@@ -42,8 +42,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "short_body",
+   "attempt": "2027-01-02",
    "heading": "BASF starts up new plant for Cavipor clay foam at its Ludwigshafen site",
    "published": null
   },
@@ -53,8 +53,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "short_body",
+   "attempt": "2027-01-02",
    "heading": "Cellasto ® boosts production capacity in India amid growing market demand",
    "published": null
   },
@@ -64,8 +64,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "short_body",
+   "attempt": "2027-01-02",
    "heading": "BASF once again achieves Leadership status in CDP reporting",
    "published": null
   },

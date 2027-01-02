@@ -46,7 +46,7 @@
    "date": "2022-08-16",
    "first": "2027-01-01",
    "event": "known",
-   "check": "HTTP_404",
+   "check": "pending",
    "attempt": "2027-01-02"
   },
   "https://www.samsungsdi.com/ir/sdi_now/news_view.html": {
@@ -55,8 +55,8 @@
    "date": "2022-08-16",
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01"
+   "check": "HTTP_404",
+   "attempt": "2027-01-02"
   }
  }
 }

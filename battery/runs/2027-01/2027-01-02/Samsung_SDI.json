@@ -13,8 +13,8 @@
   ]
  ],
  "checks": {
-  "parsed": 2,
   "HTTP_404": 1,
+  "parsed": 2,
   "pending": 1
  },
  "day": "2027-01-02",
@@ -31,6 +31,16 @@
  ],
  "external": [],
  "items": [
+  {
+   "url": "https://www.samsungsdi.com/ir/sdi_now/news_view.html",
+   "title": "SAMSUNG SDI establishes R&D centers in Europe 2022.08.16",
+   "source": "https://www.samsungsdi.com/ir/financial/index.html",
+   "date": "2022-08-16",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "HTTP_404",
+   "attempt": "2027-01-02"
+  },
   {
    "url": "https://www.samsungsdi.com/esg/governance/articles-of-incorporation.html",
    "title": "Articles of Incorporation",
@@ -77,18 +87,8 @@
    "date": "2022-08-16",
    "first": "2027-01-01",
    "event": "known",
-   "check": "HTTP_404",
-   "attempt": "2027-01-02"
-  },
-  {
-   "url": "https://www.samsungsdi.com/ir/sdi_now/news_view.html",
-   "title": "SAMSUNG SDI establishes R&D centers in Europe 2022.08.16",
-   "source": "https://www.samsungsdi.com/ir/financial/index.html",
-   "date": "2022-08-16",
-   "first": "2027-01-01",
-   "event": "known",
    "check": "pending",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   }
  ]
 }

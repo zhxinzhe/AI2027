@@ -25,75 +25,22 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.reptbattero.com/news/page/13/",
-   "title": "13",
-   "source": "https://www.reptbattero.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "News",
-   "published": "2025-02-09",
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "6d65e95818aa62c3c51d4b6d7072fc93d1006e26f0c2bac5a6e44bca49109aea",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.reptbattero.com/news/page/14/",
-   "title": "14",
-   "source": "https://www.reptbattero.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "News",
-   "published": "2024-11-01",
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "564Ah"
-   ],
-   "topic": false,
-   "digest": "9dfbffa6ef8467832e55820668fa3c1ab652b1d3e2a3f25c7c4e1b3895c95cea",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.reptbattero.com/news/page/15/",
-   "title": "15",
-   "source": "https://www.reptbattero.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "News",
-   "published": "2024-08-23",
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "40MWh",
-    "587Ah",
-    "625Ah",
-    "1400 MWh",
-    "200 MWh"
-   ],
-   "topic": false,
-   "digest": "78d667ff09dbf3da9dc20016f6c01480923c1d7b636f60b30d66b9b58976ae64",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.reptbattero.com/news/page/16/",
    "title": "16",
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": "2024-03-06",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "1b1f1998f0a9d60b68002d482728bdf9fce1242c58ad08579f164d6fc3936d12",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.reptbattero.com/news/rept-battero-selected-as-bess-supplier-to-lebanons-presidential-palace/",
@@ -101,9 +48,9 @@
    "source": "https://www.reptbattero.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "event": "changed",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "REPT BATTERO Selected as BESS Supplier to Lebanon’s Presidential Palace",
    "published": "2026-12-30",
    "route": "unconfirmed",
@@ -116,8 +63,8 @@
     "1 GWh"
    ],
    "topic": false,
-   "digest": "e8fc378b3c35f8263ec91f67baa28682d94004c3e451fdb1b93dd4cf504f641f",
-   "last_success": "2027-01-01"
+   "digest": "ef83f6466fb27d1bf8b1d7117e59f8bca497f7a5c063b29dc6abecf1e82422ce",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.reptbattero.com/news/rept-battero-ships-33-44-mwh-of-energy-storage-containers-to-support-polands-renewable-integration-and-grid-flexibility/",
@@ -125,9 +72,9 @@
    "source": "https://www.reptbattero.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "event": "changed",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "REPT BATTERO Ships 33.44 MWh of Energy Storage Containers to Support Poland’s Renewable Integration and Grid Flexibility",
    "published": "2026-12-26",
    "route": "unconfirmed",
@@ -139,8 +86,8 @@
     "1 GWh"
    ],
    "topic": false,
-   "digest": "0da086181e419557960de167fb99163ce530da59ca13b276349215121d2c6172",
-   "last_success": "2027-01-01"
+   "digest": "24e66c0ebcbbe76774e3581bcba119492f479e42e8bc0ddaf618941bc05ea286",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.reptbattero.com/news/first-ess-shipment-to-australia-rept-battero-and-south-koreas-hyosung-heavy-industries-enter-delivery-phase/",
@@ -298,6 +245,68 @@
    "topic": false,
    "digest": "7f87623b5508483900250747dada05496b83f5f601b8364898448214d75fa585",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.reptbattero.com/news/page/13/",
+   "title": "13",
+   "source": "https://www.reptbattero.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": "2025-02-09",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6d65e95818aa62c3c51d4b6d7072fc93d1006e26f0c2bac5a6e44bca49109aea",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.reptbattero.com/news/page/14/",
+   "title": "14",
+   "source": "https://www.reptbattero.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": "2024-11-01",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "564Ah"
+   ],
+   "topic": false,
+   "digest": "9dfbffa6ef8467832e55820668fa3c1ab652b1d3e2a3f25c7c4e1b3895c95cea",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.reptbattero.com/news/page/15/",
+   "title": "15",
+   "source": "https://www.reptbattero.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": "2024-08-23",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "40MWh",
+    "587Ah",
+    "625Ah",
+    "1400 MWh",
+    "200 MWh"
+   ],
+   "topic": false,
+   "digest": "78d667ff09dbf3da9dc20016f6c01480923c1d7b636f60b30d66b9b58976ae64",
+   "last_success": "2027-01-02"
   }
  ]
 }

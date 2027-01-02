@@ -146,8 +146,8 @@
    "source": "https://www.umicore.com/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Umicore updates sustainability goals and sets SBTi-validated net-zero target | Umicore",
    "published": "2026-12-16",
@@ -172,8 +172,8 @@
    "source": "https://www.umicore.com/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Tungsten: Built to take the heat\n        | Umicore",
    "published": "2026-12-16",
@@ -192,16 +192,34 @@
    "source": "https://www.umicore.com/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Umicore to invest €450 million for growth; intends to strengthen operating model and reiterates FY 2026 guidance | Umicore",
+   "published": "2026-12-16",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "7b12ea6f12a1d95007a58829a1569b2cae6463a74a37e5fee685e9dfae80376c",
+   "last_success": "2027-01-02"
   },
   "https://www.umicore.com/en/media/newsroom/from-molecules-to-manufacturing-the-lasting-impact-of-nobel-prize-winning-chemistry/": {
    "title": "From molecules to manufacturing: the lasting impact of Nobel Prize-winning chemistry",
    "source": "https://www.umicore.com/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "From molecules to manufacturing: the lasting impact of Nobel Prize-winning chemistry | Umicore",
+   "published": "2026-12-16",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2ecd74a7885985aef6e069d2cfe113a9820b1d93bdf378caee09e1e5b0248dd9",
+   "last_success": "2027-01-02"
   },
   "https://www.umicore.com/en/media/newsroom/umicore-hoboken-inaugurates-zilverbos-green-zone/": {
    "title": "Umicore Hoboken inaugurates “Zilverbos” green zone and connecting road",
@@ -369,7 +387,7 @@
    "date": null,
    "first": "2027-01-02",
    "check": "pending",
-   "event": "attachment"
+   "event": "known"
   }
  }
 }

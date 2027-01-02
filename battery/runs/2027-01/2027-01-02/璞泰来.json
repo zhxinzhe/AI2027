@@ -39,7 +39,7 @@
    "models": [],
    "values": [],
    "topic": true,
-   "digest": "2badf548b30f55e6bea3f485bd1497fd1cf312d2cdb988034f94363756987317",
+   "digest": "ded685291d17ef62a55af12f29acb23d54fedb13256485d3c8ad576fa9e6d937",
    "last_success": "2027-01-02"
   },
   {
@@ -57,14 +57,14 @@
    "models": [],
    "values": [],
    "topic": true,
-   "digest": "7a6ed98f759bc8a7b7bb211a1c3f90c458d4f2c5ff6f96dee71dcdcade6c7754",
+   "digest": "11ba9198d4027a23d98f0157bf4d069e819471cf6179806543f0c610b2a139cf",
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://www.putailai.com/news/data_81.html",
-   "title": "2023-10-25 璞泰来与宁德时代签订战略合作协议 为充分发挥业务的协同效应，实现资源共享、优势互补，就复合铜箔集流体 在新能源锂离子电池领域的应用，公司于 2023 年 10 月 9 日与宁德时代签订《战 略合作协议》，双方同意就复合铜箔集流体业务建立长期合作机制，共同开拓新能源海内外市场。 了解更多",
+   "url": "https://www.putailai.com/news/data_79.html",
+   "title": "2023-10-09 江西紫宸“绿色工厂”顺利过审 2023年9月13日，江西省工业和信息化厅印发《关于江西省2023年度省级绿色制造名单的公示》，公布了2023年度省级绿色工厂名单。江西紫宸科技有限公司顺利通过“绿色工厂”评定，标志着公司在绿色制造关键技术和应用领域取得了阶段性进展，成为璞泰来集团首个省级“绿色工厂”。 了解更多",
    "source": "https://www.putailai.com/",
-   "date": "2023-10-25",
+   "date": "2023-10-09",
    "first": "2027-01-01",
    "event": "backfill",
    "check": "parsed",
@@ -75,17 +75,8 @@
    "models": [],
    "values": [],
    "topic": false,
-   "digest": "1a25552f193891547a00ded6599f261fecfc9a70a0ff715f36e5761e00b23f88",
+   "digest": "1ca05770d31043751a3c835b46d051c4f68d900aff1e40a3020323d837b683be",
    "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.putailai.com/news/data_79.html",
-   "title": "2023-10-09 江西紫宸“绿色工厂”顺利过审 2023年9月13日，江西省工业和信息化厅印发《关于江西省2023年度省级绿色制造名单的公示》，公布了2023年度省级绿色工厂名单。江西紫宸科技有限公司顺利通过“绿色工厂”评定，标志着公司在绿色制造关键技术和应用领域取得了阶段性进展，成为璞泰来集团首个省级“绿色工厂”。 了解更多",
-   "source": "https://www.putailai.com/",
-   "date": "2023-10-09",
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
   },
   {
    "url": "https://www.putailai.com/news/data_80.html",
@@ -500,6 +491,24 @@
    "topic": false,
    "digest": "f018df98df1a914ae6ea5949c28600fe71cfc90732d06192d606c169e2940d4d",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.putailai.com/news/data_81.html",
+   "title": "2023-10-25 璞泰来与宁德时代签订战略合作协议 为充分发挥业务的协同效应，实现资源共享、优势互补，就复合铜箔集流体 在新能源锂离子电池领域的应用，公司于 2023 年 10 月 9 日与宁德时代签订《战 略合作协议》，双方同意就复合铜箔集流体业务建立长期合作机制，共同开拓新能源海内外市场。 了解更多",
+   "source": "https://www.putailai.com/",
+   "date": "2023-10-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "新闻动态",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "1a25552f193891547a00ded6599f261fecfc9a70a0ff715f36e5761e00b23f88",
+   "last_success": "2027-01-02"
   }
  ]
 }

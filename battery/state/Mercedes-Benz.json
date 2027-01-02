@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Results and Annual Report 2025.",
    "published": "2026-02-12",
@@ -41,7 +41,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Our best wishes for a healthy, prosperous New Year.",
    "published": null,
@@ -58,8 +58,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Future package for German sites.",
    "published": "2026-12-05",
    "route": "unconfirmed",
@@ -67,7 +67,7 @@
    "values": [],
    "topic": false,
    "digest": "d9b3e997a0c7b1a6694eb32433e6b1902dc090d201f9a62e6ae43ae4c26fa069",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://group.mercedes-benz.com/investoren/berichte-news/geschaeftsberichte/2025/": {
    "title": "Geschäftsberichte",
@@ -75,8 +75,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Ergebnisse und Geschäftsbericht 2025.",
    "published": "2026-02-12",
    "route": "unconfirmed",
@@ -98,16 +98,16 @@
    ],
    "topic": false,
    "digest": "4db36d0562f15931df05482f6d735c1faf8e9df4006d7e500af2197bbee926dc",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://group.mercedes-benz.com/documents/investors/reports/annual-report/mercedes-benz/mercedes-benz-annual-report-2025-incl-combined-management-report-mbg-ag.pdf": {
    "title": "Mercedes-Benz Group Annual Report 2025 incl. combined management report MBG AG PDF (12.38 MB)",
    "source": "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2025/",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
+   "check": "oversize",
    "event": "known",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://group.mercedes-benz.com/documents/investors/reports/annual-report/mercedes-benz/mercedes-benz-group-ag-annual-financial-statements-entity-ag-2025.pdf": {
    "title": "Annual Financial Statements (Entity) Mercedes-Benz Group AG 2025 PDF (5.42 MB)",
@@ -195,7 +195,7 @@
    "source": "https://group.mercedes-benz.com/investors/reports-news/annual-reports/2025/",
    "date": null,
    "first": "2027-01-01",
-   "check": "oversize",
+   "check": "pending",
    "event": "known",
    "attempt": "2027-01-02"
   },

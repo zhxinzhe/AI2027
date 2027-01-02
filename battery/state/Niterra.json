@@ -183,8 +183,8 @@
    "source": "https://www.niterragroup.com/english/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "News",
    "published": null,
@@ -202,8 +202,8 @@
    "source": "https://www.niterragroup.com/english/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "News",
    "published": null,
@@ -219,8 +219,8 @@
    "source": "https://www.niterragroup.com/english/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "News",
    "published": null,
@@ -236,24 +236,51 @@
    "source": "https://www.niterragroup.com/english/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "d87149afed6fb29a4a4de87ac32a758395f6caa0ea01eaf905ea280d49f8f2ba",
+   "last_success": "2027-01-02"
   },
   "https://www.niterragroup.com/english/news/2017.html": {
    "title": "2017",
    "source": "https://www.niterragroup.com/english/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "d51c0db94c97298142a7e53fd62eda554b53a68f0ee66f2b0dac532a83520000",
+   "last_success": "2027-01-02"
   },
   "https://www.niterragroup.com/english/news/2016.html": {
    "title": "2016",
    "source": "https://www.niterragroup.com/english/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "00135e519ce761b10f459bac6bfdd879ea659747b1ab82a196927be8ec4ac951",
+   "last_success": "2027-01-02"
   },
   "https://www.niterragroup.com/english/news/2015.html": {
    "title": "2015",
@@ -2490,6 +2517,326 @@
   "https://www.niterragroup.com/news/upload/b068ac3868f40ee5ca9179ffa3876a67.pdf": {
    "title": "2019年02月25日 企業情報 Notice Concerning the Inauguration of Exective officer at overseas subsidiary 28.1KB",
    "source": "https://www.niterragroup.com/english/news/2019.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/140120181204445091.pdf": {
+   "title": "2018年12月25日 IR コーポレート・ガバナンスに関する報告書 2018/12/25 130.4KB",
+   "source": "https://www.niterragroup.com/english/news/2018.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/ir/events/upload/118_ketsugi_1.pdf": {
+   "title": "2018年06月26日 IR 第118回 定時株主総会決議ご通知をIRイベントに掲載しました。",
+   "source": "https://www.niterragroup.com/english/news/2018.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/ir/events/upload/118_ketsugi_e_1.pdf": {
+   "title": "2018年06月26日 IR Notice of Resolution of The 118th Ordinary General Meeting of Shareholders",
+   "source": "https://www.niterragroup.com/english/news/2018.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/ir/events/upload/117_ketsugi.pdf": {
+   "title": "2017年06月29日 IR 第117回 定時株主総会決議ご通知をIRイベントに掲載しました。",
+   "source": "https://www.niterragroup.com/english/news/2017.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/ir/events/upload/117_shoshu.pdf": {
+   "title": "2017年06月01日 IR 第117回 定時株主総会招集ご通知をIRイベントに掲載しました。",
+   "source": "https://www.niterragroup.com/english/news/2017.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/201612_Financial Report.pdf": {
+   "title": "2017年01月30日 IR Quarterly Consolidated Financial Statements in accordance with Japanese GAAP for the nine months ended December 31, 2016 81.8KB",
+   "source": "https://www.niterragroup.com/english/news/2017.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/c948b47db946cae82d4a412107d45eb1.pdf": {
+   "title": "November 14, 2016 Corporate Information: Niterra Co., Ltd. holds 80th anniversary ceremony. 368.3KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/NGK SPARK PLUG Celebrates its 80th Foundation Anniversary.pdf": {
+   "title": "2016年11月14日 企業情報 NGK SPARK PLUG Celebrates its 80th Foundation Anniversary 253.3KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160615.pdf": {
+   "title": "June 15, 2016 - Company Information: Our company advertisement, \"What's wrong with being unique?\", won a category award at the 7th Chunichi Shimbun Advertising Awards. 244.2KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160509a.pdf": {
+   "title": "2016年05月09日 IR セラミックICパッケージ事業の「構造改革」に関するお知らせ 249.5KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160509b.pdf": {
+   "title": "2016年05月09日 IR 定款の一部変更に関するお知らせ 105.3KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160509_e.pdf": {
+   "title": "2016年05月09日 IR Announcement about the structural reform of ceramic IC package business 193.4KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160420_e.pdf": {
+   "title": "2016年04月20日 企業情報 Notice of Capital and Business Alliance with Japan Medical Dynamic Marketing Inc. and Acquisition of Stock Shares (Equity Method Affiliate) 232.8KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/medium-term_management_plan_e.pdf": {
+   "title": "2016年04月12日 企業情報 MID-TERM MANAGEMENT PLAN for \"REAL VALUE\" 2,724.4KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160404.pdf": {
+   "title": "April 4, 2016 Topics TV commercial \"What's wrong with being unique?\" will begin airing on Nippon Television Network's nationwide program \"NEWS ZERO\" from April 5th. 188.7KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160401.pdf": {
+   "title": "April 1, 2016 Topics: 2016 New Employee Welcome Ceremony - President's Message 261.5KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160330.pdf": {
+   "title": "Announcement of participation in the \"1st High-Performance Ceramics Exhibition\" event on March 30, 2016. 302.1KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/event/upload/20160330.pdf": {
+   "title": "Announcement of participation in the \"1st High-Performance Ceramics Exhibition\" event on March 30, 2016. 302.1KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160317.pdf": {
+   "title": "Announcement of our participation in the \"43rd Tokyo Motorcycle Show\" event on March 17, 2016. 319.8KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160315.pdf": {
+   "title": "Announcement of our participation in the \"14th International Auto Aftermarket EXPO 2016\" event , held on March 15, 2016. 280.5KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160314.pdf": {
+   "title": "March 14, 2016 product Sales of hydrogen leak detection sensors for fuel cell vehicles (FCVs) have begun. 312.1KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160314_e.pdf": {
+   "title": "2016年03月14日 企業情報 Launch of Hydrogen Leak Detection Sensor for Fuel Cell Vehicles (FCV) 385.4KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160307b.pdf": {
+   "title": "On March 7, 2016, Sustainability FC Gifu (J2) held its annual \"Niterra Co., Ltd. Award\" to determine the season's MVP player. 246.3KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160307a.pdf": {
+   "title": "March 7, 2016: Sponsored the Nagoya-Aichi 2016 Marathon Festival as a Bronze Sponsor - Exhibited a corporate booth at the Marathon EXPO (Nagoya Dome) - 282.2KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160303.pdf": {
+   "title": "March 3, 2016 Topics: NGK Spark Plug Niterra Co., Ltd. launches new corporate message and advertising campaign to commemorate its 80th anniversary; Junichi Okada appointed as image character. 233.0KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160301.pdf": {
+   "title": "March 1, 2016 Company Information: Regarding the New Structure Effective April 2016 411.7KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160229b.pdf": {
+   "title": "February 29, 2016 Company information Regarding personnel changes 71.0KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160229a.pdf": {
+   "title": "2016年02月29日 IR 代表取締役の異動に関するお知らせ 126.3KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160226_e.pdf": {
+   "title": "2016年02月26日 企業情報 Announcement of the Completion of a New Factory for the Spark Plugs' Parts in Komaki 517.3KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160226.pdf": {
+   "title": "February 26, 2016 - Company Information: New factory for spark plug parts completed in Komaki City. 591.4KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160224.pdf": {
+   "title": "February 24, 2016 Company information We held a workshop for students in collaboration with Future Matrix. 215.9KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160219.pdf": {
+   "title": "February 19, 2016 Topics: Received the Encouragement Award for the \"Women's Empowerment Power-Up Award\" from the Japan Productivity Center. 254.0KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160205.pdf": {
+   "title": "Announcement of our participation in the \"Osaka Auto Messe 2016\" event, February 5, 2016. 196.0KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/201603_q3_e.pdf": {
+   "title": "2016年01月29日 IR Consolidated Quarterly Financial Statements in accordance with Japanese GAAP for the nine months ended December 31, 2015 26.6KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160129.pdf": {
+   "title": "Changes to the duties of executives responsible for corporate information, effective January 29, 2016. 73.4KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160114.pdf": {
+   "title": "January 14, 2016 Corporate Information: Announcement Regarding the \"2016 NGK Spark Plugs Suzuka 2&4 Race\" 206.1KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160107.pdf": {
+   "title": "January 7, 2016 event Announcement of our participation in \"Tokyo Auto Salon 2016\" 193.4KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160106.pdf": {
+   "title": "January 6, 2016: Announcement of our participation in the event \"NEPCON Japan 2016 - The 17th Printed Circuit Board EXPO\" 203.8KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160105b.pdf": {
+   "title": "January 5, 2016: Report on the free musical event held at the Japan Special Ceramics Niterra Co., Ltd. Hall. 301.8KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.niterragroup.com/news/upload/20160105a.pdf": {
+   "title": "January 5, 2016 Topics: New Year's Greetings for 2016 172.4KB",
+   "source": "https://www.niterragroup.com/english/news/2016.html",
    "date": null,
    "first": "2027-01-02",
    "check": "pending",

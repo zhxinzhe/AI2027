@@ -2,7 +2,7 @@
  "name": "Nissan",
  "group": "整车",
  "priority": "standard",
- "topic_pages": 3,
+ "topic_pages": 2,
  "sections": 2,
  "candidates": 26,
  "parsed": 3,
@@ -63,7 +63,7 @@
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://global.nissannews.com/en/releases/nissan-expands-electrified-lineup-in-latin-america-with-two-new-models",
+   "url": "https://global.nissannews.com/en/releases/261118-01-e",
    "title": "",
    "source": "https://global.nissannews.com/en/",
    "date": null,
@@ -71,23 +71,14 @@
    "event": "backfill",
    "check": "parsed",
    "attempt": "2027-01-02",
-   "heading": "Nissan expands electrified lineup in Latin America with two new models",
-   "published": "2026-11-30",
+   "heading": "Nissan earns its 10th consecutive Gold Award for LGBTQ+ Workplace inclusion in Japan",
+   "published": "2026-11-25",
    "route": "unconfirmed",
    "models": [],
    "values": [],
-   "topic": true,
-   "digest": "48604bae33d45bb9f398a45cdc4333476ab50fc4d1d4f66651eb65503c0ec547",
+   "topic": false,
+   "digest": "36d33a0524799db8b0b784f142cb53b6b83d2410ced8b76dad8bebdd45c2197f",
    "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://global.nissannews.com/en/releases/261118-01-e",
-   "title": "",
-   "source": "https://global.nissannews.com/en/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
   },
   {
    "url": "https://global.nissannews.com/en/releases/261117-01-e",
@@ -313,6 +304,24 @@
    "topic": false,
    "digest": "ed35ae59cb6516c302417c5021e9ddda451a022fe2dc3b7c0f2bbd7044c22a3a",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.nissannews.com/en/releases/nissan-expands-electrified-lineup-in-latin-america-with-two-new-models",
+   "title": "",
+   "source": "https://global.nissannews.com/en/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Nissan expands electrified lineup in Latin America with two new models",
+   "published": "2026-11-30",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "48604bae33d45bb9f398a45cdc4333476ab50fc4d1d4f66651eb65503c0ec547",
+   "last_success": "2027-01-02"
   }
  ]
 }

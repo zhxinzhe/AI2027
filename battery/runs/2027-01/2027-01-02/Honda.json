@@ -25,69 +25,22 @@
  "external": [],
  "items": [
   {
-   "url": "https://global.honda/en/newsroom/news/2026/c261110ceng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Honda Strengthens Commitment to Canadian Manufacturing with Investment to Expand Hybrid Production",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "451468017947320915b9995b299e913164cd7620c2243349f7cd3c521b7d4f87",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/c261110beng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Honda to Boost U.S. Hybrid Production with New $3 Billion U.S. Auto Plant and Investments in Multiple Facilities",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "99%"
-   ],
-   "topic": false,
-   "digest": "8cd45b66f00333220cd05020fcb551bd1bc3d6367a4bb2a6fb7761f76b34b289",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://global.honda/en/newsroom/news/2026/2261106eng.html",
-   "title": "",
-   "source": "https://global.honda/en/newsroom/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Honda Celebrates 50 Years of Motorcycle Production in Brazil and Announces R$ 3.3 Billion Investment",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "5291046526918487e779fcb3b3faf6224a5740574b95e5d1de74b23f78a433c7",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://global.honda/en/newsroom/news/2026/2261103eeng.html",
    "title": "",
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "＜EICMA 2026＞ Honda Unveils Its First High-End Electric-Assist Mountain Bike, the Honda RN0 in World Premiere",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6a250d04972862c1823795d5eb2c9dae368f332ad0d70927ff28003a214dd431",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://global.honda/en/newsroom/news/2026/2261103deng.html",
@@ -95,8 +48,22 @@
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "＜EICMA 2026＞ Honda Unveils Fully Redesigned CBR1000RR-R Fireblade Supersport Model in World Premiere",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "75%",
+    "20%",
+    "12%",
+    "100%"
+   ],
+   "topic": false,
+   "digest": "a975bba3eb95c4c3f70fa567b5104e3c3888269423fdf1944cba4d7dcde2bdfe",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Fcorporate",
@@ -104,8 +71,17 @@
    "source": "https://global.honda/en/newsroom/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "NewsRoom | Honda Global Corporate Website",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "4826071386fee58f84da45cea20c3a21f9ac7cc846363e5f219a270d4edc5e7d",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://global.honda/en/newsroom/search.html?ssr=group2%3Anews%3Acategory%2Fbusiness",
@@ -419,6 +395,62 @@
    "topic": false,
    "digest": "96ac67698d98189a9ba41f2cb50528b7d085a2f3f2773d644d9b72838d9df069",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261110ceng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Honda Strengthens Commitment to Canadian Manufacturing with Investment to Expand Hybrid Production",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "451468017947320915b9995b299e913164cd7620c2243349f7cd3c521b7d4f87",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/c261110beng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Honda to Boost U.S. Hybrid Production with New $3 Billion U.S. Auto Plant and Investments in Multiple Facilities",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "99%"
+   ],
+   "topic": false,
+   "digest": "8cd45b66f00333220cd05020fcb551bd1bc3d6367a4bb2a6fb7761f76b34b289",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://global.honda/en/newsroom/news/2026/2261106eng.html",
+   "title": "",
+   "source": "https://global.honda/en/newsroom/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Honda Celebrates 50 Years of Motorcycle Production in Brazil and Announces R$ 3.3 Billion Investment",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5291046526918487e779fcb3b3faf6224a5740574b95e5d1de74b23f78a433c7",
+   "last_success": "2027-01-02"
   }
  ]
 }

@@ -17,7 +17,7 @@
    "models": [],
    "values": [],
    "topic": true,
-   "digest": "2badf548b30f55e6bea3f485bd1497fd1cf312d2cdb988034f94363756987317",
+   "digest": "ded685291d17ef62a55af12f29acb23d54fedb13256485d3c8ad576fa9e6d937",
    "last_success": "2027-01-02"
   },
   "https://www.putailai.com/news/data_86.html": {
@@ -34,7 +34,7 @@
    "models": [],
    "values": [],
    "topic": true,
-   "digest": "7a6ed98f759bc8a7b7bb211a1c3f90c458d4f2c5ff6f96dee71dcdcade6c7754",
+   "digest": "11ba9198d4027a23d98f0157bf4d069e819471cf6179806543f0c610b2a139cf",
    "last_success": "2027-01-02"
   },
   "https://www.putailai.com/news/data_95.html": {
@@ -93,8 +93,8 @@
    "source": "https://www.putailai.com/",
    "date": "2023-10-25",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "新闻动态",
    "published": null,
@@ -110,8 +110,17 @@
    "source": "https://www.putailai.com/",
    "date": "2023-10-09",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "新闻动态",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "1ca05770d31043751a3c835b46d051c4f68d900aff1e40a3020323d837b683be",
+   "last_success": "2027-01-02"
   },
   "https://www.putailai.com/news/data_80.html": {
    "title": "2023-10-08 ESG评级连年提升，璞泰来获MSCI A级评级 2023年，根据国际权威指数机构摩根士丹利资本国际公司(中文简称“明晟”，英文简称“MSCI”) 最新的评级结果显示，上海璞泰来的MSCI ESG最新评级跃升至A级。公司自上市以来不断完善在环境、社会和公司治理方面的管理架构，建立从董事会、ESG工作小组到各部门和子公司的三级ESG管理架构，以2021-2023三年时间，完成了ESG评级的三级跳跃，",

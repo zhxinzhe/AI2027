@@ -1,7 +1,7 @@
 {
  "day": "2027-01-02",
- "gap": 2,
- "last": "2027-01-01",
+ "gap": 0,
+ "last": "2027-01-02",
  "seen": {
   "https://www.btrchina.com/informagainst/informagainst.html": {
    "title": "投诉举报",
@@ -60,7 +60,7 @@
    "published": null
   },
   "https://www.btrchina.com/News/info.aspx?itemid=1364": {
-   "title": "查看详细",
+   "title": "",
    "source": "https://www.btrchina.com/News/index.aspx",
    "date": null,
    "first": "2027-01-01",
@@ -71,7 +71,7 @@
    "published": null
   },
   "https://www.btrchina.com/News/info.aspx?itemid=1362": {
-   "title": "查看详细",
+   "title": "",
    "source": "https://www.btrchina.com/News/index.aspx",
    "date": null,
    "first": "2027-01-01",
@@ -82,7 +82,7 @@
    "published": null
   },
   "https://www.btrchina.com/News/info.aspx?itemid=1342": {
-   "title": "查看详细",
+   "title": "",
    "source": "https://www.btrchina.com/News/index.aspx",
    "date": null,
    "first": "2027-01-01",
@@ -93,7 +93,7 @@
    "published": null
   },
   "https://www.btrchina.com/News/info.aspx?itemid=1267": {
-   "title": "查看详细",
+   "title": "",
    "source": "https://www.btrchina.com/News/index.aspx",
    "date": null,
    "first": "2027-01-01",
@@ -104,29 +104,74 @@
    "published": null
   },
   "https://www.btrchina.com/News/info.aspx?itemid=1266": {
-   "title": "查看详细",
+   "title": "",
    "source": "https://www.btrchina.com/News/index.aspx",
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "",
    "published": null
   },
   "https://www.btrchina.com/News/info.aspx?itemid=1226": {
-   "title": "查看详细",
+   "title": "",
    "source": "https://www.btrchina.com/News/index.aspx",
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "",
    "published": null
   },
   "https://www.btrchina.com/News/info.aspx?itemid=1221": {
-   "title": "查看详细",
+   "title": "",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "",
+   "published": null
+  },
+  "https://www.btrchina.com/News/info.aspx?itemid=1211": {
+   "title": "",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "贝特瑞董事长贺雪琴：勇于领先敢于胜利，是深圳企业家的使命责任-新闻动态-贝特瑞新材料集团股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a949544a62e8d8fb4264bb5ff90091552ed8798b9e0b40ed571b37be83203537",
+   "last_success": "2027-01-02"
+  },
+  "https://www.btrchina.com/News/info.aspx?itemid=1202": {
+   "title": "",
+   "source": "https://www.btrchina.com/News/index.aspx",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "国务院总理李强调研贝特瑞-新闻动态-贝特瑞新材料集团股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2b435c74ad04017253fe6836efb6984f6127dfa780d4537d862410525a720c35",
+   "last_success": "2027-01-02"
+  },
+  "https://www.btrchina.com/News/info.aspx?itemid=846": {
+   "title": "",
    "source": "https://www.btrchina.com/News/index.aspx",
    "date": null,
    "first": "2027-01-01",
@@ -136,32 +181,8 @@
    "heading": "",
    "published": null
   },
-  "https://www.btrchina.com/News/info.aspx?itemid=1211": {
-   "title": "查看详细",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
-  },
-  "https://www.btrchina.com/News/info.aspx?itemid=1202": {
-   "title": "查看详细",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
-  },
-  "https://www.btrchina.com/News/info.aspx?itemid=846": {
-   "title": "查看详细",
-   "source": "https://www.btrchina.com/News/index.aspx",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
-  },
   "https://www.btrchina.com/News/info.aspx?itemid=845": {
-   "title": "查看详细",
+   "title": "",
    "source": "https://www.btrchina.com/News/index.aspx",
    "date": null,
    "first": "2027-01-01",
@@ -169,7 +190,7 @@
    "check": "pending"
   },
   "https://www.btrchina.com/News/info.aspx?itemid=844": {
-   "title": "查看详细",
+   "title": "",
    "source": "https://www.btrchina.com/News/index.aspx",
    "date": null,
    "first": "2027-01-01",

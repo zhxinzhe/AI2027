@@ -8,9 +8,9 @@
    "source": "https://www.reptbattero.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "event": "changed",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "REPT BATTERO Selected as BESS Supplier to Lebanon’s Presidential Palace",
    "published": "2026-12-30",
    "route": "unconfirmed",
@@ -23,17 +23,17 @@
     "1 GWh"
    ],
    "topic": false,
-   "digest": "e8fc378b3c35f8263ec91f67baa28682d94004c3e451fdb1b93dd4cf504f641f",
-   "last_success": "2027-01-01"
+   "digest": "ef83f6466fb27d1bf8b1d7117e59f8bca497f7a5c063b29dc6abecf1e82422ce",
+   "last_success": "2027-01-02"
   },
   "https://www.reptbattero.com/news/rept-battero-ships-33-44-mwh-of-energy-storage-containers-to-support-polands-renewable-integration-and-grid-flexibility/": {
    "title": "",
    "source": "https://www.reptbattero.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "event": "changed",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "REPT BATTERO Ships 33.44 MWh of Energy Storage Containers to Support Poland’s Renewable Integration and Grid Flexibility",
    "published": "2026-12-26",
    "route": "unconfirmed",
@@ -45,8 +45,8 @@
     "1 GWh"
    ],
    "topic": false,
-   "digest": "0da086181e419557960de167fb99163ce530da59ca13b276349215121d2c6172",
-   "last_success": "2027-01-01"
+   "digest": "24e66c0ebcbbe76774e3581bcba119492f479e42e8bc0ddaf618941bc05ea286",
+   "last_success": "2027-01-02"
   },
   "https://www.reptbattero.com/news/first-ess-shipment-to-australia-rept-battero-and-south-koreas-hyosung-heavy-industries-enter-delivery-phase/": {
    "title": "",
@@ -203,8 +203,8 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "News",
    "published": "2025-02-09",
@@ -220,8 +220,8 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "News",
    "published": "2024-11-01",
@@ -239,8 +239,8 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "News",
    "published": "2024-08-23",
@@ -262,8 +262,17 @@
    "source": "https://www.reptbattero.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "News",
+   "published": "2024-03-06",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "1b1f1998f0a9d60b68002d482728bdf9fce1242c58ad08579f164d6fc3936d12",
+   "last_success": "2027-01-02"
   }
  }
 }

@@ -27,28 +27,8 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.catl.com/news/index_2.html",
-   "title": "2",
-   "source": "https://www.catl.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "新闻",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "10GWh"
-   ],
-   "topic": false,
-   "digest": "9bd4e274558c9c9a20093c3f74bba9165460fa1d5f450b032ed624cff4731d49",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.catl.com/news/index_3.html",
-   "title": "3",
+   "url": "https://www.catl.com/news/index_5.html",
+   "title": "5",
    "source": "https://www.catl.com/news/",
    "date": null,
    "first": "2027-01-01",
@@ -61,12 +41,12 @@
    "models": [],
    "values": [],
    "topic": false,
-   "digest": "33b419ef88605f789985e4d97c3d581cc61ee4c6bd3db305f0fdf45ba51bfb39",
+   "digest": "30337f39b8c15eb8625817afa674cd83bfd25c8a61fbb1190bd8f431ef569e62",
    "last_success": "2027-01-02"
   },
   {
-   "url": "https://www.catl.com/news/index_4.html",
-   "title": "4",
+   "url": "https://www.catl.com/news/index_6.html",
+   "title": "6",
    "source": "https://www.catl.com/news/",
    "date": null,
    "first": "2027-01-01",
@@ -78,29 +58,12 @@
    "route": "unconfirmed",
    "models": [],
    "values": [
-    "3GWh"
+    "3GWh",
+    "350Wh/kg"
    ],
    "topic": false,
-   "digest": "41ce7b14188bc48826b6a07381db281710278cb891c787d917b4518b22277821",
+   "digest": "db2ac9df7a2b7e1d4ced9553bd5888f37d27a02baac079817fba7d66e76de9bb",
    "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.catl.com/news/index_5.html",
-   "title": "5",
-   "source": "https://www.catl.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
-  },
-  {
-   "url": "https://www.catl.com/news/index_6.html",
-   "title": "6",
-   "source": "https://www.catl.com/news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
   },
   {
    "url": "https://www.catl.com/news/index_7.html",
@@ -108,8 +71,20 @@
    "source": "https://www.catl.com/news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "新闻",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "2GWh",
+    "5GWh"
+   ],
+   "topic": false,
+   "digest": "99cdc5a0aeee9650efc76dcc381aaaeab65d54c80f76d017402249ff9115cbe5",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.catl.com/news/index_8.html",
@@ -306,6 +281,64 @@
    "topic": false,
    "digest": "72cadb360d5cb87a5f9abc80b372ac87e2df4fcd505db2c80d13fab90314c719",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.catl.com/news/index_2.html",
+   "title": "2",
+   "source": "https://www.catl.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "新闻",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "10GWh"
+   ],
+   "topic": false,
+   "digest": "9bd4e274558c9c9a20093c3f74bba9165460fa1d5f450b032ed624cff4731d49",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.catl.com/news/index_3.html",
+   "title": "3",
+   "source": "https://www.catl.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "新闻",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "33b419ef88605f789985e4d97c3d581cc61ee4c6bd3db305f0fdf45ba51bfb39",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.catl.com/news/index_4.html",
+   "title": "4",
+   "source": "https://www.catl.com/news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "新闻",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "3GWh"
+   ],
+   "topic": false,
+   "digest": "41ce7b14188bc48826b6a07381db281710278cb891c787d917b4518b22277821",
+   "last_success": "2027-01-02"
   }
  ]
 }

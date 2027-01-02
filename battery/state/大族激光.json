@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "集团动态 - 大族激光 - 激光打标机|切割机|焊接机|激光器 - 智能制造装备整体解决方案",
    "published": "2026-10-29",
@@ -31,8 +31,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "分子公司动态 - 大族激光 - 激光打标机|切割机|焊接机|激光器 - 智能制造装备整体解决方案",
    "published": "2026-09-16",
    "route": "unconfirmed",
@@ -40,7 +40,7 @@
    "values": [],
    "topic": false,
    "digest": "eeebf380c768b637592476d08d2c03a6ec455c7b5bc34ae8d26e61f8fdc80ea0",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.hanslaser.com/news-neo.html": {
    "title": "视频动态",
@@ -48,8 +48,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "视频动态 - 大族激光 - 激光打标机|切割机|焊接机|激光器 - 智能制造装备整体解决方案",
    "published": null,
    "route": "unconfirmed",
@@ -57,7 +57,7 @@
    "values": [],
    "topic": false,
    "digest": "9a9a470f6db29203594fecfa67aba2973eed40e0fc06dde583c34255f8ef34cc",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.hanslaser.com/news-expo.html": {
    "title": "展会活动",
@@ -65,8 +65,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "展会活动 - 大族激光 - 激光打标机|切割机|焊接机|激光器 - 智能制造装备整体解决方案",
    "published": null,
    "route": "unconfirmed",
@@ -74,7 +74,7 @@
    "values": [],
    "topic": false,
    "digest": "066330131c992d4818a7315a868a4e98b4a6f6ccc42cfff173a2934bc16ffd85",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.hanslaser.com/news-bidding.html": {
    "title": "招标公告",
@@ -189,8 +189,8 @@
    "source": "https://www.hanslaser.com/",
    "date": "2026-07-31",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "定义“最具影响力”丨大族激光荣膺维科杯 · OFweek 2026激光行业年度",
    "published": "2026-07-31",
@@ -211,8 +211,8 @@
    "source": "https://www.hanslaser.com/",
    "date": "2026-07-16",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "权威认可丨大族激光ESG治理双突破：评级跃升与责任",
    "published": "2026-07-16",

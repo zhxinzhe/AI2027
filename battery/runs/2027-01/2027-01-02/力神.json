@@ -2,15 +2,14 @@
  "name": "力神",
  "group": "国内电池",
  "priority": "standard",
- "topic_pages": 0,
+ "topic_pages": 1,
  "sections": 1,
  "candidates": 11,
- "parsed": 2,
+ "parsed": 3,
  "issues": [],
  "checks": {
-  "parsed": 2,
-  "external_link": 1,
-  "pending": 9
+  "parsed": 3,
+  "pending": 8
  },
  "day": "2027-01-02",
  "gap": 0,
@@ -24,91 +23,14 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.lishen.com.cn/content/details_540_3008.html",
-   "title": "郭祥玉总经理赴力神电池开展调研 03-12 . .2026",
-   "source": "https://www.lishen.com.cn/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "新闻中心",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "e936115e5ec9b8710c0a6e63c21013e961375e84c4debdbcca9ad310be76269f",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.lishen.com.cn/News_1/667.html",
-   "title": "力神电池（苏州）有限公司圆型次品、梯次品竞价销售公告（2025-11-01次) 11-14 . 2025",
-   "source": "https://www.lishen.com.cn/",
-   "date": "2025-11-01",
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "external_link",
-   "attempt": "2027-01-02"
-  },
-  {
-   "url": "https://www.lishen.com.cn/upload/file/2026/01/20/91d543e5-53ae-450b-8b0d-e6ea6cb9904b.pdf",
-   "title": "力神电池（苏州）有限公司圆型次品、梯次品竞价销售公告（2026-01-01次)-公告版.pdf",
-   "source": "https://www.lishen.com.cn/content/details_549_912.html",
-   "date": null,
-   "first": "2027-01-01",
-   "check": "parsed",
-   "event": "backfill",
-   "attempt": "2027-01-02",
-   "pdf": {
-    "file_sha": "ea3dfe81d4f105cc52db0f16451751250df2060656d0601d864d73f912a37ad3",
-    "pages": 19,
-    "hashes": [
-     "bb278ce77b5745f4db0d3e044a2647af9a9f6876f55ebbcc8b8f1e88ff892ef0",
-     "87a7bb748f83688d7f60370dc047ffe2d20d4d5a2a3153527aea7005ae0637a4",
-     "03ccc864cb1f4108dc8d6efd520d8036f969d336416d19e424a3f84393ffa4ec",
-     "45182abe57fbbd1888adb14db75a2dc275e4b23d7272a285481a02869d7052ca",
-     "1c8328fac3c2de2fca7b8526af4a3d0c178dfb456278b52f060810ec79280055",
-     "feb0f3c14962fbc4ffaa27243fed67d55112007d29dcd0cca5229cd92c7a1183",
-     "45f57a919c8d1180b5296efb4884d28c106bce16e2ed7e97485e65ce85ee47db",
-     "d9fadf4adf2fd98ef12238a4511175b727b66fbb7cb18f1c582c6718079e40f4",
-     "d531edd5d726807ed4d144d7eaee5790ff2aed22d3a36bc8f0c4371886749be9",
-     "dda9126cceadb833c99ca8ac8a57635d37e61c0ddf2b2eaf1d9d64e8d19532f8",
-     "a325855eaa20263cfa2ce2c3ed654af3ee3b4c16f46ec36f58027fa6862f8e45",
-     "470dd8a93d02a03662c813d075447b0a7575f79178ba7f7b360f2380367da93a",
-     "3459264cea7d6da5ce7ddde35efa0d0a8b307b9967e7a1ce8451d92d785673c9",
-     "9218479fb15837c5944d9d8e77f358a56c2c059816145a0c1a049f3cbb68f4d3",
-     "a858fbc95d173c06aa147329ae388d9ea19cab9ce6d7c670250d08127742497b",
-     "63dfe22daaee46e4773ee476abfc448a9fde24cf8872941aeed1fc5ea98d12eb",
-     "f3d2a7ad3a0208bbe68c45044f1406c6259d049860730a7f2360c50440850ffc",
-     "28f96ca5202756e4ed37f056055535aca8e2f5cd5bc9a25fc2c2c092c3752226",
-     "dda27b842609b6577ddc36df189ce91ad7d887790b36ba30d77db6f09428c8ca"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "4.0Ah",
-    "2.6Ah",
-    "13%"
-   ],
-   "topic": false,
-   "digest": "4edec2a49776f215d00f1e5394f1c62bfe12eb6c758b46b3273a061def42820c",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.lishen.com.cn/category/news.html",
    "title": "新闻中心",
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "新闻中心",
    "published": null,
    "route": "unconfirmed",
@@ -116,7 +38,7 @@
    "values": [],
    "topic": false,
    "digest": "02e17c06bb2faf40561fdb1f95a03834e8f4d41546ad453e9a3ba83087a76347",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.lishen.com.cn/content/details_540_3000.html",
@@ -125,8 +47,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "新闻中心",
    "published": null,
    "route": "mixed_or_liquid_review",
@@ -134,7 +56,7 @@
    "values": [],
    "topic": true,
    "digest": "4489fea5b54e2910fdbd62bc47b7136005d1c20e86394bbb9e7bd288987af87b",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.lishen.com.cn/content/details_540_2144.html",
@@ -143,8 +65,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "新闻中心",
    "published": null,
    "route": "unconfirmed",
@@ -152,7 +74,7 @@
    "values": [],
    "topic": false,
    "digest": "01376c168e6ea0b3ada80aa3dfe5d726b816291b04d29bf0b174477bf6f5b7f6",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.lishen.com.cn/content/details_540_2143.html",
@@ -274,6 +196,34 @@
    "topic": false,
    "digest": "6f42ce620d1b3cd7801e81e2e2351b2c394c2afbfe06be886d2b6fdb95e0a6a7",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.lishen.com.cn/content/details_540_3008.html",
+   "title": "郭祥玉总经理赴力神电池开展调研 03-12 . .2026",
+   "source": "https://www.lishen.com.cn/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "新闻中心",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "e936115e5ec9b8710c0a6e63c21013e961375e84c4debdbcca9ad310be76269f",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.lishen.com.cn/News_1/667.html",
+   "title": "力神电池（苏州）有限公司圆型次品、梯次品竞价销售公告（2025-11-01次) 11-14 . 2025",
+   "source": "https://www.lishen.com.cn/",
+   "date": "2025-11-01",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02"
   }
  ]
 }

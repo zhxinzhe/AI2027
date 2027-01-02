@@ -9,8 +9,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "新闻中心",
    "published": null,
    "route": "unconfirmed",
@@ -18,7 +18,7 @@
    "values": [],
    "topic": false,
    "digest": "02e17c06bb2faf40561fdb1f95a03834e8f4d41546ad453e9a3ba83087a76347",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.lishen.com.cn/content/details_540_3000.html": {
    "title": "祝贺！力神电池典型案例入选  《中央企业社会责任蓝皮书（2025）》",
@@ -26,8 +26,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "新闻中心",
    "published": null,
    "route": "mixed_or_liquid_review",
@@ -35,7 +35,7 @@
    "values": [],
    "topic": true,
    "digest": "4489fea5b54e2910fdbd62bc47b7136005d1c20e86394bbb9e7bd288987af87b",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.lishen.com.cn/content/details_540_2144.html": {
    "title": "力神电池召开深入学习贯彻习近平生态文明思想主题培训",
@@ -43,8 +43,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "新闻中心",
    "published": null,
    "route": "unconfirmed",
@@ -52,7 +52,7 @@
    "values": [],
    "topic": false,
    "digest": "01376c168e6ea0b3ada80aa3dfe5d726b816291b04d29bf0b174477bf6f5b7f6",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.lishen.com.cn/content/details_540_2143.html": {
    "title": "力神电池与中国十五冶签订战略合作协议",
@@ -174,8 +174,8 @@
    "source": "https://www.lishen.com.cn/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "新闻中心",
    "published": null,
@@ -192,7 +192,7 @@
    "date": "2025-11-01",
    "first": "2027-01-01",
    "event": "known",
-   "check": "external_link",
+   "check": "pending",
    "attempt": "2027-01-02"
   },
   "https://www.lishen.com.cn/upload/file/2026/01/20/91d543e5-53ae-450b-8b0d-e6ea6cb9904b.pdf": {

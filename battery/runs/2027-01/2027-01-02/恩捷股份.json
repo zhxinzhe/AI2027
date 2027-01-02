@@ -25,73 +25,14 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.semcorp.com/news/company-news/843",
-   "title": "恩捷股份在云南省玉溪市建固态电池材料厂 深化固态电池材料领域的战略布局 2025-02-05 新闻",
-   "source": "https://www.semcorp.com/",
-   "date": "2025-02-05",
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "恩捷股份在云南省玉溪市建固态电池材料厂 深化固态电池材料领域的战略布局",
-   "published": null,
-   "route": "explicit_wording_review",
-   "models": [],
-   "values": [],
-   "topic": true,
-   "digest": "3c1f26ffd4d0e9c6094f6b9bf8088b395cea8959679dbb9cdac21ab082e4bb2d",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.semcorp.com/news/company-news/840",
-   "title": "固态半固态领域！上海恩捷与北京卫蓝新能源签订不少于3亿平方米订单 2025-01-15 新闻",
-   "source": "https://www.semcorp.com/",
-   "date": "2025-01-15",
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "固态半固态领域！上海恩捷与北京卫蓝新能源签订不少于3亿平方米订单",
-   "published": null,
-   "route": "mixed_or_liquid_review",
-   "models": [],
-   "values": [
-    "80%"
-   ],
-   "topic": true,
-   "digest": "f9dfc407a23f67920e2a612f9f9a0ba56e3412c4f68a65d0a38f323b653b1836",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.semcorp.com/news/company-news/408",
-   "title": "反馈良好！湖南恩捷LPSC硫化物固态电解质产品获客户认可 2024-10-21 新闻",
-   "source": "https://www.semcorp.com/",
-   "date": "2024-10-21",
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "反馈良好！湖南恩捷LPSC硫化物固态电解质产品获客户认可",
-   "published": null,
-   "route": "explicit_wording_review",
-   "models": [],
-   "values": [
-    "11mS/cm",
-    "5μm"
-   ],
-   "topic": true,
-   "digest": "7f4a8a36a603ef21d686ccd757d0cc41cd56697968cade9ce34946234ce58474",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.semcorp.com/news/company-news/405",
    "title": "高电导率！湖南恩捷成功研发固态电解质膜 2024-10-08 新闻",
    "source": "https://www.semcorp.com/",
    "date": "2024-10-08",
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "高电导率！湖南恩捷成功研发固态电解质膜",
    "published": null,
    "route": "explicit_wording_review",
@@ -102,7 +43,7 @@
    ],
    "topic": true,
    "digest": "6de583e11ff64873001de0f6288f592046a67a1338d6456a83c1f57eae96485c",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.semcorp.com/news/company-news/389",
@@ -111,8 +52,8 @@
    "date": "2024-07-02",
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "全固态领域　湖南恩捷搭建完成百吨级硫化锂中试生产线",
    "published": null,
    "route": "explicit_wording_review",
@@ -120,7 +61,7 @@
    "values": [],
    "topic": true,
    "digest": "98a580d70d4f35f0bcd45a2658ac45b92cb8faca69c05d2d608fd1b765947ad4",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.semcorp.com/news/company-news/388",
@@ -129,8 +70,8 @@
    "date": "2024-06-25",
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "全固态！恩捷股份董事长李晓明与中国科学院院士欧阳明高座谈交流",
    "published": null,
    "route": "explicit_wording_review",
@@ -138,7 +79,7 @@
    "values": [],
    "topic": true,
    "digest": "db71f002dc7e6bd12af8dbb1352c3df496a8ce9a690b860e900b53a10771a526",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.semcorp.com/news/company-news/385",
@@ -184,6 +125,65 @@
    "topic": true,
    "digest": "23608aea67d249ce69c3baf03f64b26fbfc83e93e6ef6a64b29e86222ae67100",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/843",
+   "title": "恩捷股份在云南省玉溪市建固态电池材料厂 深化固态电池材料领域的战略布局 2025-02-05 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-02-05",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "恩捷股份在云南省玉溪市建固态电池材料厂 深化固态电池材料领域的战略布局",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "3c1f26ffd4d0e9c6094f6b9bf8088b395cea8959679dbb9cdac21ab082e4bb2d",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/840",
+   "title": "固态半固态领域！上海恩捷与北京卫蓝新能源签订不少于3亿平方米订单 2025-01-15 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2025-01-15",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "固态半固态领域！上海恩捷与北京卫蓝新能源签订不少于3亿平方米订单",
+   "published": null,
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [
+    "80%"
+   ],
+   "topic": true,
+   "digest": "f9dfc407a23f67920e2a612f9f9a0ba56e3412c4f68a65d0a38f323b653b1836",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.semcorp.com/news/company-news/408",
+   "title": "反馈良好！湖南恩捷LPSC硫化物固态电解质产品获客户认可 2024-10-21 新闻",
+   "source": "https://www.semcorp.com/",
+   "date": "2024-10-21",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "反馈良好！湖南恩捷LPSC硫化物固态电解质产品获客户认可",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "11mS/cm",
+    "5μm"
+   ],
+   "topic": true,
+   "digest": "7f4a8a36a603ef21d686ccd757d0cc41cd56697968cade9ce34946234ce58474",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.semcorp.com/news/media-coverage",

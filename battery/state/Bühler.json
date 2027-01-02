@@ -9,7 +9,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Media corner",
    "published": null,
@@ -26,7 +26,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Media downloads",
    "published": null,
@@ -43,8 +43,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Ad hoc announcements",
    "published": null,
    "route": "unconfirmed",
@@ -52,7 +52,7 @@
    "values": [],
    "topic": false,
    "digest": "9f19e8f6bb3e383e6288199bae36fa84dc11f02d749e23cae9ece7e3e387e29a",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.buhlergroup.com/global/en/media/media-releases/tradition-meets-transformation.html": {
    "title": "Bühler introduces the Maltomat IV at BrauBeviale in Nuremberg",
@@ -60,8 +60,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Bühler introduces the Maltomat IV at BrauBeviale in Nuremberg",
    "published": null,
    "route": "unconfirmed",
@@ -69,7 +69,7 @@
    "values": [],
    "topic": false,
    "digest": "81d7ccd7dc3218c004c4804133e36f2e68c57d744296ddba44c4f76aa4b1c052",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.buhlergroup.com/global/en/media/media-releases/china-feed-20th-anniversary.html": {
    "title": "As feed production faces growing pressures, Bühler Changzhou helps producers do more with less",
@@ -178,8 +178,8 @@
    "source": "https://www.buhlergroup.com/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Information Security",
    "published": null,
@@ -195,8 +195,34 @@
    "source": "https://www.buhlergroup.com/global/en/legal/information-security.html",
    "date": null,
    "first": "2027-01-02",
-   "check": "pending",
-   "event": "attachment"
+   "check": "parsed",
+   "event": "backfill",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "d41dd5f897629fc3e3c067cfd1ae0405f22caee231cb4969355a2d444be97197",
+    "pages": 6,
+    "hashes": [
+     "9c2c49115f8f38eb6225a659981ab0db595293f571d9413fd9409f7e3422545e",
+     "8036fa06314f03dc3eef0aeea59f03e747fdb9698b4594404070190f1726cdeb",
+     "2377e1be543a9fc7f333465175c51861722abe01e6ad7189f6b1f5b391d27246",
+     "25c17949d58d387183cd8c75be69213213471c40ce00783a85ab96565111a573",
+     "6a66dfa19867c8af737282704c59985e4d1d7fb66c32524cf104822e81163400",
+     "65bfe419d3e15af47d754a2cf31eb78f4c89897b4e3d568a1569bbbd5650cbd3"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "2%",
+    "1.4%"
+   ],
+   "topic": false,
+   "digest": "c40c84d2d65938bc89fbc450ab7d58a00ee58e16f2308d74e02b8e0a56960baf",
+   "last_success": "2027-01-02"
   }
  }
 }

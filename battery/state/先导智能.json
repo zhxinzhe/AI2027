@@ -53,7 +53,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "先导智能-致力于成为全球智能装备领军企业",
    "published": null,
@@ -80,8 +80,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "产品和解决方案 - 先导智能",
    "published": null,
    "route": "explicit_wording_review",
@@ -99,7 +99,7 @@
    ],
    "topic": true,
    "digest": "254637b7d404fff596bdd52584240f8cc80157dab04996ad7ffb831c01e4e880",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.leadintelligent.com/product-list2?cid=96&id=1": {
    "title": "化成分容解决方案",

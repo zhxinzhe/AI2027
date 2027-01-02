@@ -9,7 +9,7 @@
  "issues": [],
  "checks": {
   "parsed": 3,
-  "pending": 18
+  "pending": 19
  },
  "day": "2027-01-02",
  "gap": 0,
@@ -25,96 +25,22 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.hirano-tec.co.jp/mt_asset/140120260702587077.pdf",
-   "title": "コーポレートガバナンスに関する報告書 （PDF:226.2 KB）",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "pdf": {
-    "file_sha": "84ca53aff8ac09032bf20de8252aec94968c1f09989af05cfa6c2ff1935c9ae9",
-    "pages": 15,
-    "hashes": [
-     "453a00f01d79cadf34cf89e077fb240ab65e51b2a1218ce04a8ba0c735c80afd",
-     "443a289fae6ac0c0579e73831c59682b6bf8fed06490ad132143307b463a212b",
-     "d2cb4cf6b6272dce88572741ea8123702ec675537fa8f0869b3a6e1526f41c6a",
-     "109fba7bc5f291b3459e37bc81b748667d766359b80063dd2ee22124a77ec5e3",
-     "6b9e5fb6be9519f2e453bae54a8c992b26f561fbfc6f7c5d29ad0d9c7bdd9382",
-     "2d0cd11a2f0378c8170ce5e67f3a3f6c3d071f6c927925782856b944178a04ea",
-     "cb3b2bf7c0243f022d126160b19b413e975f966af44181211224a33ae18b1437",
-     "5683fd538c647d3d6a10a6019ae5fa59b9893515f5797e03bf35db2155ccf0c3",
-     "23e26e67858d45ba80d1a96909c9ba780da25526ab8922adbcd6a83731281ce4",
-     "668a851e6f9392ce72bc620ccec36c65c788b82fc03d74470fe1e7d486c38797",
-     "5da8ed2fa9e19b2765fa0398cbddad22149bd6f73b2a809393b1d08393ed8a4d",
-     "124680762f4aed3bf3a8856291a7d9ead2869a963748af0504eb92dda33ec6df",
-     "921f4f7f353925bfc574024270414044874ff73c4564ab2256d07624aab98b2f",
-     "4178351c8a1447388b1b8331475cb5281372699f17bec0e23984482f6d54f903",
-     "07d994b7aa1244870319a937584ef0a9f243f9cdf9aa9952632ab5405b486528"
-    ],
-    "ocr": [
-     14
-    ],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "8.0%",
-    "10%",
-    "5.12%"
-   ],
-   "topic": false,
-   "digest": "7797d01b736083303ce510d3308c3fa5caa50bfbc26aeca0c82faf7d6ad46983",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/news/2026/02/ce7daae6b03176c10bc0599f0c3fac4eb8d04b99.html",
-   "title": "出前講座開催に関するご案内",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "出前講座開催に関するご案内",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "deb9ef3a29b65ee0d8a34dc83aa7ac4e82995ab079e8891faf3f6ac9bb912a3b",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.hirano-tec.co.jp/news/2026/02/f634b4843a3a0a3c25a1e0b6cee926f7db9f0255.html",
-   "title": "コンバーテック2026　展示会開催のお礼",
-   "source": "https://www.hirano-tec.co.jp/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "コンバーテック2026　展示会開催のお礼",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "6407cc1f1f4b90f1ef321eb79e434268c5d5a5dd64a3173abcc8b0c8706ed6eb",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.hirano-tec.co.jp/news/2025/12/52789ee88b4291b76366b8baa6f383f3791c86d8.html",
    "title": "CONVERTECH2026　に出展いたします",
    "source": "https://www.hirano-tec.co.jp/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "CONVERTECH2026　に出展いたします",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "1681f312cdf3da4dc2f687766ce597e2e6af965b2d6a3f50a67f63447ae834cd",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.hirano-tec.co.jp/news/2019/10/42b38f0d5070424d1178d91596a72d05b868b31a.html",
@@ -122,8 +48,17 @@
    "source": "https://www.hirano-tec.co.jp/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "第10回高機能フィルム展へ出展",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "acb949b120b610f73b67a51dc5f3820ea830b7f3906cc7714a31937742c4290e",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.hirano-tec.co.jp/mt_asset/83e7e5de95afd001ca274b0ebc395894f58f095a.pdf",
@@ -131,8 +66,26 @@
    "source": "https://www.hirano-tec.co.jp/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "29f39d7387bdd5cefe20c5dcc0154803f4b7b45f6e2074aafb2738c4e9408c12",
+    "pages": 1,
+    "hashes": [
+     "08ae16687f3049604282289bb354a8d415eea6ec5379529082451f66eb098806"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b26ed8981a1d49e548e22b776358d858166ac6041ba5ec41d0a752e313cd5c7d",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.hirano-tec.co.jp/news/index.html",
@@ -406,6 +359,98 @@
    "topic": false,
    "digest": "533fd652dbdc7d1e04d224c747a6c335b188cce215b715845bfe7da8beaab324",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/mt_asset/140120260702587077.pdf",
+   "title": "コーポレートガバナンスに関する報告書 （PDF:226.2 KB）",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "84ca53aff8ac09032bf20de8252aec94968c1f09989af05cfa6c2ff1935c9ae9",
+    "pages": 15,
+    "hashes": [
+     "453a00f01d79cadf34cf89e077fb240ab65e51b2a1218ce04a8ba0c735c80afd",
+     "443a289fae6ac0c0579e73831c59682b6bf8fed06490ad132143307b463a212b",
+     "d2cb4cf6b6272dce88572741ea8123702ec675537fa8f0869b3a6e1526f41c6a",
+     "109fba7bc5f291b3459e37bc81b748667d766359b80063dd2ee22124a77ec5e3",
+     "6b9e5fb6be9519f2e453bae54a8c992b26f561fbfc6f7c5d29ad0d9c7bdd9382",
+     "2d0cd11a2f0378c8170ce5e67f3a3f6c3d071f6c927925782856b944178a04ea",
+     "cb3b2bf7c0243f022d126160b19b413e975f966af44181211224a33ae18b1437",
+     "5683fd538c647d3d6a10a6019ae5fa59b9893515f5797e03bf35db2155ccf0c3",
+     "23e26e67858d45ba80d1a96909c9ba780da25526ab8922adbcd6a83731281ce4",
+     "668a851e6f9392ce72bc620ccec36c65c788b82fc03d74470fe1e7d486c38797",
+     "5da8ed2fa9e19b2765fa0398cbddad22149bd6f73b2a809393b1d08393ed8a4d",
+     "124680762f4aed3bf3a8856291a7d9ead2869a963748af0504eb92dda33ec6df",
+     "921f4f7f353925bfc574024270414044874ff73c4564ab2256d07624aab98b2f",
+     "4178351c8a1447388b1b8331475cb5281372699f17bec0e23984482f6d54f903",
+     "07d994b7aa1244870319a937584ef0a9f243f9cdf9aa9952632ab5405b486528"
+    ],
+    "ocr": [
+     14
+    ],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "8.0%",
+    "10%",
+    "5.12%"
+   ],
+   "topic": false,
+   "digest": "7797d01b736083303ce510d3308c3fa5caa50bfbc26aeca0c82faf7d6ad46983",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/news/2026/02/ce7daae6b03176c10bc0599f0c3fac4eb8d04b99.html",
+   "title": "出前講座開催に関するご案内",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "出前講座開催に関するご案内",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "deb9ef3a29b65ee0d8a34dc83aa7ac4e82995ab079e8891faf3f6ac9bb912a3b",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/news/2026/02/f634b4843a3a0a3c25a1e0b6cee926f7db9f0255.html",
+   "title": "コンバーテック2026　展示会開催のお礼",
+   "source": "https://www.hirano-tec.co.jp/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "コンバーテック2026　展示会開催のお礼",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6407cc1f1f4b90f1ef321eb79e434268c5d5a5dd64a3173abcc8b0c8706ed6eb",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.hirano-tec.co.jp/mt_asset/filmtech_10.pdf",
+   "title": "『第10回高機能フィルム展』ご案内",
+   "source": "https://www.hirano-tec.co.jp/news/2019/10/42b38f0d5070424d1178d91596a72d05b868b31a.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
   }
  ]
 }

@@ -25,72 +25,33 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.huayou.com/news/corporate-news/787",
-   "title": "陈雪华董事长应邀出席2026年新亚洲论坛 12月3日，2026年新亚洲论坛（New Asia Forum）在印尼巴厘岛努沙杜瓦举行。印尼总统普拉博沃·苏比延多出席论坛并发表主旨演讲，来自多国的政商界领袖、国际投资机构及企业代表齐聚一堂，共话亚洲经济发展与国际投资合作。集团董事长陈雪华应邀出席论坛。 2026-12-05",
-   "source": "https://www.huayou.com/",
-   "date": "2026-12-05",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "陈雪华董事长应邀出席2026年新亚洲论坛-企业新闻-浙江华友钴业股份有限公司",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "ed9bcf738707569f6bf4881f85c188c3e34ea521f58a14e90e91e2b055f9486c",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.huayou.com/news/industry-dynamics/791",
-   "title": "广西抢抓中国—东盟自贸区3.0版机遇  规则对接，开放提速 12月1日，中国—东盟自贸区3.0版升级议定书正式生效实施。 2026-12-04",
-   "source": "https://www.huayou.com/",
-   "date": "2026-12-04",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "广西抢抓中国—东盟自贸区3.0版机遇  规则对接，开放提速-行业动态-浙江华友钴业股份有限公司",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "90%"
-   ],
-   "topic": false,
-   "digest": "f5cd2e4be6ac52fe87a2da6ec4a881d23e8c6e78a3af26cff840294909bdebc7",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.huayou.com/news/corporate-news/786",
-   "title": "华友四维检测QC小组斩获“质量奥林匹克”ICQCC金奖 近日，第51届国际质量管理小组会议（ICQCC）在孟加拉国首都达卡召开。华友有色产业集团生产运营中心检测平台四维检测QC小组凭借课题《提高前驱体成品工序检测及时率》，成功斩获大会金奖！ 2026-12-01",
-   "source": "https://www.huayou.com/",
-   "date": "2026-12-01",
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "华友四维检测QC小组斩获“质量奥林匹克”ICQCC金奖-企业新闻-浙江华友钴业股份有限公司",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "76%",
-    "75%"
-   ],
-   "topic": false,
-   "digest": "a3000a2db1574db5febad1550ef174b257754794d7b88629584aabcc622be94e",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.huayou.com/news/industry-dynamics/785",
    "title": "国家能源局发布2026年10月全国可再生能源绿色电力证书核发及交易数据 2026-11-30",
    "source": "https://www.huayou.com/",
    "date": "2026-11-30",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "国家能源局发布2026年10月全国可再生能源绿色电力证书核发及交易数据-行业动态-浙江华友钴业股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "3.99%",
+    "64.03 %",
+    "91.51 %",
+    "28.74 %",
+    "12.98 %",
+    "34.15%",
+    "11.29%",
+    "26.14 %",
+    "13.87%",
+    "64.3%"
+   ],
+   "topic": false,
+   "digest": "8f4efa5eac778a86c2bf01386bc5dd710113c8360822c18188c61c0bfb9fefa9",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.huayou.com/news/corporate-news/784",
@@ -98,8 +59,17 @@
    "source": "https://www.huayou.com/",
    "date": "2026-11-28",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "浙江省副省长胡伟莅临华友衢州产业园调研指导-企业新闻-浙江华友钴业股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "276322ca46f3ac05615cb980fd2141ea6a87c104cc4880d943c1a7160c991df3",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.huayou.com/news/press-release/789",
@@ -107,8 +77,19 @@
    "source": "https://www.huayou.com/",
    "date": "2026-11-26",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "桐乡领军企业，再创新高！-媒体报道-浙江华友钴业股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "53%"
+   ],
+   "topic": false,
+   "digest": "2391e8d2949895971d8ba1e720f6184f30ddfc1d1646b9b90bf3d50ec1e1bd83",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.huayou.com/news/corporate-news/783",
@@ -292,6 +273,65 @@
    "topic": false,
    "digest": "c2479b053514607000e19e4f14f888187ddb2ad6e2f814136329ac231821799a",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.huayou.com/news/corporate-news/787",
+   "title": "陈雪华董事长应邀出席2026年新亚洲论坛 12月3日，2026年新亚洲论坛（New Asia Forum）在印尼巴厘岛努沙杜瓦举行。印尼总统普拉博沃·苏比延多出席论坛并发表主旨演讲，来自多国的政商界领袖、国际投资机构及企业代表齐聚一堂，共话亚洲经济发展与国际投资合作。集团董事长陈雪华应邀出席论坛。 2026-12-05",
+   "source": "https://www.huayou.com/",
+   "date": "2026-12-05",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "陈雪华董事长应邀出席2026年新亚洲论坛-企业新闻-浙江华友钴业股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "ed9bcf738707569f6bf4881f85c188c3e34ea521f58a14e90e91e2b055f9486c",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.huayou.com/news/industry-dynamics/791",
+   "title": "广西抢抓中国—东盟自贸区3.0版机遇  规则对接，开放提速 12月1日，中国—东盟自贸区3.0版升级议定书正式生效实施。 2026-12-04",
+   "source": "https://www.huayou.com/",
+   "date": "2026-12-04",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "广西抢抓中国—东盟自贸区3.0版机遇  规则对接，开放提速-行业动态-浙江华友钴业股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "90%"
+   ],
+   "topic": false,
+   "digest": "f5cd2e4be6ac52fe87a2da6ec4a881d23e8c6e78a3af26cff840294909bdebc7",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.huayou.com/news/corporate-news/786",
+   "title": "华友四维检测QC小组斩获“质量奥林匹克”ICQCC金奖 近日，第51届国际质量管理小组会议（ICQCC）在孟加拉国首都达卡召开。华友有色产业集团生产运营中心检测平台四维检测QC小组凭借课题《提高前驱体成品工序检测及时率》，成功斩获大会金奖！ 2026-12-01",
+   "source": "https://www.huayou.com/",
+   "date": "2026-12-01",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "华友四维检测QC小组斩获“质量奥林匹克”ICQCC金奖-企业新闻-浙江华友钴业股份有限公司",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "76%",
+    "75%"
+   ],
+   "topic": false,
+   "digest": "a3000a2db1574db5febad1550ef174b257754794d7b88629584aabcc622be94e",
+   "last_success": "2027-01-02"
   }
  ]
 }

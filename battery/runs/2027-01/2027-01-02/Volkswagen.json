@@ -25,6 +25,52 @@
  "external": [],
  "items": [
   {
+   "url": "https://www.volkswagen-group.com/en/press-releases/alexander-schmitt-appointed-new-chief-procurement-officer-of-powerco-se-19994",
+   "title": "Alexander Schmitt appointed new Chief Procurement Officer of PowerCo SE",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 17 Nov 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Alexander Schmitt appointed new Chief Procurement Officer of PowerCo SE",
+   "published": "2025-11-17",
+   "route": "unconfirmed",
+   "models": [
+    "PowerCo",
+    "powerco"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "b9966a72195295f66737f16ac1337af632fb1c38355d41ae24d8d9c95cb1acbe",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.volkswagen-group.com/en/press-releases/made-in-europe-volkswagen-powerco-and-elli-launch-pioneering-battery-and-energy-technologies-19801",
+   "title": "Made in Europe: Volkswagen, PowerCo and Elli launch pioneering battery and energy technologies",
+   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
+   "date": "Mon, 8 Sep 2025 00:00:00 +0000",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Made in Europe: Volkswagen, PowerCo and Elli launch pioneering battery and energy technologies",
+   "published": "2025-09-08",
+   "route": "unconfirmed",
+   "models": [
+    "PowerCo",
+    "powerco",
+    "QSE-5"
+   ],
+   "values": [
+    "660 Wh/l",
+    "40 MWh"
+   ],
+   "topic": true,
+   "digest": "4da9e2754d2931ce54666f73879a7ff7d78583adc33a78e34a9b8f945adca0c0",
+   "last_success": "2027-01-02"
+  },
+  {
    "url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-powerco-and-gotion-deepen-strategic-partnership-20710",
    "title": "Volkswagen Group, PowerCo and Gotion deepen strategic partnership",
    "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
@@ -55,7 +101,7 @@
    "date": "Wed, 25 Mar 2026 00:00:00 +0000",
    "first": "2027-01-01",
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "René Reif appointed new Chief Operations Officer of PowerCo SE",
    "published": "2026-03-25",
@@ -76,7 +122,7 @@
    "date": "Wed, 17 Dec 2025 00:00:00 +0000",
    "first": "2027-01-01",
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "Start of European battery cell production: PowerCo commissions Salzgitter gigafactory",
    "published": "2025-12-17",
@@ -94,52 +140,6 @@
    "topic": true,
    "digest": "3f7a9edd71cfdb696a69b4817d97950515b310dbf1379c6af432ad8a3ab0e167",
    "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.volkswagen-group.com/en/press-releases/alexander-schmitt-appointed-new-chief-procurement-officer-of-powerco-se-19994",
-   "title": "Alexander Schmitt appointed new Chief Procurement Officer of PowerCo SE",
-   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
-   "date": "Mon, 17 Nov 2025 00:00:00 +0000",
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
-   "heading": "Alexander Schmitt appointed new Chief Procurement Officer of PowerCo SE",
-   "published": "2025-11-17",
-   "route": "unconfirmed",
-   "models": [
-    "PowerCo",
-    "powerco"
-   ],
-   "values": [],
-   "topic": true,
-   "digest": "b9966a72195295f66737f16ac1337af632fb1c38355d41ae24d8d9c95cb1acbe",
-   "last_success": "2027-01-01"
-  },
-  {
-   "url": "https://www.volkswagen-group.com/en/press-releases/made-in-europe-volkswagen-powerco-and-elli-launch-pioneering-battery-and-energy-technologies-19801",
-   "title": "Made in Europe: Volkswagen, PowerCo and Elli launch pioneering battery and energy technologies",
-   "source": "https://www.volkswagen-group.com/en/feeds/press-releases",
-   "date": "Mon, 8 Sep 2025 00:00:00 +0000",
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
-   "heading": "Made in Europe: Volkswagen, PowerCo and Elli launch pioneering battery and energy technologies",
-   "published": "2025-09-08",
-   "route": "unconfirmed",
-   "models": [
-    "PowerCo",
-    "powerco",
-    "QSE-5"
-   ],
-   "values": [
-    "660 Wh/l",
-    "40 MWh"
-   ],
-   "topic": true,
-   "digest": "4da9e2754d2931ce54666f73879a7ff7d78583adc33a78e34a9b8f945adca0c0",
-   "last_success": "2027-01-01"
   },
   {
    "url": "https://www.volkswagen-group.com/en/media-15771",

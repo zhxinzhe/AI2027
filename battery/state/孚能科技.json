@@ -205,7 +205,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "oversize",
+   "check": "pending",
    "attempt": "2027-01-02"
   },
   "https://www.farasis.com/upload/files/20250430/2024年ESG报告.pdf": {
@@ -214,7 +214,7 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "oversize",
+   "check": "pending",
    "attempt": "2027-01-02"
   },
   "https://www.farasis.com/upload/files/20241205/举报与举报人保护规定.pdf": {
@@ -222,8 +222,8 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "d3097befde83ea2a293c6ef07a237f87716179e186ad4860a123c5c8fe712d35",
@@ -249,8 +249,44 @@
    "source": "https://www.farasis.com/index/investor/index.html",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "e8b51fd2deed17278b1bcabdfc1fb1ab9a7cf3d2883233291a4fd507803756ca",
+    "pages": 17,
+    "hashes": [
+     "0c8f8fdcd244dbe25b4e23e9fcab0382178083671422db96df1bbd27719e9b59",
+     "31b3d5475b14296d874072012e0a9932a03fdae482c195c13c26148028e6c47f",
+     "382b6701fec01bde5a146e3805f4b1863bf146ba3b28ec9825d3cd6faa79756e",
+     "b44495fc073f7df6630c0ae961d9d98413d01d24954a73f63709629a2bfb8699",
+     "d234b06a2b8e068f85718265e3e26b851a3af06295a6802ab86e1ae124f178cb",
+     "7d3d01e6e1d1d373fdf85c886a821c6b7a43566176a9cb54840d84ac5974b73d",
+     "e4b880e4d3f68590da48e1ea6881c29ed072379ac679a66614ef02336009e2d6",
+     "fedcf7c211cf236f20a6ad1675826b4255440a8316a538a1c64b17c06f382dab",
+     "e2051dfb889749858ac9e9e96d0f2958d9455e979c661d20b3bac8c0fd6d5be4",
+     "a88375b6f30393c7674f3d11262078597b30bba5a85c3b7bbae4acd49d1dd3ac",
+     "76ed2d99152ec7ffb8d761d4675f13b01092f5283c2a18b533d29ab047758493",
+     "7e7056aae36a5664085e35aa6add34d7886cac1ca432991363ad06accf32e6a2",
+     "a19deb4f843bb5d60603932b430ed38001b86ba95ba81fa15b6ba7349e51c12b",
+     "a1497808595574c29bea43a434f114696ffca9b904ac328a3638bcc1713e9eb4",
+     "62158cbb8fb3a8ffe89eb934a5a7309962eb31e7891adca8860c3a6595c1a8b8",
+     "21c3134453861efeadc5b790d4b540dd5cfe06251b0e24d15f8915a5f6bdc95c",
+     "c53d8ce34854bcaff78dbe647d9247f29ff39f1b82f0baa485a4b1b60d3a4f64"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "1%"
+   ],
+   "topic": false,
+   "digest": "ba9288dd0f1954b1726718aca48e27fc92ace9c642a21e61f3c4662458ae6d5c",
+   "last_success": "2027-01-02"
   },
   "https://www.farasis.com/upload/newsfile/202405/1716777922yudf7wnp.pdf": {
    "title": "2023 ESG Report",
@@ -258,7 +294,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending"
+   "check": "oversize",
+   "attempt": "2027-01-02"
   },
   "https://www.farasis.com/upload/newsfile/202405/17167779031id8npy6.pdf": {
    "title": "2023年ESG报告",
@@ -266,7 +303,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending"
+   "check": "oversize",
+   "attempt": "2027-01-02"
   },
   "https://www.farasis.com/upload/newsfile/202305/1683624803nlhz1xbk.pdf": {
    "title": "2022 ESG Report",

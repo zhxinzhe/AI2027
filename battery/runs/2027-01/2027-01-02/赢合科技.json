@@ -25,88 +25,14 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.yhwins.com/newsinfo399.html",
-   "title": "发布时间：2026.11.25 装备先行，破局固固界面｜赢合科技固态大幅宽转印设备量产发货 装备先行，破局固固界面｜赢合科技固态大幅宽转印设备量产发货",
-   "source": "https://www.yhwins.com/",
-   "date": "2026-11-25",
-   "first": "2027-01-01",
-   "event": "changed",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "公司动态",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "40μm",
-    "1℃"
-   ],
-   "topic": true,
-   "digest": "4aa2cf4a4995a2cae9e6f755b382fe5b9bb0bf7fba5878f3600c04987aad1d6a",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.yhwins.com/product.html",
-   "title": "固态电池装备解决方案",
-   "source": "https://www.yhwins.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "锂电装备解决方案",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "2μm",
-    "0.2%",
-    "2.5%",
-    "1%",
-    "99.8%",
-    "99.5%",
-    "99%",
-    "250μm",
-    "314Ah",
-    "588Ah",
-    "92.5%",
-    "95%",
-    "99.7%",
-    "85%"
-   ],
-   "topic": true,
-   "digest": "ec327b42ad68bd5928c339e91e4ea7c10d4e2440dea7f9c240dbe07a44cb0004",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.yhwins.com/productinfo3.html",
-   "title": "固态湿法涂布设备",
-   "source": "https://www.yhwins.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "固态湿法涂布设备",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "2μm"
-   ],
-   "topic": true,
-   "digest": "41c6a0049189a0ff0b68538ba23f5780b4ebcc7477c4728a26c8ffcc79b97faa",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.yhwins.com/productinfo32.html",
    "title": "固态电解质转印设备",
    "source": "https://www.yhwins.com/",
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "固态电解质转印设备",
    "published": null,
    "route": "unconfirmed",
@@ -116,7 +42,7 @@
    ],
    "topic": true,
    "digest": "ed5f366dc9ab4534bd7ec94c63635558aabfbff9bedce1207d627a41076ca185",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.yhwins.com/productinfo2.html",
@@ -125,8 +51,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "固态干法分散+纤维化一体设备",
    "published": null,
    "route": "unconfirmed",
@@ -136,7 +62,7 @@
    ],
    "topic": true,
    "digest": "3ddcc9652288b5b704d6fd39a04b5e755129a59e3ee4a7d2dc868cb1c7f7b419",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.yhwins.com/productinfo1.html",
@@ -145,8 +71,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "固态干法成膜+复合一体设备",
    "published": null,
    "route": "unconfirmed",
@@ -156,7 +82,7 @@
    ],
    "topic": true,
    "digest": "df35c9a96e6da68c1e05dba94b512f6b5ed1898bd5ed2a738c16a8ce582c5247",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.yhwins.com/product/2.html",
@@ -256,6 +182,80 @@
    "topic": true,
    "digest": "44b15b8b792aeb94b8ae40ab4850e897941a153a61a6d997b0b6ae14956f8f1e",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.yhwins.com/newsinfo399.html",
+   "title": "发布时间：2026.11.25 装备先行，破局固固界面｜赢合科技固态大幅宽转印设备量产发货 装备先行，破局固固界面｜赢合科技固态大幅宽转印设备量产发货",
+   "source": "https://www.yhwins.com/",
+   "date": "2026-11-25",
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "公司动态",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "40μm",
+    "1℃"
+   ],
+   "topic": true,
+   "digest": "4aa2cf4a4995a2cae9e6f755b382fe5b9bb0bf7fba5878f3600c04987aad1d6a",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.yhwins.com/product.html",
+   "title": "固态电池装备解决方案",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "锂电装备解决方案",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "2μm",
+    "0.2%",
+    "2.5%",
+    "1%",
+    "99.8%",
+    "99.5%",
+    "99%",
+    "250μm",
+    "314Ah",
+    "588Ah",
+    "92.5%",
+    "95%",
+    "99.7%",
+    "85%"
+   ],
+   "topic": true,
+   "digest": "ec327b42ad68bd5928c339e91e4ea7c10d4e2440dea7f9c240dbe07a44cb0004",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.yhwins.com/productinfo3.html",
+   "title": "固态湿法涂布设备",
+   "source": "https://www.yhwins.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "固态湿法涂布设备",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "2μm"
+   ],
+   "topic": true,
+   "digest": "41c6a0049189a0ff0b68538ba23f5780b4ebcc7477c4728a26c8ffcc79b97faa",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.yhwins.com/news.html",

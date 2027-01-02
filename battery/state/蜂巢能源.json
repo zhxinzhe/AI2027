@@ -64,7 +64,7 @@
    "date": "2026-12-04",
    "first": "2027-01-01",
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "蜂巢能源蜂行短刀电池护航欧拉7：续航、低温性能与安全全面进阶",
    "published": null,
@@ -93,8 +93,8 @@
    "date": "2026-11-30",
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "广州车展｜看魏牌V9X EV：蜂巢能源龙鳞甲混合固液超充电池，解锁纯电出行新体验",
    "published": null,
    "route": "unconfirmed",
@@ -111,7 +111,7 @@
    ],
    "topic": true,
    "digest": "b6f6c2446d0e7a7b3413e157886a2ae2c03b821be14f05a617e0e8080ddba37c",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

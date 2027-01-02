@@ -25,72 +25,22 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.blue-solutions.com/scaling-solid-state-batteries-blue-solutions-ceo-on-china-collaboration-and-the-next-battery-breakthrough/",
-   "title": "Scaling solid-state batteries : Blue Solutions’ CEO on China collaboration and the next battery breakthrough",
-   "source": "https://www.blue-solutions.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Scaling solid-state batteries : Blue Solutions’ CEO on China collaboration and the next battery breakthrough",
-   "published": "2025-10-23",
-   "route": "mixed_or_liquid_review",
-   "models": [
-    "PowerCo"
-   ],
-   "values": [],
-   "topic": true,
-   "digest": "2bc552a0ca3268a49785217cf129fcc545bbd69c828ddb18dd3ca8916da62895",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.blue-solutions.com/blue-solutions-and-avl-launch-complete-joint-safety-program-to-prepare-next-generation-solid-state-cell-technology-scale-up/",
-   "title": "Blue Solutions and AVL Launch Complete Joint Safety Program to Prepare Next Generation Solid-State Cell Technology Scale Up",
-   "source": "https://www.blue-solutions.com/all-news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Blue Solutions and AVL Launch Complete Joint Safety Program to Prepare Next Generation Solid-State Cell Technology Scale Up",
-   "published": "2026-05-12",
-   "route": "unconfirmed",
-   "models": [],
-   "values": [
-    "25%",
-    "13%"
-   ],
-   "topic": true,
-   "digest": "84e2ffaa5bdb02d065b0f4df8e63c2aa98cd556d5d30dc451ed622849d376079",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.blue-solutions.com/strategic-partnership-moving-forward-on-next-generation-solid-state-batteries-manufacturing-between-putailai-and-blue-solutions/",
-   "title": "Strategic partnership: moving forward on next-generation solid-state batteries manufacturing between Putailai and Blue Solutions.",
-   "source": "https://www.blue-solutions.com/all-news/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "Strategic partnership: moving forward on next-generation solid-state batteries manufacturing between Putailai and Blue Solutions.",
-   "published": "2025-08-13",
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": true,
-   "digest": "1f09a6585f9e9abc8d04ec25ee260ffaf3eb80d51a8a721c36fbb41c99ed0c29",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.blue-solutions.com/blue-solutions-joins-forces-with-the-cnrs-the-college-de-france-and-sorbonne-university-to-develop-the-next-generation-of-solid-state-batteries/",
    "title": "Blue Solutions joins forces with the CNRS, the Collège de France and Sorbonne University to develop the next generation of solid-state batteries",
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Blue Solutions joins forces with the CNRS, the Collège de France and Sorbonne University to develop the next generation of solid-state batteries",
+   "published": "2024-06-24",
+   "route": "mixed_or_liquid_review",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "5faf21791206418d4a58b5888687fbfa60a4169f8a28cdff1655361dd776120c",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.blue-solutions.com/blue-solutions-will-produce-the-solid-state-batteries-of-the-future-in-france/",
@@ -98,8 +48,20 @@
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Blue Solutions will produce the solid-state batteries of the future in France",
+   "published": "2024-05-17",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "25 GWh",
+    "40%"
+   ],
+   "topic": true,
+   "digest": "a44eb716693561758145c8da4d3336f86de9eb6185cae28aecaeaab0fefd74e4",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.blue-solutions.com/blue-solutions-and-foxconn-collaborate-on-tomorrows-solid-state-battery/",
@@ -107,8 +69,20 @@
    "source": "https://www.blue-solutions.com/all-news/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Blue Solutions and Foxconn collaborate on tomorrow’s solid-state battery",
+   "published": "2023-10-03",
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "8.7%",
+    "40%"
+   ],
+   "topic": true,
+   "digest": "e662fbb300468be582ff8e07e9059f0a82fea472b6e1e76e98d8a841020d2012",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.blue-solutions.com/switzerland-blue-solutions-signs-a-collaboration-agreement-with-bfh-on-solid-state-lithium-battery-data/",
@@ -296,6 +270,65 @@
    "topic": true,
    "digest": "eea7ea3219a27aebd413e610106294625b7221c6983e8e46b7441f4b644da6ee",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.blue-solutions.com/scaling-solid-state-batteries-blue-solutions-ceo-on-china-collaboration-and-the-next-battery-breakthrough/",
+   "title": "Scaling solid-state batteries : Blue Solutions’ CEO on China collaboration and the next battery breakthrough",
+   "source": "https://www.blue-solutions.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Scaling solid-state batteries : Blue Solutions’ CEO on China collaboration and the next battery breakthrough",
+   "published": "2025-10-23",
+   "route": "mixed_or_liquid_review",
+   "models": [
+    "PowerCo"
+   ],
+   "values": [],
+   "topic": true,
+   "digest": "2bc552a0ca3268a49785217cf129fcc545bbd69c828ddb18dd3ca8916da62895",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.blue-solutions.com/blue-solutions-and-avl-launch-complete-joint-safety-program-to-prepare-next-generation-solid-state-cell-technology-scale-up/",
+   "title": "Blue Solutions and AVL Launch Complete Joint Safety Program to Prepare Next Generation Solid-State Cell Technology Scale Up",
+   "source": "https://www.blue-solutions.com/all-news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Blue Solutions and AVL Launch Complete Joint Safety Program to Prepare Next Generation Solid-State Cell Technology Scale Up",
+   "published": "2026-05-12",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "25%",
+    "13%"
+   ],
+   "topic": true,
+   "digest": "84e2ffaa5bdb02d065b0f4df8e63c2aa98cd556d5d30dc451ed622849d376079",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.blue-solutions.com/strategic-partnership-moving-forward-on-next-generation-solid-state-batteries-manufacturing-between-putailai-and-blue-solutions/",
+   "title": "Strategic partnership: moving forward on next-generation solid-state batteries manufacturing between Putailai and Blue Solutions.",
+   "source": "https://www.blue-solutions.com/all-news/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "Strategic partnership: moving forward on next-generation solid-state batteries manufacturing between Putailai and Blue Solutions.",
+   "published": "2025-08-13",
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "1f09a6585f9e9abc8d04ec25ee260ffaf3eb80d51a8a721c36fbb41c99ed0c29",
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.blue-solutions.com/wp-content/uploads/2026/10/blue-solutions-one-pager-gen4-13.pdf",

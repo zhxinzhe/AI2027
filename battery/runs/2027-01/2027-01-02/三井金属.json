@@ -2,7 +2,7 @@
  "name": "三井金属",
  "group": "材料",
  "priority": "standard",
- "topic_pages": 0,
+ "topic_pages": 3,
  "sections": 1,
  "candidates": 9,
  "parsed": 3,
@@ -34,88 +34,14 @@
  "external": [],
  "items": [
   {
-   "url": "https://www.mitsui-kinzoku.com/news_detail_20160613/",
-   "title": "「三井金属」をかたったリサイクル事業への投資勧誘にご注意ください",
-   "source": "https://www.mitsui-kinzoku.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "heading": "「三井金属」をかたったリサイクル事業への投資勧誘にご注意ください | 三井金属株式会社",
-   "published": null,
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "5c85660b229fa7d21cdb275c0d834ad64c20bf4fa4f508d41a59ef0924dd2c0f",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.mitsui-kinzoku.com/20261209_important_notice.pdf",
-   "title": "当社ホームページへの不正アクセスについて（第二報）",
-   "source": "https://www.mitsui-kinzoku.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "pdf": {
-    "file_sha": "97d952812b1ed4d010d40a04c2788c136a0f31e0304ab22db89c59dfa3555e56",
-    "pages": 2,
-    "hashes": [
-     "9a75838d570ee32b0fc43b90bab3bddac041117c6e656db0e85dc9ea2b3ed717",
-     "60c0a908b8793ceed6b719fd06beff9d74ab9451df139486bdd8d147cd5be74d"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "97ce7e57f1080761101c789da2d6728d6792e42e967bf65a15fbf8a32a0aa6c1",
-   "last_success": "2027-01-02"
-  },
-  {
-   "url": "https://www.mitsui-kinzoku.com/20261124_important_notice.pdf",
-   "title": "当社ホームページへの不正アクセスについて",
-   "source": "https://www.mitsui-kinzoku.com/",
-   "date": null,
-   "first": "2027-01-01",
-   "event": "known",
-   "check": "parsed",
-   "attempt": "2027-01-02",
-   "pdf": {
-    "file_sha": "52f269e499e4036a3ea3b610718866974de008392b7fa8a429bb43a67487e07d",
-    "pages": 2,
-    "hashes": [
-     "ae8653ac4b7b11a55a4518d5fd7116b7ae3a278f7bed98d6cbf528585d4f74fb",
-     "67063c94f5023bc53712eb1408d1ffe4278214c6905d3328b699f8fcea4d5dc9"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "route": "unconfirmed",
-   "models": [],
-   "values": [],
-   "topic": false,
-   "digest": "01f08ed20c8460f1c9db2726bb2d31d1dd0486f832e8a6ef3425abea192d679a",
-   "last_success": "2027-01-02"
-  },
-  {
    "url": "https://www.mitsui-kinzoku.com/news_a/?dispmid=1073&itemid=2028",
    "title": "機能性液体「iconos™」のパワー半導体分野への展開を加速",
    "source": "https://www.mitsui-kinzoku.com/",
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "ニュース | 三井金属株式会社",
    "published": null,
    "route": "explicit_wording_review",
@@ -123,7 +49,7 @@
    "values": [],
    "topic": true,
    "digest": "b430e33e0de6fd791a74a4d26195f52ed418ae2b581d4f08fd854ba3feeb29ac",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.mitsui-kinzoku.com/news_a/?dispmid=1073&itemid=2027",
@@ -132,8 +58,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "ニュース | 三井金属株式会社",
    "published": null,
    "route": "explicit_wording_review",
@@ -141,7 +67,7 @@
    "values": [],
    "topic": true,
    "digest": "b430e33e0de6fd791a74a4d26195f52ed418ae2b581d4f08fd854ba3feeb29ac",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.mitsui-kinzoku.com/news_a/?dispmid=1073&itemid=2026",
@@ -150,8 +76,8 @@
    "date": null,
    "first": "2027-01-01",
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "ニュース | 三井金属株式会社",
    "published": null,
    "route": "explicit_wording_review",
@@ -159,7 +85,7 @@
    "values": [],
    "topic": true,
    "digest": "b430e33e0de6fd791a74a4d26195f52ed418ae2b581d4f08fd854ba3feeb29ac",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   {
    "url": "https://www.mitsui-kinzoku.com/Portals/0/IR%20News/2026/fq3cizdTTQ9TWsE4cwUbjMwuxBrGl6Jc/261217gijiroku.pdf",
@@ -308,6 +234,80 @@
    "topic": true,
    "digest": "d16b89192466642d98412886e533c43d526fc3b776faa60005493748385eae74",
    "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.mitsui-kinzoku.com/news_detail_20160613/",
+   "title": "「三井金属」をかたったリサイクル事業への投資勧誘にご注意ください",
+   "source": "https://www.mitsui-kinzoku.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "heading": "「三井金属」をかたったリサイクル事業への投資勧誘にご注意ください | 三井金属株式会社",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5c85660b229fa7d21cdb275c0d834ad64c20bf4fa4f508d41a59ef0924dd2c0f",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.mitsui-kinzoku.com/20261209_important_notice.pdf",
+   "title": "当社ホームページへの不正アクセスについて（第二報）",
+   "source": "https://www.mitsui-kinzoku.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "97d952812b1ed4d010d40a04c2788c136a0f31e0304ab22db89c59dfa3555e56",
+    "pages": 2,
+    "hashes": [
+     "9a75838d570ee32b0fc43b90bab3bddac041117c6e656db0e85dc9ea2b3ed717",
+     "60c0a908b8793ceed6b719fd06beff9d74ab9451df139486bdd8d147cd5be74d"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "97ce7e57f1080761101c789da2d6728d6792e42e967bf65a15fbf8a32a0aa6c1",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.mitsui-kinzoku.com/20261124_important_notice.pdf",
+   "title": "当社ホームページへの不正アクセスについて",
+   "source": "https://www.mitsui-kinzoku.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "52f269e499e4036a3ea3b610718866974de008392b7fa8a429bb43a67487e07d",
+    "pages": 2,
+    "hashes": [
+     "ae8653ac4b7b11a55a4518d5fd7116b7ae3a278f7bed98d6cbf528585d4f74fb",
+     "67063c94f5023bc53712eb1408d1ffe4278214c6905d3328b699f8fcea4d5dc9"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "01f08ed20c8460f1c9db2726bb2d31d1dd0486f832e8a6ef3425abea192d679a",
+   "last_success": "2027-01-02"
   }
  ]
 }

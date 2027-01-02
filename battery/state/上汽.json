@@ -81,8 +81,8 @@
    "last_success": "2027-01-01"
   },
   "https://www.saicmotor.com/chinese/xwzx/xwk/2026/65866.shtml": {
-   "title": "",
-   "source": "https://www.saicmotor.com/",
+   "title": "向下扎根，向上冲刺 上汽集团海外销量创历史新高",
+   "source": "https://www.saicmotor.com/chinese/xwzx/index.shtml",
    "date": null,
    "first": "2027-01-01",
    "event": "known",
@@ -234,8 +234,8 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-12-02",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "80172ea94940875ac79606308e11fa1c5257f4c4d2c2a742fd737809f4b6f4ba",
@@ -296,8 +296,8 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-11-07",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "f56b1fd3eb821dfd81fd1db0e194285db9dd50c810d2424940fa54199f7caaed",
@@ -322,8 +322,8 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-11-06",
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "f7f4473b45be7670f34ddb5ceeab113206b5aaf4127fd2f5c44d43f3dbd0d5ad",
@@ -352,16 +352,90 @@
    "source": "https://www.saicmotor.com/",
    "date": "2026-11-02",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "93cb7f62b4f99f8b25ead13e6a7244bd052aa2a26980ff6e3a96cc066a67e3d4",
+    "pages": 1,
+    "hashes": [
+     "ee33d41b80ecd9a53ff9f3a8d89fdf707d98b1bc93cb2d097a8118c25c7a5c0e"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [
+    "31.78%",
+    "43.67%",
+    "32.68%",
+    "43.81%",
+    "39.68%",
+    "37.19%",
+    "27.94%",
+    "33.80%",
+    "58.07%",
+    "17.75%",
+    "51.37%",
+    "15.46%",
+    "1.11%",
+    "15.19%",
+    "6.41%",
+    "8.19%",
+    "64.27%",
+    "38.40%",
+    "62.47%",
+    "37.17%",
+    "44.13%",
+    "16.08%",
+    "40.32%",
+    "21.16%",
+    "35.93%",
+    "6.46%",
+    "1.89%",
+    "4.14%",
+    "78.86%",
+    "6.18%",
+    "33.24%",
+    "13.68%",
+    "26.79%",
+    "14.96%",
+    "25.85%"
+   ],
+   "topic": false,
+   "digest": "725432868e3a82275804d22e71da46e2c08c31fda49570fb5e31332918977c96",
+   "last_success": "2027-01-02"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/10/29/E129AC5F804349018B0EF25914664CA7.pdf": {
    "title": "2026-10-30上海汽车集团股份有限公司关于计提资产减值准备的公告",
    "source": "https://www.saicmotor.com/",
    "date": "2026-10-30",
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "1ecff83dce8c4c6fc8435922e0bac3ab677faff4dba1d431e7f79ed9deb4a3a0",
+    "pages": 3,
+    "hashes": [
+     "22cad7adacd922b417388fd91bf694cc0c66ebf5b7dffaea7c90ce04e89cc473",
+     "57851f3a192c9cf5962f13482e11f57983b37703aa5669d5bf86fc19da0c773d",
+     "435531b7d843cbf1c7bb210271582a87f55cd4c0bfb538978eafb6d507857883"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d080220c532d7d45e11d324c9985093fc7f2e7d0b2b1605d126e03024dea98a8",
+   "last_success": "2027-01-02"
   },
   "https://www.saicmotor.com/chinese/images/tzzgx/ggb/lsgg/2026nlsgg/2026/10/29/66E6D80DDA3A43D192AC19F8B64C7EC7.pdf": {
    "title": "2026-10-30上海汽车集团股份有限公司九届十三次董事会会议决议公告",
@@ -402,6 +476,33 @@
    "first": "2027-01-01",
    "event": "known",
    "check": "pending"
+  },
+  "https://www.saicmotor.com/chinese/xwzx/xwk/2027/66066.shtml": {
+   "title": "",
+   "source": "https://www.saicmotor.com/",
+   "date": null,
+   "first": "2027-01-02",
+   "event": "candidate",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "上汽集团",
+   "published": null,
+   "route": "explicit_wording_review",
+   "models": [],
+   "values": [
+    "25%",
+    "15%",
+    "75%",
+    "45%",
+    "35%",
+    "140%",
+    "76%",
+    "63%",
+    "53%"
+   ],
+   "topic": true,
+   "digest": "61248e196bfeceb7ef3aa84a8e442c65c48d28548674a9d05a0f961b33329cc5",
+   "last_success": "2027-01-02"
   }
  }
 }

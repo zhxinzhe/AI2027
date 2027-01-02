@@ -218,8 +218,8 @@
    "source": "https://www.hirano-tec.co.jp/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "84ca53aff8ac09032bf20de8252aec94968c1f09989af05cfa6c2ff1935c9ae9",
@@ -264,8 +264,8 @@
    "source": "https://www.hirano-tec.co.jp/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "出前講座開催に関するご案内",
    "published": null,
@@ -281,8 +281,8 @@
    "source": "https://www.hirano-tec.co.jp/",
    "date": null,
    "first": "2027-01-01",
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-02",
    "heading": "コンバーテック2026　展示会開催のお礼",
    "published": null,
@@ -298,24 +298,60 @@
    "source": "https://www.hirano-tec.co.jp/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "CONVERTECH2026　に出展いたします",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "1681f312cdf3da4dc2f687766ce597e2e6af965b2d6a3f50a67f63447ae834cd",
+   "last_success": "2027-01-02"
   },
   "https://www.hirano-tec.co.jp/news/2019/10/42b38f0d5070424d1178d91596a72d05b868b31a.html": {
    "title": "第10回高機能フィルム展へ出展",
    "source": "https://www.hirano-tec.co.jp/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "第10回高機能フィルム展へ出展",
+   "published": null,
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "acb949b120b610f73b67a51dc5f3820ea830b7f3906cc7714a31937742c4290e",
+   "last_success": "2027-01-02"
   },
   "https://www.hirano-tec.co.jp/mt_asset/83e7e5de95afd001ca274b0ebc395894f58f095a.pdf": {
    "title": "2024 ISCST Symposium における学術発表のお知らせ （PDF:705.7 KB）",
    "source": "https://www.hirano-tec.co.jp/",
    "date": null,
    "first": "2027-01-01",
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "29f39d7387bdd5cefe20c5dcc0154803f4b7b45f6e2074aafb2738c4e9408c12",
+    "pages": 1,
+    "hashes": [
+     "08ae16687f3049604282289bb354a8d415eea6ec5379529082451f66eb098806"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "route": "unconfirmed",
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b26ed8981a1d49e548e22b776358d858166ac6041ba5ec41d0a752e313cd5c7d",
+   "last_success": "2027-01-02"
   },
   "https://www.hirano-tec.co.jp/news/index.html": {
    "title": "一覧を見る",
@@ -378,6 +414,14 @@
    "source": "https://www.hirano-tec.co.jp/news/2026/12/9a0ed29ada27abf8f3035a525245af66b58e80d1.html",
    "date": null,
    "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.hirano-tec.co.jp/mt_asset/filmtech_10.pdf": {
+   "title": "『第10回高機能フィルム展』ご案内",
+   "source": "https://www.hirano-tec.co.jp/news/2019/10/42b38f0d5070424d1178d91596a72d05b868b31a.html",
+   "date": null,
+   "first": "2027-01-02",
    "check": "pending",
    "event": "attachment"
   }
