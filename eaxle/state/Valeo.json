@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.valeo.com/en/catalogue/pts/high-voltage-3-in-1-electric-axle/": {
    "title": "",
@@ -11,7 +11,7 @@
    "reference": true,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "High Voltage 3-in-1 Electric Axle",
    "published": null,
    "review_tags": [
@@ -26,7 +26,7 @@
    ],
    "topic": true,
    "digest": "f3749b8bdf341ee522fda0dc4d2fe06270d6df90919cdaa5545ab96ba8bc1f58",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.valeo.com/wp-content/uploads/2026/10/Internal-procedures-of-the-Board-of-Directors.pdf": {
    "title": "Internal procedures of the Board of Directors PDF.562.61 KB",
@@ -148,8 +148,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "6d67fa0d3244c3f6734610cbfbfc126d8c88c1f487f7a36b2e560897a37e2e5f",
@@ -208,8 +208,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "7227bc9af6e16c6ada66f8aef1479bba2bcfc0ba24e779c8cf66d0cce664823a",
@@ -235,8 +235,30 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "24f0cf9e0daa6fef1b01f2647a77c133f8aad444ae7ea93850ac6c9caeda27fc",
+    "pages": 1,
+    "hashes": [
+     "9ea0e39d681a431ecf2b8d6b3dfab0f47ead8484c4e1a23cfd22d215c1f517ce"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "99.67%",
+    "99.93%",
+    "98.45%"
+   ],
+   "topic": false,
+   "digest": "1dd3cbd84925443971aff2b35867319204b1f271c6d1a0253ef278a5f9539e87",
+   "last_success": "2027-01-02"
   },
   "https://www.valeo.com/wp-content/uploads/2026/03/Compensation-policy-of-the-Chief-Executive-Officer-for-the-2026-financial-year.pdf": {
    "title": "Compensation policy of the Chief Executive Officer for the 2026 financial year PDF.358.29 KB",
@@ -244,8 +266,49 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "8be49ef0c009a78f1bf7e25ffb7030a2cb915c458031630e9f3ce378f54ad255",
+    "pages": 4,
+    "hashes": [
+     "3e6e1fecc0eaa20ad2d55ced357c0a6d93139877806890a538a4e94dcc89ff4d",
+     "0a11b6595f75c4f7690c7c960f225605f1fa34038d2fdd746061267c70b0e583",
+     "5f0c19f2b199625acd39d53a217aaa4f7a4a3a20795141ac199a9c81e272763f",
+     "a539ec1176ce391887276ccde46603bfea4595107bb7a8c6b1b8809c754a82af"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "98.41%",
+    "150%",
+    "90%",
+    "20%",
+    "30%",
+    "15%",
+    "60%",
+    "10%",
+    "75%",
+    "200%",
+    "80%",
+    "100%",
+    "0%",
+    "15.8%",
+    "4.7%",
+    "16%",
+    "32%",
+    "27%",
+    "28.6%"
+   ],
+   "topic": false,
+   "digest": "ce138afcc219a85f6dff0a52061b4f6c60081a3515d4fb22b6535a9b21d6a96c",
+   "last_success": "2027-01-02"
   },
   "https://www.valeo.com/wp-content/uploads/2026/03/Compensation-policy-of-the-Chairman-of-the-Board-for-the-2026-financial-year.pdf": {
    "title": "Compensation policy of the Chairman of the Board of Directors for the 2026 financial year PDF.30.54 KB",

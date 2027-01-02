@@ -1,0 +1,39 @@
+{
+ "name": "方盛车桥",
+ "group": "核心车桥",
+ "priority": "core",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 1,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.gxfssy.com/",
+   "SSLError"
+  ]
+ ],
+ "checks": {
+  "host_deferred": 1
+ },
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.gxfssy.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.gxfssy.com/news/group-news-detail/90",
+   "title": "",
+   "source": "https://www.gxfssy.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "known",
+   "check": "host_deferred",
+   "attempt": "2027-01-02"
+  }
+ ]
+}

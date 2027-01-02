@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/first-excavator-from-volvo-ces-new-us-assembly-line-goes-to-work/": {
    "title": "",
@@ -69,8 +69,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Contacts",
    "published": null,
@@ -87,8 +87,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Online launch show – New generation wheel loaders",
    "published": null,
@@ -105,8 +105,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Volvo CE Masters - The Battle of Skills!",
    "published": null,
@@ -123,26 +123,82 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Product launch | Virtual event",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0bbff0c0e2fa882b0e5615a8abf6c6e6e041ab0232a2bb7d63be0a82c192f344",
+   "last_success": "2027-01-02"
   },
   "https://www.volvoce.com/-/media/web2/03-global-site/news-and-events/news-and-stories/2026/first-us-assembled-excavator/first-us-assembled-excavator-final.pdf?v=sQeDPw": {
    "title": "First us assembled excavator (PDF, 546.1KB)",
    "source": "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/first-excavator-from-volvo-ces-new-us-assembly-line-goes-to-work/",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "known",
-   "reference": false
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "293036441d15c7a1fcbb5f3a1680dbf2729921b058d4a36d12d3227c519feaba",
+    "pages": 2,
+    "hashes": [
+     "459308199295f8996fbf487b3124f2dc7cddbf4f5a077fb8a8017cd8e5bb2164",
+     "46af8587dafdd986ec707319e3f0cf32910ac6c4852bdae9ee8771076352f267"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "86dc93c1f196316073782dcf031fa45dbed19e3fcdc994cf1c5f4cb1b8998bd5",
+   "last_success": "2027-01-02"
   },
   "https://www.volvoce.com/-/media/web2/03-global-site/news-and-events/news-and-stories/2026/volvo-ce-and-lower-thames-crossing/volvo-ce-ltc-final.pdf?v=H4uCPw": {
    "title": "Volvo CE and Lower Thames Crossing  (PDF, 3.5MB)",
    "source": "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/lower-thames-crossing-becomes-worlds-first-project-to-deploy-volvo-a40-electric/",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "known",
-   "reference": false
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "f02284293f194f83cb5e487d5d62a6e57af6bf946b6605d72c1d5b672a5158a3",
+    "pages": 5,
+    "hashes": [
+     "5a7417ab942ca1280c1471f7c0a815de8c918f3af6e975c3e31b5dc91ecd79ad",
+     "93979b586a5872ca4b6a95d078653ffe3c7bedfe5f652ed34c4e1195d536bc76",
+     "a0e6dde9b9e9b74e890baef26ca3b005e72a294fb24ded413f5e5020f5a320f5",
+     "af06e4bc11a40a7841e58685066db192bf55a4d61ea286e578552f00e23e8650",
+     "87222d5fee2e90533eedb3778ff451fb2d13a308b9c919914cbf32fc1b8db071"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [
+    "regen"
+   ],
+   "models": [],
+   "values": [
+    "10%",
+    "90%",
+    "350kW"
+   ],
+   "topic": false,
+   "digest": "99b3982cca81415b1116b29e9d223548e5349ec63af793bf7132981808406b72",
+   "last_success": "2027-01-02"
   }
  }
 }

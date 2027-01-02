@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://deepway.com/about.html": {
    "title": "",
@@ -9,9 +9,9 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "reference_baseline",
+   "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "关于我们",
    "published": null,
    "review_tags": [],
@@ -19,7 +19,7 @@
    "values": [],
    "topic": false,
    "digest": "3c6a7cd311f4d5bf3cb3107922bf2a0adbd3251f5db881177f15661573a465b7",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

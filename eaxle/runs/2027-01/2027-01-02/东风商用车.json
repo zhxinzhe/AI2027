@@ -1,0 +1,677 @@
+{
+ "name": "东风商用车",
+ "group": "国内配套",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 4,
+ "candidates": 32,
+ "parsed": 8,
+ "issues": [
+  [
+   "https://www.dfcv.com.cn/cn/501",
+   "HTTP_500"
+  ]
+ ],
+ "checks": {
+  "parsed": 8,
+  "pending": 28
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.dfcv.com.cn/cn/index",
+  "https://www.dfmc.com.cn/",
+  "https://www.dfcv.com.cn/cn/501",
+  "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
+  "https://www.dfmc.com.cn/dfmc/xwzx47/qyxw/index.html"
+ ],
+ "checked": [
+  "https://www.dfcv.com.cn/cn/index",
+  "https://www.dfmc.com.cn/",
+  "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
+  "https://www.dfmc.com.cn/dfmc/xwzx47/qyxw/index.html"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/08/article_2026120809361173669.html",
+   "title": "一盏马灯，点亮一个国家的汽车梦想 2026.12.08 【编者按】 近日，中共湖北省委政研室《政策》杂志主办的理论学习和思想交流平台“楚鸣”，在《何以长路有...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-08",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -一盏马灯，点亮一个国家的汽车梦想",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "2.5吨"
+   ],
+   "topic": false,
+   "digest": "94049c441fd644f9cf318f39bf4cd7edc2ea1cedb41f23a9e1ea9271f5874245",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/04/article_2026120409434682529.html",
+   "title": "《学习时报》刊发公司党委书记、董事长杨青署名文章 【编者按】 11月30日出版的《学习时报》在“大国顶梁柱 奋进新征程”专栏刊发公司党委书记、董事长杨... 2026.12.04",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-04",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -《学习时报》刊发公司党委书记、董事长杨青署名文章",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "400kW",
+    "7%",
+    "16000吨",
+    "10000吨",
+    "50%"
+   ],
+   "topic": false,
+   "digest": "195639167a4594f0ae041ec1fe11c44748f7167ed893779af9153367f9c2a326",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/04/article_2026120410014041184.html",
+   "title": "《人民日报》报道“深山沟里的汽车城” 【编者按】11月30日出版的《人民日报》，以《深山沟里的汽车城 十堰二汽留住“奋斗的记忆”》为题，报... 2026.12.01",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-01",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -《人民日报》报道“深山沟里的汽车城”",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "98%",
+    "2.5吨",
+    "40%",
+    "20%"
+   ],
+   "topic": false,
+   "digest": "b2e370a123ab260b6ec1b5f77c7bbb1fafe75d6f01afa1f0638abdf582e841ff",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-10/08/article_2026100814080636036.html",
+   "title": "东风汽车集团有限公司召回部分纳米06、风神L8、eπ007、eπ008汽车 2026.08.21",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-08-21",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -东风汽车集团有限公司召回部分纳米06、风神L8、eπ007、eπ008汽车",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "0105V"
+   ],
+   "topic": false,
+   "digest": "21e7ab02c77585a5276d4ed448ac83aabd783ff913c3f2876e380fe39afbcf52",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-06/23/article_2026062321061943547.html",
+   "title": "东风汽车集团股份有限公司奕派汽车科技分公司 东风集团新能源汽车生产制造成都基地设施设备技改项目 报批前... 2026.06.09",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-06-09",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -东风汽车集团股份有限公司奕派汽车科技分公司 东风集团新能源汽车生产制造成都基地设施设备技改项目 报批前环评公示",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "82624373094a4a959e6f0e6a3f0ba7b4d7898da1b1b9e25678dce88f67bec388",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-06/23/article_2026062321043351489.html",
+   "title": "东风汽车集团股份有限公司奕派汽车科技分公司东风集团新能源汽车生产制造成都基地设施设备技改项目第二次环... 2026.05.13",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-05-13",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -东风汽车集团股份有限公司奕派汽车科技分公司东风集团新能源汽车生产制造成都基地设施设备技改项目第二次环评公示",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c8c6fd95984c626fd207e41d3ea5758e2beb60aa8a211b40c8108c84f419074f",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-03/19/article_2026031912100999437.html",
+   "title": "东风汽车采购招投标交易平台评标专家社会招募公告 2026.03.05",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-03-05",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -东风汽车采购招投标交易平台评标专家社会招募公告",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "816ba9ddb36f2c4bc44348a34295ac2d3364a55b84e7f5070aabdea8faa51153",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-03/29/article_0ceb8a166bc04f9fb917facf51c0f9ca.html",
+   "title": "东风汽车集团股份有限公司 奕派汽车科技分公司东风集团新能源汽车生产制造成都基地设施设备技改项目环境影响... 2026.02.02",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-02-02",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "东风汽车集团有限公司 -东风汽车集团股份有限公司 奕派汽车科技分公司东风集团新能源汽车生产制造成都基地设施设备技改项目环境影响评价第一次公示",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "65bdd5c2f3bf5b3a9d2a9aed6035f004249e50200071436a2eea57f9207cba42",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-03/29/article_f44d276aba5148758f59d960bf3d3d59.html",
+   "title": "关于公布拖欠中小企业账款问题投诉方式的公告 2025.05.30",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2025-05-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312143775473.html",
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312110543567.html",
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910302415585.html",
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910283696294.html",
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/zyjs/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/28/article_2026122809242572548.html",
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/qyxw/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/25/article_2026122510284854923.html",
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/qyxw/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/25/article_2026122510262228303.html",
+   "title": "",
+   "source": "https://www.dfmc.com.cn/dfmc/xwzx47/qyxw/index.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312280664661.html",
+   "title": "中共中央政治局常务委员会召开会议 2026.12.22 中共中央政治局常务委员会12月22日召开会议，研究部署甘肃会宁抗震救灾工作。中共中央总书记习近平主持...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -中共中央政治局常务委员会召开会议",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d5baac07cf210cdb6dffdb23cce5ce85a194c2a82cc74da2b4b2661d104807cb",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312250418344.html",
+   "title": "中央农村工作会议在京召开 2026.12.18 中央农村工作会议17日至18日在北京召开。会议以习近平新时代中国特色社会主义思想为指导，深入贯彻党的...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-18",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -中央农村工作会议在京召开",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d8701a7ce114a3a8ca6a04abb0268d337904f9dde500a0d023948b416f7f2b61",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312213833201.html",
+   "title": "习近平对高校思想政治工作作出重要指示 2026.12.16 中共中央总书记、国家主席、中央军委主席习近平近日对高校思想政治工作作出重要指示指出，党的十八大以来，...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-16",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -习近平对高校思想政治工作作出重要指示",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "d75aee7a9cba4246c4ac62e33b01e97d05c7cefd46a661b605a0935de1f76cbc",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312181310157.html",
+   "title": "习近平：扎扎实实建设现代化产业体系 一 我国经济已由高速增长阶段转向高质量发展阶段，正处在转变发展方式、优化经济结构、转换增长动力的攻关... 2026.12.15",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -习近平：扎扎实实建设现代化产业体系",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "30a47d9d02be5f859762a97b50309cf5b8cd3b068df44c3807b66c022995db28",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312071382482.html",
+   "title": "国务院国资委党委传达学习贯彻习近平总书记近期重要文章重要指示精神 2026.12.22 12月21日，国务院国资委党委召开扩大会议，传达学习贯彻习近平总书记在《求是》杂志发表的重要文章《扎...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-22",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -国务院国资委党委传达学习贯彻习近平总书记近期重要文章重要指示精神",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "29a18a67b63b046a78b37071aec38ea1d54cb7ea3db6b882ac1dd8fcfd1a26fd",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312034198217.html",
+   "title": "国务院国资委党委传达学习贯彻习近平总书记重要指示研究部署12.14会宁地震抗震救灾工作 2026.12.14 12月14日，国务院国资委党委召开专题会议，传达学习贯彻习近平总书记对甘肃白银市会宁县5.8级地震作...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -国务院国资委党委传达学习贯彻习近平总书记重要指示研究部署12.14会宁地震抗震救灾工作",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6e20160df9f8c2a020c308870acbfe6e26c5773ad0bd317ebc00d1481848b1d0",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122311585969658.html",
+   "title": "国务院国资委党委传达学习中央经济工作会议精神 2026.12.12 12月11日，国务院国资委党委召开扩大会议，传达学习习近平总书记在中央经济工作会议上的重要讲话精神，...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-12",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -国务院国资委党委传达学习中央经济工作会议精神",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "225d7fb312b9099476de6eb33c12b153fd327f24eaee087082be5b06b8b631d5",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910190550886.html",
+   "title": "国务院国资委党委举办理论学习中心组集体学习暨厅局级干部研修班 12月4日至5日，国务院国资委党委举办理论学习中心组集体学习暨厅局级干部研修班，进一步深入学习贯彻党... 2026.12.06",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-06",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -国务院国资委党委举办理论学习中心组集体学习暨厅局级干部研修班",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2ebc21e875dbfbf33a94b52f3b22eedcf0a39818cb83556063e394bc60f515c7",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/09/article_2026120910171239823.html",
+   "title": "国务院国资委启动“十五五”中央企业创新联合体升级行动 12月2日，国务院国资委启动“十五五”中央企业创新联合体升级行动，推动中央企业创新联合体全面升级，并... 2026.12.03",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-03",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -国务院国资委启动“十五五”中央企业创新联合体升级行动",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "3358cfefa176b0c99c7da1e769356e728203b66d743126a6fcc6d6a51b44910d",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/30/article_2026123009210890095.html",
+   "title": "东风岚图安全体验馆揭牌 2026.12.30 12月23日，东风岚图安全体验馆在云峰工厂落成。体验馆面积约400平方米，设安全教育区、VR消防体验区、实操训练区、应急救援区四大功能区，配置VR火灾灭火模拟、...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-30",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -东风岚图安全体验馆揭牌",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5c4119281d9326a6fbde36aaec170526060771dc6ed112e6250342bf22232558",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/29/article_2026122910095869875.html",
+   "title": "郑州日产批量交付百台新能源皮卡 2026.12.29 12月24日，郑州日产在甘肃庆阳向长庆油田批量交付100台新能源皮卡。这批皮卡由Z9新能源皮卡·悦享版与锐骐纯电皮卡ZNA RICH组成，是郑州日产面向能源行业...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -郑州日产批量交付百台新能源皮卡",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "3290903420fd4878a3fc6ffec48ed67bd2198e21b0bbff1e1c60c5b905eeb7a2",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/29/article_2026122910095618538.html",
+   "title": "东风华神VASOL门店在墨西哥开业 2026.12.29 近日，东风进出口公司在墨西哥恰帕斯州贝里奥萨巴尔市举行东风华神VASOL（VASOL是东风华神产品平台）门店开业仪式，这是东风进出口深化墨西哥东南部市场布局的重...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-29",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -东风华神VASOL门店在墨西哥开业",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "cda8342fc93ecf25af3ffe8fd42b1193ef9de860aad5e818697fb18022962cad",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/28/article_2026122809300250054.html",
+   "title": "东风猛士X700首批出口订单产品下线 12月22日，东风猛士X700首批1000台出口订单产品下线仪式在猛士汽车襄阳基地举行。此次出口订单客户来自阿联酋、沙特、卡塔尔、科威特等国，这是东风猛士X70... 2026.12.28",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -东风猛士X700首批出口订单产品下线",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a4116a6bebf15952cd08a8bce272dce6380cdf32805742861b0ddff0c825a9f6",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/28/article_2026122809270856030.html",
+   "title": "东风纯电重卡性能“看得见” 新能源重卡在降雨降雪、湿滑路面等极端环境下，还能不能撑得住？电耗、续航会不会大打折扣？近日，“东风纯电，宁聚同行”——东风天龙KH新一代纯电牵引车媒体众测活动举... 2026.12.28",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-28",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -东风纯电重卡性能“看得见”",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a65609027c53c7e0154b5ba3a5f7ddb9adf499fd89427aff5c7871206bc10126",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/15/article_2026121510361927543.html",
+   "title": "《工人日报》头版报道东风汽车“三核六型”班组建设经验 2026.12.15 【编者按】 班组，是企业管理的“最小细胞”，也是一线职工建功立业、成长成才的重要阵地。近日，《工人日...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-15",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -《工人日报》头版报道东风汽车“三核六型”班组建设经验",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "100%",
+    "25%",
+    "10%"
+   ],
+   "topic": false,
+   "digest": "247fc328ad29b60bb4906e3fcff95e3427611b17b865456996d6fcc2d5f7edc2",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/dfmc/2026-12/14/article_2026121409123160562.html",
+   "title": "岚图人形机器人“小岚”上岗 2026.12.14 两颗黑色螺栓摊开在工程师的手掌上。 工程师问记者：“你看得出有什么区别吗？” 记者凑近看，正面都是圆...",
+   "source": "https://www.dfmc.com.cn/",
+   "date": "2026-12-14",
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "东风汽车集团有限公司 -岚图人形机器人“小岚”上岗",
+   "published": null,
+   "review_tags": [
+    "passenger"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f97e28d4d365ef2c03a83a9b84c39d5329e6fc186d8bac23277b1c765080d9f0",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/pdf/20260609huanping01.pdf",
+   "title": "附件1 东风汽车集团股份有限公司奕派汽车科技分公司东风集团新能源汽车生产制造成都基地设施设备技改项目环境影响报告书报批前公示本",
+   "source": "https://www.dfmc.com.cn/dfmc/2026-06/23/article_2026062321061943547.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/pdf/20260609huanping02.pdf",
+   "title": "附件2 公众参与说明.docx",
+   "source": "https://www.dfmc.com.cn/dfmc/2026-06/23/article_2026062321061943547.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/pdf/20260513huanping01.pdf",
+   "title": "附件1 东风汽车集团股份有限公司奕派汽车科技分公司东风集团新能源汽车生产制造成都基地设施设备技改项目环境影响报告书公示本",
+   "source": "https://www.dfmc.com.cn/dfmc/2026-06/23/article_2026062321043351489.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  {
+   "url": "https://www.dfmc.com.cn/pdf/20260513huanping02.pdf",
+   "title": "附件2 建设项目环境影响评价公众意见表.docx",
+   "source": "https://www.dfmc.com.cn/dfmc/2026-06/23/article_2026062321043351489.html",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://range.energy/post/safety-benefits-overview-what-1000-test-runs-show-about-trailer-stability-and-stopping": {
    "title": "Safety",
@@ -11,7 +11,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Safety Benefits Overview: What 1,000+ Test Runs Show About Trailer Stability and Stopping",
    "published": null,
    "review_tags": [
@@ -37,7 +37,7 @@
    ],
    "topic": true,
    "digest": "6b4063d805daa57a8c5cbaec5c3046d1327f7bfabc5f047950359df9b8280427",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

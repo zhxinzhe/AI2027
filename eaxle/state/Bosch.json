@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.bosch-presse.de/pressportal/de/en/bosch-rigid-eaxle-284439.html": {
    "title": "",
@@ -11,7 +11,7 @@
    "reference": true,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Bosch Rigid eAxle",
    "published": "2026-08-26",
    "review_tags": [],
@@ -19,7 +19,7 @@
    "values": [],
    "topic": true,
    "digest": "751ff1f11fcd4b14828bacc04163c9374d88f5e22cea2b52381edd4692e320d4",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bosch-mobility.com/en/solutions/electric-motors/eaxle/": {
    "title": "",
@@ -29,7 +29,7 @@
    "reference": true,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "eAxle systems",
    "published": null,
    "review_tags": [
@@ -46,7 +46,7 @@
    ],
    "topic": true,
    "digest": "d85377efd38c9910aecd0803e113896e69c9c6880c8b28d261b6503635368003",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bosch-mobility.com/en/solutions/power-electronics/eaxle/": {
    "title": "E-axle",
@@ -56,7 +56,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "eAxle systems",
    "published": null,
    "review_tags": [
@@ -73,7 +73,7 @@
    ],
    "topic": true,
    "digest": "d85377efd38c9910aecd0803e113896e69c9c6880c8b28d261b6503635368003",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bosch-mobility.com/en/solutions/powertrain/battery-electric/eaxle/": {
    "title": "eAxle",
@@ -83,7 +83,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "eAxle systems",
    "published": null,
    "review_tags": [
@@ -100,7 +100,7 @@
    ],
    "topic": true,
    "digest": "d85377efd38c9910aecd0803e113896e69c9c6880c8b28d261b6503635368003",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bosch-mobility.com/en/solutions/actuators/pressure-or-flow-activated-direct-electric-shift-control/": {
    "title": "Pressure- or flow-activated direct electric shift control",
@@ -109,8 +109,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Pressure- or flow-activated direct electric shift control",
    "published": null,
    "review_tags": [],
@@ -120,7 +120,7 @@
    ],
    "topic": false,
    "digest": "85f20aa82537fa8f5ed654048e76eb38b58d6e50454f8945dc9394e56d93db9d",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bosch-mobility.com/en/solutions/transmission-technology/pressure-or-flow-activated-direct-electric-shift-control/": {
    "title": "Pressure- or flow-activated direct electric shift control",
@@ -129,8 +129,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Pressure- or flow-activated direct electric shift control",
    "published": null,
    "review_tags": [],
@@ -140,7 +140,7 @@
    ],
    "topic": false,
    "digest": "85f20aa82537fa8f5ed654048e76eb38b58d6e50454f8945dc9394e56d93db9d",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bosch-mobility.com/en/solutions/infotainment/cockpit-integration-platform/": {
    "title": "Cockpit integration platform",
@@ -184,8 +184,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Coach infotainment systems",
    "published": null,
@@ -202,8 +202,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Pressure tube sensor",
    "published": null,
@@ -222,8 +222,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Pressure-based air-flow meter",
    "published": null,
@@ -243,8 +243,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "c1ae4f4d994aa9c5eceeee2065a88d961532e502797178013e114b953cae5271",
@@ -270,17 +270,58 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "7b999941c10304fd091d3f9a5315275ee2288dd411335068cf149b939dd7630d",
+    "pages": 1,
+    "hashes": [
+     "35774c3ac89ad675797c8b1732703f13a9c7b0e99fbb86a66354ef0ef90ed928"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [
+    "regen"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6544a5958c13e0c212d6091b1761f007b946ae1280d31c463b1b60a14a5f428f",
+   "last_success": "2027-01-02"
   },
   "https://www.bosch-mobility.com/media/global/solutions/passenger-cars-and-light-commercial-vehicles/powertrain-solutions/transmission-technology/pressure-or-flow-activated-direct-electric-shift-control/productdatasheet_pressure-or-flow-activated-direct-electric-shift-control.pdf": {
    "title": "Read more (PDF, 305,61 KB)",
    "source": "https://www.bosch-mobility.com/en/solutions/actuators/pressure-or-flow-activated-direct-electric-shift-control/",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "known",
-   "reference": false
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "5579b9ae48968f8f86f84fa552a909e3c2f58411bbd21a475955c411306e42b9",
+    "pages": 2,
+    "hashes": [
+     "38d67c98b92b72c7288d6199a2cf541885f9b9141049d96dd638ee77144c7a26",
+     "75069786c669572a555772f4223be33d00a16adad8378e7208e705f94dddcefd"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "80 %"
+   ],
+   "topic": false,
+   "digest": "b19c1572313b93763479d1355a3b8fd938673b8d3f7652084e7bc5982f3f1253",
+   "last_success": "2027-01-02"
   }
  }
 }

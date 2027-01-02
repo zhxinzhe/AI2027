@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.dflzm.com.cn/index.php/news/newsinfo/2099/218": {
    "title": "TK系列欧洲首秀，东风柳汽开启新能源出海新篇章 10月19日",
@@ -11,7 +11,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "TK系列欧洲首秀，东风柳汽开启新能源出海新篇章 _东风柳汽官方网站",
    "published": null,
    "review_tags": [
@@ -24,7 +24,7 @@
    ],
    "topic": false,
    "digest": "d42776dc9ee4795dc5a17737fbef8cd53c77b7b242d3a31b73b1eccfe1df7f4f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dflzm.com.cn/index.php/news/newsinfo/2098/218": {
    "title": "星海V6领衔 星海双子星闪耀广西民族运动会 10月15日",
@@ -34,7 +34,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "星海V6领衔 星海双子星闪耀广西民族运动会 _东风柳汽官方网站",
    "published": null,
    "review_tags": [],
@@ -42,7 +42,7 @@
    "values": [],
    "topic": false,
    "digest": "da9b0e27c58bb217e25378e1618f45877bb1b26555fcccf1aeb920a7eddcfe93",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dflzm.com.cn/index.php/news/newsinfo/2092/218": {
    "title": "东风柳汽2026年秋季新品发布会盛大举行 9月20日",
@@ -51,8 +51,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "东风柳汽2026年秋季新品发布会盛大举行 _东风柳汽官方网站",
    "published": null,
    "review_tags": [
@@ -72,7 +72,7 @@
    ],
    "topic": false,
    "digest": "ca1e477917d93d2414c6e0739957bf790f9a259cebca77aff043cfae53746459",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dflzm.com.cn/index.php/news/newsinfo/2090/218": {
    "title": "从“护航”到“首航”，东风柳汽与平陆运河一路同行 9月17日",
@@ -80,8 +80,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "从“护航”到“首航”，东风柳汽与平陆运河一路同行 _东风柳汽官方网站",
    "published": null,

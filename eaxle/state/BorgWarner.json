@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.borgwarner.com/technologies/commercial-vehicles": {
    "title": "",
@@ -11,7 +11,7 @@
    "reference": true,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Commercial Vehicles",
    "published": null,
    "review_tags": [],
@@ -19,7 +19,7 @@
    "values": [],
    "topic": true,
    "digest": "20e23646e6c5c0f6344f7fef35b486eb049edba9dbf09063f906b1ca45749f67",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/12/07/borgwarner-unveils-newest-addition-to-borg-warner-trophy---2026-indianapolis-500-winner-felix-rosenqvist": {
    "title": "BorgWarner Unveils Newest Addition to Borg-Warner Trophy®: 2026 Indianapolis 500 Winner Felix Rosenqvist",
@@ -162,8 +162,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner to Supply New Aluminum-Wire eMotor to Major Chinese OEM",
    "published": null,
@@ -183,8 +183,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner Secures Engine Control Module Business with Major Global OEM",
    "published": null,
@@ -201,8 +201,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner Wins Three Conquest Turbo Business Awards with Global Powertrain Leader",
    "published": null,
@@ -219,8 +219,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner Reports Strong Third Quarter 2026 Results, Increases 2026 Adjusted EPS Guidance, Announces 9 Awards Across Portfolio to Support Long-Term Profitable Growth",
    "published": null,
@@ -252,8 +252,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner Showcases Technologies for More Efficient and Sustainable Commercial Vehicles at IAA Transportation 2026",
    "published": null,
@@ -272,8 +272,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BorgWarner Recognized on Newsweek's World's Most Trustworthy Companies 2026 List",
    "published": null,
@@ -293,8 +293,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "BorgWarner to Showcase Expanded Aftermarket Portfolio and Unified Customer Offering at Automechanika Frankfurt 2026",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "800V"
+   ],
+   "topic": false,
+   "digest": "09700c8c0f998e65592c8b985f25b735a4fc531a8e680ee26d6bd92d56d632ec",
+   "last_success": "2027-01-02"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/09/02/borgwarner-releases-2026-sustainability-report--powering-tomorrow": {
    "title": "BorgWarner Releases 2026 Sustainability Report: Powering Tomorrow",
@@ -302,8 +313,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "BorgWarner Releases 2026 Sustainability Report: Powering Tomorrow",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "48952f46d38a898d0c315861d7cdc90804aa013cb3d11ce802c2a8d38f73e7b7",
+   "last_success": "2027-01-02"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/08/17/borgwarner-announces-final-results-and-upsize-of-its-cash-tender-offers-for-its-senior-notes": {
    "title": "BorgWarner Announces Final Results and Upsize of its Cash Tender Offers for its Senior Notes",
@@ -311,8 +331,24 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "BorgWarner Announces Final Results and Upsize of its Cash Tender Offers for its Senior Notes",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "4.950%",
+    "2%",
+    "7.125%",
+    "4,375%",
+    "5.400%",
+    "2.650%"
+   ],
+   "topic": false,
+   "digest": "84caa6013a7b3e5fd8f6678ae05fc0aa7f398af31c47171170d0170fc1081f3a",
+   "last_success": "2027-01-02"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/08/14/borgwarner-announces-pricing-terms-of-cash-tender-offers-for-its-senior-notes": {
    "title": "BorgWarner Announces Pricing Terms of Cash Tender Offers for its Senior Notes",
@@ -320,8 +356,34 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "BorgWarner Announces Pricing Terms of Cash Tender Offers for its Senior Notes",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "7.125%",
+    "3.500%",
+    "4.230%",
+    "4,375%",
+    "5.000%",
+    "5.265%",
+    "5.400%",
+    "4.375%",
+    "4.689%",
+    "4.950%",
+    "4.125%",
+    "4.248%",
+    "2.650%",
+    "3.750%",
+    "4.013%",
+    "2%"
+   ],
+   "topic": false,
+   "digest": "b1fa5171fb5becad098f85b93fc53ea4fec1c5d9068108f6056cf8a5c3f9080f",
+   "last_success": "2027-01-02"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/08/13/borgwarner-included-in-forbes-america-s-best-in-state-employers-2026-list": {
    "title": "BorgWarner Included in Forbes America's Best-In-State Employers 2026 List",
@@ -329,8 +391,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "BorgWarner Included in Forbes America's Best-In-State Employers 2026 List",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "4ae5e35522b84ff2ae568ad127ee701f5556ec0d2424b89b173e85dc85c1e22f",
+   "last_success": "2027-01-02"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/08/10/borgwarner-announces-cash-tender-offers-for-its-senior-notes": {
    "title": "BorgWarner Announces Cash Tender Offers for its Senior Notes",
@@ -338,8 +409,29 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "BorgWarner Announces Cash Tender Offers for its Senior Notes",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "7.125%",
+    "3.500%",
+    "4,375%",
+    "5.000%",
+    "5.400%",
+    "4.375%",
+    "4.950%",
+    "4.125%",
+    "2.650%",
+    "3.750%",
+    "2%"
+   ],
+   "topic": false,
+   "digest": "bd32fb11fdcc3178764549f33ba50fb4d3ad65959fae50ed1db513a9981b2df7",
+   "last_success": "2027-01-02"
   },
   "https://www.borgwarner.com/newsroom/press-releases/2026/08/05/borgwarner-secures-new-variable-cam-timing-program-awards-in-europe-and-china": {
    "title": "BorgWarner Secures New Variable Cam Timing Program Awards in Europe and China",
@@ -421,7 +513,7 @@
    "check": "oversize",
    "event": "known",
    "reference": false,
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://www.borgwarner.com/docs/default-source/default-document-library/2014_whitepaper_warm-up-optimisation-by-means-of-exhaust-heat-recovery_en.pdf?sfvrsn=550bcd3c_14": {
    "title": "Warm-up Optimisation by Means of Exhaust Heat Recovery",
@@ -848,6 +940,102 @@
    "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/14/borgwarner-recognized-on-newsweek-s-world-s-most-trustworthy-companies-2026-list",
    "date": null,
    "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-to-showcase-expanded-aftermarket-portfolio-and-unified-customer-offering-at-automechanika-frankfurt-2026.pdf?sfvrsn=56cfa73d_1": {
+   "title": "BorgWarner to Showcase Expanded Aftermarket Portfolio and Unified Customer Offering at Automechanika Frankfurt 2026",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/10/borgwarner-to-showcase-expanded-aftermarket-portfolio-and-unified-customer-offering-at-automechanika-frankfurt-2026",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/automechanika---borgwarner-präsentiert-erweitertes-aftermarket-portfolio-und-einheitliches-kundenangebot.pdf?sfvrsn=59cfa73d_1": {
+   "title": "Automechanika - BorgWarner präsentiert erweitertes Aftermarket-Portfolio und einheitliches Kundenangebot",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/10/borgwarner-to-showcase-expanded-aftermarket-portfolio-and-unified-customer-offering-at-automechanika-frankfurt-2026",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-présente-une-gamme-aftermarket-élargie-et-une-offre-client-unifiée.pdf?sfvrsn=5ccfa73d_1": {
+   "title": "BorgWarner présente une gamme Aftermarket élargie et une offre client unifiée",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/10/borgwarner-to-showcase-expanded-aftermarket-portfolio-and-unified-customer-offering-at-automechanika-frankfurt-2026",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-releases-2026-sustainability-report-powering-tomorrow.pdf?sfvrsn=81bca73d_1": {
+   "title": "BorgWarner Releases 2026 Sustainability Report Powering Tomorrow",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/02/borgwarner-releases-2026-sustainability-report--powering-tomorrow",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-veröffentlicht-nachhaltigkeitsbericht-2026.pdf?sfvrsn=2d2a73d_1": {
+   "title": "BorgWarner veröffentlicht Nachhaltigkeitsbericht 2026",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/02/borgwarner-releases-2026-sustainability-report--powering-tomorrow",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-publie-son-rapport-de-développement-durable-2026.pdf?sfvrsn=9dd5a73d_1": {
+   "title": "BorgWarner publie son rapport de développement durable 2026",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/02/borgwarner-releases-2026-sustainability-report--powering-tomorrow",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/プレスリリース-ボルグワーナー-2026年サステナビリティレポートを発表-powering-tomorrow.pdf?sfvrsn=7cd3a73d_1": {
+   "title": "【プレスリリース】ボルグワーナー、2026年サステナビリティレポートを発表 Powering Tomorrow",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/02/borgwarner-releases-2026-sustainability-report--powering-tomorrow",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/보도자료-보그워너-2026-지속가능성-보고서-파워링-투모로우-발간.pdf?sfvrsn=cb1ea73d_1": {
+   "title": "[보도자료] 보그워너, 2026 지속가능성 보고서 ‘파워링 투모로우’ 발간",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/09/02/borgwarner-releases-2026-sustainability-report--powering-tomorrow",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-announces-final-results-and-upsize-of-its-cash-tender-offers-for-its-senior-notes.pdf?sfvrsn=3d29a43d_1": {
+   "title": "BorgWarner Announces Final Results and Upsize of its Cash Tender Offers for its Senior Notes",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/08/17/borgwarner-announces-final-results-and-upsize-of-its-cash-tender-offers-for-its-senior-notes",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-announces-pricing-terms-of-cash-tender-offers-for-its-senior-notes.pdf?sfvrsn=aa20a43d_1": {
+   "title": "BorgWarner Announces Pricing Terms of Cash Tender Offers for its Senior Notes",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/08/14/borgwarner-announces-pricing-terms-of-cash-tender-offers-for-its-senior-notes",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-included-in-forbes-america-s-best-in-state-employers-2026-list.pdf?sfvrsn=a23ba43d_1": {
+   "title": "BorgWarner Included in Forbes America’s Best-In-State Employers 2026 List",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/08/13/borgwarner-included-in-forbes-america-s-best-in-state-employers-2026-list",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.borgwarner.com/docs/default-source/press-release-downloads/borgwarner-announces-cash-tender-offers-for-its-senior-notes5696cd8d4e9169aab321ff0400c8ba1a.pdf?sfvrsn=e707a43d_1": {
+   "title": "BorgWarner Announces Cash Tender Offers for its Senior Notes",
+   "source": "https://www.borgwarner.com/newsroom/press-releases/2026/08/10/borgwarner-announces-cash-tender-offers-for-its-senior-notes",
+   "date": null,
+   "first": "2027-01-02",
    "check": "pending",
    "event": "attachment"
   }

@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-flags-off-indias-first-28-seater-bullet-and-blast-protected-armoured-tactical-vehicle": {
    "title": "Ashok Leyland Flags Off India’s First 28-Seater Bullet and Blast-Protected Armoured Tactical  Vehicle",
@@ -65,8 +65,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Ashok Leyland expands its footprint in Odisha, opens a new  dealership in Jajpur",
    "published": null,
@@ -86,8 +86,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Ashok Leyland expands its footprint in Chhattisgarh, opens a new dealership  in Jagdalpur",
    "published": null,
@@ -107,8 +107,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Ashok Leyland Celebrates Milestone Delivery of 1,000+ Vehicles to Thriveni  Transport and Logistics",
    "published": null,
@@ -125,8 +125,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Ashok Leyland and IIT Madras take Battery Electric Truck awareness nationwide with the 40-city  demonstration drive",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "100%"
+   ],
+   "topic": false,
+   "digest": "d59d4e3a266e38320d04d7c282c0d4496c3c1af13d560d9d3669fe27a67ed848",
+   "last_success": "2027-01-02"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-partners-with-kerala-grameena-bank-for-providing-vehicle-finance-facilities": {
    "title": "Ashok Leyland partners with Kerala Grameena Bank for providing Vehicle Finance facilities",
@@ -134,8 +145,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Ashok Leyland partners with Kerala Grameena Bank for providing Vehicle Finance facilities",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "9d23db585f838c46a509c4506da061b78e8f96ea32fc7b030443858c922e0e3c",
+   "last_success": "2027-01-02"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-expands-its-footprint-in-karnataka-opens-a-new-dealership-in-raichur": {
    "title": "Ashok Leyland expands its footprint in Karnataka, opens a new dealership in Raichur",
@@ -143,8 +163,20 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Ashok Leyland expands its footprint in Karnataka, opens a new dealership in Raichur",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "110 Nm",
+    "1,120 kg"
+   ],
+   "topic": false,
+   "digest": "61fd17650e1f4df770702259a6d77b6423a67fe755ee8b1887e043d7726d20ec",
+   "last_success": "2027-01-02"
   },
   "https://www.ashokleyland.com/in/pressrelease/ashok-leyland-joins-hands-with-government-of-haryana-to-build-next-generation-institute-of-driving-training-research-in-ambala": {
    "title": "Ashok Leyland Joins Hands with Government of Haryana to Build Next-Generation Institute of Driving Training & Research in Ambala",

@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.magna.com/stories/news-press-release/2026/magna-unveils-2030-financial-targets-at-investor-day": {
    "title": "Latest Press Release",
@@ -9,9 +9,9 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Magna Unveils 2030 Financial Targets at Investor Day",
    "published": "2026-11-19",
    "review_tags": [],
@@ -19,7 +19,7 @@
    "values": [],
    "topic": false,
    "digest": "05ba81b3b487ba9f798f6bfe43370edb342a9a70f0b2690cf606a7898b189c4f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.magna.com/docs/default-source/investor-event-documents/2026/20261108-magna-investor-day---supporting-material.pdf?Status=Master&sfvrsn=3b2a1e2_9": {
    "title": "Supporting Materials",
@@ -29,7 +29,7 @@
    "reference": false,
    "event": "known",
    "check": "oversize",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://www.magna.com/stories/news-press-release/2026/magna-earns-three-honors-at-2026-automotive-news-pace-awards": {
    "title": "Read story",
@@ -37,9 +37,9 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "baseline",
+   "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Magna Earns Three Honors at 2026 Automotive News PACE Awards",
    "published": "2026-11-11",
    "review_tags": [],
@@ -47,7 +47,7 @@
    "values": [],
    "topic": false,
    "digest": "5ada10b00d85a84a6b759d86ad809a00127c31456aac766c194993348bff691b",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.magna.com/stories/news-press-release/2026/magna-outlines-path-to-turn-enterprise-strength-into-lasting-value-at-investor-day": {
    "title": "Read story",
@@ -55,8 +55,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Magna Outlines Path to Turn Enterprise Strength into Lasting Value at Investor Day",
    "published": "2026-11-19",
@@ -73,8 +73,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Magna to Host Investor Day on November 11, 2026",
    "published": "2026-11-19",

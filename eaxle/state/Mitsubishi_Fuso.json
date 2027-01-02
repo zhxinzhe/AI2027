@@ -1,6 +1,6 @@
 {
- "day": "2027-01-01",
- "gap": 0,
+ "day": "2027-01-02",
+ "gap": 1,
  "last": "2027-01-01",
  "seen": {
   "https://www.mitsubishi-fuso.com/en/news/2027": {
@@ -63,8 +63,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "News & Media | Mitsubishi Fuso Truck and Bus Corporation",
    "published": "2024-12-03",
@@ -81,8 +81,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "News & Media | Mitsubishi Fuso Truck and Bus Corporation",
    "published": "2023-11-07",
@@ -100,7 +100,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "external_link",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Press Release | 1.5 Million Vehicle Sales Milestone in Indonesia",
    "published": null
@@ -112,7 +112,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "external_link",
+   "attempt": "2027-01-02",
+   "heading": "Press Release | Fuso Launches AI and Vehicle Data Pilot",
+   "published": null
   },
   "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/12/07/archion-common-values/": {
    "title": "2026/12/07 ARCHION Group establishes common values",
@@ -121,7 +124,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "external_link",
+   "attempt": "2027-01-02",
+   "heading": "Press Release | ARCHION Group establishes common values",
+   "published": null
   },
   "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/11/26/super-great-30th/": {
    "title": "2026/11/26 Celebrating 30 Years of Super Great with a 90-Unit Limited Edition",
@@ -130,7 +136,10 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "external_link",
+   "attempt": "2027-01-02",
+   "heading": "Press Release | Super Great 30th Anniversary Edition",
+   "published": null
   },
   "https://www.mitsubishi-fuso.com/en/news-main/press-release/2026/11/04/iso_45001/": {
    "title": "2026/11/04 Headquarters and Kawasaki Plant Achieves ISO 45001 Certification",

@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://trucknbus.hyundai.com/global/en/news/newslist/Releases/News-20261104?sn=BL00000956": {
    "title": "Hyundai Motor Group Showcases Integrated Hydrogen Solutions at World Hydrogen Expo 2026",
@@ -11,7 +11,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Hyundai Motor Group Showcases Integrated Hydrogen Solutions at World Hydrogen Expo 2026",
    "published": "2026-11-04",
    "review_tags": [],
@@ -19,7 +19,7 @@
    "values": [],
    "topic": false,
    "digest": "fff6fa9c54e158683f4c8e0ebec2a245784ad33e4f9f3c93ba5104413bc14adf",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://trucknbus.hyundai.com/global/en/news/newslist/Releases/News-20261023?sn=BL00000955": {
    "title": "Hyundai Motor Delivers Bali’s First Electric Buses for Public Transport",
@@ -29,7 +29,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Hyundai Motor Delivers Bali’s First Electric Buses for Public Transport",
    "published": "2026-10-23",
    "review_tags": [],
@@ -37,7 +37,7 @@
    "values": [],
    "topic": false,
    "digest": "d5643be59fc03a44bae4f5317a9caab863e57936a3f132954088fe47de7b5262",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

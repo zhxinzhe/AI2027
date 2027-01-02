@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.xcmg.com/aboutus/news-detail-1129059.htm": {
    "title": "",
@@ -65,9 +65,9 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "reference_baseline",
+   "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "徐工汉境新能源重卡全球发布，开启干线物流新时代",
    "published": null,
    "review_tags": [
@@ -82,7 +82,7 @@
    ],
    "topic": true,
    "digest": "7d36ae56b809cb9eda877e0b09cfaa99ce7b5a042b28c2379b3a4f5c122caf1c",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.xcmg.com/product/pro-list.htm": {
    "title": "产品展示",
@@ -90,8 +90,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "徐工产品",
    "published": null,
@@ -108,8 +108,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "JP42/G6",
    "published": null,
@@ -126,8 +126,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "GKS28GEV",
    "published": null,
@@ -144,8 +144,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "ZQS75-5",
    "published": null,
@@ -162,8 +162,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "ZQS125-5",
    "published": null,
@@ -180,8 +180,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "XCT130G5-1（标准版）",
    "published": null,
@@ -211,8 +211,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "QY25K5D_5经济型",
    "published": null,
@@ -236,8 +236,20 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "GKH50A",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "400kg",
+    "18 吨"
+   ],
+   "topic": false,
+   "digest": "8172a076a563441dd1b5f2b6ed44b46a4bffc7b0f0ec79a961c3cf1c74f56ea0",
+   "last_success": "2027-01-02"
   },
   "https://www.xcmg.com/product/pro-detail-138722.htm": {
    "title": "GKH75A",
@@ -245,8 +257,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "GKH75A",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "500kg"
+   ],
+   "topic": false,
+   "digest": "abf86c221caeba421058ca5db9e3a0267fd9dfc867f016d4b61630ff5bed4718",
+   "last_success": "2027-01-02"
   },
   "https://www.xcmg.com/product/pro-detail-138720.htm": {
    "title": "XSKP570",
@@ -254,8 +277,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "XSKP570",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "570kW"
+   ],
+   "topic": false,
+   "digest": "2e95959e94f42f2e1ec5c534e1a2f74391397f8ca35648354cc9d78218f8bffd",
+   "last_success": "2027-01-02"
   },
   "https://www.xcmg.com/product/pro-detail-138718.htm": {
    "title": "XCA3000-1",
@@ -263,8 +297,24 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "XCA3000-1",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "10MW",
+    "3000吨",
+    "566kW",
+    "1900rpm",
+    "566kw",
+    "2100rpm"
+   ],
+   "topic": false,
+   "digest": "88a60008037ee76c14bcc4c8a786fe26aa2ef7c4252b99d0d372c868530db6ff",
+   "last_success": "2027-01-02"
   },
   "https://www.xcmg.com/product/pro-detail-138437.htm": {
    "title": "XE700EV 新能源挖掘机",
@@ -272,8 +322,21 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "XE700EV",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "96.7%",
+    "8%",
+    "5%"
+   ],
+   "topic": false,
+   "digest": "41a3e7999da012dc26f8ac3378b49d3c27f3bd1917eb9f5495ea590637d999c7",
+   "last_success": "2027-01-02"
   },
   "https://www.xcmg.com/product/pro-detail-136767.htm": {
    "title": "XC958-EV 纯电动装载机",
@@ -281,8 +344,25 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "XC958-EV",
+   "published": null,
+   "review_tags": [
+    "regen"
+   ],
+   "models": [],
+   "values": [
+    "150吨",
+    "240kW",
+    "360kW",
+    "30%",
+    "15%"
+   ],
+   "topic": false,
+   "digest": "870d822afde0807c85c8eaee1d801f044e9365451ea0c2c655d44d675daf2ff4",
+   "last_success": "2027-01-02"
   },
   "https://www.xcmg.com/product/pro-detail-137275.htm": {
    "title": "XM2005KⅢ 大型铣刨机",
@@ -290,8 +370,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "XM2005KⅢ",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "30%"
+   ],
+   "topic": false,
+   "digest": "baebab3979908a432bd90a097bf35a93bad87cea19e253244d9f72643b281095",
+   "last_success": "2027-01-02"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1002000025&erCatId=0&sanCatId=0": {
    "title": "隧道工程装备",
@@ -299,7 +390,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1002000026&erCatId=0&sanCatId=0": {
@@ -308,7 +399,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001034534&erCatId=0&sanCatId=0": {
@@ -317,7 +408,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001001868&erCatId=0&sanCatId=0": {
@@ -326,7 +417,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=32204&erCatId=0&sanCatId=0": {
@@ -335,7 +426,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000304&erCatId=0&sanCatId=0": {
@@ -344,7 +435,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000236&erCatId=0&sanCatId=0": {
@@ -353,7 +444,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1714&erCatId=0&sanCatId=0": {
@@ -362,7 +453,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000343&erCatId=0&sanCatId=0": {
@@ -371,7 +462,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1658&erCatId=0&sanCatId=0": {
@@ -380,7 +471,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000452&erCatId=0&sanCatId=0": {
@@ -389,7 +480,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1875&erCatId=0&sanCatId=0": {
@@ -398,7 +489,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1870&erCatId=0&sanCatId=0": {
@@ -407,7 +498,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1707&erCatId=0&sanCatId=0": {
@@ -416,7 +507,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1867&erCatId=0&sanCatId=0": {
@@ -425,7 +516,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000414&erCatId=0&sanCatId=0": {
@@ -434,7 +525,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=34865&erCatId=0&sanCatId=0": {
@@ -443,7 +534,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1866&erCatId=0&sanCatId=0": {
@@ -452,7 +543,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000471": {
@@ -461,7 +552,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1875": {
@@ -470,7 +561,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1870": {
@@ -479,7 +570,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1707": {
@@ -488,7 +579,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1867": {
@@ -497,7 +588,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1866": {
@@ -506,7 +597,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=32204": {
@@ -515,7 +606,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000414": {
@@ -524,7 +615,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001001868": {
@@ -533,7 +624,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=34865": {
@@ -542,7 +633,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001034534": {
@@ -551,7 +642,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1658": {
@@ -560,7 +651,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1002000025": {
@@ -569,7 +660,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000343": {
@@ -578,7 +669,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1714": {
@@ -587,7 +678,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000236": {
@@ -596,7 +687,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1002000026": {
@@ -605,7 +696,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000304": {
@@ -614,7 +705,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/m_proCenter.htm": {
@@ -623,7 +714,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138511.htm": {
@@ -632,7 +723,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138509.htm": {
@@ -641,7 +732,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138508.htm": {
@@ -650,7 +741,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138505.htm": {
@@ -659,7 +750,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138501.htm": {
@@ -668,7 +759,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138499.htm": {
@@ -677,7 +768,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138498.htm": {
@@ -686,7 +777,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138497.htm": {
@@ -695,7 +786,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138496.htm": {
@@ -704,7 +795,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138495.htm": {
@@ -713,7 +804,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-121046.htm": {
@@ -722,7 +813,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-121076.htm": {
@@ -731,7 +822,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-120952.htm": {
@@ -740,7 +831,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000343&erCatId=1683&sanCatId=1691": {
@@ -749,7 +840,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000343&erCatId=1683&sanCatId=1699": {
@@ -758,7 +849,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000343&erCatId=1683&sanCatId=1695": {
@@ -767,7 +858,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000343&erCatId=1683&sanCatId=34863": {
@@ -776,7 +867,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000343&erCatId=1683&sanCatId=34853": {
@@ -785,7 +876,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-list.htm?catId=1001000343&erCatId=34858&sanCatId=34859": {
@@ -794,7 +885,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138717.htm": {
@@ -803,7 +894,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138549.htm": {
@@ -812,7 +903,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-138528.htm": {
@@ -821,7 +912,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-137421.htm": {
@@ -830,7 +921,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-136568.htm": {
@@ -839,7 +930,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.xcmg.com/product/pro-detail-136434.htm": {
@@ -848,8 +939,24 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
+  },
+  "https://www.xcmg.com/core/control/common/down.jsp?filename=%2Fupload%2Ffile%2F2026%2F04%2F21%2Fd409ed625ad14511ae3db17b2d31f175.pdf&title=XE700EV": {
+   "title": "产品手册",
+   "source": "https://www.xcmg.com/product/pro-detail-138437.htm",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.xcmg.com/core/control/common/down.jsp?filename=%2Fupload%2Ffile%2F2026%2F08%2F17%2F52febfaeae94483d85acb2346953b787.pdf&title=XC958-EV": {
+   "title": "产品手册",
+   "source": "https://www.xcmg.com/product/pro-detail-136767.htm",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
   }
  }
 }

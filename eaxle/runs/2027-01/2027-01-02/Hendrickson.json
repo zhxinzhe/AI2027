@@ -1,0 +1,174 @@
+{
+ "name": "Hendrickson",
+ "group": "挂车及非道路",
+ "priority": "standard",
+ "topic_pages": 1,
+ "sections": 2,
+ "candidates": 2,
+ "parsed": 1,
+ "issues": [],
+ "checks": {
+  "parsed": 1,
+  "pdf_ocr_review": 2,
+  "pending": 3
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.hendrickson-intl.com/",
+  "https://www.hendrickson-intl.com/company/media-events"
+ ],
+ "checked": [
+  "https://www.hendrickson-intl.com/",
+  "https://www.hendrickson-intl.com/company/media-events"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.hendrickson-intl.com/products/electraax/electraax",
+   "title": "E-Axle Revealed at ACT",
+   "source": "https://www.hendrickson-intl.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "ELECTRAAX ™",
+   "published": null,
+   "review_tags": [
+    "central",
+    "regen",
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "94%",
+    "40%",
+    "100%",
+    "950 Nm"
+   ],
+   "topic": true,
+   "digest": "a895add445c2c3a3386e90d5174b748f2ad9b5f3a3485b9b7bf9707b62d7cd41",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.hendrickson-intl.com/getattachment/f3d2b168-f788-4524-be40-86b48de64b07/h-hend_theworldrides_2c_redblk_spot_registered.pdf",
+   "title": "Download File",
+   "source": "https://www.hendrickson-intl.com/company/media-events/corporate-graphics",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pdf_ocr_review",
+   "event": "known",
+   "reference": false,
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "252fdd9c4b286d338d49a1be48226b60e147ff8494d221a208074f8cf7b1af2d",
+    "pages": 1,
+    "hashes": [
+     "f440711b8e4c43d5562b77220cbc786b4add3fb651e6724712de41d22db79931"
+    ],
+    "ocr": [
+     1
+    ],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   }
+  },
+  {
+   "url": "https://www.hendrickson-intl.com/getattachment/f17417da-5da0-4474-9000-1352025c34aa/h-hendrickson_theworldridesonus_4c.pdf",
+   "title": "Download File",
+   "source": "https://www.hendrickson-intl.com/company/media-events/corporate-graphics",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pdf_ocr_review",
+   "event": "known",
+   "reference": false,
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "ee77177d2691f5b60d08a4e26d76343649f198328bfc78a18e8d9b830fd7168e",
+    "pages": 1,
+    "hashes": [
+     "44a24d4bb060f6d9dff7fc3ac5f348aa3ed5450c3294db4de83eee82fb19e844"
+    ],
+    "ocr": [
+     1
+    ],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   }
+  },
+  {
+   "url": "https://www.hendrickson-intl.com/company/media-events/corporate-graphics",
+   "title": "Graphics",
+   "source": "https://www.hendrickson-intl.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "heading": "Corporate Graphics",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "18cbec56d7dc8a94344e0cc5fa409bd217b7d8fd0364ad5a3163eb0d3054d763",
+   "last_success": "2027-01-01"
+  },
+  {
+   "url": "https://www.hendrickson-intl.com/getattachment/a7177874-52cd-4bb5-b188-e2bf524df8ed/h-hendrickson_1c_black-registered.pdf",
+   "title": "Download File",
+   "source": "https://www.hendrickson-intl.com/company/media-events/corporate-graphics",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "known",
+   "reference": false,
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "32750b80f0a8f60a9ec14e9e64643509623fb0f515b2b0faaed6b89c94601ca1",
+    "pages": 1,
+    "hashes": [
+     "afb818634c85f9336bda741e4736ffc9015305f7909c302c1a8ea6664affd85a"
+    ],
+    "ocr": [
+     1
+    ],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   }
+  },
+  {
+   "url": "https://www.hendrickson-intl.com/getattachment/c956a009-43f1-4628-8fbf-fa86abd4dd08/h-hend_theworldrides_1c_black_registered.pdf",
+   "title": "Download File",
+   "source": "https://www.hendrickson-intl.com/company/media-events/corporate-graphics",
+   "date": null,
+   "first": "2027-01-01",
+   "check": "pending",
+   "event": "known",
+   "reference": false,
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "e68f0a6d492c672da8067140022d610b0e768db2514c9eecac1dbd36648a8c87",
+    "pages": 1,
+    "hashes": [
+     "96ae1f4199860732511cead5031a0aa07d186eab50b42f9867f145b8e7ed7162"
+    ],
+    "ocr": [
+     1
+    ],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   }
+  }
+ ]
+}

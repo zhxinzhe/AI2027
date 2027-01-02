@@ -1,0 +1,39 @@
+{
+ "name": "Schaeffler",
+ "group": "海外配套",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 1,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.schaeffler.com/en/media/press-releases/",
+   "HTTP_403"
+  ]
+ ],
+ "checks": {
+  "HTTP_403": 1
+ },
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.schaeffler.com/en/media/press-releases/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.schaeffler.us/us/products-and-solutions/powertrain-chassis/products-at-a-glance/electric-axle/",
+   "title": "",
+   "source": "https://www.schaeffler.com/en/media/press-releases/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "known",
+   "check": "HTTP_403",
+   "attempt": "2027-01-02"
+  }
+ ]
+}

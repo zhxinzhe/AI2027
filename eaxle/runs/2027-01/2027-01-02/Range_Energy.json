@@ -1,0 +1,64 @@
+{
+ "name": "Range_Energy",
+ "group": "挂车及非道路",
+ "priority": "standard",
+ "topic_pages": 1,
+ "sections": 2,
+ "candidates": 1,
+ "parsed": 1,
+ "issues": [],
+ "checks": {
+  "parsed": 1
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://range.energy/",
+  "https://range.energy/technology"
+ ],
+ "checked": [
+  "https://range.energy/",
+  "https://range.energy/technology"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://range.energy/post/safety-benefits-overview-what-1000-test-runs-show-about-trailer-stability-and-stopping",
+   "title": "Safety",
+   "source": "https://range.energy/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Safety Benefits Overview: What 1,000+ Test Runs Show About Trailer Stability and Stopping",
+   "published": null,
+   "review_tags": [
+    "regen",
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "11%",
+    "14%",
+    "10.9%",
+    "5.3%",
+    "6.3%",
+    "3.1%",
+    "12V",
+    "15%",
+    "30%",
+    "10%",
+    "3.2%",
+    "6%",
+    "8%"
+   ],
+   "topic": true,
+   "digest": "6b4063d805daa57a8c5cbaec5c3046d1327f7bfabc5f047950359df9b8280427",
+   "last_success": "2027-01-02"
+  }
+ ]
+}

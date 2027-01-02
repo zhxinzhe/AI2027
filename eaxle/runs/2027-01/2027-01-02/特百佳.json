@@ -1,0 +1,25 @@
+{
+ "name": "特百佳",
+ "group": "国内配套",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.shtopgear.com/",
+   "HTTP_403"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.shtopgear.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

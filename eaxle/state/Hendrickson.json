@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.hendrickson-intl.com/products/electraax/electraax": {
    "title": "E-Axle Revealed at ACT",
@@ -11,7 +11,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "ELECTRAAX ™",
    "published": null,
    "review_tags": [
@@ -28,7 +28,7 @@
    ],
    "topic": true,
    "digest": "a895add445c2c3a3386e90d5174b748f2ad9b5f3a3485b9b7bf9707b62d7cd41",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.hendrickson-intl.com/company/media-events/corporate-graphics": {
    "title": "Graphics",
@@ -55,7 +55,7 @@
    "source": "https://www.hendrickson-intl.com/company/media-events/corporate-graphics",
    "date": null,
    "first": "2027-01-01",
-   "check": "pdf_ocr_review",
+   "check": "pending",
    "event": "known",
    "reference": false,
    "attempt": "2027-01-01",
@@ -78,7 +78,7 @@
    "source": "https://www.hendrickson-intl.com/company/media-events/corporate-graphics",
    "date": null,
    "first": "2027-01-01",
-   "check": "pdf_ocr_review",
+   "check": "pending",
    "event": "known",
    "reference": false,
    "attempt": "2027-01-01",
@@ -101,18 +101,46 @@
    "source": "https://www.hendrickson-intl.com/company/media-events/corporate-graphics",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
+   "check": "pdf_ocr_review",
    "event": "known",
-   "reference": false
+   "reference": false,
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "252fdd9c4b286d338d49a1be48226b60e147ff8494d221a208074f8cf7b1af2d",
+    "pages": 1,
+    "hashes": [
+     "f440711b8e4c43d5562b77220cbc786b4add3fb651e6724712de41d22db79931"
+    ],
+    "ocr": [
+     1
+    ],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   }
   },
   "https://www.hendrickson-intl.com/getattachment/f17417da-5da0-4474-9000-1352025c34aa/h-hendrickson_theworldridesonus_4c.pdf": {
    "title": "Download File",
    "source": "https://www.hendrickson-intl.com/company/media-events/corporate-graphics",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
+   "check": "pdf_ocr_review",
    "event": "known",
-   "reference": false
+   "reference": false,
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "ee77177d2691f5b60d08a4e26d76343649f198328bfc78a18e8d9b830fd7168e",
+    "pages": 1,
+    "hashes": [
+     "44a24d4bb060f6d9dff7fc3ac5f348aa3ed5450c3294db4de83eee82fb19e844"
+    ],
+    "ocr": [
+     1
+    ],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   }
   }
  }
 }

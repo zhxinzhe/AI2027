@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.fptindustrial.com/en/products/ePowertrain/eAxles-and-Central-Drive/ePropulsions/eAX-375-R": {
    "title": "",
@@ -11,7 +11,7 @@
    "reference": true,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "eAX 375-R",
    "published": null,
    "review_tags": [
@@ -22,7 +22,7 @@
    "values": [],
    "topic": true,
    "digest": "2b122ad1b33133823bad3e4ddbc63004c0d1ea88675bc21d4dae8aad7050fd98",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.fptindustrial.com/en/media/stories/FPT-POWERS-ITALYURE-YACHTS": {
    "title": "DISCOVER MORE",
@@ -32,7 +32,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "FPT Powers Italyure Yachts | FPT",
    "published": null,
    "review_tags": [],
@@ -40,7 +40,7 @@
    "values": [],
    "topic": false,
    "digest": "4d4b433e925b07877f738e794e15d3a9deadb4667da9be0a9ba0e60c9e02074e",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.fptindustrial.com/en/media/stories/Tethys2025-fpt": {
    "title": "READ THE STORY",
@@ -50,7 +50,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Marine Conservation & Vessel Technology  | FPT",
    "published": null,
    "review_tags": [],
@@ -58,7 +58,7 @@
    "values": [],
    "topic": false,
    "digest": "887c5e88c4dd94385c8cede87bd5a7f23fbe5bcf21b2854b7e334e2034e5aa2e",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.fptindustrial.com/en/media/stories/DAKAR-2026": {
    "title": "READ THE STORY",
@@ -68,7 +68,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "FPT ENGINES TRIUMPH AT DAKAR 2026",
    "published": null,
    "review_tags": [],
@@ -76,7 +76,7 @@
    "values": [],
    "topic": false,
    "digest": "4c589976d3092845e0d49321fce7822cf121dde749d4b2a7eed081f8136dabeb",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.fptindustrial.com/en/media/stories/OneOceanFoundation-fpt": {
    "title": "READ THE STORY",
@@ -86,7 +86,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Marine Ecosystem Restoration Mediterranean | FPT",
    "published": null,
    "review_tags": [],
@@ -97,7 +97,7 @@
    ],
    "topic": false,
    "digest": "c30f6fdb35564d9fcc6e5fecbd7081e08a90d11effcd06348103b52ba3948f34",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.fptindustrial.com/en/media/stories/VAN-ORTON": {
    "title": "READ THE STORY",
@@ -107,7 +107,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "WHERE INNOVATION MEETS DESIGN",
    "published": null,
    "review_tags": [],
@@ -115,7 +115,7 @@
    "values": [],
    "topic": false,
    "digest": "75cc6449684656394cd12211db0b2545667fcb0feb5fa92144cc3cbf06e99353",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.fptindustrial.com/en/media/corporate-governance/governance": {
    "title": "CYBERSECURITY RESILIENCE ACT (CRA)",
@@ -125,7 +125,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "GOVERNANCE",
    "published": null,
    "review_tags": [],
@@ -133,7 +133,7 @@
    "values": [],
    "topic": false,
    "digest": "a9c5a9386d2697de4ce88d903b98723a3402c9e7adc1b413ff6c863f52d564ed",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.fptindustrial.com/-/media/FPT/Corporate-Governance/Quality-Policy/MQ_ed_15_Quality_Policy.pdf?rev=0e8100af19604bb59ec46d5fef49c3c7": {
    "title": "DISCOVER MORE",

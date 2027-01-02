@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.volvotrucks.com/en-en/news-stories/stories/2026/apr/10-ways-the-new-generation-volvo-electric-trucks-help-fleets-go.html": {
    "title": "",
@@ -11,7 +11,7 @@
    "reference": true,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "10 ways Volvo’s new generation electric trucks help fleets go further",
    "published": null,
    "review_tags": [
@@ -29,7 +29,7 @@
    ],
    "topic": true,
    "digest": "2cb0c6f1f587e42baf55d3c815eb1e6ae7bbdbec0f6d96ad5d6304970749f529",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/news-stories.html": {
    "title": "News & insights",
@@ -38,8 +38,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "News & insights",
    "published": null,
    "review_tags": [],
@@ -47,7 +47,7 @@
    "values": [],
    "topic": false,
    "digest": "dab34a24513fbed20924db61375ff7a0f049172ac2a52d4ce79a2b01759c5c61",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/news-stories/insights.html": {
    "title": "Industry insights",
@@ -56,8 +56,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Industry insights",
    "published": null,
    "review_tags": [],
@@ -65,7 +65,7 @@
    "values": [],
    "topic": false,
    "digest": "74a0542a26aa9858379182256a6735385c38d96170ad7ad38ad176101472c8f6",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/news-stories/stories.html": {
    "title": "Volvo Trucks stories",
@@ -155,8 +155,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Design your Volvo truck",
    "published": null,
@@ -173,8 +173,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Calculate your environmental footprint",
    "published": null,
@@ -191,8 +191,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Volvo Trucks acquires French retail partner",
    "published": null,
@@ -209,8 +209,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Volvo Trucks receives record order in the UK",
    "published": null,
@@ -227,8 +227,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Volvo Trucks receives order for 375 trucks in the U.S",
    "published": null,
@@ -245,8 +245,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Volvo Group establishes dedicated entity to capture the growing demand in mining",
    "published": null,
@@ -263,8 +263,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Volvo Trucks unveils the all-new Volvo VNX in North America",
    "published": null,
@@ -281,8 +281,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Volvo Trucks receives record order for gas-powered trucks",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "bb492844fca336834471c6e7eb17a09796f18503f6d54f749e357ea46b5a43be",
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/news-stories/press-releases/2026/sep/volvo-trucks-electric-range-wins--international-truck-of-the-yea.html": {
    "title": "Volvo Trucks electric range wins “International Truck of the Year 2027” award",
@@ -290,8 +299,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Volvo Trucks electric range wins “International Truck of the Year 2027” award",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a36a958676dc5e5e23253f350fac7467e1f26b5aa5730b51e4db3213391946f4",
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/news-stories/press-releases/2026/sep/volvo-starts-series-production-of-electric-trucks-with-up-to-700.html": {
    "title": "Volvo starts series production of electric trucks with up to 700 km range",
@@ -299,8 +317,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Volvo starts series production of electric trucks with up to 700 km range",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0112ba8ea75e72580ebc85a8edf4213d8a5604e273e74e457eaec0b7e37d438f",
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/news-stories/press-releases/2026/aug/volvo-releases-special-edition-truck-to-celebrate-its-100-year-a.html": {
    "title": "Volvo releases special-edition truck to celebrate its 100 year anniversary",
@@ -308,8 +335,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Volvo releases special-edition truck to celebrate its 100 year anniversary",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0749ce39c08bee60cb3f8f196a5cb133105e3ab07ad37eecf7b26a8848f90e2c",
+   "last_success": "2027-01-02"
   },
   "https://www.volvotrucks.com/en-en/news-stories/press-releases/2026/jul/volvo-trucks-at-iaa-2026--new-drivelines-and-technologies.html": {
    "title": "Volvo Trucks at IAA 2026: New drivelines and technologies show the way forward for customers and the transport industry",
@@ -317,8 +353,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Volvo Trucks at IAA 2026: New drivelines and technologies show the way forward for customers and the transport industry",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c3303aca0b6b49c647f21677c7924aea0bd17b22be83e5d2cd10fa7d59b14a23",
+   "last_success": "2027-01-02"
   }
  }
 }

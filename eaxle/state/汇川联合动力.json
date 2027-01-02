@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.inovance-automotive.com/news_info-id-27": {
    "title": "2026/09/15 可靠不止于运行，更在于一路同行",
@@ -11,7 +11,7 @@
    "reference": false,
    "event": "known",
    "check": "external_link",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "可靠不止于运行，更在于一路同行",
    "published": null
   },
@@ -23,7 +23,7 @@
    "reference": false,
    "event": "known",
    "check": "external_link",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "一季度财报",
    "published": null
   },
@@ -35,7 +35,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "2026新质卓越驱动系统",
    "published": null,
    "review_tags": [],
@@ -52,7 +52,7 @@
    ],
    "topic": false,
    "digest": "da9dde198ccf7598763f31768ee7841ea4e4942c323921e10172efe8f9e51089",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.inovance-automotive.com/news_info-id-23": {
    "title": "2025/12/26 智造新速度，联合动力2025年第一百万台电驱总成下线！ 2025年12月26日，联合动力在中国常州工厂迎来年度第100万台电驱总成下线。这不仅标志着联合动力成功实现从单一部件向系统集成的单年百万级量产跨越，更是迈向全球新能源汽车核心供应商行列的重要里程碑。",
@@ -62,7 +62,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "智造新速度，联合动力2025年第一百万台电驱总成下线！",
    "published": null,
    "review_tags": [],
@@ -75,7 +75,7 @@
    ],
    "topic": false,
    "digest": "545a50236789f4e060d78f1beb0804aee516ce7d084f89e9f5821bd2477594f7",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.inovance-automotive.com/news_info-id-24": {
    "title": "2025/12/13 聚势启新，感恩同行|联合动力2025年供应商大会圆满举行 2025年12月13日，汇川技术与联合动力于苏州成功举办年度供应商大会。本次大会以“数驱质领、聚势全球、共创未来”为主题，与各界伙伴一同展望工业发展新图景。会议期间，联合动力围绕新能源汽车核心动力部件领域召开专场会议，携手汽车产业链核心伙伴，共同探讨行业可持续发展路径。",
@@ -85,7 +85,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "聚势启新，感恩同行|联合动力2025年供应商大会圆满举行",
    "published": null,
    "review_tags": [],
@@ -93,7 +93,7 @@
    "values": [],
    "topic": false,
    "digest": "4ec9b56af02ba9fe367ac860c43c2a93807c69e8e4cb9730c8b097c17b96dc00",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

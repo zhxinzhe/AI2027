@@ -1,0 +1,25 @@
+{
+ "name": "Tata_Motors",
+ "group": "海外商用车",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.tatamotors.com/press-releases/",
+   "HTTP_403"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.tatamotors.com/press-releases/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

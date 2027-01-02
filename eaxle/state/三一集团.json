@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.sanyglobal.com/press_releases/4894/": {
    "title": "2026-11-24 Press releases SHANGHAI, Nov. 23, 2026 /PRNewswire/ -- As bauma CHINA 2026 opens in Shanghai on November 23, SANY Group is marking its 40th anniversary with a showcase of intelligent, electrified con",
@@ -216,9 +216,9 @@
    "date": null,
    "first": "2027-01-01",
    "reference": true,
-   "event": "candidate",
+   "event": "known",
    "check": "oversize",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://www.sanyglobal.com/product/concrete_machinery/truck-mounted_concrete_pump/": {
    "title": "Concrete Machinery",
@@ -226,8 +226,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Truck-mounted Concrete Pump | Concrete Machinery",
    "published": null,
@@ -248,8 +248,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Trailer Pump | Concrete Machinery",
    "published": null,
@@ -274,8 +274,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Line Pump | Concrete Machinery",
    "published": null,
@@ -296,8 +296,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Placing Boom | Concrete Machinery",
    "published": null,
@@ -319,8 +319,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Truck Mixer | Concrete Machinery",
    "published": null,
@@ -344,8 +344,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Batching Plant | Concrete Machinery",
    "published": null,
@@ -366,8 +366,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Mini Excavator | Excavator",
    "published": null,
@@ -389,8 +389,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Small Excavator | Excavator",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "120 kW",
+    "45.4 kW",
+    "73 kW",
+    "120 kW"
+   ],
+   "topic": false,
+   "digest": "796c53d2f995e61504c10640a59196423da917e38d803bc8c1eb749ab0396750",
+   "last_success": "2027-01-02"
   },
   "https://www.sanyglobal.com/product/excavator/medium_excavator/": {
    "title": "Medium Excavator",
@@ -398,8 +412,20 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Medium Excavator | Excavator",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "125 kW",
+    "212 kW"
+   ],
+   "topic": false,
+   "digest": "648965a8fe65ad7df07b51e7499bb79cc62ea9f9cb80746a916331e15999ad67",
+   "last_success": "2027-01-02"
   },
   "https://www.sanyglobal.com/product/excavator/large_excavator/": {
    "title": "Large Excavator",
@@ -407,8 +433,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Large Excavator | Excavator",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "567 kW",
+    "50%",
+    "30%",
+    "567 kW"
+   ],
+   "topic": false,
+   "digest": "cb7f555fa50325abc98608b4b440e40eee52784215cc98b9b409eefcf01e2006",
+   "last_success": "2027-01-02"
   },
   "https://www.sanyglobal.com/product/excavator/mining-excavators/": {
    "title": "Mining Excavator",
@@ -416,8 +456,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Mining Excavator | Excavator",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "567 kW"
+   ],
+   "topic": false,
+   "digest": "bcfe57f31a526022a4afdf661123c1e7e5b1407deaedb2f069840437575da30d",
+   "last_success": "2027-01-02"
   },
   "https://www.sanyglobal.com/product/excavator/long-reach_excavator/": {
    "title": "Long-reach Excavator",
@@ -425,8 +476,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Long-reach Excavator | Excavator",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "147 kW"
+   ],
+   "topic": false,
+   "digest": "772971d311036426ede754c4f59965682b06414645b42e4e1fb540a737545e89",
+   "last_success": "2027-01-02"
   },
   "https://www.sanyglobal.com/product/excavator/wheel_excavator/": {
    "title": "Wheel Excavator",
@@ -434,8 +496,20 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Wheel Excavator | Excavator",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "120 kW",
+    "120 kW"
+   ],
+   "topic": false,
+   "digest": "05a95933766d3df69fb15fc4013f86ec5b4bd41e56e4bb095f5cc55ac93b5edf",
+   "last_success": "2027-01-02"
   },
   "https://www.sanyglobal.com/product/crane/truck_crane/": {
    "title": "Crane",
@@ -443,8 +517,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Truck Crane | Crane",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "f23958ecd69c855978ff264f656f0e8357184e97fda6e7e42b609ed826fdc46d",
+   "last_success": "2027-01-02"
   },
   "https://www.sanyglobal.com/product/crane/all-terrain_crane/": {
    "title": "All-terrain Crane",
@@ -452,7 +535,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/crane/rough-terrain_crane/": {
@@ -461,7 +544,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/crane/truck-mounted_crane/": {
@@ -470,7 +553,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/crane/crawler_crane/": {
@@ -479,7 +562,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/crane/tower_crane/": {
@@ -488,7 +571,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/crane/loader_crane/": {
@@ -497,7 +580,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/road_machinery/roller/": {
@@ -506,7 +589,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/road_machinery/motor_grader/": {
@@ -515,7 +598,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/road_machinery/paver/": {
@@ -524,7 +607,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/road_machinery/milling_machine/": {
@@ -533,7 +616,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/road_machinery/asphalt_batching/": {
@@ -542,7 +625,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/port_machinery/reach_stacker/": {
@@ -551,7 +634,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/port_machinery/forklift_truck/": {
@@ -560,7 +643,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/port_machinery/empty_container_handler/": {
@@ -569,7 +652,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/port_machinery/telehandler/": {
@@ -578,7 +661,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/port_machinery/material_handler/": {
@@ -587,7 +670,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/port_machinery/portal_slewing_crane/": {
@@ -596,7 +679,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/port_machinery/customized_container_cranes/": {
@@ -605,7 +688,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/port_machinery/electric_terminal_tractor/": {
@@ -614,7 +697,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/mining_&_tunneling/roadheader/": {
@@ -623,7 +706,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/mining_&_tunneling/coal_cutter/": {
@@ -632,7 +715,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/mining_&_tunneling/drag_conveyor/": {
@@ -641,7 +724,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/truck/off-highway_mining_truck/": {
@@ -650,7 +733,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/truck/dump_truck/": {
@@ -659,7 +742,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/truck/semi-trailer_tractor/": {
@@ -668,7 +751,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/truck/light_truck/": {
@@ -677,7 +760,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/piling_machinery/rotary_drilling_rig/": {
@@ -686,7 +769,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/piling_machinery/hydraulic_grab/": {
@@ -695,7 +778,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/piling_machinery/trench_cutter/": {
@@ -704,7 +787,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/fire-fighting_&_rescue/water_tower_fire_truck/": {
@@ -713,7 +796,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/fire-fighting_&_rescue/foam_fire_truck/": {
@@ -722,7 +805,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/fire-fighting_&_rescue/platform_fire_truck/": {
@@ -731,7 +814,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/fire-fighting_&_rescue/21234/": {
@@ -740,7 +823,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/mobile_crusher/mobile_impact_crusher/": {
@@ -749,7 +832,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/mobile_crusher/mobilejawcrusher/": {
@@ -758,7 +841,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/mobile_crusher/mobile_cone_crusher/": {
@@ -767,7 +850,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/mobile_crusher/mobile_screening_plants/": {
@@ -776,7 +859,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/hydrogen_energy_equipment/hydrogen_production_equipment/": {
@@ -785,7 +868,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/hydrogen_energy_equipment/hydrogen_refueling_equipment_/": {
@@ -794,7 +877,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/hydrogen_energy_equipment/hydrogen_refuelling_stations/": {
@@ -803,7 +886,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/photovoltaics/solarcells2/": {
@@ -812,7 +895,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/photovoltaics/solar_modules/": {
@@ -821,7 +904,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/photovoltaics/allinonepvenergystoragehomesystem2/": {
@@ -830,7 +913,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/photovoltaics/photovoltaics21/": {
@@ -839,7 +922,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/petroleum_equipment/fracking_unit/": {
@@ -848,7 +931,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/petroleum_equipment/coiled_tubing_unit/": {
@@ -857,7 +940,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/petroleum_equipment/drilling/": {
@@ -866,7 +949,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/petroleum_equipment/others/": {
@@ -875,7 +958,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/wind_turbine/wind_turbine_generator/": {
@@ -884,7 +967,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/loader/wheel_loader_new/": {
@@ -893,7 +976,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/loader/backhoe_loader_new/": {
@@ -902,7 +985,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/loader/skid333_new/": {
@@ -911,7 +994,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/lithiumenergy/container_energy_storage/": {
@@ -920,7 +1003,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/lithiumenergy/energy_storage_products/": {
@@ -929,7 +1012,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/generator_set/diesel_genset/": {
@@ -938,7 +1021,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/generator_set/gas_generatorset/": {
@@ -947,7 +1030,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/electric_forklift/electric_forklift1/": {
@@ -956,7 +1039,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/electric_forklift/material_handling_robot_/": {
@@ -965,7 +1048,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/sanitation_equipment/cleaning_trolley/": {
@@ -974,7 +1057,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/sanitation_equipment/sprinkler_truck/": {
@@ -983,7 +1066,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/sanitation_equipment/road_sweeper/": {
@@ -992,7 +1075,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/sanitation_equipment/chassis/": {
@@ -1001,7 +1084,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/sanitation_equipment/fuel_powered_sweeper_truck/": {
@@ -1010,7 +1093,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/sanitation_equipment/fuel_collection_and_transportation_equipment/": {
@@ -1019,7 +1102,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/sanitation_equipment/electriccollectionandtransportationequipment_/": {
@@ -1028,7 +1111,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/sanitation_equipment/fuel_powered_sprinkler_truck/": {
@@ -1037,7 +1120,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/aerial_work_platform/scissorlift1/": {
@@ -1046,7 +1129,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/aerial_work_platform/articulated_boom_lift/": {
@@ -1055,7 +1138,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/aerial_work_platform/telescopic_boom_lift/": {
@@ -1064,7 +1147,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/inquiry/": {
@@ -1073,7 +1156,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/excavator/large_excavator/115/": {
@@ -1082,7 +1165,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/excavator/medium_excavator/114/": {
@@ -1091,7 +1174,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/excavator/medium_excavator/113/": {
@@ -1100,7 +1183,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/excavator/large_excavator/115/320/": {
@@ -1109,7 +1192,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/excavator/large_excavator/115/430/": {
@@ -1118,7 +1201,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/excavator/large_excavator/115/847/": {
@@ -1127,7 +1210,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/crane/rough-terrain_crane/87/856/": {
@@ -1136,7 +1219,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/crane/crawler_crane/101/555/": {
@@ -1145,7 +1228,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/crane/crawler_crane/101/1012/": {
@@ -1154,7 +1237,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/concrete_machinery/truck-mounted_concrete_pump/14/400/": {
@@ -1163,7 +1246,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/concrete_machinery/truck-mounted_concrete_pump/14/401/": {
@@ -1172,7 +1255,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/concrete_machinery/truck-mounted_concrete_pump/15/724/": {
@@ -1181,7 +1264,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/road_machinery/roller/51/282/": {
@@ -1190,7 +1273,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/road_machinery/motor_grader/37/433/": {
@@ -1199,7 +1282,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/road_machinery/roller/51/281/": {
@@ -1208,7 +1291,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/port_machinery/reach_stacker/58/146/": {
@@ -1217,7 +1300,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/port_machinery/reach_stacker/58/142/": {
@@ -1226,7 +1309,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/product/port_machinery/reach_stacker/58/538/": {
@@ -1235,7 +1318,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/product/index.html": {
@@ -1244,7 +1327,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/news/index.html": {
@@ -1253,7 +1336,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/news/information.html": {
@@ -1262,7 +1345,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/news/image.html": {
@@ -1271,7 +1354,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/news/details_375_1206.html": {
@@ -1280,7 +1363,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/news/details_375_1200.html": {
@@ -1289,7 +1372,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/news/details_375_1178.html": {
@@ -1298,7 +1381,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/news/details_375_1177.html": {
@@ -1307,7 +1390,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/news/details_375_1212.html": {
@@ -1316,7 +1399,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/news/details_376_1219.html": {
@@ -1325,7 +1408,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/news/details_376_1215.html": {
@@ -1334,7 +1417,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/news/details_376_1214.html": {
@@ -1343,7 +1426,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://transmission.sany.com.cn/news/details_376_1204.html": {
@@ -1352,7 +1435,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/press_releases/4812/": {
@@ -1361,7 +1444,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/press_releases/4799/": {
@@ -1370,7 +1453,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/press_releases/4800/": {
@@ -1379,7 +1462,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/press_releases/4801/": {
@@ -1388,7 +1471,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   },
   "https://www.sanyglobal.com/press_releases/4802/": {
@@ -1397,7 +1480,7 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
+   "event": "known",
    "check": "pending"
   }
  }

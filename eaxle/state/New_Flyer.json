@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.newflyer.com/site-content/uploads/2023/01/Charger-Catalog-2026.pdf": {
    "title": "Charger Catalog",
@@ -10,8 +10,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "74429764e711c4ed1164fd0e1c046dc0a14e9de101eb5720755bfb1a14e58c50",
     "pages": 12,
@@ -69,7 +69,7 @@
    ],
    "topic": false,
    "digest": "d42902310e0741c99ef6d56e843341cce33e5884b36d21b5ebfa6057e2ec76a7",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.newflyer.com/news/leading-the-charge/": {
    "title": "Newsletter",
@@ -78,8 +78,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Newsletter Archives - New Flyer | North America’s Bus Leader",
    "published": null,
    "review_tags": [],
@@ -87,7 +87,7 @@
    "values": [],
    "topic": false,
    "digest": "848fc517cb16384340deae80f76d54789a45267585bfd505d03ce182b27caa50",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.newflyer.com/2026/12/new-flyer-breaks-ground-on-8-06-million-expansion-of-anniston-manufacturing-facility/": {
    "title": "Dec 10 2026 Press Releases New Flyer breaks ground on $8.06 million expansion of Anniston manufacturing facility",
@@ -113,8 +113,8 @@
    "date": "2026-12-08",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Pittsburgh Regional Transit exercises options for 102 New Flyer Xcelsior® buses",
    "published": "2026-12-08",
@@ -131,8 +131,8 @@
    "date": "2026-10-27",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "New Flyer secures order for 65 Xcelsior® hybrid-electric transit buses from Broward County Transit",
    "published": "2026-10-27",
@@ -149,8 +149,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "55ab6ab7837795cb821680e11f6128802e77eb413cb11c7c126f258b77faf10e",
@@ -208,8 +208,26 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "1b07b8f89b2c2be26e9701e96e2b603a72c143f57c9588b7b31aaa76e8f8e5d5",
+    "pages": 1,
+    "hashes": [
+     "0b15fd8e134d76791e72e1919f84c097891ec03c8d2b95d3b332fc075307617e"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "6f3069320e65972fe2997b2d2c1cdc5230026c27a60ea134059b04ec7189a0b6",
+   "last_success": "2027-01-02"
   }
  }
 }

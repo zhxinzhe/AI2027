@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://safholland.com/mide/en/products/saf-trakr": {
    "title": "",
@@ -11,7 +11,7 @@
    "reference": true,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "SAF TRAKr",
    "published": null,
    "review_tags": [
@@ -27,7 +27,7 @@
    ],
    "topic": true,
    "digest": "f79b56bfdd6a4b53dd623d13e58bd259f44f2c57f1866a344c2b4eb4c4fa3200",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

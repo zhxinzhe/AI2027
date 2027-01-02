@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.international.com/our-company/stories/2026/international-named-one-of-the-most-trustworthy-companies": {
    "title": "EXPLORE",
@@ -11,7 +11,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "INTERNATIONAL NAMED ONE OF THE MOST TRUSTWORTHY COMPANIES IN AMERICA FOR 2026",
    "published": null,
    "review_tags": [],
@@ -19,7 +19,7 @@
    "values": [],
    "topic": false,
    "digest": "8a5f9051eba0d001747738c26e978e890aafb52efe517efba66bc638fc7ff67b",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   }
  }
 }

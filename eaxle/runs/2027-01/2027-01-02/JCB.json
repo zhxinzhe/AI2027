@@ -1,0 +1,25 @@
+{
+ "name": "JCB",
+ "group": "挂车及非道路",
+ "priority": "standard",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 0,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.jcb.com/",
+   "HTTP_403"
+  ]
+ ],
+ "checks": {},
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.jcb.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": []
+}

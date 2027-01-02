@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.bpw.de/en/products/axle-running-gears/epower": {
    "title": "",
@@ -11,7 +11,7 @@
    "reference": true,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "EPOWER: THE POWER AXLE.",
    "published": null,
    "review_tags": [
@@ -25,7 +25,7 @@
    ],
    "topic": true,
    "digest": "199845d457ec6a2a74fdb937477cb381094d02dabb61056fed1a9aaf122f44f9",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bpw.de/en/products/axle-running-gears": {
    "title": "Products",
@@ -34,8 +34,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Intelligent running gears from BPW",
    "published": null,
    "review_tags": [
@@ -45,7 +45,7 @@
    "values": [],
    "topic": false,
    "digest": "3bcb98afae094bd452118ada0d32f3b0d3a5b1d2390818956824cebc56b7677f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bpw.de/en/products/axle-running-gears/rigid-axles": {
    "title": "Rigid axles",
@@ -54,8 +54,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Rigid Axles",
    "published": null,
    "review_tags": [
@@ -67,7 +67,7 @@
    ],
    "topic": true,
    "digest": "92fa2336dab66cb6676f89d609c5b3b859164c6180e0ee9a1d79fa2eaf38cfb6",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bpw.de/en/products/axle-running-gears/steering-axles": {
    "title": "Steering axles",
@@ -76,8 +76,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Steering axles",
    "published": null,
    "review_tags": [
@@ -87,7 +87,7 @@
    "values": [],
    "topic": false,
    "digest": "172f22a733b154b9eea6e4d23f319ac218afbd51150867c405a368a354272783",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bpw.de/en/products/axle-running-gears/air-suspension": {
    "title": "Air suspension",
@@ -96,8 +96,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Air suspension",
    "published": null,
    "review_tags": [
@@ -109,7 +109,7 @@
    ],
    "topic": false,
    "digest": "b370dba8460d1818f088aa4ff7efacafd8bbf516d51b10f1a0c55f697100d67c",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bpw.de/en/products/axle-running-gears/mechanical-suspensions": {
    "title": "Mechanical suspensions",
@@ -118,8 +118,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Mechanical suspension",
    "published": null,
    "review_tags": [],
@@ -127,7 +127,7 @@
    "values": [],
    "topic": false,
    "digest": "27c914921ca41f3fbbd9a7de3736ce5961442384012e80aca5e26ca63bb6cef1",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bpw.de/en/products/components-systems": {
    "title": "Components & Systems",
@@ -136,8 +136,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "You have the idea, we have the appropriate components.",
    "published": null,
    "review_tags": [
@@ -148,7 +148,7 @@
    "values": [],
    "topic": false,
    "digest": "61157a2467115aed2af484891c5976e489d19e4f9b33c6175019aea8109ade43",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bpw.de/en/products/components-systems/bpw-active-reverse-control": {
    "title": "Active Reverse Control",
@@ -157,8 +157,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "ACTIVE REVERSE CONTROL: MASTER OF MANOEUVRING.",
    "published": null,
    "review_tags": [
@@ -168,7 +168,7 @@
    "values": [],
    "topic": false,
    "digest": "b9f0aeb5b53392e7ffcc9c74bf2460c0269d9d8170ba16d7774e790e981ce872",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bpw.de/en/products/components-systems/bpw-airsave-tyre-pressure-control-system": {
    "title": "AirSave",
@@ -177,8 +177,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "BPW AirSave: Always under the right pressure.",
    "published": null,
    "review_tags": [
@@ -189,7 +189,7 @@
    "values": [],
    "topic": false,
    "digest": "6a105a2bd5053351bf9c7d16378ae392de4018b0d76b3a89c385274527670a9f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.bpw.de/en/products/components-systems/drum-brakes-eco-drum": {
    "title": "ECO Drum drum brake",
@@ -258,8 +258,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Strong connections: Landing gear and drawbar assemblies from BPW",
    "published": null,
@@ -278,8 +278,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "LANDING GEAR",
    "published": null,
@@ -298,8 +298,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BPW turntables have got the answer",
    "published": null,
@@ -318,8 +318,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Fasteners and superstructure technology from Hesterberg",
    "published": null,
@@ -336,8 +336,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Lighting & cable systems from Ermax",
    "published": null,
@@ -356,8 +356,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Plastic mud wings and mudguards from HBN",
    "published": null,
@@ -376,8 +376,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Services",
    "published": null,
@@ -394,8 +394,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BPW maintenance contract: We keep your fleet mobile!",
    "published": null,
@@ -415,8 +415,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Engineering services to optimise your vehicle development",
    "published": null,
@@ -433,8 +433,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Logistics concepts for worldwide spare parts supply",
    "published": null,
@@ -453,8 +453,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BPW ECO Air: ONE FOR ALL.",
    "published": null,
@@ -475,8 +475,21 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "AIRLIGHT II AIR SUSPENSION: THE UNIVERSAL TALENT",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [
+    "96 kg"
+   ],
+   "topic": false,
+   "digest": "928b10dd7bb3db03cdf46bf55f411c8c5dd6aec4f3c3ccb5a94b4f165ba91bf6",
+   "last_success": "2027-01-02"
   },
   "https://www.bpw.de/en/products/amortisation-calculator-airsave": {
    "title": "AIRSAVE RIGHT UNDER PRESSURE",
@@ -484,8 +497,20 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Amortisation Calculator AirSave",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "2,64 kg",
+    "617 kg"
+   ],
+   "topic": false,
+   "digest": "31262aad2f0eb7dfd101b58079fa0ae432e6377bfbcbcb5af4be58f4464a4b1d",
+   "last_success": "2027-01-02"
   },
   "https://www.bpw.de/en/products/amortisation-calculator-maintenance-contract": {
    "title": "MAINTENANCE CONTRACT SERVICE AT FIXED PRICE",
@@ -493,8 +518,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Amortisation calculator maintenance contract",
+   "published": null,
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "93328c8d48175daf7c5cc5026609d3d6084470b9941d9707b16c77825718adf3",
+   "last_success": "2027-01-02"
   },
   "https://www.bpw.de/en/about-us/news-media/bpw-newsletter": {
    "title": "Newsletter",
@@ -1124,6 +1160,38 @@
    "source": "https://www.bpw.de/en/products/axle-running-gears/air-suspension/eco-air",
    "date": null,
    "first": "2027-01-01",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-2024-Airlight_II_mit_Leichrbaukomponenten_19562301_d.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/axle-running-gears/air-suspension/airlight-ii",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/PDF-Downloads/Werbliche-Flyer/Deutsch/BPW-2024-Airlight_II_with_lightweight_options_19572301_e.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/axle-running-gears/air-suspension/airlight-ii",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-News_75612401d_Stossdaempferanbringung_bei_Airlight_II_-_Ausfuehrungen_mit_geklemmter_Achseinbindung.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/axle-running-gears/air-suspension/airlight-ii",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://www.bpw.de/fileadmin/user_upload/Service/Downloads/BPW-News_75622401e_Shock_absorber_mounting_on_Airlight_II_-_versions_with_clamped_axle_integration.pdf": {
+   "title": "download",
+   "source": "https://www.bpw.de/en/products/axle-running-gears/air-suspension/airlight-ii",
+   "date": null,
+   "first": "2027-01-02",
    "check": "pending",
    "event": "attachment"
   }

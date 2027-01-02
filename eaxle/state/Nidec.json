@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1228-01/261228-01en.pdf": {
    "title": "28/12/2026 Corporate Notice Regarding Organizational and Personnel Changes",
@@ -94,8 +94,8 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "f7bb946aef3570371d80aabb03d489cc5d41d3ec05469e84f48cfcafb4ba66f6",
@@ -174,8 +174,8 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "801ee8c592ecfc5636fdce5bf2f56d9516c44d8f25f80f1d398b4156144a090a",
@@ -277,8 +277,8 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "057197e0e184921a8eeabfdb3af6ee5f7259177f7b86323da62684aabe201b13",
@@ -380,8 +380,27 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "ef31c14d5574e488fc5c7129bcd9b7620a3fe410ab8cdb26ba8b490115d875a6",
+    "pages": 2,
+    "hashes": [
+     "3e91e9d5a01a09fbf68893fc293dc681b22f111da74654e063811c26faf1b660",
+     "123a33b70193877a6eef3448be48f7c02c2a7e85db4eacfa0376b1b174883070"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5d7719154e5dc981ac68386daab82c6509aeb7b5ccb9009a6c1725b8b7a6bfca",
+   "last_success": "2027-01-02"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-04/261216-04en.pdf": {
    "title": "16/12/2026 Investor Relations Notice Regarding Completion of Submission of the Semi-Annual Securities Report for the Fiscal Year Ending March 31, 2027",
@@ -389,8 +408,26 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "65285298511f19d9ab6e9577d05fccb229ce7da7784fa8295faf6896f0fee419",
+    "pages": 1,
+    "hashes": [
+     "d63e44cfc4f482f61b1ac30d3b48ed0b78dae33f128ca30fcff91df4f0948442"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "74f8527fade28e1293ac275aea78b3e63d8d44caa960665c293ff93344e08e6c",
+   "last_success": "2027-01-02"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-03/261216-03en.pdf": {
    "title": "16/12/2026 Investor Relations Notice regarding the record of impairment losses on non-financial assets, reversal of provisions for loss of contract and special investigation and related expenses",
@@ -398,8 +435,27 @@
    "date": "2026-12-16",
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "586196d699d21a2cd7fde7d7c891855c213c3b46246fc3b6cdde2451beeeb593",
+    "pages": 2,
+    "hashes": [
+     "be45cd9af337d803c49bd0dbc4791163f658fd02e9ebbeefabc7b20aaf683ab8",
+     "0330b4ce644f051e1b0d9b6a2306e495e1bdc867ed748a3bc953528d2076434e"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "0ec6753607897a0b71b9e22d6f97d6d2add7415827e36d48f6fdff1bb1347803",
+   "last_success": "2027-01-02"
   },
   "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-02/261216-02en.pdf": {
    "title": "16/12/2026 Investor Relations Notice Regarding Disclaimer of Review Conclusion for the Financial Results for the First Quarter of the Fiscal Year Ending March 31, 2027, and the Semi-Annual Securities Report for",

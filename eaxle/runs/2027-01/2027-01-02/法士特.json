@@ -1,0 +1,158 @@
+{
+ "name": "法士特",
+ "group": "国内配套",
+ "priority": "focus",
+ "topic_pages": 0,
+ "sections": 4,
+ "candidates": 9,
+ "parsed": 1,
+ "issues": [],
+ "checks": {
+  "parsed": 1,
+  "oversize": 7,
+  "pending": 1
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.chinafastgear.com/default",
+  "https://www.chinafastgear.com/default/report/23042416CSTIK.html",
+  "https://www.chinafastgear.com/default/list/19060510zeZyG.html",
+  "https://www.chinafastgear.com/default/report/23092116fOyj3.html"
+ ],
+ "checked": [
+  "https://www.chinafastgear.com/default",
+  "https://www.chinafastgear.com/default/report/23042416CSTIK.html",
+  "https://www.chinafastgear.com/default/list/19060510zeZyG.html",
+  "https://www.chinafastgear.com/default/report/23092116fOyj3.html"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.chinafastgear.com/default/news/19060510PrhNG.html",
+   "title": "新闻中心",
+   "source": "https://www.chinafastgear.com/default",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "法士特集团2027新年献词",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "20815f56c716284a10dba44d10303a1a877598bb5ca0c9ef35cbc7e7a7ce83c2",
+   "last_success": "2027-01-02"
+  },
+  {
+   "url": "https://www.chinafastgear.com/storage/posts/October2026/RIS73KoL69z6HjVWPlCG.PDF",
+   "title": "2025环境、社会和治理（ESG）报告",
+   "source": "https://www.chinafastgear.com/default/report/23042416CSTIK.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "oversize",
+   "attempt": "2027-01-02"
+  },
+  {
+   "url": "https://www.chinafastgear.com/storage/posts/August2025/Y0aKkqnUDQA4aNRofyqT.pdf",
+   "title": "2024环境、社会和治理报告",
+   "source": "https://www.chinafastgear.com/default/report/23042416CSTIK.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "oversize",
+   "attempt": "2027-01-02"
+  },
+  {
+   "url": "https://www.chinafastgear.com/storage/posts/July2024/2dxKwg6RluJ254YXycKz.pdf",
+   "title": "2023环境、社会和治理报告",
+   "source": "https://www.chinafastgear.com/default/report/23042416CSTIK.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "oversize",
+   "attempt": "2027-01-02"
+  },
+  {
+   "url": "https://www.chinafastgear.com/storage/posts/October2023/JvwFOgl6JkreCLb1lllI.pdf",
+   "title": "2021社会责任报告",
+   "source": "https://www.chinafastgear.com/default/report/23042416CSTIK.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "oversize",
+   "attempt": "2027-01-02"
+  },
+  {
+   "url": "https://www.chinafastgear.com/storage/posts/October2023/zy5uPLIlvQqbdIKR9Xf8.pdf",
+   "title": "2020社会责任报告",
+   "source": "https://www.chinafastgear.com/default/report/23042416CSTIK.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "oversize",
+   "attempt": "2027-01-02"
+  },
+  {
+   "url": "https://www.chinafastgear.com/storage/posts/October2023/GTTZis7nP8uC9luHRsh9.pdf",
+   "title": "2019社会责任报告",
+   "source": "https://www.chinafastgear.com/default/report/23042416CSTIK.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "oversize",
+   "attempt": "2027-01-02"
+  },
+  {
+   "url": "https://www.chinafastgear.com/storage/posts/October2023/UhgIg0H7ZVQKcoMZILtj.pdf",
+   "title": "2017社会责任报告",
+   "source": "https://www.chinafastgear.com/default/report/23042416CSTIK.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "oversize",
+   "attempt": "2027-01-02"
+  },
+  {
+   "url": "https://www.chinafastgear.com/storage/posts/May2025/3zFQkRsADEe1jRWuJozN.pdf",
+   "title": "缓速器欧盟认证生产一致性证书",
+   "source": "https://www.chinafastgear.com/default/report/23092116fOyj3.html",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "pending",
+   "attempt": "2027-01-01",
+   "pdf": {
+    "file_sha": "483c6bd0f213f5d0ef576b1bacd162426c85078af7c42ffeee5c7931e988f3a6",
+    "pages": 2,
+    "hashes": [
+     "99915fda629bc2a16362b757563cb856d2437697d276bcd53e63026c19e9cfe5",
+     "04db8b2541332673058b5fbaf1aba2b0b3a4ddefde2859227d2e51aa294a7c9a"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5efe0667da5f503f28d549fc60373d3c0950bc2791c9926cdf1f072b932ccf4a",
+   "last_success": "2027-01-01"
+  }
+ ]
+}

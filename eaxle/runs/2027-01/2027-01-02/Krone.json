@@ -1,0 +1,48 @@
+{
+ "name": "Krone",
+ "group": "挂车及非道路",
+ "priority": "standard",
+ "topic_pages": 1,
+ "sections": 2,
+ "candidates": 1,
+ "parsed": 1,
+ "issues": [],
+ "checks": {
+  "parsed": 1
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.krone-trailer.com/",
+  "https://www.krone-trailer.com/krone-erleben/newsletter/"
+ ],
+ "checked": [
+  "https://www.krone-trailer.com/",
+  "https://www.krone-trailer.com/krone-erleben/newsletter/"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.krone-trailer.com/news/detail/krone-auf-der-iaa-transportation-2026/",
+   "title": "mehr erfahren",
+   "source": "https://www.krone-trailer.com/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": false,
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "KRONE auf der IAA Transportation 2026",
+   "published": "2026-07-22",
+   "review_tags": [
+    "trailer"
+   ],
+   "models": [],
+   "values": [],
+   "topic": true,
+   "digest": "fe617131d251948317cb769a8e25adce82722b186387f7338c543735174f2c25",
+   "last_success": "2027-01-02"
+  }
+ ]
+}

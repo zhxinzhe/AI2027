@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.isuzu.co.jp/product/elf/ev/jinkai/": {
    "title": "",
@@ -11,7 +11,7 @@
    "reference": true,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "ELF EV | じんかい車 | ISUZU：エルフ（小型トラック）",
    "published": null,
    "review_tags": [],
@@ -26,7 +26,7 @@
    ],
    "topic": false,
    "digest": "18fb33965cd0787e9e57d8532465686eb7030d1863fe0ad9d701cc30f8c7c136",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.isuzu.co.jp/newsroom/search/result?category=customer": {
    "title": "メンテナンス情報",
@@ -173,8 +173,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "ERGA DUO つながろう。ERGA DUOで未来と。ERGA DUO",
    "published": null,
@@ -191,8 +191,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "路線バスの、ゼロ革命。",
    "published": null,
@@ -209,8 +209,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "ISUZU：ERGA FCV",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "cbf2be552afcd63657a5a242b8f511908bd56ff010bf17dc6813955ac4a19300",
+   "last_success": "2027-01-02"
   },
   "https://www.isuzu.co.jp/product/bus/erga_rt/": {
    "title": "ERGA （大型路線・送迎バス）",
@@ -218,8 +227,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "この進化は、笑顔を守る。ERGA",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "68e233c663a0d94e6f63d4b7025204236088393d1a6d425c19a1c55bccebfcd3",
+   "last_success": "2027-01-02"
   },
   "https://www.isuzu.co.jp/product/bus/ergamio_rt/": {
    "title": "ERGAmio （中型路線バス）",
@@ -488,40 +506,138 @@
    "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "a54941db0f9e6278aab939370d526f24489a6f794943a1024d5a9ac7cb6d4e6a",
+    "pages": 2,
+    "hashes": [
+     "1b9ee69dabc453504c7ffc97ce889a832aaeaf7bdc3def35f3e4f9206f42e750",
+     "074f2a16626db54af3fee40d5a4fb3d13d2fb6313e732189a477101357756c3c"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "4bf3d4299769210c953ffa4335b23997b63d82cb6ff8dd042eaf99861381264c",
+   "last_success": "2027-01-02"
   },
   "https://www.isuzu.co.jp/newsroom/assets/pdf/20210226_01.pdf": {
    "title": "ブレーキロック機構搭載車(エアオイル複合式ブレーキ車)走行中にブレーキロック表示灯(赤)点灯時の取り扱いについて [PDF:580.7 KB]",
    "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "2fe2503e28bf57b76067cdc3239e410d51378d21950f301db3a7ae57585ee0ef",
+    "pages": 2,
+    "hashes": [
+     "bff9b733b5d982666952c8704fe416ca0112b63301ac21f570a1cdee13994a0b",
+     "6d5e5744ee9059171662b2e5c4ad2fa9b5a2f6e3e83a3b6eff767fb13973ec77"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "78a4c23e21ca61c4366f73456ee099ca44d0f39336ff89bbe3389aaa00b25f77",
+   "last_success": "2027-01-02"
   },
   "https://www.isuzu.co.jp/newsroom/assets/pdf/20201001_01.pdf": {
    "title": "リコールステッカー貼付廃止のお知らせ [PDF:147.0 KB]",
    "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "e327f44f2dda6d2266a6e69ea73f9cc4000158219545b0d704ac67770f53b170",
+    "pages": 1,
+    "hashes": [
+     "952ff0c0a510593d83c8ad4a78ba782131bdaa53fb97e6a80f8aad5ff2646b96"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b18e56eb02574e7b7d486cbef15e24f7b9ca7320f3361d4a6655e597e882dd75",
+   "last_success": "2027-01-02"
   },
   "https://www.isuzu.co.jp/newsroom/assets/pdf/20200924_01.pdf": {
    "title": "長期間使用車の樹脂製グリップ使用上の注意について [PDF:1.5 MB]",
    "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "33d8832b09436b1149122be458f660627b23b9a0d618c3063976a927ff59cc06",
+    "pages": 1,
+    "hashes": [
+     "beb65dc1921fa766aea0f9db886d32fb7c6f621f6f2f568703162bb372778ee6"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "2a43e1e0b571ae628f047ee3dcd7c13848365d535834453c201ae71c03737f91",
+   "last_success": "2027-01-02"
   },
   "https://www.isuzu.co.jp/newsroom/assets/pdf/20200226_01.pdf": {
    "title": "アクスルシャフト/ファイナルドライブに過大な力を与えないために [PDF:443.5 KB]",
    "source": "https://www.isuzu.co.jp/newsroom/search/result?category=customer",
    "date": null,
    "first": "2027-01-01",
-   "check": "pending",
-   "event": "attachment"
+   "check": "parsed",
+   "event": "backfill",
+   "reference": false,
+   "attempt": "2027-01-02",
+   "pdf": {
+    "file_sha": "8dcda1fc6581da20020716c8487e263e5899e5ed9766ab3d273b8f8b8c329595",
+    "pages": 2,
+    "hashes": [
+     "1299181c7c37429c9ef28ba09624a35b5808d98056d12144185e8f5c5143f87e",
+     "bb40bf2cb09fe1371ae12bb2bc21c51f037b91efdd7a8a421f600c45f9894b64"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "af39e5f5d5c5cb1b0bec1c3c548bd984c2362d954b4a3afaeb941e991efbf568",
+   "last_success": "2027-01-02"
   },
   "https://www.isuzu.co.jp/newsroom/assets/pdf/20190726_01.pdf": {
    "title": "CNG車ガス容器くず化マニュアル [PDF:6.6 MB]",

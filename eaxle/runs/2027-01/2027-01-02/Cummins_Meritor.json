@@ -1,0 +1,55 @@
+{
+ "name": "Cummins_Meritor",
+ "group": "核心车桥",
+ "priority": "core",
+ "topic_pages": 0,
+ "sections": 0,
+ "candidates": 2,
+ "parsed": 0,
+ "issues": [
+  [
+   "https://www.cummins.com/news",
+   "HTTP_403"
+  ],
+  [
+   "https://www.accelerazero.com/",
+   "HTTP_403"
+  ]
+ ],
+ "checks": {
+  "host_deferred": 2
+ },
+ "day": "2027-01-02",
+ "gap": 2,
+ "last": null,
+ "entries": [
+  "https://www.cummins.com/news",
+  "https://www.accelerazero.com/"
+ ],
+ "checked": [],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.cummins.com/en-na/components/products/drivetrain-systems/epowertrains/14xe",
+   "title": "",
+   "source": "https://www.cummins.com/news",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "known",
+   "check": "host_deferred",
+   "attempt": "2027-01-02"
+  },
+  {
+   "url": "https://www.accelerazero.com/epowertrain-systems/14xe",
+   "title": "",
+   "source": "https://www.cummins.com/news",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "known",
+   "check": "host_deferred",
+   "attempt": "2027-01-02"
+  }
+ ]
+}

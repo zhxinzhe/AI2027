@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://en.yutong.com/technology/industry-insights/products/2026/2041706821445619712.shtml": {
    "title": "March 25,2026 What Is Yutong EV Long-Life Tech?",
@@ -186,8 +186,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Specialty Vehicles",
    "published": null,
@@ -204,8 +204,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "premium tourism coach",
    "published": null,
@@ -226,8 +226,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "High Standard Battery Electric Intercity Bus",
    "published": null,
@@ -247,8 +247,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Yutong H10 10m Hybrid City Bus",
    "published": null,
@@ -267,8 +267,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Premium Tourist Coach Redefining Efficiency & Comfort",
    "published": null,
@@ -291,8 +291,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Yutong C12PRO | Luxury 65-Seater Intercity Coach-Yutong",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "e64d6735d40c7c357f189cbffa5147565f895d1f99d8415e82a8746b5b1ec8a8",
+   "last_success": "2027-01-02"
   },
   "https://en.yutong.com/products/T14.shtml": {
    "title": "Read More",
@@ -300,8 +309,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "premium tourism coach",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "2500N·m"
+   ],
+   "topic": false,
+   "digest": "1c7892ed6b5fa0cb38eb923542e2f943bad597cf844226a09b565177b59dea90",
+   "last_success": "2027-01-02"
   },
   "https://en.yutong.com/products/U12.shtml": {
    "title": "Read More",
@@ -309,8 +329,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "12m battery electric bus for urban main roads",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "97.7%"
+   ],
+   "topic": false,
+   "digest": "97fd039e5d4e623313e036b8e9659807e84d52209a29b3e4d4673f43bb64a189",
+   "last_success": "2027-01-02"
   },
   "https://en.yutong.com/products/E7S.shtml": {
    "title": "Read More",
@@ -318,8 +349,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Microcirculation Mini Electric Bus",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "5f7956f0b246dc4357f93f41cdfdaf4776d7b9ade59278e35accb448d91aa8de",
+   "last_success": "2027-01-02"
   },
   "https://en.yutong.com/products/T12E.shtml": {
    "title": "Read More",
@@ -327,8 +367,21 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "12 meters super luxury pure electric tourist coach",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "30%",
+    "20%",
+    "98%"
+   ],
+   "topic": false,
+   "digest": "07c288b5fa27d0fca279d2198986f837991a5b69209329c7566e74a6d963cb3b",
+   "last_success": "2027-01-02"
   },
   "https://en.yutong.com/products/C13E.shtml": {
    "title": "Read More",
@@ -336,8 +389,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "13m super-luxury battery electric tourism coach",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "c4e5f623edf470c23968a596c19e556f66cc8b45e2bffa3b4d88a34cfeeb3ac1",
+   "last_success": "2027-01-02"
   },
   "https://en.yutong.com/products/T15E.shtml": {
    "title": "Read More",
@@ -345,8 +407,19 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "15m premium battery electric coach",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "1.0 kW"
+   ],
+   "topic": false,
+   "digest": "c0bfbf3fb75e85df304ab287520e28a11994f7bdaf50fa8ca5765d5a3b3cdacf",
+   "last_success": "2027-01-02"
   },
   "https://en.yutong.com/products/ZK6890HG.shtml": {
    "title": "Read More",
@@ -354,8 +427,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "9m city bus",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "b301f979477006ca8922d525babe0be6ad3a00b4f833c308a849620bcc47f4c2",
+   "last_success": "2027-01-02"
   },
   "https://en.yutong.com/products/AB14E.shtml": {
    "title": "Read More",
@@ -381,8 +463,8 @@
    "date": "2026-12-28",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Media Voices |Yutong's DMT Hybrid Fuel Efficiency in Real-World Urban Operations_Yutong News-Yutong",
    "published": null,
@@ -399,8 +481,8 @@
    "date": "2026-12-10",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Strengthening Service Capabilities: Yutong Enhances Overseas Operational Support_Yutong News-Yutong",
    "published": null,
@@ -417,8 +499,8 @@
    "date": "2026-12-04",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "One Bus, One Tree | Planting Green Hope Together with Global Partners_Yutong News-Yutong",
    "published": null,
@@ -428,6 +510,22 @@
    "topic": false,
    "digest": "d1193a29d269b42135816fa71be683fad62da6793bff37cb662403111885f357",
    "last_success": "2027-01-01"
+  },
+  "https://en.yutong.com/res/res/2026/1/28/product/cpzl/2016322262155792384.pdf?download=Yutong+C13E+Brochure+2022+%28en%29": {
+   "title": "Brochure",
+   "source": "https://en.yutong.com/products/C13E.shtml",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
+  },
+  "https://en.yutong.com/res/res/2026/1/28/product/cpzl/2016325674423422976.pdf?download=Yutong+ZK6890HG+Brochure+2022+%28en%29": {
+   "title": "Brochure",
+   "source": "https://en.yutong.com/products/ZK6890HG.shtml",
+   "date": null,
+   "first": "2027-01-02",
+   "check": "pending",
+   "event": "attachment"
   }
  }
 }

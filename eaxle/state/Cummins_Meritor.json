@@ -1,6 +1,6 @@
 {
- "day": "2027-01-01",
- "gap": 1,
+ "day": "2027-01-02",
+ "gap": 2,
  "last": null,
  "seen": {
   "https://www.cummins.com/en-na/components/products/drivetrain-systems/epowertrains/14xe": {
@@ -11,7 +11,7 @@
    "reference": true,
    "event": "known",
    "check": "host_deferred",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://www.accelerazero.com/epowertrain-systems/14xe": {
    "title": "",
@@ -21,7 +21,7 @@
    "reference": true,
    "event": "known",
    "check": "host_deferred",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   }
  }
 }

@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.yihecheqiao.com/newsinfo/11090054.html": {
    "title": "车桥常见故障诊断、原因分析与专业维修方案（车桥综合技术指南） 车桥作为商用车、轻卡、重卡、半挂车的核心承载与传动部件，直接决定车辆行驶安全性、承载能力与运营经济性。在实际使用中，车桥异响、漏油、过热、跑偏、抖动、轴承损坏、差速器故障等问题高频出现，轻则影响驾乘体验，重则引发制动失效、半轴断裂等重大安全隐患。义和车桥厂家从故障现象 — 原因分析 — 专业判断 — 维修方案 — 预防措施五个维度 2026-03-26",
@@ -10,8 +10,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "车桥常见故障诊断、原因分析与专业维修方案（车桥综合技术指南）",
    "published": null,
    "review_tags": [
@@ -25,7 +25,7 @@
    ],
    "topic": false,
    "digest": "72066c13a95ef30938f0f74c43793f5a1cd322da73bb6b1ff09a5c664858f2ab",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.yihecheqiao.com/newsinfo/10987098.html": {
    "title": "义和车桥定制服务流程2026版 邀请核心客户参与新产品研发评审，提前锁定市场需求。 成果：客户复购率达85%，连续5年获“中国机械500强”称号，产品远销100多个国家和地区。 总结：义和车桥以“需求导向、技术驱动、服务增值”为核心，构建从定制化设计到售后支持的闭环服务体系。如需定制轻卡车桥或了解技术细节，访问义和车桥官网提交需求，我们将为您提供一对一解决方案。 2026-02-03",
@@ -34,8 +34,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "义和车桥定制服务流程2026版",
    "published": null,
    "review_tags": [
@@ -54,7 +54,7 @@
    ],
    "topic": true,
    "digest": "462305500f2d3e382f0b9e41a73378ec06c1212c22a5e08236813b2340f99d21",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.yihecheqiao.com/newsinfo/10980348.html": {
    "title": "2026年义和车桥董事长 春节献词 尊敬的全体员工： 大家好！时序更替，新岁待启，在马年春节到来之际，我向大家致以新春的美好祝福！ 2025年，智能制造转型加速，AI应用方兴未艾，绿色低碳技术迭代升级，百年未有之大变局势如破竹。时代变化跌宕起伏，全体义和员工勠力同心，始终保持昂扬向上的干事热情，让奋斗落地生花，让耕耘硕果盈枝。我向大家只争朝夕、久久为功的无私奉献致敬！ 2026-01-30",
@@ -63,8 +63,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "2026年义和车桥董事长 春节献词",
    "published": null,
    "review_tags": [
@@ -77,7 +77,7 @@
    ],
    "topic": false,
    "digest": "35a5b50e5abaf3c52d3de348fa36d9f57c5dc084c6acbc74768e4f5defdcca8f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.yihecheqiao.com/newsinfo/10966334.html": {
    "title": "义和车桥 诚聘英才 义和车桥  招贤纳士  诚聘英才  职等你来 2026-01-24",
@@ -86,8 +86,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "义和车桥 诚聘英才",
    "published": null,
    "review_tags": [
@@ -100,7 +100,7 @@
    ],
    "topic": false,
    "digest": "54a018af958a011a78577f452fea118fb217a4cf13fc3dfd04707c9e9f079e1f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.yihecheqiao.com/newsinfo/11451388.html": {
    "title": "出口超五万辆，车桥售后要跟着落地 据卡车之家2026年12月30日报道，国内一家车桥企业披露2026年出口销量同比增长40.5%、年出口超5万辆，海外11个项目实现批量供应，69个项目发运样桥，并签约23家海外服务商。中汽协口径前11月商用车出口131.8万辆、同比增长39.2%。车桥出口放量后，售后网络与件号资料要同步落地。 2026-12-31",
@@ -109,8 +109,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "出口超五万辆，车桥售后要跟着落地",
    "published": null,
    "review_tags": [
@@ -126,7 +126,7 @@
    ],
    "topic": true,
    "digest": "7ff42edaef85a6f790d3b952681b8d9f57d785370c0b35caef189c148c826a42",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.yihecheqiao.com/newsinfo/11451385.html": {
    "title": "4186辆换电重卡，车桥交付按批次排 据交通运输部网站2026年12月30日刊发的《大同“车站运”一体化构建零碳运输生态》，截至11月底大同累计生产底部换电重卡4186辆、意向订单8602辆，首批200座换电站建成82座、在建64座，百辆换电重卡在煤炭运输一线运营，全生命周期成本较燃油重卡降低15%以上。批量交付下，车桥交付要按批次排。 2026-12-31",
@@ -135,8 +135,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "4186辆换电重卡，车桥交付按批次排",
    "published": null,
    "review_tags": [
@@ -150,7 +150,7 @@
    ],
    "topic": true,
    "digest": "9820e6a798fc6765d7b08f6bd8d0e8a143ca5e08353fd345aae5dbaef37a8be3",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.yihecheqiao.com/newsinfo/11451378.html": {
    "title": "车桥桥壳用管立项：材质焊接追溯清单 据全国标准信息公共服务平台消息，国家标准计划《汽车车桥用无缝钢管》（计划号20266295-T-605）于2026年12月26日下达，由全国钢标准化技术委员会归口，项目周期15个月；工信部办公厅12月28日印发2026年第六批行业标准制修订和外文版项目计划。桥壳用管单独立项，采购要提前整理材质、焊接与批次追溯清单。 2026-12-31",
@@ -159,8 +159,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "车桥桥壳用管立项：材质焊接追溯清单",
    "published": null,
    "review_tags": [
@@ -173,7 +173,7 @@
    ],
    "topic": true,
    "digest": "f9049b3ff10e2e6a1b151f2b44d81083fc13a207a4c8ee081d85ff84e4aeaae1",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.yihecheqiao.com/newsinfo/11449833.html": {
    "title": "轻五百公斤跑干线，车桥承载先复核 据新华每日电讯2026年12月28日报道，庆铃汽车一款18吨纯电重卡整备质量仅8995公斤、比同类产品轻约500公斤，纯电轻卡将30多个零部件整合为4大模块，承载等性能提升。整备质量下降会改变轴荷分配，车桥额定载荷、轮端与制动匹配须复核。 2026-12-30",
@@ -182,8 +182,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "轻五百公斤跑干线，车桥承载先复核",
    "published": null,
    "review_tags": [
@@ -198,7 +198,7 @@
    ],
    "topic": true,
    "digest": "a8f98c3c3c3ed01d7fa277d5427b6d0482b5bfd78785bf92beb071d1ae034bbd",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.yihecheqiao.com/newsinfo/11449825.html": {
    "title": "车桥易损件备多少？看服务半径 据上海证券报2026年12月28日报道，中国重汽1至11月新能源重卡累计销量5.1万辆、同比增长140%，市场占有率16.1%；服务网络超3200家、半径缩至50公里以内，2.3万种配件价格整体下调13%。配件价与半径同步变化，车桥易损件备库要重算。 2026-12-30",
@@ -307,8 +307,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "义和车桥党委举行2026年庆七一 ·优秀党员表彰大会暨党员干部座谈会",
    "published": null,
@@ -330,8 +330,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "祝贺义和鼎晟公司荣膺法亚集团优秀供应商殊荣",
    "published": null,
@@ -353,8 +353,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "祝贺！义和车桥与一汽锻造公司签订战略合作协议",
    "published": null,
@@ -376,8 +376,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "义和车桥深耕无人驾驶车桥研发 携手头部企业实现批量供货",
    "published": null,
@@ -399,8 +399,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "公司制企业营业执照信息公示",
    "published": null,
@@ -422,8 +422,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "中国重汽 一汽的重型前桥应用",
    "published": null,
@@ -449,8 +449,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "江铃五十铃商用车的高标准前桥配套",
    "published": null,
@@ -476,8 +476,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "福田汽车全系列商用车的前桥应用",
    "published": null,
@@ -502,8 +502,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "奇瑞开瑞系列商用车的前桥合作案例",
    "published": null,
@@ -527,8 +527,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "吉利远程商用车的前桥解决方案",
    "published": null,
@@ -552,8 +552,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "车桥应用案例--1、比亚迪商用车-义和车桥官网",
    "published": null,
@@ -577,8 +577,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "诸城市义和车桥有限公司碳足迹报告",
    "published": null,
@@ -600,8 +600,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "诸城市义和车桥有限公司温室气体核查报告",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "85%"
+   ],
+   "topic": false,
+   "digest": "ca17413a7f612c0a824a18ab1108da525301d3905d842233fe831fd4ad13e9b1",
+   "last_success": "2027-01-02"
   },
   "https://www.yihecheqiao.com/newsinfo/8554248.html": {
    "title": "智能制造下的效率革命：义和车桥自动化生产线探秘",
@@ -609,8 +623,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "智能制造下的效率革命：义和车桥自动化生产线探秘",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "85%"
+   ],
+   "topic": false,
+   "digest": "6127cc0be4567cb1b25517532e57919503b45911068cec9fb98d09906c098a39",
+   "last_success": "2027-01-02"
   },
   "https://www.yihecheqiao.com/newsinfo/8554244.html": {
    "title": "服务社会，回馈家乡——义和车桥积极践行企业社会责任",
@@ -618,8 +646,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "服务社会，回馈家乡——义和车桥积极践行企业社会责任",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "85%"
+   ],
+   "topic": false,
+   "digest": "c4bce0ff96234e1d68f98ee721406aed4c4ead099d682738bf11e8e01fded385",
+   "last_success": "2027-01-02"
   },
   "https://www.yihecheqiao.com/newsinfo/8554241.html": {
    "title": "农业机械化背后的推手：义和车桥助力现代农业发展",
@@ -627,8 +669,22 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "农业机械化背后的推手：义和车桥助力现代农业发展",
+   "published": null,
+   "review_tags": [
+    "trailer",
+    "passenger"
+   ],
+   "models": [],
+   "values": [
+    "85%"
+   ],
+   "topic": false,
+   "digest": "c12b89156c4a9de75814de063d44968f1ce6d26bb3fd147fec28bb1cf48b2c21",
+   "last_success": "2027-01-02"
   }
  }
 }

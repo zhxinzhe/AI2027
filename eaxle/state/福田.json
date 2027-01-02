@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.foton.com.cn/news_011.html": {
    "title": "新闻中心",
@@ -11,7 +11,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "福田世界-新闻中心-福田汽车官方网站",
    "published": null,
    "review_tags": [],
@@ -19,7 +19,7 @@
    "values": [],
    "topic": false,
    "digest": "a4ab7b0ba0428de9306a0481dd8b3e1a60215dd0d97e08f3677fa9b5c9124aa3",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.foton.com.cn/futian/b0dbe073-016c-496a-a248-65cf38e72c8b.pdf": {
    "title": "《董办简报》2026年第11期 2026-12-08",
@@ -29,7 +29,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "bc01b02c24feffb93b205c59d517f84938b2365f7c7299f43924b3c8e2a5ead9",
     "pages": 35,
@@ -118,7 +118,7 @@
    ],
    "topic": false,
    "digest": "8dd423142e289c1a9ff3094367ee5b1115adf03c228bd9352d0a39edd97d4e44",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.foton.com.cn/futian/22a03358-2e42-4309-8c10-3aa11109b9a8.pdf": {
    "title": "《董办简报》2026年第10期 2026-11-07",
@@ -128,7 +128,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "02c477f0e3a9a162ad38ba41e701ab8133334fcc8e642b2be0dc6c0f77bac8fc",
     "pages": 33,
@@ -216,7 +216,7 @@
    ],
    "topic": false,
    "digest": "92b8b094c41ab62e5b69f6bc8627a7952d1312335f05666de6c80240e47684bb",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.foton.com.cn/futian/165eadae-37a3-460b-9c46-8982598b8dbe.pdf": {
    "title": "《董办简报》2026年第9期 2026-10-09",
@@ -226,7 +226,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "c4c31253548c19792f32b86f383091449606d6ee7df6e9365b5ec241c0876114",
     "pages": 38,
@@ -327,7 +327,7 @@
    ],
    "topic": true,
    "digest": "e03edfc1437f45051bdeabb5901f191a302a1ed39e7aa8000b78cf68f63229cb",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.foton.com.cn/futian/8cdb675d-b9e7-40af-8a0c-b6c9fce229ab.pdf": {
    "title": "《董办简报》2026年第8期 2026-09-07",
@@ -337,7 +337,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "21c537b1b3ab4c619f4afb3213a00e66794655500218ef5c1ec21bbdda031ed3",
     "pages": 42,
@@ -435,7 +435,7 @@
    ],
    "topic": true,
    "digest": "47c34c2026fcc45367fbcae88ceeb2cb60fb126e02e0789641e468f5286b22c0",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.foton.com.cn/futian/395dea9c-4d48-4beb-8a6e-c756dfbf7b12.pdf": {
    "title": "《董办简报》2026年第7期 2026-08-08",
@@ -445,7 +445,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "7f389e206ef88c6cbc551c9df169d31cd732725b7b38f59be8e7b67e4825551d",
     "pages": 34,
@@ -533,7 +533,7 @@
    ],
    "topic": false,
    "digest": "d2563f305bcb79b2feb95b33c907711585887731805d00ad7db9936596bc94e4",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.foton.com.cn/futian/e4e910f3-d5d3-4eef-aa17-a7a6d7d787c3.pdf": {
    "title": "《董办简报》2026年第6期 2026-07-09",
@@ -542,8 +542,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "6adf7846a5bca4bf789f4c508d2add1db0b4640b398f6b8e64769eb892419694",
     "pages": 30,
@@ -635,7 +635,7 @@
    ],
    "topic": true,
    "digest": "a9f781c937689651a71f2ba256aa061177d2f0c4498b2c74d14cd49f283d60a8",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.foton.com.cn/futian/2ad55d68-29d5-408d-9a8a-d28642f19879.pdf": {
    "title": "《董办简报》2026年第5期 2026-06-08",
@@ -644,8 +644,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "pdf": {
     "file_sha": "628e5de4a5d76da1c1272901c17b8e98375ec25b97024a27773f89a64a3177d9",
     "pages": 39,
@@ -698,7 +698,9 @@
    "review_tags": [
     "passenger"
    ],
-   "models": [],
+   "models": [
+    "惊蛰"
+   ],
    "values": [
     "25.00%",
     "20.00%",
@@ -738,7 +740,7 @@
    ],
    "topic": false,
    "digest": "27b50fc0679a3dafd6f326274345c92b37c0b787d38fe170c227b25ffc8e1d07",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.foton.com.cn/futian/e108fc5e-8812-41ea-8055-7a08fc93c22c.pdf": {
    "title": "《董办简报》2026年第4期 2026-05-21",
@@ -746,8 +748,8 @@
    "date": "2026-05-21",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "5790b2354a2a4a20b3db1dbc0c4aaffaeb8113b7e4cae9ef86c6cf64514c4ccc",
@@ -848,8 +850,8 @@
    "date": "2026-04-08",
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "pdf": {
     "file_sha": "932d6aaec92f86c0c4de77514066336024147c23c7d6e779f0f1f7747ac425dd",

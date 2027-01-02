@@ -1,6 +1,6 @@
 {
- "day": "2027-01-01",
- "gap": 1,
+ "day": "2027-01-02",
+ "gap": 2,
  "last": null,
  "seen": {
   "https://www.trailerdynamics.de/press-releases/accelera-delivers-first-14xe-electrified-trailer-axle-to-trailer-dynamics": {
@@ -11,7 +11,7 @@
    "reference": false,
    "event": "known",
    "check": "short_body",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Trailer Dynamics",
    "published": null
   },
@@ -46,7 +46,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Trailer Dynamics",
    "published": null
@@ -58,7 +58,7 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "short_body",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Trailer Dynamics",
    "published": null
@@ -70,7 +70,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "robots_redirect",
+   "attempt": "2027-01-02"
   },
   "https://trailerdynamics.de/wp-content/uploads/2023/06/TrailerDynamics_final_1_1.mp4": {
    "title": "Video Erklärfilm zum eTrailer von Trailer Dynamics Mehr lesen",
@@ -79,7 +80,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending"
+   "check": "host_deferred",
+   "attempt": "2027-01-02"
   },
   "https://www.trailerdynamics.de/press-releases/traktuell-06-25---roll-out-fur-elektrische-trailer": {
    "title": "Presse December 16, 2025 Traktuell 06/25 - Roll-out für elektrische Trailer Mehr lesen",

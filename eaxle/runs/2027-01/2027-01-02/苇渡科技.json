@@ -1,0 +1,49 @@
+{
+ "name": "苇渡科技",
+ "group": "国内配套",
+ "priority": "focus",
+ "topic_pages": 1,
+ "sections": 1,
+ "candidates": 1,
+ "parsed": 1,
+ "issues": [],
+ "checks": {
+  "parsed": 1
+ },
+ "day": "2027-01-02",
+ "gap": 0,
+ "last": "2027-01-02",
+ "entries": [
+  "https://www.windrose.tech/"
+ ],
+ "checked": [
+  "https://www.windrose.tech/"
+ ],
+ "external": [],
+ "items": [
+  {
+   "url": "https://www.windrose.tech/about-us.html",
+   "title": "",
+   "source": "https://www.windrose.tech/",
+   "date": null,
+   "first": "2027-01-01",
+   "reference": true,
+   "event": "known",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Building the electric trucks that move the world",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [
+    "800V",
+    "1,045 kW",
+    "37%",
+    "46%"
+   ],
+   "topic": true,
+   "digest": "45b9be877be156555c264de6884e59cc898da651c2d6f73741aa80e147626d13",
+   "last_success": "2027-01-02"
+  }
+ ]
+}

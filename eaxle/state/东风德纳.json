@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://www.dfmc.com.cn/news/company/news_20240109_1017.html": {
    "title": "",
@@ -11,7 +11,7 @@
    "reference": true,
    "event": "known",
    "check": "HTTP_404",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-third-quarter-results-eaton-mobility-transaction-on-track-increases-share-repurchases/": {
    "title": "Dana Incorporated Reports Strong Third-Quarter Results; Eaton Mobility Transaction on Track; Increases Share Repurchases",
@@ -20,8 +20,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -31,7 +31,7 @@
    ],
    "topic": false,
    "digest": "c3c1d8dc2d4771624dd839addb29f86d5834550fe7236319b1ab8b78913d2254",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-incorporated-reports-strong-second-quarter-results-increases-full-year-guidance-restarts-share-repurchase-program/": {
    "title": "Dana Incorporated Reports Strong Second-Quarter Results; Increases Full-Year Guidance; Restarts Share Repurchase Program",
@@ -40,8 +40,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -51,7 +51,7 @@
    ],
    "topic": false,
    "digest": "0ccca7911b9e3ca3f8d2620624e385332887c83a713cff840753439390c8b3e4",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-incorporated-announces-agreement-to-combine-with-eatons-mobility-business-strengthens-danas-position-as-a-leading-global-powertrain-systems-provider/": {
    "title": "Dana Incorporated Announces Agreement to Combine with Eaton's Mobility Business, Strengthens Dana's Position as a Leading Global Powertrain Systems Provider",
@@ -60,8 +60,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -78,7 +78,7 @@
    ],
    "topic": false,
    "digest": "3ff619d51887dae0464d56914c568aafa59ddda972aff4afef40b4a12b4d4f45",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-and-paccar-announce-formation-of-joint-venture-for-commercial-vehicle-axle-and-driveline-manufacturing/": {
    "title": "Dana and PACCAR Announce Formation of Joint Venture for Commercial Vehicle Axle and Driveline Manufacturing",
@@ -87,8 +87,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -96,7 +96,7 @@
    "values": [],
    "topic": false,
    "digest": "ac99fd1955c52515decf8fbf2164aa03dc11ab06d6e105e0175e5e116a2a8774",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/newsroom/press-releases/dana-prices-$1.7-billion-senior-notes-offering": {
    "title": "Dana Prices $1.7 Billion Senior Notes Offering",
@@ -105,8 +105,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Press Releases",
    "published": null,
    "review_tags": [],
@@ -121,7 +121,7 @@
    ],
    "topic": false,
    "digest": "a5cd12e8fc4f5f8112b44c6dd219c65fb3a7108218a1d71f77e5c16c862981f9",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/products/light-vehicle/": {
    "title": "轻型车",
@@ -130,8 +130,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Light Vehicle",
    "published": null,
    "review_tags": [
@@ -145,7 +145,7 @@
    ],
    "topic": true,
    "digest": "eceb3f9ff575d2ad2814cc43d2500b8fb482c8847d99c7f98e093a6def3edc9f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/products/commercial-vehicle/": {
    "title": "商用车",
@@ -154,8 +154,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Commercial Vehicle",
    "published": null,
    "review_tags": [],
@@ -163,7 +163,7 @@
    "values": [],
    "topic": false,
    "digest": "55df16b0f0ea12b5583d9ef118c5ccf3015145288202cf7de0be60693205ce4e",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/products/hydraulics/": {
    "title": "Hydraulics",
@@ -172,8 +172,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Hydraulics",
    "published": null,
    "review_tags": [],
@@ -181,7 +181,7 @@
    "values": [],
    "topic": false,
    "digest": "05dea612806304b08f107bc813e8345e796e3df18372b77d7c750fe805ddfb84",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/products/light-vehicle/passenger-car/": {
    "title": "Passenger Car",
@@ -190,8 +190,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Passenger Car",
    "published": null,
    "review_tags": [
@@ -203,7 +203,7 @@
    ],
    "topic": false,
    "digest": "a0e152c2fb5e9378c2708dfedf41cc960d15905390c112c97e21c8cef1ffba02",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/products/light-vehicle/light-truck/": {
    "title": "Light Truck",
@@ -212,8 +212,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "Light Truck",
    "published": null,
    "review_tags": [
@@ -225,7 +225,7 @@
    ],
    "topic": false,
    "digest": "dddf1e4afee3ec990d7f37fbd7686c2f138b60b46c38516cd12d3073f9b5f0f7",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://www.dana.com/products/light-vehicle/suv-cuv/": {
    "title": "SUV/CUV",
@@ -255,8 +255,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "High-Performance Vehicle",
    "published": null,
@@ -275,8 +275,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Van",
    "published": null,
@@ -297,8 +297,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Specialty Electric Vehicle",
    "published": null,
@@ -319,8 +319,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Defense",
    "published": null,
@@ -341,8 +341,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Linehaul",
    "published": null,
@@ -359,8 +359,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Heavy-Haul",
    "published": null,
@@ -377,8 +377,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Medium-Duty",
    "published": null,
@@ -397,8 +397,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Vocational",
    "published": null,
@@ -415,8 +415,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Defense",
    "published": null,
@@ -435,8 +435,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Events",
    "published": null,
@@ -453,8 +453,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Get News",
    "published": null,
@@ -471,8 +471,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "Media Contact",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "79abaf06d8e7856a5367c2fd65debf31ac8758d15af9eb677e16e70c9dac333d",
+   "last_success": "2027-01-02"
   },
   "https://www.dfmc.com.cn/dfmc/2026-12/23/article_2026122312280664661.html": {
    "title": "中共中央政治局常务委员会召开会议 2026.12.22 中共中央政治局常务委员会12月22日召开会议，研究部署甘肃会宁抗震救灾工作。中共中央总书记习近平主持...",

@@ -1,7 +1,7 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "gap": 0,
- "last": "2027-01-01",
+ "last": "2027-01-02",
  "seen": {
   "https://en.byd.com/news/ranked-no-1-in-california-byd-energy-storage-offers-high-reliability-to-central-california-energy-storage-project/": {
    "title": "Ranked No. 1 in California, BYD Energy Storage Offers High Reliability to  Central California Energy Storage Project",
@@ -11,7 +11,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Ranked No. 1 in California, BYD Energy Storage Offers High Reliability to  Central California Energy Storage Project - Technological Innovations for a Better Life | BYD USA",
    "published": null,
    "review_tags": [],
@@ -21,7 +21,7 @@
    ],
    "topic": false,
    "digest": "6b477cc27ecf30ac08a4eb3bd32d6fd329371295ad7af593ad1da9b5b48d1660",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://en.byd.com/news/statement-from-byd/": {
    "title": "Statement From BYD",
@@ -31,7 +31,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "Statement From BYD - Technological Innovations for a Better Life | BYD USA",
    "published": null,
    "review_tags": [],
@@ -39,7 +39,7 @@
    "values": [],
    "topic": false,
    "digest": "435b82194e017fdb3321a43f65f326ce961ad39a26ad9368985a9c5f242dfda8",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://en.byd.com/news/byd-becomes-official-partner-and-official-e-mobility-partner-of-uefa-euro-2024/": {
    "title": "BYD Becomes Official Partner and Official E-Mobility Partner  of UEFA EURO 2024™",
@@ -49,7 +49,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "BYD Becomes Official Partner and Official E-Mobility Partner  of UEFA EURO 2024™",
    "published": null,
    "review_tags": [],
@@ -57,7 +57,7 @@
    "values": [],
    "topic": false,
    "digest": "9f595b4dd4f22a0af248c7d3cfbc7343d7a006ee498a81cb67e7061893cc6d6f",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://en.byd.com/news/byd-showcased-the-intelligence-advancement-at-dream-day-2024/": {
    "title": "BYD Showcased the Intelligence Advancement at Dream Day 2024",
@@ -67,7 +67,7 @@
    "reference": false,
    "event": "known",
    "check": "parsed",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "BYD Showcased the Intelligence Advancement at Dream Day 2024",
    "published": null,
    "review_tags": [],
@@ -75,7 +75,7 @@
    "values": [],
    "topic": false,
    "digest": "ff24bef9ae8b4bab3c49eeced6058fa64d2b1b2bd1b7dd49fd023644fa4c6a4b",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://en.byd.com/wp-content/uploads/2021/08/bus-media-kit.zip": {
    "title": "Download Media Kit",
@@ -85,7 +85,7 @@
    "reference": false,
    "event": "known",
    "check": "oversize",
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://en.byd.com/wp-content/uploads/2021/08/BYD-Bus-Fact-Sheet.docx": {
    "title": "Download Media Fact Sheet",
@@ -95,7 +95,7 @@
    "reference": false,
    "event": "known",
    "check": "short_body",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "heading": "",
    "published": null
   },
@@ -106,8 +106,8 @@
    "first": "2027-01-01",
    "reference": false,
    "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01",
+   "check": "parsed",
+   "attempt": "2027-01-02",
    "heading": "HES Solar and Energy Toolbase Project Site in Lakeside, California",
    "published": null,
    "review_tags": [],
@@ -117,7 +117,7 @@
    ],
    "topic": false,
    "digest": "a8e1cd2c7889561ae08217bb567535c744d481557a3eb2965a917bae2b1be67d",
-   "last_success": "2027-01-01"
+   "last_success": "2027-01-02"
   },
   "https://en.byd.com/news/chinas-byd-wins-chile-lithium-extraction-contract/": {
    "title": "China’s BYD Wins Chile Lithium Extraction Contract",
@@ -125,9 +125,17 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "known",
-   "check": "pending",
-   "attempt": "2027-01-01"
+   "event": "backfill",
+   "check": "parsed",
+   "attempt": "2027-01-02",
+   "heading": "China’s BYD Wins Chile Lithium Extraction Contract - Technological Innovations for a Better Life | BYD USA",
+   "published": null,
+   "review_tags": [],
+   "models": [],
+   "values": [],
+   "topic": false,
+   "digest": "a95a463c1ff3dfa11e03d16b24908c2c57cdf8a93aea32fae795311397c9bec1",
+   "last_success": "2027-01-02"
   },
   "https://en.byd.com/news/byd-offers-information-assistance-with-raise-grants/": {
    "title": "BYD Offers Information Assistance with RAISE Grants",
@@ -135,8 +143,8 @@
    "date": null,
    "first": "2027-01-01",
    "reference": false,
-   "event": "backfill",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "BYD Offers Information Assistance with RAISE Grants - Technological Innovations for a Better Life | BYD USA",
    "published": null,
@@ -153,8 +161,8 @@
    "date": "Mon, 29 Jun 2020 06:43:12 +0000",
    "first": "2027-01-01",
    "reference": false,
-   "event": "candidate",
-   "check": "parsed",
+   "event": "known",
+   "check": "pending",
    "attempt": "2027-01-01",
    "heading": "Hello world! - Technological Innovations for a Better Life | BYD USA",
    "published": null,
