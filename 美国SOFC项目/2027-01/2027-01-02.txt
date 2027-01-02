@@ -1,0 +1,23 @@
+# 新闻：美国数据中心SOFC项目未核实新增订单，Jupiter许可进度会议定于1月5日
+
+（核查日期为2027年1月2日，来源为新墨西哥州环境部门、Oracle、宾州公报及SpaceX空气许可申请。）
+
+北京时间1月1日08:30至1月2日08:30，另向前补查30分钟。已核实新增项目、实质更新和历史补录均为0条。以下为既有项目复核。
+
+新墨西哥州多尼亚安娜县Project Jupiter由Yucca Growth Infrastructure申请空气许可NSR 10883，案号AQB 26-57(P)。环境部门通知1月5日当地08:30召开进度会议。Oracle与BorderPlex公开选用Bloom Energy，规划最高2.45 GW。等待会议纪要、许可决定及分批订单。
+
+宾州比弗县Shippingport的Aligned.AI PA Owner申请PA-04-00953A，2026年4月13日收件，12月19日重新公示并更正为约1.2 eGW。仍在30天意见期，未确认供应商或正式批复。下一步查意见处理及签发记录。
+
+得州Starbase的SpaceX Starmind项目（186012，417654）申请拟采用Bloom Energy设备，约4.3 GW，单机325 kW。申请所列2026年12月31日开工及2027年1月31日启动均为计划。待查批复、实际开工及订单。
+
+来源与核查范围
+新墨西哥州环境部门，2026年12月11日，会议通知第1页
+https://www.env.nm.gov/opf/wp-content/uploads/sites/13/2026/07/2026-12-11-AQB-26-57-Ntc-of-3rd-Status-Conf-filed.pdf
+Oracle，2026年4月27日，核实供应商及容量上限
+https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/
+宾州公报，2026年12月19日，检索PA-04-00953A，核实更正、拟批和意见期
+https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-51/1860a.html
+SpaceX，2026年11月13日申请，第三方托管，第6、24页核对设备和计划日期
+https://assets.bwbx.io/documents/users/iqjWHBFdfxIU/rH57J6twEXVQ/v0#page=1
+
+得州项目详情、地方会议附件、全美分州许可、管线案卷及证券披露未完整核验。未取得新文件不代表项目停滞。
