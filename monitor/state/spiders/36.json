@@ -74,16 +74,16 @@
    "listed_at": "https://www.avl.com/en",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "After 47 years at the helm of AVL List: Helmut List hands over operational leadership and assumes chairmanship of the Supervisory Board",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "216107d976e35aaab610c3a6d88bf4b7f859db065a0a987367e33ed4fb299814",
-   "chars": 3312,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-02",
+   "detail_title": "After 47 years at the helm of AVL List: Helmut List hands over operational leadership and assumes chairmanship of the Supervisory Board",
+   "published": null,
+   "chars": 3312,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://www.avl.com/en/press/press-release/avl-once-again-leads-austria-patent-applications": {
    "title": "EN",
@@ -91,19 +91,19 @@
    "listed_at": "https://www.avl.com/en",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "AVL Once Again Leads Austria in Patent Applications",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "2ae1194471a09333827078caa98bb257a1492fee9b335816f0885ce9c1a0cb86",
-   "chars": 1839,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "AVL Once Again Leads Austria in Patent Applications",
+   "published": null,
+   "chars": 1839,
    "related_match": true,
    "values": [
     "60%",
     "80%"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://www.avl.com/en/press/press-release/avl-racetech-expands-indycar-footprint-technical-partnership-rahal-letterman-lanigan-racing": {
    "title": "EN",
@@ -111,16 +111,16 @@
    "listed_at": "https://www.avl.com/en/press/press-releases",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "AVL RACETECH Expands INDYCAR Footprint with Technical Partnership with Rahal Letterman Lanigan Racing",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "e6c7c223aedc83d5ad360483129286c2d6f53b91ac49bfea2e60d80766db1b43",
-   "chars": 3622,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-02",
+   "detail_title": "AVL RACETECH Expands INDYCAR Footprint with Technical Partnership with Rahal Letterman Lanigan Racing",
+   "published": null,
+   "chars": 3622,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://www.avl.com/en/press/press-release/lets-make-it-official-avl-racetech-and-ecr-indycar-team-sign-technical-partnership-agreement": {
    "title": "EN",
@@ -128,16 +128,16 @@
    "listed_at": "https://www.avl.com/en/press/press-releases",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "Let’s Make It Official:  AVL RACETECH and the ECR INDYCAR Team Sign Technical Partnership Agreement",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "0b13335aad484c81249f8e023acf664e096519c813d8c33c212a2fb35fc9844a",
-   "chars": 3664,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-02",
+   "detail_title": "Let’s Make It Official:  AVL RACETECH and the ECR INDYCAR Team Sign Technical Partnership Agreement",
+   "published": null,
+   "chars": 3664,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   }
  }
 }

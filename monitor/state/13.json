@@ -20,7 +20,7 @@
    "https://www.bloomenergy.com/contact/sales/": "Contact us"
   },
   "iframe": true,
-  "asof": "2027-01-02T09:13:13+08:00"
+  "asof": "2027-01-02T11:38:58+08:00"
  },
  "https://www.bloomenergy.com/newsroom/": {
   "title": "Newsroom | Press Releases, Articles, and Events - Bloom Energy",
@@ -56,7 +56,7 @@
    "https://www.bloomenergy.com/press-kit/": "Access the full press kit here"
   },
   "iframe": true,
-  "asof": "2027-01-02T09:13:13+08:00"
+  "asof": "2027-01-02T11:38:58+08:00"
  },
  "https://investor.bloomenergy.com/overview/default.aspx": {
   "title": "Bloom Energy - Investors",
@@ -72,19 +72,18 @@
    "https://www.q4inc.com/Powered-by-Q4/": "Powered By Q4 Inc. 5.195.2.1 (opens in new window)"
   },
   "iframe": true,
-  "asof": "2027-01-02T09:13:13+08:00"
+  "asof": "2027-01-02T11:38:58+08:00"
  },
  "https://www.bloomenergy.com/technology/": {
   "title": "Technology - Bloom Energy",
-  "sha": "ab5acdbaebc35e3d82d243dbc115e60c3bebee99a2c870335a54799ccb86cd34",
+  "sha": "d1a2f82ff042f6a0d47cdb8f791dbfb0fb584fa8a4c75d8893076ff4cf41536d",
   "links": {
-   "https://www.bloomenergy.com/us-c-and-i-power-report/": "Download the 2026 U.S. C&I Power Report",
    "https://www.bloomenergy.com/platform": "See the platform",
    "https://www.bloomenergy.com/contact/sales/": "Contact us",
    "https://www.bloomenergy.com/customers/": "See it in action"
   },
   "iframe": true,
-  "asof": "2027-01-02T09:13:13+08:00"
+  "asof": "2027-01-02T11:38:58+08:00"
  },
  "https://www.bloomenergy.com/events/": {
   "title": "Events - Bloom Energy",
@@ -122,7 +121,7 @@
    "https://www.bloomenergy.com/events/unlock-distributed-power-generation-to-support-rapid-data-center-growth/": "View Replay"
   },
   "iframe": true,
-  "asof": "2027-01-02T09:13:13+08:00"
+  "asof": "2027-01-02T11:38:58+08:00"
  },
  "https://www.bloomenergy.com/industries/data-center-power/": {
   "title": "Reliable Data Center Power Solutions - Bloom Energy",
@@ -135,7 +134,7 @@
    "https://www.bloomenergy.com/resource/800vdc-technical-whitepaper/": "Learn More"
   },
   "iframe": true,
-  "asof": "2027-01-02T09:13:13+08:00"
+  "asof": "2027-01-02T11:38:58+08:00"
  },
  "https://www.bloomenergy.com/resources": {
   "title": "Bloom Energy Server Resources - Bloom Energy",
@@ -227,7 +226,7 @@
    "https://www.bloomenergy.com/resource/the-bloom-energy-server-brochure/": "The Bloom Energy Server®"
   },
   "iframe": true,
-  "asof": "2027-01-02T09:13:13+08:00"
+  "asof": "2027-01-02T11:38:58+08:00"
  },
  "https://investor.bloomenergy.com/financials-and-filings/sec-filings/default.aspx": {
   "title": "Bloom Energy - Financials & Filings - SEC Filings",
@@ -242,6 +241,6 @@
    "https://www.q4inc.com/Powered-by-Q4/": "Powered By Q4 Inc. 5.195.2.1 (opens in new window)"
   },
   "iframe": true,
-  "asof": "2027-01-02T09:13:13+08:00"
+  "asof": "2027-01-02T11:38:58+08:00"
  }
 }

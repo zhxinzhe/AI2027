@@ -17,11 +17,11 @@
 |[华清京昆](spiders/10.json)|抽样成功|4|0|0|2027-01-02|
 |[台达电子](spiders/11.json)|抽样成功|6|0|0|2027-01-02|
 |[氢邦科技](spiders/12.json)|抽样成功|4|0|0|2027-01-02|
-|[Bloom Energy](spiders/13.json)|部分异常|4|0|0|2027-01-02|
+|[Bloom Energy](spiders/13.json)|部分异常|1|0|0|2027-01-02|
 |[FuelCell Energy](spiders/14.json)|部分异常|6|0|0|2027-01-02|
-|[OxEon](spiders/15.json)|部分异常|3|0|0|2027-01-02|
+|[OxEon](spiders/15.json)|抽样成功|4|0|0|2027-01-02|
 |[Nexceris](spiders/16.json)|抽样成功|4|0|0|2027-01-02|
-|[WATT Fuel Cell](spiders/17.json)|抽样成功|4|0|0|2027-01-02|
+|[WATT Fuel Cell](spiders/17.json)|未解析|0|0|1|2027-01-02|
 |[Baker Hughes](spiders/18.json)|抽样成功|4|0|0|2027-01-02|
 |[AEP](spiders/19.json)|部分异常|4|0|0|2027-01-02|
 |[Oracle](spiders/20.json)|部分异常|4|0|0|2027-01-02|
@@ -30,7 +30,7 @@
 |[Ceres Power](spiders/23.json)|抽样成功|6|0|0|2027-01-02|
 |[Topsoe](spiders/24.json)|抽样成功|6|0|0|2027-01-02|
 |[Dynelectro](spiders/25.json)|抽样成功|4|0|0|2027-01-02|
-|[Sunfire](spiders/26.json)|部分异常|2|0|0|2027-01-02|
+|[Sunfire](spiders/26.json)|部分异常|1|0|0|2027-01-02|
 |[Reverion](spiders/27.json)|抽样成功|4|0|0|2027-01-02|
 |[Bosch](spiders/28.json)|持续预警|0|0|2|未知|
 |[thyssenkrupp nucera](spiders/29.json)|抽样成功|4|0|0|2027-01-02|
@@ -55,7 +55,7 @@
 |[Samchully](spiders/48.json)|持续预警|0|0|2|未知|
 |[Youngkwang](spiders/49.json)|持续预警|0|0|2|未知|
 |[HD KSOE](spiders/50.json)|持续预警|0|0|2|未知|
-|[Mitsubishi Power](spiders/51.json)|部分异常|3|0|0|2027-01-02|
+|[Mitsubishi Power](spiders/51.json)|抽样成功|4|0|0|2027-01-02|
 |[京瓷](spiders/52.json)|抽样成功|4|0|0|2027-01-02|
 |[爱信](spiders/53.json)|抽样成功|4|0|0|2027-01-02|
 |[Panasonic](spiders/54.json)|部分异常|4|0|0|2027-01-02|

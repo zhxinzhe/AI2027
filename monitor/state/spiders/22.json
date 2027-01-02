@@ -74,16 +74,16 @@
    "listed_at": "https://investor.equinix.com/news-events/press-releases",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "Equinix Declares Quarterly Dividend on Its Common Stock",
-   "published": "2026-10-28",
+   "attempt": "2027-01-02",
    "body_sha": "4c883350342e930843f02ec9d2c883d08936a42468b87fb30d4392e80555c3a5",
-   "chars": 1681,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-02",
+   "detail_title": "Equinix Declares Quarterly Dividend on Its Common Stock",
+   "published": "2026-10-28",
+   "chars": 1681,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://investor.equinix.com/news-events/press-releases/detail/1128/equinix-reports-third-quarter-results-and-raises-2026": {
    "title": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance",
@@ -91,16 +91,16 @@
    "listed_at": "https://investor.equinix.com/news-events/press-releases",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance",
-   "published": "2026-10-28",
+   "attempt": "2027-01-02",
    "body_sha": "ad767ac82d8df0cfc5d12b057c72c4d23d25bc3bd43b44c0ea1c08cfdfb33e3e",
-   "chars": 35876,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-02",
+   "detail_title": "Equinix Reports Third-Quarter Results and Raises 2026 Guidance",
+   "published": "2026-10-28",
+   "chars": 35876,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   }
  }
 }

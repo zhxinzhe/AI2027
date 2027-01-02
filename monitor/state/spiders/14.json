@@ -139,21 +139,21 @@
    "listed_at": "https://www.fuelcellenergy.com/",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "Heat Advantages of “Molten” Carbonate Fuel Cells",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "93741c571901ed118f3f4584caec8085db7128d34074158a777b29d89e44a7c8",
-   "chars": 4896,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "Heat Advantages of “Molten” Carbonate Fuel Cells",
+   "published": null,
+   "chars": 4896,
    "related_match": true,
    "values": [
     "2.5 MW",
     "90%",
     "65%",
     "80%"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://investor.fce.com/press-releases/press-release-details/2026/Siemens-and-FuelCell-Energy-Collaborate-to-Explore-Scalable-Fuel-Cell-Power-Solutions/default.aspx": {
    "title": "",
@@ -161,16 +161,16 @@
    "listed_at": "https://www.fuelcellenergy.com/",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "Siemens and FuelCell Energy Collaborate to Explore Scalable Fuel Cell Power Solutions",
-   "published": "2026-07-09",
+   "attempt": "2027-01-02",
    "body_sha": "cd40c14f6413d226880a134421b0212a14f296b34200168b561c750bb97de74f",
-   "chars": 5770,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "Siemens and FuelCell Energy Collaborate to Explore Scalable Fuel Cell Power Solutions",
+   "published": "2026-07-09",
+   "chars": 5770,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://investor.fce.com/press-releases/press-release-details/2026/FuelCell-Energy-Reports-Full-Year-and-Fourth-Fiscal-Quarter-2026-Results-Advances-Data-Center-Deliveries-and-Manufacturing-Scale/default.aspx": {
    "title": "FuelCell Energy Reports Full Year and Fourth Fiscal Quarter 2026 Results; Advances Data Center Deliveries and Manufacturing Scale",
@@ -178,13 +178,14 @@
    "listed_at": "https://investor.fce.com/Investors/default.aspx",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "FuelCell Energy Reports Full Year and Fourth Fiscal Quarter 2026 Results; Advances Data Center Deliveries and Manufacturing Scale",
-   "published": "2026-12-17",
+   "attempt": "2027-01-02",
    "body_sha": "090809015e3fc273d8743aecf4b10f8b2edae239c72c22ddf7803c91b148249c",
-   "chars": 31694,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "FuelCell Energy Reports Full Year and Fourth Fiscal Quarter 2026 Results; Advances Data Center Deliveries and Manufacturing Scale",
+   "published": "2026-12-17",
+   "chars": 31694,
    "related_match": true,
    "values": [
     "8.75 MW",
@@ -200,8 +201,7 @@
     "12.5 MW",
     "1.1%",
     "2.5 MW"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://investor.fce.com/press-releases/press-release-details/2026/FuelCell-Energy-to-Release-Fourth-Quarter-and-Fiscal-Year-2026-Results-Conference-Call-on-December-17-2026/default.aspx": {
    "title": "FuelCell Energy to Release Fourth Quarter and Fiscal Year 2026 Results Conference Call on December 17, 2026",
@@ -209,16 +209,16 @@
    "listed_at": "https://investor.fce.com/Investors/default.aspx",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "FuelCell Energy to Release Fourth Quarter and Fiscal Year 2026 Results Conference Call on December 17, 2026",
-   "published": "2026-11-30",
+   "attempt": "2027-01-02",
    "body_sha": "5bf95d3dc5c86a5fc478ae078053b81172198338233aad214dbfb9aabe5ddb07",
-   "chars": 2073,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "FuelCell Energy to Release Fourth Quarter and Fiscal Year 2026 Results Conference Call on December 17, 2026",
+   "published": "2026-11-30",
+   "chars": 2073,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://investor.fce.com/press-releases/press-release-details/2026/FuelCell-Energy-to-Host-National-Laboratory-Supported-AI-Data-Center-Power-Testbed-in-Connecticut-Manufacturing-Facility/default.aspx": {
    "title": "FuelCell Energy to Host National Laboratory-Supported AI Data Center Power Testbed in Connecticut Manufacturing Facility",
@@ -226,16 +226,16 @@
    "listed_at": "https://investor.fce.com/Investors/default.aspx",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "FuelCell Energy to Host National Laboratory-Supported AI Data Center Power Testbed in Connecticut Manufacturing Facility",
-   "published": "2026-11-10",
+   "attempt": "2027-01-02",
    "body_sha": "377b837451da803def3b2823e11790d7c688dff214fd625ad8981f2de4bd377c",
-   "chars": 5265,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "FuelCell Energy to Host National Laboratory-Supported AI Data Center Power Testbed in Connecticut Manufacturing Facility",
+   "published": "2026-11-10",
+   "chars": 5265,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   }
  }
 }

@@ -437,42 +437,112 @@
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Topsoe A/S – Upgrade of the guidance for the EBIT before special items margin for 2025",
+   "published": "2026-02-02",
+   "body_sha": "7aba77ccfcd87139bef6ffa72c9fefeebd3b8de42b07351dfe523526699670e0",
+   "chars": 1407,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.topsoe.com/investors/financial-releases/roeland-baan-to-step-down-as-ceo-of-topsoe-elena-scaltritti-appointed-new-ceo": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Roeland Baan to step down as CEO of Topsoe – Elena Scaltritti appointed new CEO",
+   "published": "2026-01-07",
+   "body_sha": "8e9d0ec14d920411f0f9e89d1bc8a2ca8c599b651ea8442306495158c5428218",
+   "chars": 6415,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-a/s-financial-calendar-for-2026": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Topsoe A/S - Financial Calendar for 2026",
+   "published": "2025-12-08",
+   "body_sha": "904630b383f8a3bfd0a31869a78e091b9bb4cecb2c18e37b5defb6336b9b7efb",
+   "chars": 1261,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-results-impacted-by-challenging-global-market": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Topsoe results impacted by challenging global market",
+   "published": "2025-08-27",
+   "body_sha": "0ee7a540bbd75825b18ef94359646402b471f11751d90787d411debdc65322cc",
+   "chars": 7351,
+   "files": [
+    "https://www.topsoe.com/hubfs/DOWNLOADS/DOWNLOADS%20-%20Annual%20reports/Topsoe-half-year-statement-2025.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "23%",
+    "8.5%",
+    "9.5%",
+    "10 %",
+    "14 %"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-updates-financial-outlook-for-2025": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Topsoe updates financial outlook for 2025",
+   "published": "2025-08-27",
+   "body_sha": "c3a281adbcd65eca705cb24dd282fbcf20157e53bb96d68b2c416beaca30ed3a",
+   "chars": 4337,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-a/s-succesfully-issues-green-hybrid-securities": {
    "title": "Read Financial Release",
    "date": null,
    "listed_at": "https://www.topsoe.com/investors/financial-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Topsoe A/S succesfully issues green hybrid securities",
+   "published": "2025-04-28",
+   "body_sha": "c8f5ed6baa8f3af941a557cc4d3bf1a1241275b389d1949ec97b083a1e3866a6",
+   "chars": 3285,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "6.75%"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.topsoe.com/investors/financial-releases/topsoe-delivers-solid-financial-results-for-2024": {
    "title": "Read Financial Release",

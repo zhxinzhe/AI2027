@@ -267,28 +267,80 @@
    "date": "2023-12-21",
    "listed_at": "https://convion.fi/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Convion and Elcogen celebrate a key development milestone in green hydrogen production technology",
+   "published": "2023-12-21",
+   "body_sha": "bdda3a512df129021858a1bd9789f1c87264045d43de22695b86b1cfbd88b599",
+   "chars": 4436,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "85%",
+    "39kWh",
+    "30%"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://convion.fi/q-power-and-convion-collaborate-to-transform-biogas-plants-with-high-efficiency-methanation-and-hydrogen-technology-for-doubling-the-output-of-biogas-plants/": {
    "title": "Continue reading “Q Power and Convion Collaborate to Transform Biogas Plants with High-Efficiency Methanation and Hydrogen Technology, for Doubling the Output of Biogas plants” →",
    "date": "2023-10-12",
    "listed_at": "https://convion.fi/news/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Q Power and Convion Collaborate to Transform Biogas Plants with High-Efficiency Methanation and Hydrogen Technology, for Doubling the Output of Biogas plants",
+   "published": "2023-10-12",
+   "body_sha": "b65a66aa13da9540390f4695ecda4c01413f74c266a14dea779e8222c0881ab7",
+   "chars": 6848,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "1MW",
+    "60%",
+    "85%",
+    "81%",
+    "500 MW"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://convion.fi/meet-us-at-hydrogen-technology-expo-in-bremen/": {
    "title": "Meet us at Hydrogen Technology Expo in Bremen",
    "date": "2023-09-15",
    "listed_at": "https://convion.fi/news/page/2/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Meet us at Hydrogen Technology Expo in Bremen",
+   "published": "2023-09-15",
+   "body_sha": "091496fc0a19ad543db4bc84d1ef3d159916cada254971b37991951f18e1cd10",
+   "chars": 728,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://convion.fi/convion-signs-a-financing-agreement-with-nefco/": {
    "title": "Continue reading “Convion Signs a Financing Agreement with Nefco” →",
    "date": "2022-09-22",
    "listed_at": "https://convion.fi/news/page/2/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Convion Signs a Financing Agreement with Nefco",
+   "published": "2022-09-22",
+   "body_sha": "25d16e130a750d1d82fb534ea4e2fde3ba57a346e2694b8ef923a6a18e27b875",
+   "chars": 6300,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "95%"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://convion.fi/convion-partners-up-with-vtt-neste-to-develop-electrofuels/": {
    "title": "Continue reading “Convion Partners up with VTT, Neste to Develop Electrofuels” →",

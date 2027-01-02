@@ -317,24 +317,24 @@
    "date": "2014-10-29",
    "listed_at": "https://wattfuelcell.com/press/",
    "kind": "article",
-   "backfill": false,
-   "attempt": "2027-01-01"
+   "backfill": true,
+   "attempt": "2027-01-02"
   },
   "https://wattfuelcell.com/news/watt-fuel-cell-corp-awarded-cerdec-contract/": {
    "title": "WATT Fuel Cell Corp. Awarded CERDEC Contract",
    "date": "2014-09-04",
    "listed_at": "https://wattfuelcell.com/press/",
    "kind": "article",
-   "backfill": false,
-   "attempt": "2027-01-01"
+   "backfill": true,
+   "attempt": "2027-01-02"
   },
   "https://wattfuelcell.com/news/watt-fuel-cell-corp-acquires-pittsburgh-electric-engines-inc/": {
    "title": "WATT Fuel Cell Corp. Acquires Pittsburgh Electric Engines, Inc.",
    "date": "2014-04-24",
    "listed_at": "https://wattfuelcell.com/press/",
    "kind": "article",
-   "backfill": false,
-   "attempt": "2027-01-01"
+   "backfill": true,
+   "attempt": "2027-01-02"
   }
  }
 }

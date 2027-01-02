@@ -5,36 +5,36 @@
    "date": null,
    "listed_at": "https://www.micopower.com/kr/index.php",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "설치사례 - 고객사례 - 미코파워",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "d91951cb97e59513f37243b346b31b8e5849260ed097527b7ac275a12ae7d8cf",
-   "chars": 68,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "설치사례 - 고객사례 - 미코파워",
+   "published": null,
+   "chars": 68,
    "related_match": true,
    "values": [
     "9.8MW"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://www.micopower.com/kr/ir/board.php?bgu=view&idx=537": {
    "title": "제6기 정기주주총 소집을 위한 기준일 및 주주명부 폐쇄기간 설정 공고",
    "date": "2026-12-14",
    "listed_at": "https://www.micopower.com/kr/ir/board.php",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "제6기 정기주주총 소집을 위한 기준일 및 주주명부 폐쇄기간 설정 공고",
-   "published": "2026-12-14",
+   "attempt": "2027-01-02",
    "body_sha": "a93d6d9a95319de7b386e87e72540746908db354f796765f2401b4a25e4888ff",
-   "chars": 498,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "제6기 정기주주총 소집을 위한 기준일 및 주주명부 폐쇄기간 설정 공고",
+   "published": "2026-12-14",
+   "chars": 498,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01",
-   "backfill": false
+   "values": []
   },
   "https://www.micopower.com/kr/ir/board.php?bgu=view&idx=536": {
    "title": "임시주주총회 소집을 위한 기준일 및 주주명부 폐쇄기간 설정 공고",
@@ -373,28 +373,67 @@
    "date": null,
    "listed_at": "https://www.micopower.com/kr/index.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "설치사례 - 고객사례 - 미코파워",
+   "published": null,
+   "chars": 0,
+   "files": [],
+   "image_only": true,
+   "topic": false,
+   "body_sha": "51dcd18304218afc124fa24e6113c170c12ce4ed97ccd07ec038b6817d0e8bda",
+   "ocr_error": "ocr_sparse"
   },
   "https://www.micopower.com/kr/example/example_view.php?idx=11": {
    "title": "울산과학기술원 울산과학기술원 전력공급, 바이오가스 활용 연구 2019년 7월 2kW x 1EA 설치 완료",
    "date": null,
    "listed_at": "https://www.micopower.com/kr/index.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "설치사례 - 고객사례 - 미코파워",
+   "published": null,
+   "body_sha": "92ef0ba571e2afcccabfb33f1619fc3545a517d6d1d5668677cc26a37faa05cb",
+   "chars": 72,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.micopower.com/kr/example/example_view.php?idx=10": {
    "title": "부안 공공건물 부안 공공건물 전력, 열 공급, 족욕장 사용 2019년 7월 2kW x 1EA 설치 완료",
    "date": null,
    "listed_at": "https://www.micopower.com/kr/index.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "설치사례 - 고객사례 - 미코파워",
+   "published": null,
+   "body_sha": "771375dfc96357f68d9782a57457739b0742bb132615fe5651a5cf82f8a708eb",
+   "chars": 71,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.micopower.com/kr/example/example_view.php?idx=2": {
    "title": "안성 민간건물 복지관 안성 민간건물 전력, 열 사용, 카페, 주방 에너지 공급 2019년 7월 2kW x 1EA 설치 완료",
    "date": null,
    "listed_at": "https://www.micopower.com/kr/index.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "설치사례 - 고객사례 - 미코파워",
+   "published": null,
+   "body_sha": "6f0700ad0093786a66c62536712c56da5048412517b42cb917fcddc77711b4e2",
+   "chars": 82,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   }
  }
 }

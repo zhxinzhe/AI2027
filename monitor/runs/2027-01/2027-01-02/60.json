@@ -4,30 +4,204 @@
   {
    "section": "首页或主入口",
    "url": "https://www.thermaxglobal.com",
-   "previous_success": "2027-01-01T18:44:06+08:00",
-   "title": "Thermax in the Americas | Thermax",
+   "previous_success": "2027-01-02T09:13:13+08:00",
+   "title": "Thermax | Trusted Partner in Energy Transition",
    "changes": [
     {
-     "url": "https://www.thermaxglobal.com/company-overview/legacy-milestone",
-     "title": "Know more about Thermax’s legacy",
+     "url": "https://www.thermaxglobal.com/industrial-products/air-pollution-control-systems",
+     "title": "Air Pollution Control Systems",
      "kind": "added",
      "relevant": false
     },
     {
-     "url": "https://www.thermaxglobal.com/people",
-     "title": "Know more about Thermax culture",
+     "url": "https://www.thermaxglobal.com/industrial-products/process-heat-solutions",
+     "title": "Process Heat Solutions",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/industrial-products/steam-engineering-solutions",
+     "title": "Steam Engineering Solutions",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/industrial-products/water-and-waste-solutions",
+     "title": "Water and Waste Solutions",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/industrial-infra/large-boilers-and-fired-heaters",
+     "title": "Large Boilers and Fired Heaters",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/industrial-infra/projects-and-energy-solutions",
+     "title": "Projects and Energy Solutions",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/business-portfolio/industrial-infrastructure",
+     "title": "Discover more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/green-solutions/bio-energy-solutions",
+     "title": "Bio-CNG Solutions",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/green-solutions/build-own-operate-solutions",
+     "title": "Build-Own-Operate Solutions",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/green-solutions/green-hydrogen",
+     "title": "Discover more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://feplglobal.com/",
+     "title": "Renewable Energy",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/business-portfolio/green-solutions",
+     "title": "Discover more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/home/digital",
+     "title": "Discover more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/industrial-products/process-heat-solutions/thermax-serve",
+     "title": "Discover more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/company-overview/research-and-development",
+     "title": "Discover more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermax-opticor-improves-clinker-cooler-esp-performance-by-25",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermaxs-clct-boosts-reliability-and-performance-of-heat-exchangers-for-an-it-major",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermax-sets-a-record-by-installing-and-commissioning-a-bi-drum-boiler-in-just-40-days-for-a-pharmaceutical-major-in-indonesia",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermaxs-absorption-heat-pumps-power-germanys-district-heating-plant",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermaxs-zld-technology-enables-glass-manufacturer-reduce-freshwater-consumption",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermaxs-175-tph-radiant-boiler-enables-a-fertiliser-company-to-achieve-uninterrupted-steam-generation-and-optimised-performance",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermax-delivers-a-turnkey-epc-project-for-a-middle-east-cement-major",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/investor-overview",
+     "title": "Explore more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/investors/investor-disclaimer",
+     "title": "Disclaimer",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/investors/annual-reports",
+     "title": "Annual Report 2025-26",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/sites/default/files/2026-11/Thermax-Limited_Financial-Results_Q2-FY-2026-27.pdf",
+     "title": "Q2 Results 2026-27",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/in-the-news",
+     "title": "Explore the latest",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/sites/default/files/2026-02/Press-Release-Thermax-MOU-signing-with-HPCL.pdf",
+     "title": "January 29, 2026 Thermax Limited and Hindustan Petroleum Corporation Limited (HPCL) sign MoU to advance sustaina...",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-30-years-Listing-at-NSE.pdf",
+     "title": "December 08, 2025 Thermax celebrates 30 Years of NSE Listing",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Group-secures-an-order-valued-at-more-than-Rs.-580-crore-from-an-African-industry-major.pdf",
+     "title": "November 26, 2025 Thermax Group secures an order valued at more than Rs. 580 crore from an African industry major",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/corporate-social-responsibility",
+     "title": "Our social initiatives",
      "kind": "added",
      "relevant": false
     }
    ],
    "iframe": true,
-   "link_count": 6,
+   "link_count": 35,
    "status": "changed"
   },
   {
    "section": "press-releases",
    "url": "https://www.thermaxglobal.com/press-releases",
-   "previous_success": "2027-01-01T18:44:06+08:00",
+   "previous_success": "2027-01-02T09:13:13+08:00",
    "title": "Press Releases & Announcements | Thermax",
    "changes": [],
    "iframe": true,
@@ -37,7 +211,7 @@
   {
    "section": "in-the-news",
    "url": "https://www.thermaxglobal.com/in-the-news",
-   "previous_success": "2027-01-01T18:44:06+08:00",
+   "previous_success": "2027-01-02T09:13:13+08:00",
    "title": "Thermax in the News | Thermax",
    "changes": [],
    "iframe": true,
@@ -47,7 +221,7 @@
   {
    "section": "investors/stock-exchange-intimations",
    "url": "https://www.thermaxglobal.com/investors/stock-exchange-intimations",
-   "previous_success": "2027-01-01T18:44:06+08:00",
+   "previous_success": "2027-01-02T09:13:13+08:00",
    "title": "Stock Exchange Intimations | Thermax",
    "changes": [],
    "iframe": true,
@@ -68,6 +242,197 @@
     {
      "url": "https://www.thermaxglobal.com/people",
      "title": "Know more about Thermax culture",
+     "kind": "added",
+     "relevant": false
+    }
+   ]
+  },
+  {
+   "url": "https://www.thermaxglobal.com",
+   "changes": [
+    {
+     "url": "https://www.thermaxglobal.com/industrial-products/air-pollution-control-systems",
+     "title": "Air Pollution Control Systems",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/industrial-products/process-heat-solutions",
+     "title": "Process Heat Solutions",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/industrial-products/steam-engineering-solutions",
+     "title": "Steam Engineering Solutions",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/industrial-products/water-and-waste-solutions",
+     "title": "Water and Waste Solutions",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/industrial-infra/large-boilers-and-fired-heaters",
+     "title": "Large Boilers and Fired Heaters",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/industrial-infra/projects-and-energy-solutions",
+     "title": "Projects and Energy Solutions",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/business-portfolio/industrial-infrastructure",
+     "title": "Discover more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/green-solutions/bio-energy-solutions",
+     "title": "Bio-CNG Solutions",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/green-solutions/build-own-operate-solutions",
+     "title": "Build-Own-Operate Solutions",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/green-solutions/green-hydrogen",
+     "title": "Discover more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://feplglobal.com/",
+     "title": "Renewable Energy",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/business-portfolio/green-solutions",
+     "title": "Discover more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/home/digital",
+     "title": "Discover more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/industrial-products/process-heat-solutions/thermax-serve",
+     "title": "Discover more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/company-overview/research-and-development",
+     "title": "Discover more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermax-opticor-improves-clinker-cooler-esp-performance-by-25",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermaxs-clct-boosts-reliability-and-performance-of-heat-exchangers-for-an-it-major",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermax-sets-a-record-by-installing-and-commissioning-a-bi-drum-boiler-in-just-40-days-for-a-pharmaceutical-major-in-indonesia",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermaxs-absorption-heat-pumps-power-germanys-district-heating-plant",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermaxs-zld-technology-enables-glass-manufacturer-reduce-freshwater-consumption",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermaxs-175-tph-radiant-boiler-enables-a-fertiliser-company-to-achieve-uninterrupted-steam-generation-and-optimised-performance",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/case-study/thermax-delivers-a-turnkey-epc-project-for-a-middle-east-cement-major",
+     "title": "Read the case study",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/investor-overview",
+     "title": "Explore more",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/investors/investor-disclaimer",
+     "title": "Disclaimer",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/investors/annual-reports",
+     "title": "Annual Report 2025-26",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/sites/default/files/2026-11/Thermax-Limited_Financial-Results_Q2-FY-2026-27.pdf",
+     "title": "Q2 Results 2026-27",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/in-the-news",
+     "title": "Explore the latest",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/sites/default/files/2026-02/Press-Release-Thermax-MOU-signing-with-HPCL.pdf",
+     "title": "January 29, 2026 Thermax Limited and Hindustan Petroleum Corporation Limited (HPCL) sign MoU to advance sustaina...",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-30-years-Listing-at-NSE.pdf",
+     "title": "December 08, 2025 Thermax celebrates 30 Years of NSE Listing",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Group-secures-an-order-valued-at-more-than-Rs.-580-crore-from-an-African-industry-major.pdf",
+     "title": "November 26, 2025 Thermax Group secures an order valued at more than Rs. 580 crore from an African industry major",
+     "kind": "added",
+     "relevant": false
+    },
+    {
+     "url": "https://www.thermaxglobal.com/corporate-social-responsibility",
+     "title": "Our social initiatives",
      "kind": "added",
      "relevant": false
     }

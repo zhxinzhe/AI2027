@@ -64,11 +64,11 @@
    "issues": [
     [
      "https://www.sofc.com.cn",
-     "ConnectTimeout"
+     "sparse_or_dynamic"
     ],
     [
      "https://www.sofc.com.cn/fzlc",
-     "ConnectTimeout"
+     "sparse_or_dynamic"
     ],
     [
      "https://www.sofc.com.cn/fzlc",
@@ -197,8 +197,8 @@
    "name": "Bloom Energy",
    "status": "partial",
    "checks": {
-    "parsed": 4,
-    "short_body": 2,
+    "short_body": 5,
+    "parsed": 1,
     "pending": 28
    },
    "issues": [],
@@ -229,10 +229,9 @@
   {
    "id": "15",
    "name": "OxEon",
-   "status": "partial",
+   "status": "sampled",
    "checks": {
-    "parsed": 3,
-    "short_body": 1,
+    "parsed": 4,
     "pending": 16
    },
    "issues": [],
@@ -258,16 +257,20 @@
   {
    "id": "17",
    "name": "WATT Fuel Cell",
-   "status": "sampled",
+   "status": "no_details",
    "checks": {
-    "parsed": 4,
-    "pending": 34
+    "body_not_located": 3
    },
-   "issues": [],
+   "issues": [
+    [
+     "https://wattfuelcell.com/press/",
+     "sparse_or_dynamic"
+    ]
+   ],
    "error": null,
    "date": "2027-01-02",
    "last_success": "2027-01-02",
-   "streak": 0
+   "streak": 1
   },
   {
    "id": "18",
@@ -395,8 +398,8 @@
    "name": "Sunfire",
    "status": "partial",
    "checks": {
-    "parsed": 2,
-    "HTTP_404": 2,
+    "HTTP_404": 3,
+    "parsed": 1,
     "pending": 1
    },
    "issues": [],
@@ -594,7 +597,7 @@
     ],
     [
      "https://www.shell.com/news-and-insights/newsroom.html",
-     "sparse_or_dynamic"
+     "Error"
     ],
     [
      "https://www.shell.com/investors/news-and-filings.html",
@@ -656,8 +659,8 @@
    "name": "MiCo Power",
    "status": "partial",
    "checks": {
-    "parsed": 5,
     "image_only": 1,
+    "parsed": 5,
     "pending": 20
    },
    "issues": [],
@@ -689,7 +692,16 @@
    "name": "HD Hydrogen",
    "status": "repeat_gap",
    "checks": {},
-   "issues": [],
+   "issues": [
+    [
+     "https://hdhydrogen.com/kr/news-room/list",
+     "robots_HTTP_403"
+    ],
+    [
+     "https://hdhydrogen.com/en/news-room/list",
+     "robots_HTTP_403"
+    ]
+   ],
    "error": null,
    "date": "2027-01-02",
    "last_success": null,
@@ -700,7 +712,24 @@
    "name": "STX Energy Solution",
    "status": "repeat_gap",
    "checks": {},
-   "issues": [],
+   "issues": [
+    [
+     "https://www.hd-marineengine.com/page.do?MENU_ID=M05-01-00",
+     "ConnectTimeout"
+    ],
+    [
+     "https://www.hd-marineengine.com/page.do?MENU_ID=M03-09-00",
+     "ConnectTimeout"
+    ],
+    [
+     "https://www.hd-marineengine.com/page.do?MENU_ID=M05-01-00",
+     "ConnectTimeout"
+    ],
+    [
+     "https://www.hd-marineengine.com/page.do?MENU_ID=M03-09-00",
+     "host_deferred"
+    ]
+   ],
    "error": null,
    "date": "2027-01-02",
    "last_success": null,
@@ -795,7 +824,16 @@
    "name": "HD KSOE",
    "status": "repeat_gap",
    "checks": {},
-   "issues": [],
+   "issues": [
+    [
+     "https://www.hd-ksoe.com/kr/media/newsroom/list",
+     "robots_HTTP_403"
+    ],
+    [
+     "https://www.hd-ksoe.com/kr/investors/ir-dataroom/monthly-ir/list",
+     "robots_HTTP_403"
+    ]
+   ],
    "error": null,
    "date": "2027-01-02",
    "last_success": null,
@@ -804,10 +842,9 @@
   {
    "id": "51",
    "name": "Mitsubishi Power",
-   "status": "partial",
+   "status": "sampled",
    "checks": {
-    "parsed": 3,
-    "short_body": 1,
+    "parsed": 4,
     "pending": 3
    },
    "issues": [],

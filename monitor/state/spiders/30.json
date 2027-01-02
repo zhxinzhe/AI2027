@@ -5,39 +5,39 @@
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "SolydEra G8X Stacks Achieve 1,000 Operating Hours in Dynelectro’s 250 kW Iceland SOEC Project",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "f28738dce1ace761d5229b3b6e8932e71071078a6ae8a313d8a302cf059540e1",
-   "chars": 5903,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "SolydEra G8X Stacks Achieve 1,000 Operating Hours in Dynelectro’s 250 kW Iceland SOEC Project",
+   "published": null,
+   "chars": 5903,
    "related_match": true,
    "values": [
     "250 kW",
     "20 MW"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://www.solydera.com/en/solydera-contributes-to-record-breaking-soec-durability-research-published-in-nature-communications/": {
    "title": "Research Highlight SolydEra contributes to record-breaking SOEC durability research published in Nature Communications Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "SolydEra contributes to record-breaking SOEC durability research published in Nature Communications",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "03dc18ee1959946b3b5fdee6ccc66e28091c6e11b00582ee4119803a59622cdf",
-   "chars": 2736,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "SolydEra contributes to record-breaking SOEC durability research published in Nature Communications",
+   "published": null,
+   "chars": 2736,
    "related_match": true,
    "values": [
     "0.05%"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://www.solydera.com/en/solydera-and-tecnicas-reunidas-advance-reversible-solid-oxide-demonstration-at-ciuden/": {
    "title": "Press Release SolydEra and Técnicas Reunidas advance reversible solid oxide demonstration at CIUDEN Read more",
@@ -272,14 +272,34 @@
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Energy Globe Award 2023 – Press",
+   "published": null,
+   "body_sha": "edb26c9b88d8a7b3c323385f7ee1a0bd1a2bdc0c5db8e52965b854f3c56504aa",
+   "chars": 3650,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.solydera.com/en/solydera-cooperation-with-kbr-press/": {
    "title": "Press Release SolydEra boosts Global Energy Transition with Green Ammonia production cooperation with KBR Read more",
    "date": null,
    "listed_at": "https://www.solydera.com/en/the-company/news-events/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "SolydEra cooperation with KBR – Press",
+   "published": null,
+   "body_sha": "bd51dc5e0c2b5fddaf1f24e81b3b1f3e6fd7df101265f87681e444c1956bc556",
+   "chars": 2605,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   }
  }
 }

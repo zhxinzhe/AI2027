@@ -6,7 +6,24 @@
   "https://www.hd-marineengine.com/page.do?MENU_ID=M05-01-00",
   "https://www.hd-marineengine.com/page.do?MENU_ID=M03-09-00"
  ],
- "issues": [],
+ "issues": [
+  [
+   "https://www.hd-marineengine.com/page.do?MENU_ID=M05-01-00",
+   "ConnectTimeout"
+  ],
+  [
+   "https://www.hd-marineengine.com/page.do?MENU_ID=M03-09-00",
+   "ConnectTimeout"
+  ],
+  [
+   "https://www.hd-marineengine.com/page.do?MENU_ID=M05-01-00",
+   "ConnectTimeout"
+  ],
+  [
+   "https://www.hd-marineengine.com/page.do?MENU_ID=M03-09-00",
+   "host_deferred"
+  ]
+ ],
  "parsed": 0,
  "candidates": 0,
  "backlog": 0,

@@ -454,42 +454,114 @@
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Ceres and AtkinsRéalis Collaborate to Drive Industrial Decarbonisation with Solid Oxide Electrolysis",
+   "published": "2024-10-08",
+   "body_sha": "2f68455f0dcaae762b616efb8d33d85ccf46bc8d83180b5ade7af7c56cc5d79e",
+   "chars": 922,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://ceres.tech/newsroom/news-and-insights/thermax-partners-with-ceres-for-green-hydrogen-production-with-large-scale-soec-manufacturing-in-india/": {
    "title": "Read case study",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Thermax Partners with Ceres for Green Hydrogen Production with Large-Scale Solid Oxide Electrolysis (SOEC) Manufacturing in India",
+   "published": "2024-09-12",
+   "body_sha": "89d437a23c250a567d36597362bca2cfa66ff6b812a471a24b88cea1ba443267",
+   "chars": 3461,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "25%"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-sign-agreement-with-shell-to-design-a-soec-module/": {
    "title": "Read case study",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Ceres sign agreement with Shell to design a SOEC Module",
+   "published": "2024-06-01",
+   "body_sha": "763796645d270b39b60ce2a25bcb78706d0550db487535c3091bd4c29ef89cf1",
+   "chars": 251,
+   "files": [
+    "https://ceres.tech/media/ij0em0wa/ceres-sign-agreement-with-shell-to-design-a-solid-oxide-electrolyser-soec-module.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "10MW"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://ceres.tech/newsroom/news-and-insights/sofc-with-ccs-the-optimal-path-to-carbon-free-electricity-from-carbon-based-fuels/": {
    "title": "View media",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "SOFC with CCS: The optimal path to Carbon-free electricity from carbon-based fuels",
+   "published": "2024-04-23",
+   "body_sha": "893ac9779ab458df2e002fbf7d52402f405f4596dad7fb81e39d91d2f5b17279",
+   "chars": 774,
+   "files": [
+    "https://ceres.tech/media/xmpbl1q0/sofc-with-ccs-the-optimal-path-to-carbon-free-electricity-from-carbon-based-fuels-april-2024.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://ceres.tech/newsroom/news-and-insights/doosan-s-10kw-fuel-cell-system-ready-for-launch/": {
    "title": "Read case study",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Doosan’s 10kW fuel cell system ready for launch",
+   "published": "2024-04-01",
+   "body_sha": "1bbdd0194b142985dd6fdc6602a4ad7e58769a9f4308f8b02cb78695d20416b8",
+   "chars": 126,
+   "files": [
+    "https://ceres.tech/media/oagfbcc0/doosans-10kw-fuel-cell-system-ready-for-launch-final.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "10kW"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://ceres.tech/newsroom/news-and-insights/ceres-power-takes-another-leap-into-soec-stack-production/": {
    "title": "Read insight",
    "date": null,
    "listed_at": "https://ceres.tech/newsroom/news-and-insights/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Ceres Power takes another leap into SOEC stack production",
+   "published": "2024-02-12",
+   "body_sha": "f957e1109b31f92932c92d1764a541c676c9840cb9e034c14d8ccd9cd106d5ab",
+   "chars": 331,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://ceres.tech/newsroom/news-and-insights/jon-harman-presents-at-h2-tech-series-solid-oxide-technology/": {
    "title": "Read news article",

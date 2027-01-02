@@ -164,7 +164,17 @@
    "date": "2026-10-14",
    "listed_at": "https://news.panasonic.com/jp/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "デバイスからシステムまで統合提案――パナソニック エナジーが描く成長戦略とAIインフラへの貢献",
+   "published": null,
+   "body_sha": "1497f08a2429cd32699626df8f383f3a80700c863ef50d49d029e1ceb79f48ad",
+   "chars": 9564,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://news.panasonic.com/jp/press/jn261214-1": {
    "title": "5 2026年12月14日 企業・経営 プレスリリース パナソニック ホールディングス株式会社 役員・事業会社社長等の人事について",
@@ -209,21 +219,51 @@
    "date": null,
    "listed_at": "https://news.panasonic.com/jp/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "「未来構想」で経営と組織を動かす――経営者が語るパナソニック流デザイン経営",
+   "published": null,
+   "body_sha": "693f20ff6ac54b35565595f6334225fa1d050fd0428e74e2fd925d8197b5f07f",
+   "chars": 9557,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://news.panasonic.com/jp/stories/19138": {
    "title": "【ポイント解説】2026年度2Q決算：2Qの過去最高益更新 年間見通しを上方修正、2028年度目標を2年前倒し達成へ 企業・経営 / Stories",
    "date": null,
    "listed_at": "https://news.panasonic.com/jp/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "【ポイント解説】2026年度2Q決算：2Qの過去最高益更新 年間見通しを上方修正、2028年度目標を2年前倒し達成へ",
+   "published": null,
+   "body_sha": "3aa943c2afed0709d2b498aaab173e1d59ee42d542f2f9e72c48990d5d7c224a",
+   "chars": 2810,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://news.panasonic.com/jp/stories/19111": {
    "title": "欧州で挑む、次世代データセンター冷却――液冷システム事業化の舞台裏 企業・経営 / Stories",
    "date": null,
    "listed_at": "https://news.panasonic.com/jp/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "欧州で挑む、次世代データセンター冷却――液冷システム事業化の舞台裏",
+   "published": null,
+   "body_sha": "ca9ba73da00efd514aead63a7e92c02caab314036775dc3ab0817e83b0f08889",
+   "chars": 9080,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   }
  }
 }

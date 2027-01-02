@@ -64,30 +64,15 @@
    "kind": "rss",
    "company": "WATT Fuel Cell",
    "url": "https://wattfuelcell.com/feed/",
-   "status": "same",
-   "count": 10,
-   "items": []
+   "status": "failed",
+   "reason": "ParseError"
   },
   {
    "kind": "pdf",
    "company": "WATT Fuel Cell",
    "url": "https://wattfuelcell.com/wp-content/uploads/WATT-HOME-specifications-sheet.pdf",
-   "status": "same",
-   "file_sha": "53115d8b37511dd79e2620b49c08250f3059af7936e5e9a83cf57ffc6e802b5d",
-   "pages": 4,
-   "ocr": [
-    4
-   ],
-   "unreadable": [],
-   "truncated": false,
-   "keyword_pages": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "changed_pages": [],
-   "previous_pages": 4
+   "status": "failed",
+   "reason": "invalid_pdf"
   },
   {
    "kind": "rss",
@@ -124,7 +109,7 @@
    "company": "HD Hydrogen",
    "url": "https://hdhydrogen.com/kr/news-room/list",
    "status": "failed",
-   "reason": "render_no_links"
+   "reason": "HTTP_403"
   },
   {
    "kind": "render",

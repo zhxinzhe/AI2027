@@ -265,28 +265,78 @@
    "date": "2024-10-14",
    "listed_at": "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "EU supports thyssenkrupp nucera's future technology SOEC to produce green hydrogen for funding",
+   "published": null,
+   "body_sha": "3dbe474a28b21d55141d76b1c1a98a3d5a1c124140782177a78339cc94102979",
+   "chars": 3990,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "300MW",
+    "300 MW"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.thyssenkrupp-nucera.com/newsroom/blog/extending-the-electrolysis-technology-portfolio-with-soec-a-strategic-rd-partnership": {
    "title": "13.06.2024 Extending the Electrolysis Technology Portfolio with SOEC: A Strategic R&D Partnership thyssenkrupp nucera expands its electrolysis technology portfolio through a strategic SOEC R&D partnership, driv",
    "date": "2024-06-13",
    "listed_at": "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Extending the Electrolysis Technology Portfolio with SOEC: A Strategic R&D Partnership",
+   "published": null,
+   "body_sha": "1ec19ba56b403d161c6ba918d0c4b8d032cc3bf8edd609a6332c550879e8d4a3",
+   "chars": 5671,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "30%",
+    "20 MW",
+    "10%"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.thyssenkrupp-nucera.com/newsroom/blog/more-large-scale-electrolysis-projects-in-europe": {
    "title": "30.05.2024 More Large-Scale Electrolysis Projects in Europe thyssenkrupp nucera drives large-scale electrolysis projects across Europe, supporting the continent’s shift toward sustainable green hydrogen product",
    "date": "2024-05-30",
    "listed_at": "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "More Large-Scale Electrolysis Projects in Europe",
+   "published": null,
+   "body_sha": "8c44cbb58891f8c648dcf44b44fff19570bb4aa19f357c13d9e8eddca96b00fd",
+   "chars": 2334,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "8.35 GW",
+    "500 MW"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases/thyssenkrupp-nucera-named-among-times-list-of-the-time100-most-influential-companies": {
    "title": "Press Release 30.05.2024 thyssenkrupp nucera Named Among TIME’s List of the TIME100 Most Influential Companies thyssenkrupp nucera recognized by TIME Magazine’s TIME100 2024 for its industrial-scale electrolyze",
    "date": "2024-05-30",
    "listed_at": "https://www.thyssenkrupp-nucera.com/newsroom/news-press-releases",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "thyssenkrupp nucera Named Among TIME’s List of the TIME100 Most Influential Companies",
+   "published": null,
+   "body_sha": "b77cb225d0681b60eef4ae933a5a4f13502738f82c6de7715b5ac8bcf4c1cd9c",
+   "chars": 2313,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.thyssenkrupp-nucera.com/newsroom/blog/the-evolution-of-thyssenkrupp-nucera-60-years-in-review": {
    "title": "24.05.2024 The Evolution of thyssenkrupp nucera: 60 Years in Review Explore 60 years of thyssenkrupp nucera’s innovation, from chlor-alkali roots to global leadership in green hydrogen and industrial electrolys",

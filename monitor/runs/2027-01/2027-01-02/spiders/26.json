@@ -7,12 +7,24 @@
   "https://sunfire.de/en/products/sunfire-hylink-soec/"
  ],
  "issues": [],
- "parsed": 2,
+ "parsed": 1,
  "candidates": 5,
  "backlog": 0,
  "pdf_links": 0,
  "changes": [],
  "items": [
+  {
+   "uid": "09cc706cdfd2",
+   "url": "https://sunfire.de/en/cases/ramping-up-the-first-industrial-scale-green-hydrogen-plant/",
+   "event": "known",
+   "check": "HTTP_404",
+   "title": "View case",
+   "date": null,
+   "listed_at": "https://sunfire.de/en/products/sunfire-hylink-soec/",
+   "kind": "article",
+   "backfill": false,
+   "attempt": "2027-01-02"
+  },
   {
    "uid": "830bbd6c9ff1",
    "url": "https://sunfire.de/en/news/sunfire-secures-200-mw-electrolyzer-orders-in-spain/",
@@ -66,7 +78,7 @@
    "uid": "1f8f089fd105",
    "url": "https://sunfire.de/en/news/nordic-ren-gas-announces-partnership-agreement-with-sunfire/",
    "event": "known",
-   "check": "parsed",
+   "check": "pending",
    "title": "Nordic Ren-Gas Announces Partnership Agreement with Sunfire",
    "date": null,
    "listed_at": "https://sunfire.de/en/newsroom/",
@@ -84,18 +96,6 @@
    "values": [
     "50 MW"
    ]
-  },
-  {
-   "uid": "09cc706cdfd2",
-   "url": "https://sunfire.de/en/cases/ramping-up-the-first-industrial-scale-green-hydrogen-plant/",
-   "event": "known",
-   "check": "pending",
-   "title": "View case",
-   "date": null,
-   "listed_at": "https://sunfire.de/en/products/sunfire-hylink-soec/",
-   "kind": "article",
-   "backfill": false,
-   "attempt": "2027-01-01"
   }
  ]
 }

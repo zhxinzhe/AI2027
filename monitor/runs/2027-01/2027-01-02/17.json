@@ -4,52 +4,37 @@
   {
    "section": "首页或主入口",
    "url": "https://wattfuelcell.com/",
-   "previous_success": "2027-01-01T17:40:08+08:00",
-   "title": "Solid Oxide Fuel Cell Systems | WATT Fuel Cell",
-   "changes": [],
-   "iframe": false,
-   "link_count": 8,
-   "status": "same"
+   "previous_success": "2027-01-02T09:13:13+08:00",
+   "reason": "sparse_or_dynamic",
+   "status": "failed"
   },
   {
    "section": "News",
    "url": "https://wattfuelcell.com/press/",
-   "previous_success": "2027-01-01T17:40:08+08:00",
-   "title": "WATT Fuel Cell in the News | WATT Fuel Cell",
-   "changes": [],
-   "iframe": false,
-   "link_count": 38,
-   "status": "same"
+   "previous_success": "2027-01-02T09:13:13+08:00",
+   "reason": "sparse_or_dynamic",
+   "status": "failed"
   },
   {
    "section": "Resources",
    "url": "https://wattfuelcell.com/resources/",
-   "previous_success": "2027-01-01T17:40:08+08:00",
-   "title": "Resources | WATT Fuel Cell",
-   "changes": [],
-   "iframe": false,
-   "link_count": 4,
-   "status": "same"
+   "previous_success": "2027-01-02T09:13:13+08:00",
+   "reason": "sparse_or_dynamic",
+   "status": "failed"
   },
   {
    "section": "Technology",
    "url": "https://wattfuelcell.com/technology/",
-   "previous_success": "2027-01-01T17:40:08+08:00",
-   "title": "Innovative Fuel Cell Technology | WATT Fuel Cell",
-   "changes": [],
-   "iframe": false,
-   "link_count": 6,
-   "status": "same"
+   "previous_success": "2027-01-02T09:13:13+08:00",
+   "reason": "sparse_or_dynamic",
+   "status": "failed"
   },
   {
    "section": "Products",
    "url": "https://wattfuelcell.com/products/",
-   "previous_success": "2027-01-01T17:40:08+08:00",
-   "title": "WATT Fuel Cell Products | WATT Fuel Cell",
-   "changes": [],
-   "iframe": false,
-   "link_count": 1,
-   "status": "same"
+   "previous_success": "2027-01-02T09:13:13+08:00",
+   "reason": "sparse_or_dynamic",
+   "status": "failed"
   }
  ],
  "signals": []

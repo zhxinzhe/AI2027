@@ -213,28 +213,68 @@
    "date": null,
    "listed_at": "https://www.centrica.com/investors",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Further life extensions for nuclear power stations",
+   "published": "2026-07-22",
+   "body_sha": "579191d0ce1e44d16a61d5e2bdcab0018179819e1b5b26dd9c2074b9292ffad6",
+   "chars": 3661,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.centrica.com/media-centre/news/2026/sizewell-b-life-extension-and-regulated-returns-agreement/": {
    "title": "9 July 2026 Sizewell B life extension and regulated returns agreement Infrastructure",
    "date": null,
    "listed_at": "https://www.centrica.com/investors",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Sizewell B life extension and regulated returns agreement",
+   "published": "2026-07-09",
+   "body_sha": "0013c2d3589841cac6a87df0e40d21285f50195a607d8065ce9156460b2e4074",
+   "chars": 4105,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.centrica.com/media-centre/news/2026/ofgem-closes-investigation-of-british-gas-s-installation-of-prepayment-meters-under-warrant/": {
    "title": "15 May 2026 Ofgem closes investigation of British Gas’s installation of prepayment meters under warrant",
    "date": null,
    "listed_at": "https://www.centrica.com/investors",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Ofgem closes investigation of British Gas’s installation of prepayment meters under warrant",
+   "published": "2026-05-15",
+   "body_sha": "3490c4ec795aaabb62c86bfb1c2ffb438b86b4e991800f4c7181c0ce216b8448",
+   "chars": 5062,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.centrica.com/media-centre/news/2026/centrica-appoints-non-executive-director/": {
    "title": "12 May 2026 Centrica appoints Non-Executive Director",
    "date": null,
    "listed_at": "https://www.centrica.com/investors",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Centrica appoints Non-Executive Director",
+   "published": "2026-05-12",
+   "body_sha": "10d07ab2d9cc1ef0c95a8602c6b8fedee7bb5f60f7c188e54664c5ea917b3868",
+   "chars": 3564,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   }
  }
 }

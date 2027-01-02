@@ -258,28 +258,70 @@
    "date": null,
    "listed_at": "https://www.genvia.com/news-press/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Approval for the Formation of Genvia - Genvia",
+   "published": "2021-01-11",
+   "body_sha": "0680a7dff7a799383c7c4c18f0cff7c79db207f7eb27960479eb3c278c95c027",
+   "chars": 7423,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "60%"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.genvia.com/schlumberger-new-energy-le-cea-et-leurs-partenaires-annoncent-lapprobation-par-la-commission-europeenne-de-la-creation-de-genvia-societe-conjointe-de-technologie-pour-la-production-d/": {
    "title": "Press Release 11-Jan-2021 Création de Genvia, pour la production d’hydrogène décarboné Read more >",
    "date": null,
    "listed_at": "https://www.genvia.com/news-press/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Création de Genvia, pour la production d'hydrogène décarboné - Genvia",
+   "published": "2021-01-11",
+   "body_sha": "6b4ee63b55014f7dfedaa1e8bb0cc088f2a5e37f214ad68d3c899001840d27cd",
+   "chars": 3509,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.genvia.com/genvia-general-privacy-statement": {
    "title": "Privacy Statement",
    "date": null,
    "listed_at": "https://www.genvia.com/news-press/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Genvia General Privacy Statement - Genvia",
+   "published": "2021-03-07",
+   "body_sha": "d03e23e587c8fef3e2aa0cf41d58976f4a5d8150c770b4a4eb8a1d6f554c801f",
+   "chars": 18011,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   },
   "https://www.genvia.com/genvia-general-privacy-statement/": {
    "title": "PRIVACY STATEMENT",
    "date": null,
    "listed_at": "https://www.genvia.com/publications/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Genvia General Privacy Statement - Genvia",
+   "published": "2021-03-07",
+   "body_sha": "d03e23e587c8fef3e2aa0cf41d58976f4a5d8150c770b4a4eb8a1d6f554c801f",
+   "chars": 18011,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   }
  }
 }

@@ -74,16 +74,16 @@
    "listed_at": "https://jp.toto.com/company/press/",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "戸建て向けシステムバスルーム「sazana（サザナ）」／ マンションリモデルバスルーム「WYシリーズ」2027年2月1日（月）発売",
-   "published": "2026-11-26",
+   "attempt": "2027-01-02",
    "body_sha": "f5e6470505064a369e5a19f00ee91adfc9aae6ca0fa185651ddeb55601dea656",
-   "chars": 841,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-02",
+   "detail_title": "戸建て向けシステムバスルーム「sazana（サザナ）」／ マンションリモデルバスルーム「WYシリーズ」2027年2月1日（月）発売",
+   "published": "2026-11-26",
+   "chars": 841,
    "related_match": false,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   }
  }
 }

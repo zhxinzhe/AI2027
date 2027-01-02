@@ -118,16 +118,16 @@
    "listed_at": "https://elcogen.com/newsinsights",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "What could electrification mean for the chemical industry?",
-   "published": "2026-10-06",
+   "attempt": "2027-01-02",
    "body_sha": "31485aa95cefa083273035289abf0542acc758f5784f7e9c36eccffe5da5cd2e",
-   "chars": 2844,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "What could electrification mean for the chemical industry?",
+   "published": "2026-10-06",
+   "chars": 2844,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://elcogen.com/indias-green-hydrogen-race-enters-the-execution-phase/": {
    "title": "India’s green hydrogen race enters the execution phase Summary of a seminar held by Frost & Sullivan, with Anil Srikar Pavuluri, Business Development Direc",
@@ -135,20 +135,20 @@
    "listed_at": "https://elcogen.com/newsinsights",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "India’s green hydrogen race enters the execution phase",
-   "published": "2026-08-03",
+   "attempt": "2027-01-02",
    "body_sha": "64f10f744e7d8c06bc140eaf24d5b5f3b8598e09eb02cf29772d369470b299dc",
-   "chars": 12152,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "India’s green hydrogen race enters the execution phase",
+   "published": "2026-08-03",
+   "chars": 12152,
    "related_match": true,
    "values": [
     "1%",
     "3 GW",
     "90%"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://elcogen.com/elcogen-recognised-for-advancing-china-eu-clean-energy-collaboration/": {
    "title": "Elcogen recognised for advancing China-EU clean energy collaboration",
@@ -156,16 +156,16 @@
    "listed_at": "https://elcogen.com/feed/",
    "kind": "feed",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "Elcogen recognised for advancing China-EU clean energy collaboration",
-   "published": "2026-06-30",
+   "attempt": "2027-01-02",
    "body_sha": "54e8dcce169a18193d5616c9f17647729233920eace53c3d65f311764e666fa4",
-   "chars": 3783,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "Elcogen recognised for advancing China-EU clean energy collaboration",
+   "published": "2026-06-30",
+   "chars": 3783,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://elcogen.com/inside-the-challenge-of-scaling-clean-power-with-elcogen-coo-stefano-piscitelli/": {
    "title": "Inside the challenge of scaling clean power with Elcogen COO Stefano Piscitelli",
@@ -173,19 +173,19 @@
    "listed_at": "https://elcogen.com/feed/",
    "kind": "feed",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "Inside the challenge of scaling clean power with Elcogen COO Stefano Piscitelli",
-   "published": "2026-06-15",
+   "attempt": "2027-01-02",
    "body_sha": "2dc421f476050788a7be80b6aee4c9dbb177d807c836c2cf0536dac1463021ba",
-   "chars": 11746,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "Inside the challenge of scaling clean power with Elcogen COO Stefano Piscitelli",
+   "published": "2026-06-15",
+   "chars": 11746,
    "related_match": true,
    "values": [
     "75%",
     "90%"
-   ],
-   "last_success": "2027-01-01"
+   ]
   }
  }
 }

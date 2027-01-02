@@ -318,7 +318,19 @@
    "date": "2026-08-06",
    "listed_at": "https://www.bloomenergy.com/newsroom/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "Bloom Energy Continues to Set the Standard for AI Onsite Power with Expanded MiTAC Partnership",
+   "published": "2026-08-06",
+   "body_sha": "599fdbd76df42eb1e437363224c808335185e18a41d78a22d122c9188b16e337",
+   "chars": 6904,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "250 MW"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.bloomenergy.com/news/brookfield-and-bloom-energy-expand-ai-infrastructure-partnership/": {
    "title": "Brookfield and Bloom Energy Expand AI Infrastructure Partnership to $25 Billion; Fivefold Increase to Build and Finance Rapid Power for AI Infrastructure",
@@ -379,35 +391,40 @@
    "date": "2026-08-10",
    "listed_at": "https://www.bloomenergy.com/feed/",
    "kind": "feed",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02"
   },
   "https://www.bloomenergy.com/blog/communities-are-right-to-ask-about-the-water-use-of-ai-infrastructure/": {
    "title": "Communities Are Right to Ask About the Water Use of AI Infrastructure",
    "date": "2026-08-03",
    "listed_at": "https://www.bloomenergy.com/feed/",
    "kind": "feed",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02"
   },
   "https://www.bloomenergy.com/blog/the-ratepayer-protection-pledge/": {
    "title": "The Ratepayer Protection Pledge Is a Turning Point—But Onsite Power Will Determine Whether It Succeeds",
    "date": "2026-07-29",
    "listed_at": "https://www.bloomenergy.com/feed/",
    "kind": "feed",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02"
   },
   "https://www.bloomenergy.com/blog/the-bring-your-own-power-byop-solution-for-industrial-power-uncertainty/": {
    "title": "The Bring Your Own Power (BYOP) Solution for Industrial Power Uncertainty",
    "date": "2026-07-27",
    "listed_at": "https://www.bloomenergy.com/feed/",
    "kind": "feed",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02"
   },
   "https://www.bloomenergy.com/blog/building-ai-infrastructure-takes-a-village/": {
    "title": "Building AI Infrastructure Takes a Village",
    "date": "2026-07-20",
    "listed_at": "https://www.bloomenergy.com/feed/",
    "kind": "feed",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02"
   },
   "https://www.bloomenergy.com/news/bloom-energy-reports-record-third-quarter-2026-financial-results-and-raises-full-year-2026-guidance/": {
    "title": "Bloom Energy Reports Record Third Quarter 2026 Financial Results and Raises Full Year 2026 Guidance",

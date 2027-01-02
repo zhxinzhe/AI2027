@@ -5,36 +5,36 @@
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "SOFC单电池 电解质片",
-   "published": null,
-   "body_sha": "0ccf635c411870e01eea623596fc0150ffd5b9fa79e345923c485148da688b9e",
-   "chars": 979,
+   "attempt": "2027-01-02",
+   "body_sha": "acce2f01169936b9feeabc8a10426da84fef0e558802e35cea41bd20f9c1edc3",
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "SOFC单电池 电解质片",
+   "published": null,
+   "chars": 979,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01",
-   "backfill": false
+   "values": []
   },
   "https://huatsing.cnpowder.com.cn/product_345221.html": {
    "title": "固体氧化物燃料电池测试系统",
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "固体氧化物燃料电池测试系统",
-   "published": null,
-   "body_sha": "68c4ebae30c1ce92b424250f9d558a35de42955850091ae1f4ee2b6cf4bab2d2",
-   "chars": 991,
+   "attempt": "2027-01-02",
+   "body_sha": "58fd08af19661ac5640805b64d301788e0a786abcf67bf1b184f9397f67645c0",
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "固体氧化物燃料电池测试系统",
+   "published": null,
+   "chars": 991,
    "related_match": true,
    "values": [
     "5kW"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://huatsing.cnpowder.com.cn/product_345209.html": {
    "title": "电解质粉体8YSZ",
@@ -42,16 +42,16 @@
    "listed_at": "https://huatsing.cnpowder.com.cn/",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "电解质粉体8YSZ",
-   "published": null,
-   "body_sha": "214484094e3b78755cb1aefd5cf1c28877cfc90cf12a2239ecb482ec558d4d8c",
-   "chars": 1001,
+   "attempt": "2027-01-02",
+   "body_sha": "2c400f28bb1d885d8b38da99e9a66692e8db8367cfa40b13856bfd7be912bd27",
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "电解质粉体8YSZ",
+   "published": null,
+   "chars": 1001,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://huatsing.cnpowder.com.cn/product_345210.html": {
    "title": "电解质粉体10ScSZ",
@@ -215,7 +215,20 @@
    "date": null,
    "listed_at": "https://huatsing.cnpowder.com.cn/",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "HS-203型发电系统",
+   "published": null,
+   "body_sha": "e2783acfa9801d32990644aff8e13e28d21665a152f11dfacaf68263bdd00173",
+   "chars": 965,
+   "files": [],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "50%",
+    "40000小时"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://huatsing.cnpowder.com.cn/product_345219.html": {
    "title": "HS-102型电堆",

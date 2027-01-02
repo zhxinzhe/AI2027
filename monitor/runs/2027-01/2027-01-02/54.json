@@ -4,31 +4,12 @@
   {
    "section": "首页或主入口",
    "url": "https://news.panasonic.com/jp/",
-   "previous_success": "2027-01-01T18:44:06+08:00",
+   "previous_success": "2027-01-02T09:13:13+08:00",
    "title": "Panasonic Newsroom Japan : パナソニック ニュースルーム ジャパン",
-   "changes": [
-    {
-     "url": "https://news.panasonic.com/jp/press/jn261222-1",
-     "title": "4 2026年12月22日 製品・サービス プレスリリース マンション入居者専用の電動アシスト自転車シェアサービスの実証実験を開始",
-     "kind": "retitled",
-     "relevant": false
-    },
-    {
-     "url": "https://news.panasonic.com/jp/press/jn261221-1",
-     "title": "5 2026年12月21日 企業・経営 プレスリリース 小城市とパナソニックが連携協定を締結 食洗機を活用し家事シェアと子育て支援の推進に向けた実証実験を実施",
-     "kind": "retitled",
-     "relevant": false
-    },
-    {
-     "url": "https://news.panasonic.com/jp/topics/207001",
-     "title": "6 2026年12月8日 企業・経営 トピックス パナソニック HVAC & CCの3製品が、2026年度 省エネ大賞の「省エネルギーセンター会長賞」を受賞",
-     "kind": "added",
-     "relevant": false
-    }
-   ],
+   "changes": [],
    "iframe": true,
    "link_count": 19,
-   "status": "changed"
+   "status": "same"
   },
   {
    "section": "IR関連リリース",

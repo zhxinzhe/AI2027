@@ -61,18 +61,18 @@
    "listed_at": "https://firstammonia.com/",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "First Ammonia to select new supplier for hydrogen equipment",
-   "published": "2026-03-26",
+   "attempt": "2027-01-02",
    "body_sha": "5e7715d6766425cb90d9935b04810ca7edb7c262ca5b235507973f5899ce58e9",
-   "chars": 1164,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "First Ammonia to select new supplier for hydrogen equipment",
+   "published": "2026-03-26",
+   "chars": 1164,
    "related_match": true,
    "values": [
     "200 MW"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://firstammonia.com/worley-to-support-first-ammonia-in-delivering-electric-ammonia-project/": {
    "title": "Worley to support First Ammonia in delivering electric ammonia project",
@@ -80,19 +80,19 @@
    "listed_at": "https://firstammonia.com/",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "Worley to support First Ammonia in delivering electric ammonia project",
-   "published": "2025-01-27",
+   "attempt": "2027-01-02",
    "body_sha": "544a87e46cb47ccbdb494c7dc4c2034c00abdfd48c59159c3822579284e8779c",
-   "chars": 3470,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "Worley to support First Ammonia in delivering electric ammonia project",
+   "published": "2025-01-27",
+   "chars": 3470,
    "related_match": true,
    "values": [
     "30%",
     "5 GW"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://firstammonia.com/topsoe-to-provide-ammonia-technology-for-first-ammonias-green-ammonia-project-in-texas/": {
    "title": "Topsoe to provide ammonia technology for First Ammonia’s green ammonia project in Texas",
@@ -117,24 +117,24 @@
    "listed_at": "https://firstammonia.com/news/",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "First Ammonia Series B advances its flagship facility in Victoria, Texas and establishes ties to Asia",
-   "published": "2024-09-09",
+   "attempt": "2027-01-02",
    "body_sha": "c39d134371669595d4e8d6e4cf68a02c48d40acfe2e54b6e805cd7a9108b68c2",
-   "chars": 10004,
    "files": [
     "https://www.uniper.energy/system/files/2024-04/Annual%20Report%202023.pdf",
     "https://www.uniper.energy/system/files/2024-04/2023%20Sustainability%20Report%20EN.pdf"
    ],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "First Ammonia Series B advances its flagship facility in Victoria, Texas and establishes ties to Asia",
+   "published": "2024-09-09",
+   "chars": 10004,
    "related_match": true,
    "values": [
     "5GW",
     "100MW",
     "80%",
     "500 MW"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://firstammonia.com/first-ammonia-and-uniper-announced-cooperation-on-green-ammonia-project-in-texas/": {
    "title": "First Ammonia and Uniper announced cooperation on green ammonia project in Texas",
@@ -142,13 +142,14 @@
    "listed_at": "https://firstammonia.com/news/",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "First Ammonia and Uniper announced cooperation on green ammonia project in Texas",
-   "published": "2023-10-31",
+   "attempt": "2027-01-02",
    "body_sha": "56239e705b0eee33bca21c30770bd4eac3c0e1031c4809db8d6c25d07ec0a531",
-   "chars": 5368,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "First Ammonia and Uniper announced cooperation on green ammonia project in Texas",
+   "published": "2023-10-31",
+   "chars": 5368,
    "related_match": true,
    "values": [
     "30%",
@@ -156,8 +157,7 @@
     "100%",
     "5GW",
     "80%"
-   ],
-   "last_success": "2027-01-01"
+   ]
   }
  }
 }

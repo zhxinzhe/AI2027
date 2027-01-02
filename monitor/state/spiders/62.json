@@ -5,34 +5,34 @@
    "date": "2026-12-21",
    "listed_at": "https://www.miuraz.co.jp/news/newsrelease/index.php",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "新着情報",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "ee72c48e794bfbec7809568b45110aa3c7c54af1768a4ed67841e6d24171a9db",
-   "chars": 1273,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "新着情報",
+   "published": null,
+   "chars": 1273,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01",
-   "backfill": false
+   "values": []
   },
   "https://www.miuraz.co.jp/news/newsrelease/2026/2027.php": {
    "title": "2026/10/19 ニュースリリース 水銀フリー「UV-LED水殺菌装置」2.5 m³/hまでの小規模な水処理用途に適したコンパクトモデルの受注を開始！",
    "date": "2026-10-19",
    "listed_at": "https://www.miuraz.co.jp/news/newsrelease/index.php",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "新着情報",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "a068480511cb96b62348e5144494f63aaf9bbba31ec9529711256c0a81ffe834",
-   "chars": 1656,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "新着情報",
+   "published": null,
+   "chars": 1656,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01",
-   "backfill": false
+   "values": []
   },
   "https://www.miuraz.co.jp/news/newsrelease/2026/2017.php": {
    "title": "2026/10/02 ニュースリリース 三浦工業のグループ会社Cleaver-Brooksによる R.F. MacDonaldの買収完了のお知らせ",
@@ -259,14 +259,38 @@
    "date": "2025-10-07",
    "listed_at": "https://www.miuraz.co.jp/news/newsrelease/index_2.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "新着情報",
+   "published": null,
+   "body_sha": "78e603dc860a5893b089fae35bfeab5c242bef444c11fdd382d86de48dcf5ab3",
+   "chars": 2376,
+   "files": [
+    "https://www.miuraz.co.jp/news/2025/10/news1875.pdf"
+   ],
+   "topic": true,
+   "related_match": true,
+   "values": [
+    "700℃"
+   ],
+   "last_success": "2027-01-02"
   },
   "https://www.miuraz.co.jp/news/newsrelease/2025/1854.php": {
    "title": "2025/08/26 ニュースリリース 当社ネットワークへの不正アクセスによるシステム障害について（続報）",
    "date": "2025-08-26",
    "listed_at": "https://www.miuraz.co.jp/news/newsrelease/index_2.php",
    "kind": "article",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "detail_title": "新着情報",
+   "published": null,
+   "body_sha": "09ca54252a3f537448932d7a8f6978ecf9974d5cd0bcd5bef9260c8f69a38b1b",
+   "chars": 1151,
+   "files": [],
+   "topic": false,
+   "related_match": true,
+   "values": [],
+   "last_success": "2027-01-02"
   }
  }
 }

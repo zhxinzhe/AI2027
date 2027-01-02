@@ -5,7 +5,7 @@
    "date": "2022-10-13",
    "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
    "kind": "article",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "backfill": false
   },
   "https://www.samchullyes.co.kr/board/common_notice/read/438": {
@@ -13,7 +13,7 @@
    "date": "2026-03-27",
    "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
    "kind": "article",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "backfill": false
   },
   "https://www.samchullyes.co.kr/board/common_notice/read/403": {
@@ -21,7 +21,7 @@
    "date": "2025-03-28",
    "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
    "kind": "article",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "backfill": false
   },
   "https://www.samchullyes.co.kr/board/common_notice/read/353": {
@@ -29,7 +29,7 @@
    "date": "2024-03-21",
    "listed_at": "https://www.samchullyes.co.kr/board/common_notice/list",
    "kind": "article",
-   "attempt": "2027-01-01",
+   "attempt": "2027-01-02",
    "backfill": false
   },
   "https://www.samchullyes.co.kr/board/common_notice/read/331": {
@@ -118,7 +118,7 @@
    "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://www.samchullyes.co.kr/board/inner_news/read/385": {
    "title": "Viewer 삼천리ES 기기사업팀 박종만 부장, 냉난방공조 분야 산업부장관 표창 수상 2024.10.31",
@@ -126,7 +126,7 @@
    "listed_at": "https://www.samchullyes.co.kr/board/inner_news/list",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01"
+   "attempt": "2027-01-02"
   },
   "https://www.samchullyes.co.kr/board/inner_news/read/312": {
    "title": "Viewer 삼천리ES 홈페이지 개편 2022.10.07",

@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
- "started": "2027-01-02T09:13:13+08:00",
- "finished": "2027-01-02T09:15:05+08:00",
+ "started": "2027-01-02T11:38:58+08:00",
+ "finished": "2027-01-02T11:39:58+08:00",
  "companies": [
   {
    "id": "02",
@@ -71,7 +71,7 @@
     "changed": 2,
     "same": 4
    },
-   "signals": 2,
+   "signals": 4,
    "details": "08.json"
   },
   {
@@ -120,8 +120,8 @@
    "name": "Bloom Energy",
    "direct": true,
    "counts": {
-    "changed": 2,
-    "same": 6
+    "same": 7,
+    "changed": 1
    },
    "signals": 2,
    "details": "13.json"
@@ -162,7 +162,7 @@
    "name": "WATT Fuel Cell",
    "direct": true,
    "counts": {
-    "same": 5
+    "failed": 5
    },
    "signals": 0,
    "details": "17.json"
@@ -228,7 +228,7 @@
     "same": 6,
     "changed": 1
    },
-   "signals": 1,
+   "signals": 2,
    "details": "23.json"
   },
   {
@@ -256,8 +256,7 @@
    "name": "Sunfire",
    "direct": true,
    "counts": {
-    "same": 4,
-    "changed": 1
+    "same": 5
    },
    "signals": 1,
    "details": "26.json"
@@ -328,9 +327,10 @@
    "name": "Genvia",
    "direct": true,
    "counts": {
-    "same": 4
+    "same": 3,
+    "changed": 1
    },
-   "signals": 0,
+   "signals": 1,
    "details": "33.json"
   },
   {
@@ -438,8 +438,7 @@
    "name": "HD Hydrogen",
    "direct": true,
    "counts": {
-    "failed": 1,
-    "same": 2
+    "failed": 3
    },
    "signals": 0,
    "details": "44.json"
@@ -449,7 +448,7 @@
    "name": "STX Energy Solution",
    "direct": false,
    "counts": {
-    "same": 2
+    "failed": 2
    },
    "signals": 0,
    "details": "45.json"
@@ -500,7 +499,7 @@
    "name": "HD KSOE",
    "direct": true,
    "counts": {
-    "same": 3
+    "failed": 3
    },
    "signals": 0,
    "details": "50.json"
@@ -540,7 +539,7 @@
    "name": "Panasonic",
    "direct": true,
    "counts": {
-    "changed": 1,
+    "same": 1,
     "failed": 4
    },
    "signals": 1,
@@ -605,7 +604,7 @@
     "changed": 1,
     "same": 3
    },
-   "signals": 1,
+   "signals": 2,
    "details": "60.json"
   },
   {

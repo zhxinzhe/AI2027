@@ -9,11 +9,11 @@
  "issues": [
   [
    "https://www.sofc.com.cn",
-   "ConnectTimeout"
+   "sparse_or_dynamic"
   ],
   [
    "https://www.sofc.com.cn/fzlc",
-   "ConnectTimeout"
+   "sparse_or_dynamic"
   ],
   [
    "https://www.sofc.com.cn/fzlc",

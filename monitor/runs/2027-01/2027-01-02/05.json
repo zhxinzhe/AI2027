@@ -5,14 +5,14 @@
    "section": "首页或主入口",
    "url": "https://www.sofc.com.cn",
    "previous_success": null,
-   "reason": "ConnectTimeout",
+   "reason": "sparse_or_dynamic",
    "status": "failed"
   },
   {
    "section": "fzlc",
    "url": "https://www.sofc.com.cn/fzlc",
    "previous_success": null,
-   "reason": "ConnectTimeout",
+   "reason": "sparse_or_dynamic",
    "status": "failed"
   }
  ],

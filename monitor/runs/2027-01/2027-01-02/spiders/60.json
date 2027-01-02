@@ -15,172 +15,131 @@
   "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Roadshow-in-Raipur-July-12-2024.pdf",
   "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q4-and-Annual-Results-FY-2022-23_May-17-2023.pdf",
   "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q4-FY-2023-24.pdf",
-  "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q2-FY-2023-24.pdf"
+  "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q2-FY-2023-24.pdf",
+  "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited_Q1-FY-2023-24.pdf",
+  "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release_Thermax-subsidiary-First-Energy-Private-Limited-commissions-wind-solar-hybrid-captive-power-plant-in-Gujarat.pdf",
+  "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-release_Thermax-respositions-itself-as-a-trusted-partner-in-energy-transition-1.pdf",
+  "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-wins-order-for-MBoP-from-oil-gas-major.pdf"
  ],
  "items": [
   {
-   "uid": "f05a401e690a",
-   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Roadshow-in-Raipur-July-12-2024.pdf",
-   "event": "detail_backfill",
-   "check": "parsed",
-   "title": "Pune July 12, 2024 Thermax demonstrates its suite of green energy solutions at its REDISCOVER roadshow to enable environmental, economic, and social benefits in Chhattisgarh",
-   "date": "2024-07-12",
-   "listed_at": "https://www.thermaxglobal.com/press-releases",
-   "kind": "pdf",
-   "backfill": false,
-   "attempt": "2027-01-02",
-   "body_sha": "6b1fc8eac60c07960b3abd47599f8db782d29519cb034e35f8b2f8907e0b5a95",
-   "pdf": {
-    "file_sha": "6b1fc8eac60c07960b3abd47599f8db782d29519cb034e35f8b2f8907e0b5a95",
-    "pages": 2,
-    "hashes": [
-     "a822fdf287a7122fdbb3f84de10182fec325324b34851ff10ae126aada492f97",
-     "24cb5b30bba893226def0e036b304d7c295b4853d15b9032960344947bb8e521"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "topic": false,
-   "files": [
-    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Roadshow-in-Raipur-July-12-2024.pdf"
-   ],
-   "last_success": "2027-01-02"
-  },
-  {
-   "uid": "1ace17bae409",
-   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q4-and-Annual-Results-FY-2022-23_May-17-2023.pdf",
-   "event": "detail_backfill",
-   "check": "parsed",
-   "title": "Pune May 17, 2024 Thermax Group posts quarterly and annual PAT growth of 51% & 45% YoY respectively",
-   "date": "2024-05-17",
-   "listed_at": "https://www.thermaxglobal.com/press-releases",
-   "kind": "pdf",
-   "backfill": false,
-   "attempt": "2027-01-02",
-   "body_sha": "6ccbb1329b6776e0d349ac7fbf4e6d2fbed7cfcefb9102b858bf53f1e4dd2adc",
-   "pdf": {
-    "file_sha": "6ccbb1329b6776e0d349ac7fbf4e6d2fbed7cfcefb9102b858bf53f1e4dd2adc",
-    "pages": 2,
-    "hashes": [
-     "cda04427ced2db8aa9b7e3da4637a823ad26d71b4c439fa0ca5ed8b434580943",
-     "781777fa245caa40810cd5e6fc2a3761598fe5ace5980816608e5df1f8678a79"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "topic": false,
-   "files": [
-    "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q4-and-Annual-Results-FY-2022-23_May-17-2023.pdf"
-   ],
-   "last_success": "2027-01-02"
-  },
-  {
-   "uid": "5d4a4e4c13b3",
-   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q4-FY-2023-24.pdf",
-   "event": "detail_backfill",
-   "check": "parsed",
-   "title": "Pune May 10, 2024 Thermax Group posts consistent quarterly and annual growth in revenue and net profit – FY ‘24",
-   "date": "2024-05-10",
-   "listed_at": "https://www.thermaxglobal.com/press-releases",
-   "kind": "pdf",
-   "backfill": false,
-   "attempt": "2027-01-02",
-   "body_sha": "1efb7a1b8ef009d237e9e648c068da94a762f4b060e04a62e90734cf59f07abc",
-   "pdf": {
-    "file_sha": "1efb7a1b8ef009d237e9e648c068da94a762f4b060e04a62e90734cf59f07abc",
-    "pages": 2,
-    "hashes": [
-     "8dca4017083cc4e4011384d81da1f36b8984775986414a88db1f4d7d9ca1039a",
-     "f5b93a5b3aa08d9fc28fe3278b02c48223b7b376da165ba805d98e45d2079cf4"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "topic": false,
-   "files": [
-    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q4-FY-2023-24.pdf"
-   ],
-   "last_success": "2027-01-02"
-  },
-  {
-   "uid": "ed36e737b0be",
-   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q2-FY-2023-24.pdf",
-   "event": "detail_backfill",
-   "check": "parsed",
-   "title": "Pune November 03, 2023 Thermax Group posts net profit growth of 46%",
-   "date": "2023-11-03",
-   "listed_at": "https://www.thermaxglobal.com/press-releases",
-   "kind": "pdf",
-   "backfill": false,
-   "attempt": "2027-01-02",
-   "body_sha": "fa4eaa8941f1ecd1838ad1346e27f6a6d7c959943a9c807199772fd25a9b45ec",
-   "pdf": {
-    "file_sha": "fa4eaa8941f1ecd1838ad1346e27f6a6d7c959943a9c807199772fd25a9b45ec",
-    "pages": 2,
-    "hashes": [
-     "99605edb2af6fbf7b337cde6605437556546598496e3f7efa2589b42aec97fcb",
-     "3d0d2b3b3290c9e1599cc743274b7fcb03937e5163a5361c40b6fc20c367dd9f"
-    ],
-    "ocr": [],
-    "unreadable": [],
-    "truncated": false,
-    "keyword_pages": []
-   },
-   "topic": false,
-   "files": [
-    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q2-FY-2023-24.pdf"
-   ],
-   "last_success": "2027-01-02"
-  },
-  {
    "uid": "18b371179540",
    "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited_Q1-FY-2023-24.pdf",
-   "event": "known",
-   "check": "pdf_link",
+   "event": "detail_backfill",
+   "check": "parsed",
    "title": "Pune August 01, 2023 Thermax Group posts revenue growth of 17%",
    "date": "2023-08-01",
    "listed_at": "https://www.thermaxglobal.com/press-releases",
    "kind": "pdf",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "279f974afc8075ac6a64ea8330a6768750265dbced40eb1fa9d0cc537f660ad9",
+   "pdf": {
+    "file_sha": "279f974afc8075ac6a64ea8330a6768750265dbced40eb1fa9d0cc537f660ad9",
+    "pages": 2,
+    "hashes": [
+     "ffb0070f893a980894f22354d7f7193c2615057a82cb22cb7cd8fe1fe985495c",
+     "14c41d470572c164b28a04866b3bf266119071527f9981d513ccbcb5686421c1"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited_Q1-FY-2023-24.pdf"
+   ],
+   "last_success": "2027-01-02"
   },
   {
    "uid": "04ef9d78306e",
    "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release_Thermax-subsidiary-First-Energy-Private-Limited-commissions-wind-solar-hybrid-captive-power-plant-in-Gujarat.pdf",
-   "event": "known",
-   "check": "pdf_link",
+   "event": "detail_backfill",
+   "check": "parsed",
    "title": "Pune June 22, 2023 Thermax subsidiary First Energy Private Limited commissions windsolar hybrid captive power plant in Gujarat",
    "date": "2023-06-22",
    "listed_at": "https://www.thermaxglobal.com/press-releases",
    "kind": "pdf",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "b3e4d57a66e9773928588e68a53d86970a92d0d00e53a7253c206dfb311ca8ec",
+   "pdf": {
+    "file_sha": "b3e4d57a66e9773928588e68a53d86970a92d0d00e53a7253c206dfb311ca8ec",
+    "pages": 2,
+    "hashes": [
+     "fcf900d6e45e9a35fedfc63cef1bf24c74085eceb8d2f3804efa6c198de65b20",
+     "4e9c55c38f7ed64b051dada5edd7318f8bfaafc269d65df7aa8491383ca70d02"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release_Thermax-subsidiary-First-Energy-Private-Limited-commissions-wind-solar-hybrid-captive-power-plant-in-Gujarat.pdf"
+   ],
+   "last_success": "2027-01-02"
   },
   {
    "uid": "be69e93deed9",
    "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-release_Thermax-respositions-itself-as-a-trusted-partner-in-energy-transition-1.pdf",
-   "event": "known",
-   "check": "pdf_link",
+   "event": "detail_backfill",
+   "check": "parsed",
    "title": "Pune June 19, 2023 Thermax positions itself for energy transition play",
    "date": "2023-06-19",
    "listed_at": "https://www.thermaxglobal.com/press-releases",
    "kind": "pdf",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "ce2793b39a515c77830c75022254a56e2472f8f9df96909621d4021243d24599",
+   "pdf": {
+    "file_sha": "ce2793b39a515c77830c75022254a56e2472f8f9df96909621d4021243d24599",
+    "pages": 2,
+    "hashes": [
+     "aeff63838fc84856b9bc6dc2248ed09d67c0513fefee6540faebb28cc0ff2806",
+     "7f732b237b877411de9c7d55de5ba1eec5488ae658b196799fce4296dbdb710a"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-release_Thermax-respositions-itself-as-a-trusted-partner-in-energy-transition-1.pdf"
+   ],
+   "last_success": "2027-01-02"
   },
   {
    "uid": "094f4b04b515",
    "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-wins-order-for-MBoP-from-oil-gas-major.pdf",
-   "event": "known",
-   "check": "pdf_link",
+   "event": "detail_backfill",
+   "check": "parsed",
    "title": "Pune April 28, 2023 Thermax wins Rs. 271.50 crore order from India’s biggest refinery for mechanical balance of plant",
    "date": "2023-04-28",
    "listed_at": "https://www.thermaxglobal.com/press-releases",
    "kind": "pdf",
-   "backfill": false
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "12dec8223b7ddd78daa904d462445f87ece077e9338abd3f367bfa891b5c8797",
+   "pdf": {
+    "file_sha": "12dec8223b7ddd78daa904d462445f87ece077e9338abd3f367bfa891b5c8797",
+    "pages": 1,
+    "hashes": [
+     "6ee4f4df6ca84c0ab21625744f9a7b7769e940fb02959e8932fc528caac44651"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-wins-order-for-MBoP-from-oil-gas-major.pdf"
+   ],
+   "last_success": "2027-01-02"
   },
   {
    "uid": "3de7ecdf5c73",
@@ -553,6 +512,126 @@
    ],
    "last_success": "2027-01-01",
    "backfill": false
+  },
+  {
+   "uid": "f05a401e690a",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Roadshow-in-Raipur-July-12-2024.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Pune July 12, 2024 Thermax demonstrates its suite of green energy solutions at its REDISCOVER roadshow to enable environmental, economic, and social benefits in Chhattisgarh",
+   "date": "2024-07-12",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "6b1fc8eac60c07960b3abd47599f8db782d29519cb034e35f8b2f8907e0b5a95",
+   "pdf": {
+    "file_sha": "6b1fc8eac60c07960b3abd47599f8db782d29519cb034e35f8b2f8907e0b5a95",
+    "pages": 2,
+    "hashes": [
+     "a822fdf287a7122fdbb3f84de10182fec325324b34851ff10ae126aada492f97",
+     "24cb5b30bba893226def0e036b304d7c295b4853d15b9032960344947bb8e521"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Roadshow-in-Raipur-July-12-2024.pdf"
+   ],
+   "last_success": "2027-01-02"
+  },
+  {
+   "uid": "1ace17bae409",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q4-and-Annual-Results-FY-2022-23_May-17-2023.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Pune May 17, 2024 Thermax Group posts quarterly and annual PAT growth of 51% & 45% YoY respectively",
+   "date": "2024-05-17",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "6ccbb1329b6776e0d349ac7fbf4e6d2fbed7cfcefb9102b858bf53f1e4dd2adc",
+   "pdf": {
+    "file_sha": "6ccbb1329b6776e0d349ac7fbf4e6d2fbed7cfcefb9102b858bf53f1e4dd2adc",
+    "pages": 2,
+    "hashes": [
+     "cda04427ced2db8aa9b7e3da4637a823ad26d71b4c439fa0ca5ed8b434580943",
+     "781777fa245caa40810cd5e6fc2a3761598fe5ace5980816608e5df1f8678a79"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Thermax-Press-Release-Q4-and-Annual-Results-FY-2022-23_May-17-2023.pdf"
+   ],
+   "last_success": "2027-01-02"
+  },
+  {
+   "uid": "5d4a4e4c13b3",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q4-FY-2023-24.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Pune May 10, 2024 Thermax Group posts consistent quarterly and annual growth in revenue and net profit – FY ‘24",
+   "date": "2024-05-10",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "1efb7a1b8ef009d237e9e648c068da94a762f4b060e04a62e90734cf59f07abc",
+   "pdf": {
+    "file_sha": "1efb7a1b8ef009d237e9e648c068da94a762f4b060e04a62e90734cf59f07abc",
+    "pages": 2,
+    "hashes": [
+     "8dca4017083cc4e4011384d81da1f36b8984775986414a88db1f4d7d9ca1039a",
+     "f5b93a5b3aa08d9fc28fe3278b02c48223b7b376da165ba805d98e45d2079cf4"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q4-FY-2023-24.pdf"
+   ],
+   "last_success": "2027-01-02"
+  },
+  {
+   "uid": "ed36e737b0be",
+   "url": "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q2-FY-2023-24.pdf",
+   "event": "known",
+   "check": "pdf_link",
+   "title": "Pune November 03, 2023 Thermax Group posts net profit growth of 46%",
+   "date": "2023-11-03",
+   "listed_at": "https://www.thermaxglobal.com/press-releases",
+   "kind": "pdf",
+   "backfill": false,
+   "attempt": "2027-01-02",
+   "body_sha": "fa4eaa8941f1ecd1838ad1346e27f6a6d7c959943a9c807199772fd25a9b45ec",
+   "pdf": {
+    "file_sha": "fa4eaa8941f1ecd1838ad1346e27f6a6d7c959943a9c807199772fd25a9b45ec",
+    "pages": 2,
+    "hashes": [
+     "99605edb2af6fbf7b337cde6605437556546598496e3f7efa2589b42aec97fcb",
+     "3d0d2b3b3290c9e1599cc743274b7fcb03937e5163a5361c40b6fc20c367dd9f"
+    ],
+    "ocr": [],
+    "unreadable": [],
+    "truncated": false,
+    "keyword_pages": []
+   },
+   "topic": false,
+   "files": [
+    "https://www.thermaxglobal.com/sites/default/files/2026-03/Press-Release-Thermax-Limited-Q2-FY-2023-24.pdf"
+   ],
+   "last_success": "2027-01-02"
   }
  ]
 }

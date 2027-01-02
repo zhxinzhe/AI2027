@@ -64,16 +64,16 @@
    "listed_at": "https://www.h2-bank.com/gongsixinwen.html",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "DT新能源专访「氢邦科技」：首创SOFC电堆“万有特性”测试设备，精准锁定电堆“工作窗口”与“工作边界”-浙江氢邦科技有限公司",
-   "published": "2026-05-09",
+   "attempt": "2027-01-02",
    "body_sha": "c2ed5636b958340742a676f17edcd7a9d17f303ec011e1d6f1f55c031c67ea4e",
-   "chars": 1817,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "DT新能源专访「氢邦科技」：首创SOFC电堆“万有特性”测试设备，精准锁定电堆“工作窗口”与“工作边界”-浙江氢邦科技有限公司",
+   "published": "2026-05-09",
+   "chars": 1817,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://www.h2-bank.com/news_detail/jiachunyujiawanzaiSOFCfadianxitongzhongdeyingyongyanjiu.html": {
    "title": "甲醇与甲烷在SOFC发电系统中的应用研究",
@@ -116,20 +116,20 @@
    "listed_at": "https://www.h2-bank.com/xinwenzixun.html",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "固体氧化物燃料电池：能源领域的“全能选手-浙江氢邦科技有限公司",
-   "published": "2026-05-06",
+   "attempt": "2027-01-02",
    "body_sha": "dced533c7464fb59734906601f87859be8d8065cabd435851b83917aee5a6f0d",
-   "chars": 292,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "固体氧化物燃料电池：能源领域的“全能选手-浙江氢邦科技有限公司",
+   "published": "2026-05-06",
+   "chars": 292,
    "related_match": true,
    "values": [
     "60%",
     "85%",
     "1000℃"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://www.h2-bank.com/news_detail/wuzhengranliaosaidaoqingbangkejishendujieduneiranjishiSOCduizujichuanchanyehuachengbendezuihoufangxian.html": {
    "title": "五征“燃料赛道”，氢邦科技深度解读“内燃机式”SOC堆组：击穿产业化成本的最后防线",
@@ -137,21 +137,21 @@
    "listed_at": "https://www.h2-bank.com/gongsixinwen.html",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "五征“燃料赛道”，氢邦科技深度解读“内燃机式”SOC堆组：击穿产业化成本的最后防线-浙江氢邦科技有限公司",
-   "published": "2026-04-30",
+   "attempt": "2027-01-02",
    "body_sha": "322d4ca418e7163a81733d354310f99a026972e43a94da4218561bcc5e4aea7e",
-   "chars": 2078,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "五征“燃料赛道”，氢邦科技深度解读“内燃机式”SOC堆组：击穿产业化成本的最后防线-浙江氢邦科技有限公司",
+   "published": "2026-04-30",
+   "chars": 2078,
    "related_match": true,
    "values": [
     "1000℃",
     "55%",
     "85%",
     "24小时"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://www.h2-bank.com/news_detail/dianjiexitongquanmianjiexi.html": {
    "title": "电解系统全面解析",
@@ -159,16 +159,16 @@
    "listed_at": "https://www.h2-bank.com/xinwenzixun.html",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "电解系统全面解析-浙江氢邦科技有限公司",
-   "published": "2026-05-18",
+   "attempt": "2027-01-02",
    "body_sha": "65d3b2f0c104593888ae3a6e2e2b1d02b5b524be7d421a2edc95af988270a7d0",
-   "chars": 342,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "电解系统全面解析-浙江氢邦科技有限公司",
+   "published": "2026-05-18",
+   "chars": 342,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   }
  }
 }

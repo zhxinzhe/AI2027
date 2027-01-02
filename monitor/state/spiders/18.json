@@ -82,18 +82,18 @@
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "News Details",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "d4036ec9e55c4047495fb224e2036e78a3cf97b951033bd2fd315700697ed9d3",
-   "chars": 5945,
    "files": [
     "https://s21.q4cdn.com/548121662/files/doc_news/INPEX-Awards-McDermott-Baker-Hughes-Consortium-Contract-for-Ichthys-LNG-Development-2026.pdf"
    ],
    "topic": false,
+   "last_success": "2027-01-02",
+   "detail_title": "News Details",
+   "published": null,
+   "chars": 5945,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-and-tpao-explore-industrializing-nextgeneration-geothermal-turkiye": {
    "title": "Press Release November 12, 2026 Baker Hughes and TPAO Explore Industrializing Next-generation Geothermal in Türkiye…",
@@ -101,18 +101,18 @@
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "News Details",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "51c2b9764202c4f7284fe1f9eca416ad646dd41bc0474bcb2fa2160944144ca7",
-   "chars": 4602,
    "files": [
     "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-and-TPAO-Explore-Industrializing-Next-generation-Geothermal-inTrkiye-for-Always-on-Power-Generation-2026.pdf"
    ],
    "topic": false,
+   "last_success": "2027-01-02",
+   "detail_title": "News Details",
+   "published": null,
+   "chars": 4602,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-launches-global-mature-assets-solutions-hub-network-help-customers": {
    "title": "News November 3, 2026 Baker Hughes Launches Global Mature Assets Solutions Hub Network to Help Customers…",
@@ -120,16 +120,16 @@
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "Baker Hughes Launches Global Mature Assets Solutions Hub Network to Help Customers Maximize Value from Existing Assets",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "c7ea2ef694cbb10c1f44bedb6db734e4edcc6b2127613ef2d1e8b0d3899d9b84",
-   "chars": 3893,
    "files": [],
    "topic": false,
+   "last_success": "2027-01-02",
+   "detail_title": "Baker Hughes Launches Global Mature Assets Solutions Hub Network to Help Customers Maximize Value from Existing Assets",
+   "published": null,
+   "chars": 3893,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-closes-sale-waygate-technologies-hexagon": {
    "title": "Press Release November 2, 2026 Baker Hughes Closes Sale of Waygate Technologies to Hexagon",
@@ -137,18 +137,18 @@
    "listed_at": "https://www.bakerhughes.com/company/newsroom",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "News Details",
-   "published": null,
+   "attempt": "2027-01-02",
    "body_sha": "2bedc7efa873813f4dc91d306f571592a04d1e14cfbfedf96b5891ca71674dad",
-   "chars": 1648,
    "files": [
     "https://s21.q4cdn.com/548121662/files/doc_news/Baker-Hughes-Closes-Sale-of-Waygate-Technologies-to-Hexagon-2026.pdf"
    ],
    "topic": false,
+   "last_success": "2027-01-02",
+   "detail_title": "News Details",
+   "published": null,
+   "chars": 1648,
    "related_match": true,
-   "values": [],
-   "last_success": "2027-01-01"
+   "values": []
   },
   "https://www.bakerhughes.com/company/news/baker-hughes-wins-significant-subsea-production-systems-and-services-award-enis-cronos": {
    "title": "Press Release October 28, 2026 Baker Hughes Wins Significant Subsea Production Systems and Services Award for Eni’s…",

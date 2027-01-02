@@ -35,22 +35,22 @@
    "date": "2026-06-18",
    "listed_at": "https://dynelectro.com/news",
    "kind": "article",
-   "attempt": "2027-01-01",
-   "detail_title": "250 kW Solid Oxide Electrolysis for eSAF production delivered",
-   "published": "2026-06-18",
+   "attempt": "2027-01-02",
    "body_sha": "46d1e30f7ab80bafbdb3f656aff9a22aa327eee563ac48a44c75a0ee5db82766",
-   "chars": 4924,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "backfill": false,
+   "detail_title": "250 kW Solid Oxide Electrolysis for eSAF production delivered",
+   "published": "2026-06-18",
+   "chars": 4924,
    "related_match": true,
    "values": [
     "250 kW",
     "90%",
     "100%",
     "20 MW"
-   ],
-   "last_success": "2027-01-01",
-   "backfill": false
+   ]
   },
   "https://dynelectro.com/news/soec-stack-durability-record-25000-hours": {
    "title": "28.09.2026 DynElectro sets new world record for electrolysis stack durability: 25,000 hours with near-zero degradation",
@@ -85,20 +85,20 @@
    "listed_at": "https://dynelectro.com/news",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "AI-Optimised electrolysers and batteries deliver new value for Denmark’s Power-to-X future",
-   "published": "2026-01-20",
+   "attempt": "2027-01-02",
    "body_sha": "fc4f24a99536dc8ea61709bf708db4bcb0cfaf9dda8089a27a1b7d1ea889c8ff",
-   "chars": 6285,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "AI-Optimised electrolysers and batteries deliver new value for Denmark’s Power-to-X future",
+   "published": "2026-01-20",
+   "chars": 6285,
    "related_match": true,
    "values": [
     "15%",
     "20%",
     "45%"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://dynelectro.com/news/soec-hydrogen-production-iceland": {
    "title": "6.10.2026 Dynelectro’s 250kW SOEC Electrolyser Completes 1,000 Hours of Operation in Iceland",
@@ -106,19 +106,19 @@
    "listed_at": "https://dynelectro.com/news",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "Dynelectro’s 250kW SOEC Electrolyser Completes 1,000 Hours of Operation in Iceland",
-   "published": "2026-10-06",
+   "attempt": "2027-01-02",
    "body_sha": "1f6d627f449596e79dba66f7a1898ec6d8efcd8f1495fc177fb9a741bfef721c",
-   "chars": 6173,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "Dynelectro’s 250kW SOEC Electrolyser Completes 1,000 Hours of Operation in Iceland",
+   "published": "2026-10-06",
+   "chars": 6173,
    "related_match": true,
    "values": [
     "250 kW",
     "20 MW"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://dynelectro.com/news/250-kw-deu-delivery": {
    "title": "7.07.2026 From Dispatch to Production in less than two weeks – turnkey 250 kW SOEC Dynamic Electrolyser Unit installed succesfully",
@@ -126,20 +126,20 @@
    "listed_at": "https://dynelectro.com/news",
    "kind": "article",
    "backfill": false,
-   "attempt": "2027-01-01",
-   "detail_title": "From Dispatch to Production in less than two weeks – turnkey 250 kW SOEC Dynamic Electrolyser Unit installed succesfully",
-   "published": "2026-07-07",
+   "attempt": "2027-01-02",
    "body_sha": "85c890dddd4d8ede7675f6670d1e79dd4d5ef851fa5c2b9e7ee990b8fce8eb3b",
-   "chars": 975,
    "files": [],
    "topic": true,
+   "last_success": "2027-01-02",
+   "detail_title": "From Dispatch to Production in less than two weeks – turnkey 250 kW SOEC Dynamic Electrolyser Unit installed succesfully",
+   "published": "2026-07-07",
+   "chars": 975,
    "related_match": true,
    "values": [
     "0.25 MW",
     "250 kW",
     "90%"
-   ],
-   "last_success": "2027-01-01"
+   ]
   },
   "https://dynelectro.com/news/new-chairman-of-the-board": {
    "title": "24.08.2026 Thyge Boserup appointed as new Chairman of the Dynelectro Board",
